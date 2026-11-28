@@ -32,13 +32,13 @@ QTYPES = [("recall", "Recall", "remember a fact, term or definition"), ("concept
           ("lang", "Language use", "choose or use the right word, grammar or register"), ("speak", "Speaking", "answer aloud, as in a conversation")]
 DISCIPLINE = {"methods": "methods", "vce-methods12": "methods", "general": "general", "specialist": "specialist", "chem": "chemistry",
               "vce-chem12": "chemistry", "physics": "physics", "vce-physics12": "physics", "vce-bio34": "biology", "vce-bio12": "biology",
-              "vce-psych34": "psychology", "vce-psych12": "psychology", "vce-english34": "english", "vce-chinese-sl34": "chinese-sl",
+              "vce-psych34": "psychology", "vce-psych12": "psychology", "vce-english34": "english", "vce-english12": "english", "vce-chinese-sl34": "chinese-sl",
               "gcse-bio": "gcse-biology"}
 
 def allowed_types(sid):
     base = {"recall", "concept", "apply", "data", "eval"}
     if sid in MATHS: return base | {"calc", "proof"}
-    if sid == "vce-english34": return base | {"text", "write"}
+    if sid in ("vce-english34", "vce-english12"): return base | {"text", "write"}
     if sid == "vce-chinese-sl34": return base | {"read", "write", "lang", "speak"}
     return base | {"calc", "design"}  # sciences, psychology and GCSE Biology
 

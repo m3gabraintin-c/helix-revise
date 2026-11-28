@@ -9,7 +9,7 @@ A free, independent revision site, built as a single self-contained HTML page.
 Topic-by-topic practice quizzes for:
 
 - **VCE Units 3 & 4:** Mathematical Methods, General Mathematics, Specialist Mathematics, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language
-- **VCE Units 1 & 2:** Chemistry, Biology, Psychology, Mathematical Methods, Physics
+- **VCE Units 1 & 2:** Chemistry, Biology, Psychology, Mathematical Methods, Physics, English and EAL
 - **GCSE (Edexcel, Triple Higher):** Biology
 
 Each subject is split into topics and subtopics. Each subtopic shows its mastery level (Not started, Not enough data yet, Beginning, Developing, Secure or Mastered), and each topic shows how many of its subtopics are Secure or better, out of all the subtopics in the topic header. You can quiz one subtopic at a time or use **Build a quiz** to mix several. Progress is stored only in your browser (`localStorage`). Nothing is sent to a server.
@@ -315,7 +315,7 @@ Corrections and new questions are welcome as [issues](https://github.com/m3gabra
 - Vary the position of the correct option in multiple-choice questions, and keep distractors about as long and detailed as the answer, so the answer is not given away by its position or length.
 - Chinese text needs no markup: the page wraps runs of Chinese characters in `lang="zh-Hans"` so screen readers pronounce them correctly.
 - Source labels must not claim a question is a VCAA question. Write original questions; past papers and textbooks may only guide the style.
-- English quotations must be exact. Quotes from *Jane Eyre*, *Twelfth Night* and *My Brilliant Career* were checked word for word against the Project Gutenberg texts; quotes from in-copyright texts are kept short and few, were checked against published quote collections, and their cards ask students to confirm the page in their own edition.
+- English quotations must be exact. Quotes from *Jane Eyre*, *Twelfth Night* and *My Brilliant Career* were checked word for word against the Project Gutenberg texts; quotes from in-copyright texts are kept short and few, were checked against published quote collections, and their cards ask students to confirm the page in their own edition. *Regeneration*, *The Three Theban Plays* (Fagles translation) and *Burial Rites* (English Units 1 & 2) are in copyright, so their questions use no quotations at all: they refer to events, characters and ideas instead, and those questions are marked as AI-assisted in the database.
 
 ## Licence
 
