@@ -7,7 +7,8 @@ import { readFileSync } from "node:fs";
 const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
 const start = html.indexOf("/* <maths-text> */"), end = html.indexOf("/* </maths-text> */");
 assert.ok(start > 0 && end > start, "maths-text markers not found in index.html");
-const supsub = new Function(html.slice(start, end) + "\nreturn supsub;")();
+const { supsub, nobreak } = new Function(html.slice(start, end) + "\nreturn { supsub, nobreak };")();
+const NB = " ";
 const shown = s => supsub(s).replace(/<span class="sr-only">[^<]*<\/span>/g, ""); // what is seen, without screen-reader words
 
 test("bracketed powers become superscripts without their brackets", () => {
@@ -43,4 +44,24 @@ test("underscores that are not subscripts are left alone", () => {
 test("a caret with nothing to raise is left alone", () => {
   assert.equal(shown("a ^ b"), "a ^ b");
   assert.equal(shown("^x at the start"), "^x at the start");
+});
+
+test("expressions do not break before an operator or relation", () => {
+  assert.equal(nobreak("does x³ − ax² + 4 leave"), `does x³${NB}−${NB}ax²${NB}+${NB}4 leave`);
+  assert.equal(nobreak("2x − 4 = 9"), `2x${NB}−${NB}4${NB}= 9`); // a long equation may still wrap after "="
+  assert.equal(nobreak("x &lt; 3 and y &gt; 2"), `x${NB}&lt; 3 and y${NB}&gt; 2`);
+  assert.equal(nobreak("HNO₃ + H₂O → H₃O⁺"), `HNO₃${NB}+${NB}H₂O${NB}→ H₃O⁺`);
+});
+
+test("a long calculation can still wrap, after an operator, never before one", () => {
+  const out = nobreak("(9.1 × 10⁻³¹ × 3.0 × 10⁶)/(1.6 × 10⁻¹⁹ × 2.0 × 10⁻³) ≈ 8.5 × 10⁻³ T");
+  for (const piece of out.split(" ")) assert.ok(piece.length <= 24 || !piece.includes(NB) || piece.split(NB).length <= 3, piece);
+  assert.ok(!/ [+−×÷±·=≈]/.test(out), "a line could start with an operator: " + out);
+  assert.ok(out.split(" ").length > 2, "nothing left to break at: " + out);
+});
+
+test("prose, unary minus and hyphens are left alone", () => {
+  assert.equal(nobreak("a well-known result"), "a well-known result");
+  assert.equal(nobreak("range (−3, ∞) – see above"), "range (−3, ∞) – see above");
+  assert.equal(nobreak("x = −5"), `x${NB}= −5`);
 });
