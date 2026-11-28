@@ -334,6 +334,9 @@ fieldset.marks legend { padding: 0; margin-bottom: 8px; font-size: 0.875rem; fon
 .rtab tbody th { font-weight: 500; }
 .rtab tbody th .xs { display: block; }
 .katex { font-size: 1.1em; }
+/* Expressions are kept together (see nobreak); one longer than the line still wraps rather than running off a phone. */
+body { overflow-wrap: break-word; }
+.qcard, .model, .elitem, .mh, .opt > span { overflow-wrap: anywhere; min-width: 0; }
 /* Powers and subscripts typed as plain text (see supsub): raised or lowered without stretching the line. */
 sup, sub { font-size: 0.72em; line-height: 0; position: relative; vertical-align: baseline; }
 sup { top: -0.55em; } sub { bottom: -0.25em; }
@@ -748,8 +751,23 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     }
     return out;
   }
+  // Keep expressions together, as typeset maths does: a line never breaks before an operator or relation
+  // (+ − × ÷ ± · = ≠ ≈ < > ≤ ≥ → ⇌), so no line starts with one. After + − × ÷ ± · the next term is kept on the same
+  // line while the group stays short (NOBREAK_MAX characters); a longer calculation may break after an operator, and an
+  // equation after its relation sign, so nothing runs off a phone screen. Works on escaped text, before supsub adds
+  // tags, so < and > are &lt; and &gt; here. Prose hyphens (-) and dashes (– —) are left alone.
+  const NBSP = " ", NOBREAK_MAX = 24, ENDS_BINOP = /[+−×÷±·]$/;
+  const nobreak = s => {
+    const words = s.replace(/ (?=(?:[+−×÷±·=≠≈≤≥→⇌]|&lt;|&gt;) )/g, NBSP).split(" ");
+    let out = words[0], run = words[0].length;
+    for (let k = 1; k < words.length; k++) {
+      const w = words[k], glue = ENDS_BINOP.test(words[k - 1]) && run + 1 + w.length <= NOBREAK_MAX;
+      out += (glue ? NBSP : " ") + w; run = glue ? run + 1 + w.length : w.length;
+    }
+    return out;
+  };
   /* </maths-text> */
-  const txt = s => String(s).split(MATH_SPLIT).map((part, k) => k % 2 ? esc(part) : supsub(esc(part)).replace(CJK, m => `<span lang="zh-Hans">${m}</span>`)).join("");
+  const txt = s => String(s).split(MATH_SPLIT).map((part, k) => k % 2 ? esc(part) : supsub(nobreak(esc(part))).replace(CJK, m => `<span lang="zh-Hans">${m}</span>`)).join("");
   /* <read-aloud> */
   // Spoken maths for the Listen buttons: a formula's TeX (its KaTeX annotation) becomes words. Unlisted commands lose their backslashes and braces.
   function texToSpeech(tex) {
