@@ -113,9 +113,9 @@ def guarded(change):
             if new: CON.execute("ROLLBACK TO edit"); CON.execute("RELEASE edit"); return {"ok": False, "errors": new}
             CON.execute("RELEASE edit"); STATE["unpublished"] += 1
             return {"ok": True}
-        except sqlite3.Error as e:
+        except Exception as e:  # any failure (bad id, bad number, missing field) must undo the savepoint, or later edits stay uncommitted
             CON.execute("ROLLBACK TO edit"); CON.execute("RELEASE edit")
-            return {"ok": False, "errors": [str(e)]}
+            return {"ok": False, "errors": [str(e) if isinstance(e, sqlite3.Error) else f"{type(e).__name__}: {e}"]}
 
 def save_question(qid, body):
     who = (body.get("changed_by") or "").strip() or "admin"
@@ -207,7 +207,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         u = urlparse(self.path)
         if u.path == "/":
-            if parse_qs(u.query).get("t", [""])[0] != TOKEN: return self.send(403, b"Open the address printed by admin/server.py.", "text/plain")
+            if not secrets.compare_digest(parse_qs(u.query).get("t", [""])[0], TOKEN): return self.send(403, b"Open the address printed by admin/server.py.", "text/plain")
             html = open(os.path.join(HERE, "admin.html"), encoding="utf-8").read().replace("__TOKEN__", TOKEN)
             return self.send(200, html.encode("utf-8"), "text/html")
         if not self.authorised(): return self.send(403, {"error": "missing token"})

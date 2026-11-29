@@ -1,5 +1,5 @@
 # Regenerate questions/ from the question data in data/ (see scripts/helix_data.py). Run from anywhere: python3 scripts/build_questions.py
-import json, math, os, re, shutil
+import math, os, re, shutil
 import helix_data
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

@@ -1,6 +1,6 @@
 # Independent check that questions/ matches data/, and that multi-part questions are well formed.
 # Run from anywhere: python3 scripts/verify.py
-import json, os, re
+import os, re
 import helix_data
 
 repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
