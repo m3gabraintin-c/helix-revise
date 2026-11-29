@@ -24,7 +24,7 @@ d = helix_data.read_data()
 # Deliberately strict: a new subject must be added here, or this script stops with a KeyError.
 PACK = {"methods": "methods", "general": "general", "specialist": "specialist", "chem": "chem", "physics": "physics",
         "vce-bio34": "biology", "vce-psych34": "psychology", "vce-english34": "english", "vce-chinese-sl34": "chinese-sl", "vce-chem12": "chem", "vce-bio12": "biology",
-        "vce-psych12": "psychology", "vce-methods12": "methods", "vce-physics12": "physics", "gcse-bio": None}
+        "vce-psych12": "psychology", "vce-methods12": "methods", "vce-spec12": "specialist", "vce-physics12": "physics", "gcse-bio": None}
 MARKS = re.compile(r"\((\d+) marks?\)\s*$")
 
 manifest, total, skipped, held = [], 0, 0, set()

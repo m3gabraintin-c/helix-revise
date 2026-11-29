@@ -10,5 +10,5 @@ These files are generated from the data/ files; question and answer text is verb
 - [Mathematical-Methods](Mathematical-Methods/questions.md) — 1876 questions (16 multi-part) ([answers](Mathematical-Methods/answers.md))
 - [Physics](Physics/questions.md) — 1357 questions (12 multi-part) ([answers](Physics/answers.md))
 - [Psychology](Psychology/questions.md) — 1274 questions (12 multi-part) ([answers](Psychology/answers.md))
-- [Specialist-Mathematics](Specialist-Mathematics/questions.md) — 848 questions (6 multi-part) ([answers](Specialist-Mathematics/answers.md))
+- [Specialist-Mathematics](Specialist-Mathematics/questions.md) — 1404 questions (12 multi-part) ([answers](Specialist-Mathematics/answers.md))
 - [_unsorted](_unsorted/questions.md) — 1260 questions ([answers](_unsorted/answers.md))
