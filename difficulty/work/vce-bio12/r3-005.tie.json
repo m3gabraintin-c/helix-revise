@@ -1,0 +1,95 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-pl-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pressure-flow is taught as a standard Year 11 mechanism, but the transpiration-pull distractor is a real confusion. The correct option is the most detailed and recognisable, so it sits near the midpoint. No pack entry covers phloem transport."
+  },
+  {
+   "id": "bio12a1-pl-17",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-step division with unit reading. Distractors are classic inversion and multiplication errors, which lowers the rate a little below a simple calculation. Judge B's 70 is too low for this demand; Judge A's 86 ignores the unit and inversion errors."
+  },
+  {
+   "id": "bio12a1-pl-20",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": ["biology-2020-e1-q1a", "biology-2021-e1-q1a"],
+   "basis": "The keyed option is the only one that names guard cells and K+, so the mechanism must be reasoned rather than recalled. Analogous verified items in the same area are mixed: a 2-mark organelle-function item averages 55%, and a 2-mark osmosis-mechanism item averages 35%. Judge A's 45 is closer to the mechanism evidence; Judge B's 65 relies on recall. The result is the midpoint, lowered slightly."
+  },
+  {
+   "id": "bio12a1-pl-22",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark recall of a definition plus location. The 'aerial parts' wording and the stomata location are standard, so Judge B's 78 is slightly high. Judge A's 65 underweights the routine recall. Result is between the two, nearer B."
+  },
+  {
+   "id": "bio12a1-pl-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two linked points: 'dead' means no cytoplasm or nucleus, and the consequence must be continuous flow as a column. Students often describe the first point and leave the consequence vague. Midpoint of the two judges' 40 and 55, reflecting the common partial answer."
+  },
+  {
+   "id": "bio12a1-pl-24",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": ["biology-2023-e1-q2b"],
+   "basis": "Verified same-area analogue: a 4-mark photosynthesis explanation (light colour to starch) averages 45%. This question needs three linked steps, so it is a little easier per mark, but the stomata-to-CO2 link is commonly missed. Judge B's evidence-based 48 holds up better than Judge A's unsupported 35."
+  },
+  {
+   "id": "bio12a1-pl-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two easy points (waterproof cuticle, and damage increases water loss) plus one less obvious link (most loss is through stomata). Judge B's 60 is a little high given the missing link; Judge A's 40 is too low for the two easy points. Midpoint."
+  },
+  {
+   "id": "bio12a2-dig-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Acidic optimum at pH 2 with negligible activity above pH 5 points to the stomach, and three distractors work at neutral or alkaline pH, so elimination is easy. Judge A's 75 holds up; Judge B's 60 underrates the pH-to-location link."
+  },
+  {
+   "id": "bio12a2-dig-12",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The keyed option is long and combines three functions, which is a known risk. The distractors are clearly other digestive roles (emulsifying, starch hydrolysis), so the answer is recognisable for students who know the stomach. Judge B's 78 is slightly high; Judge A's 62 overweights the length effect. Result nearer B."
+  },
+  {
+   "id": "bio12a2-dig-23",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition. Full credit needs wave-like contractions of smooth muscle, and vague answers such as 'movement of food' are common. Midpoint of the two judges' 55 and 75."
+  },
+  {
+   "id": "bio12a2-dig-25",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two linked points: churning or mixing, and the resulting increase in surface area for enzymes. Students often give only the churning point, so the rate sits near the lower half. Midpoint of 45 and 60."
+  },
+  {
+   "id": "bio12a2-dig-30",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark 'why' question. The self-digestion point is common, but the enterokinase activation step is often missing, so students commonly score one mark. Judge A's 30 is slightly low; Judge B's 45 assumes both points. Result is between them, nearer A."
+  },
+  {
+   "id": "bio12a2-endex-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Complete reabsorption of glucose in the proximal tubule is a core Year 11 fact. Judge A's argument that the long option lowers the rate is weak, since test-wise students tend to pick the most detailed option. Judge B's 70 holds up."
+  }
+ ]
+}

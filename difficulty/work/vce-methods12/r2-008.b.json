@@ -1,0 +1,528 @@
+{
+ "items": [
+  {
+   "id": "methods12a2-expm-9",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "One-step exponential equation with 32 = 2^5 recognised; 4 options, low demand."
+  },
+  {
+   "id": "methods12a2-expm-10",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Needs 81 = 3^4 and the shift in the index; quick recall-style MCQ."
+  },
+  {
+   "id": "methods12a2-expm-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Requires writing 9 and 27 with a common base; common slip gives x = 3."
+  },
+  {
+   "id": "methods12a2-expm-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Quadratic-in-2^x substitution with two roots; 4 options, distractors plausible."
+  },
+  {
+   "id": "methods12a2-expm-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Isolate 2^x then express as a log base 2; exact-form answer needed."
+  },
+  {
+   "id": "methods12a2-expm-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Direct substitution into a growth model with a calculator; minimal steps."
+  },
+  {
+   "id": "methods12a2-expm-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Conceptual reading of a decay factor 0.9; the 'falls by $5000' distractor is tempting."
+  },
+  {
+   "id": "methods12a2-expm-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Counting four halvings to 1/16 and multiplying by the half-life; needs modelling insight."
+  },
+  {
+   "id": "methods12a2-expm-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Natural log form of e^x = 7; log_e notation may confuse some students."
+  },
+  {
+   "id": "methods12a2-expm-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Recognising that an exponential with positive base cannot be negative; conceptual."
+  },
+  {
+   "id": "methods12a2-expm-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Requires writing 4 and 1/8 as powers of 2 and handling a negative exponent."
+  },
+  {
+   "id": "methods12a2-expm-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Calculator evaluation of 2^2.5 in a doubling model; linear distractor 500 is tempting."
+  },
+  {
+   "id": "methods12a2-expm-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Calculator log to two decimal places; a single step with a clear answer set."
+  },
+  {
+   "id": "methods12a2-expm-22",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Standard compound interest with a calculator; simple one-step formula use."
+  },
+  {
+   "id": "methods12a2-expm-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Doubling time needs logs with a non-obvious base; distractor 14.29 is a common error."
+  },
+  {
+   "id": "methods12a2-expm-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Two-point model fit with a log/power step; distractors come from misreading a."
+  },
+  {
+   "id": "methods12a2-expm-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Quadratic in e^x with two valid roots; several distractors come from substitution slips."
+  },
+  {
+   "id": "methods12a2-expm-26",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Calculator substitution into a decay model with one evaluation step."
+  },
+  {
+   "id": "methods12a2-expm-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Three-mark log solve with unknown in both sides; exact then decimal answer."
+  },
+  {
+   "id": "methods12a2-expm-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Part (a) is substitution; part (b) needs a log solve, lowering the mean."
+  },
+  {
+   "id": "methods12a2-expm-29",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Substitution with both roots required; examiners note students often keep one root only."
+  },
+  {
+   "id": "methods12a2-expm-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Find a from the intercept and b from one point, then evaluate; short multi-step."
+  },
+  {
+   "id": "methods12a2-expm-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Log solve for time with rounding to 1 d.p.; several logs needed."
+  },
+  {
+   "id": "methods12a2-expm-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Calculator evaluation in part (a); part (b) needs the 1/16 = (1/2)^4 insight."
+  },
+  {
+   "id": "methods12a2-expm-33",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Divide then take natural log; short two-step solve with exact and decimal forms."
+  },
+  {
+   "id": "methods12a2-expm-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Two compound interest calculations and an interpretive difference; several steps."
+  },
+  {
+   "id": "methods12a2-expm-35",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Substitution into a quadratic with fractional coefficient; checking both roots is needed."
+  },
+  {
+   "id": "methods12a2-expm-36",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Exact k from doubling via a log, then a factor-of-doubling argument for 9 hours."
+  },
+  {
+   "id": "methods12a2-expm-37",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Standard growth-model calculator MCQ; linear distractor 19 800 is plausible."
+  },
+  {
+   "id": "methods12a2-expm-38",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Initial value by substitution, then a log solve for time; three marks of short steps."
+  },
+  {
+   "id": "vce-methods12-ee-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Find first whole-year doubling via logs and round up; the answer 14 is a likely error."
+  },
+  {
+   "id": "methods12a2-uc-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact cos value at 5π/6 from the unit circle; distractor -1/2 is close."
+  },
+  {
+   "id": "methods12a2-uc-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Radian-to-degree conversion of 7π/9; a single arithmetic step with plausible distractors."
+  },
+  {
+   "id": "methods12a2-uc-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Tangent in the third quadrant with rationalising needed; several close options."
+  },
+  {
+   "id": "methods12a2-uc-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Pythagorean step then sign from quadrant 2; combines two skills."
+  },
+  {
+   "id": "methods12a2-uc-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Arc length rθ with θ = 2π/3; direct formula, distractor 12π is a common slip."
+  },
+  {
+   "id": "methods12a2-uc-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Three exact values at 11π/6 without a calculator; sign and reference-angle errors likely."
+  },
+  {
+   "id": "methods12a2-uc-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Pythagorean identity, quadrant 3 sign for sin, then a tan ratio; three marks."
+  },
+  {
+   "id": "methods12a2-uc-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Symmetry and complementary-angle reasoning in terms of a; sign errors are common."
+  },
+  {
+   "id": "methods12a2-uc-9",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Recall of sin(π/3) from the unit circle; low-demand MCQ."
+  },
+  {
+   "id": "methods12a2-uc-10",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Degree-to-radian conversion of 150°; a single step with distractors."
+  },
+  {
+   "id": "methods12a2-uc-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Sine at 3π/2 read from the unit circle; undefined distractor is a minor trap."
+  },
+  {
+   "id": "methods12a2-uc-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "tan(π/2) is undefined; requires knowing the tangent asymptote."
+  },
+  {
+   "id": "methods12a2-uc-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Sine of a negative angle; sign from the symmetry of the unit circle."
+  },
+  {
+   "id": "methods12a2-uc-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "cos(4π/3) with reference angle π/3 in quadrant 3; sign and value both needed."
+  },
+  {
+   "id": "methods12a2-uc-15",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Quadrant identification from sign of cos and tan; no calculation."
+  },
+  {
+   "id": "methods12a2-uc-16",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Degrees to radians for 225°; one conversion step with plausible distractors."
+  },
+  {
+   "id": "methods12a2-uc-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "tan(3π/4) equals -1 by quadrant sign; distractor 1 is a sign slip."
+  },
+  {
+   "id": "methods12a2-uc-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Sine from cos in quadrant 4 with sign; distractor 5/13 is a sign trap."
+  },
+  {
+   "id": "methods12a2-uc-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact sin(2π/3) by reference angle and quadrant sign."
+  },
+  {
+   "id": "methods12a2-uc-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Negative angle with reference angle 5π/6; two sign steps."
+  },
+  {
+   "id": "methods12a2-uc-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Solutions of sin θ = -1/2 on [0, 2π); pairing both quadrants is needed."
+  },
+  {
+   "id": "methods12a2-uc-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Product of two exact values; multi-step with close distractors."
+  },
+  {
+   "id": "methods12a2-uc-23",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that one radian is about 57.3°; a standard fact."
+  },
+  {
+   "id": "methods12a2-uc-24",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Angle equals arc length over radius; a formula step with distractors."
+  },
+  {
+   "id": "methods12a2-uc-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "cos(π + θ) = -cos θ requires a quadrant-based identity; tempting distractor 1 - a."
+  },
+  {
+   "id": "methods12a2-uc-26",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two straightforward degree-radian conversions for 2 marks."
+  },
+  {
+   "id": "methods12a2-uc-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Two solutions of cos θ = -√2/2 on [0, 2π]; both quadrants needed."
+  },
+  {
+   "id": "methods12a2-uc-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Hypotenuse, quadrant signs for sin and cos from tan; two marks with sign traps."
+  },
+  {
+   "id": "methods12a2-uc-29",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Arc length and sector area from radius and angle; two direct formulas."
+  }
+ ]
+}

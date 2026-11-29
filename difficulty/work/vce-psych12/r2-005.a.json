@@ -1,0 +1,477 @@
+{
+ "items": [
+  {
+   "id": "psych12a1-psyc-21",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that stage timing is approximate; distractors are clearly wrong."
+  },
+  {
+   "id": "psych12a1-psyc-22",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identity as exploration over time is standard recall; the childhood-fixed distractor is a common misconception."
+  },
+  {
+   "id": "psych12a1-psyc-23",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Epigenetic principle recall; the embryo analogy is the key term to recognise."
+  },
+  {
+   "id": "psych12a1-psyc-24",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ordered recall of the first three crises; two distractors swap the sequence."
+  },
+  {
+   "id": "psych12a1-psyc-25",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of intimacy and the isolation outcome, recall-based."
+  },
+  {
+   "id": "psych12a1-psyc-26",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs recall of the identity virtue plus a short justification of its adult use."
+  },
+  {
+   "id": "psych12a1-psyc-27",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of stage count and first and last crises across two marks."
+  },
+  {
+   "id": "psych12a1-psyc-28",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark distinction of two childhood crises by age and activity."
+  },
+  {
+   "id": "psych12a1-psyc-29",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of cultural limitation requires reasoning about sample bias."
+  },
+  {
+   "id": "psych12a1-psyc-30",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark description of integrity versus despair with reasoning about past choices."
+  },
+  {
+   "id": "psych12a1-psyc-31",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark outline requiring recall of the will strength."
+  },
+  {
+   "id": "psych12a1-psyc-32",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark application of the identity crisis to an adult scenario."
+  },
+  {
+   "id": "psych12a1-psyc-33",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark link from industry to identity needs an explicit connection."
+  },
+  {
+   "id": "psych12a1-psyc-34",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark comparison across timing, question and strength."
+  },
+  {
+   "id": "psych12a1-psyc-35",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Virtue recall for generativity; care is less commonly memorised than the distractors."
+  },
+  {
+   "id": "psych12a1-psyc-36",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Virtue recall for industry (competence) against plausible distractors."
+  },
+  {
+   "id": "psych12a1-psyc-37",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Virtue recall for initiative (purpose); will and hope are close distractors."
+  },
+  {
+   "id": "psych12a1-psyc-38",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark reasoning from trust to willingness to explore."
+  },
+  {
+   "id": "psych12a1-psyc-39",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark identification of industry versus inferiority in a scenario, plus an outcome."
+  },
+  {
+   "id": "vce-psych12-er-c1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step scenario application of identity versus role confusion; intimacy is the nearest distractor."
+  },
+  {
+   "id": "psych12a1-typi-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Definition MCQ with a distinct correct option; analogous to the pack's mental wellbeing key-knowledge item."
+  },
+  {
+   "id": "psych12a1-typi-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Adaptive definition; maladaptive and dysfunctional are close distractors, as in the pack's adaptive-coping item."
+  },
+  {
+   "id": "psych12a1-typi-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6b"
+   ],
+   "basis": "Context dependence of a behaviour is a single-step inference, analogous to the pack's context-specific item."
+  },
+  {
+   "id": "psych12a1-typi-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Continuum placement is analogous to the pack's continuum item (45%); this item is more direct."
+  },
+  {
+   "id": "psych12a1-typi-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Distress or interference criterion is stated in the correct option; the pack's adaptive versus maladaptive item was 28%."
+  },
+  {
+   "id": "psych12a1-typi-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6b"
+   ],
+   "basis": "Three-mark explanation with an example on context-specific adaptiveness; analogous to the pack's 67% written item."
+  },
+  {
+   "id": "psych12a1-typi-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cultural grief norms; no close verified statistic in the pack."
+  },
+  {
+   "id": "psych12a1-typi-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Naming two criteria is analogous to the pack's applied mentally healthy characteristics item (73%)."
+  },
+  {
+   "id": "psych12a1-typi-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of statistical infrequency; distractors are clearly wrong and no close verified item exists."
+  },
+  {
+   "id": "psych12a1-typi-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Statistical rarity versus maladaptiveness is analogous to the pack's adaptive versus maladaptive item (28%)."
+  },
+  {
+   "id": "psych12a1-typi-11",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Age-based expectation for a four-year-old; no close verified item."
+  },
+  {
+   "id": "psych12a1-typi-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Temporary distress without impairment is a typical response; analogous to the pack's adaptive versus maladaptive item."
+  },
+  {
+   "id": "psych12a1-typi-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Severity, duration and interference are stated cues; analogous to the pack's adaptive versus maladaptive item."
+  },
+  {
+   "id": "psych12a1-typi-14",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Culture-dependent eye contact norms; no close verified item."
+  },
+  {
+   "id": "psych12a1-typi-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Distinction between mental health problem and disorder is analogous to the pack's continuum item (45%)."
+  },
+  {
+   "id": "psych12a1-typi-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Typical behaviour can be maladaptive and atypical adaptive; analogous to the pack's context-dependent adaptive coping item."
+  },
+  {
+   "id": "psych12a1-typi-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Single behaviour does not show the criteria; analogous to the pack's adaptive versus maladaptive item."
+  },
+  {
+   "id": "psych12a1-typi-18",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Adaptive atypical example is clearly identified; analogous to the pack's adaptive coping item."
+  },
+  {
+   "id": "psych12a1-typi-19",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Social norm violation versus statistical rarity is a fine distinction; no close verified item."
+  },
+  {
+   "id": "psych12a1-typi-20",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of social norms; distractors are clearly wrong."
+  },
+  {
+   "id": "psych12a1-typi-21",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Combining age, culture, distress and impairment criteria is analogous to the pack's adaptive versus maladaptive item."
+  },
+  {
+   "id": "psych12a1-typi-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Unusual but not maladaptive; analogous to the pack's adaptive versus maladaptive item (28%)."
+  },
+  {
+   "id": "psych12a1-typi-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Shyness within the typical range; analogous to the pack's adaptive versus maladaptive item."
+  },
+  {
+   "id": "psych12a1-typi-24",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Term recall (ethnocentrism); no close verified item."
+  },
+  {
+   "id": "psych12a1-typi-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-8b"
+   ],
+   "basis": "Proportion calculation and interpretation is analogous to the pack's table interpretation item (63%)."
+  },
+  {
+   "id": "psych12a1-typi-26",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explanation of why duration matters; no close verified item."
+  },
+  {
+   "id": "psych12a1-typi-27",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Age-based typicality explanation; no close verified item."
+  },
+  {
+   "id": "psych12a1-typi-28",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of harm from labelling; no close verified item."
+  },
+  {
+   "id": "psych12a1-typi-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Continuum description over time is analogous to the pack's continuum item (45%)."
+  },
+  {
+   "id": "psych12a1-typi-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10",
+    "psychology-2022-e2-6b"
+   ],
+   "basis": "Context-dependent adaptiveness with an example is analogous to the pack's adaptive coping and context items."
+  },
+  {
+   "id": "psych12a1-typi-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Distress alone does not establish atypicality; analogous to the pack's adaptive versus maladaptive item (28%)."
+  },
+  {
+   "id": "psych12a1-typi-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Four-mark multi-criteria assessment of a scenario; analogous to the pack's applied mentally healthy characteristics item."
+  },
+  {
+   "id": "psych12a1-typi-33",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Culture-bound syndrome term recall; no close verified item."
+  },
+  {
+   "id": "psych12a1-typi-34",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Only the harm option fits the criterion; distractors are clearly wrong."
+  },
+  {
+   "id": "psych12a1-typi-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q25"
+   ],
+   "basis": "Identifying a limitation of a statistical approach is analogous to the pack's limitation item (35%)."
+  },
+  {
+   "id": "psych12a1-typi-36",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Criterion plus comparison with statistical infrequency; no close verified item."
+  },
+  {
+   "id": "psych12a1-typi-37",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cultural context in a clinical judgement; no close verified item."
+  },
+  {
+   "id": "psych12a1-typi-38",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Two criteria applied to a scenario is analogous to the pack's applied mentally healthy characteristics item."
+  },
+  {
+   "id": "vce-psych12-ta-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q25"
+   ],
+   "basis": "Recognising a limitation of a statistical approach is analogous to the pack's limitation item (35%)."
+  },
+  {
+   "id": "psych12a2-mw-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Definition of mental wellbeing; analogous to the pack's mental wellbeing key-knowledge item (88%)."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-008.json",
+ "disputes": [
+  {
+   "id": "vce-physics12-we-c1",
+   "a": {
+    "id": "vce-physics12-we-c1",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q13"
+    ],
+    "basis": "Two-step power calculation; distractors catch forgotten g and missed division by time."
+   },
+   "b": {
+    "id": "vce-physics12-we-c1",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q13"
+    ],
+    "basis": "Two-step P=mgh/t; the 2.1 kW distractor catches students who skip dividing by time."
+   }
+  },
+  {
+   "id": "physics12a3-te-4",
+   "a": {
+    "id": "physics12a3-te-4",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q7ai"
+    ],
+    "basis": "Torque at an angle needs the sine component; cosine error gives the 13 N m distractor."
+   },
+   "b": {
+    "id": "physics12a3-te-4",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q1c",
+     "physics-2022-e1-Q7ai"
+    ],
+    "basis": "Torque with an angle needs a sin factor; the cos-based 13 N m and the no-angle 15 N m distractors catch many students."
+   }
+  },
+  {
+   "id": "vce-physics12-challenge-1",
+   "a": {
+    "id": "vce-physics12-challenge-1",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Single formula Q=mL with recall of latent heat; no comparable pack entry."
+   },
+   "b": {
+    "id": "vce-physics12-challenge-1",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q2"
+    ],
+    "basis": "One-step latent heat (mL) calculation; the specific-heat distractor 8.4e4 J catches students who confuse the two."
+   }
+  }
+ ]
+}

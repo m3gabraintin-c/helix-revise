@@ -1,0 +1,167 @@
+{
+ "patches": {
+  "general-2024-e2-1ai": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-1aii": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-1b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-1c": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-1d": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-1e": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-2a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-2b": {
+   "verified": true,
+   "verified_by": "haiku",
+   "examiner_note": "Only one value beyond the IQR is needed to set the whisker; many students gave a height instead of a count."
+  },
+  "general-2024-e2-2ci": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-2cii": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-3a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-3b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-3c": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-3d": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-3e": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-3f": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-3gi": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-3gii": {
+   "verified": true,
+   "verified_by": "haiku",
+   "examiner_note": "How many points sit above or below the line does not matter."
+  },
+  "general-2024-e2-3h": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-4a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-4b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-5a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-5b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-5c": {
+   "verified": true,
+   "verified_by": "haiku",
+   "examiner_note": "Some students added an extra symbol to the end of the recurrence relation."
+  },
+  "general-2024-e2-5d": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-6a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-6b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-7a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-7b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-7c": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-7d": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-8": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-9a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-9b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-9c": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-10a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-10b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-11ai": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-11aii": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "general-2024-e2-11b": {
+   "verified": true,
+   "verified_by": "haiku"
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "batch": "difficulty/batches/methods/r2-008.json",
+ "disputes": [
+  {
+   "id": "methods-6-2-25",
+   "a": {
+    "id": "methods-6-2-25",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q11"
+    ],
+    "basis": "Fundamental theorem with variable upper limit gives the integrand directly, then a short evaluation at x = 2."
+   },
+   "b": {
+    "id": "methods-6-2-25",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q8"
+    ],
+    "basis": "Fundamental theorem with a variable upper limit and a chain-rule factor in the integrand, then evaluation."
+   }
+  },
+  {
+   "id": "methods-6-3-4",
+   "a": {
+    "id": "methods-6-3-4",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q19"
+    ],
+    "basis": "Standard region between a line and a parabola with easy intersections at 0 and 1."
+   },
+   "b": {
+    "id": "methods-6-3-4",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q19"
+    ],
+    "basis": "Area between a line and a parabola needs intersection points and a difference of integrals."
+   }
+  },
+  {
+   "id": "methods-6-4-2",
+   "a": {
+    "id": "methods-6-4-2",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q16"
+    ],
+    "basis": "Two-strip trapezium on sqrt(x) with irrational values; the exact value 16/3 is an attractive distractor."
+   },
+   "b": {
+    "id": "methods-6-4-2",
+    "p": 30,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No verified evidence on trapezium-rule approximation; two-strip square-root calculation with a non-trivial width is demanding."
+   }
+  }
+ ]
+}

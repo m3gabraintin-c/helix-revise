@@ -1,0 +1,134 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-012.json",
+ "disputes": [
+  {
+   "id": "psych12a3-gp-21",
+   "a": {
+    "id": "psych12a3-gp-21",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q1",
+     "psychology-2021-mc-q5",
+     "psychology-2023-mc-q5",
+     "psychology-2024-mc-q19",
+     "psychology-2022-mc-q5"
+    ],
+    "basis": "Distinguishing somatosensory temperature from taste; a conceptual but direct item."
+   },
+   "b": {
+    "id": "psych12a3-gp-21",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q6",
+     "psychology-2021-mc-q1"
+    ],
+    "basis": "Temperature versus taste discrimination is an easy contrast."
+   }
+  },
+  {
+   "id": "psych12a3-dpi-7",
+   "a": {
+    "id": "psych12a3-dpi-7",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-e2-2a",
+     "psychology-2023-e2-1c",
+     "psychology-2024-e2-2b",
+     "psychology-2020-e2-1"
+    ],
+    "basis": "Three-mark description and explanation of the Muller-Lyer illusion; familiar content."
+   },
+   "b": {
+    "id": "psych12a3-dpi-7",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-1d",
+     "psychology-2021-e2-2a"
+    ],
+    "basis": "Three-mark description and explanation; the fin-as-depth-cue reason is harder to produce."
+   }
+  },
+  {
+   "id": "psych12a3-dpi-14",
+   "a": {
+    "id": "psych12a3-dpi-14",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q1",
+     "psychology-2021-mc-q5",
+     "psychology-2023-mc-q5",
+     "psychology-2024-mc-q19",
+     "psychology-2022-mc-q5"
+    ],
+    "basis": "Shading cue for bulges versus hollows; a conceptual application of depth cues."
+   },
+   "b": {
+    "id": "psych12a3-dpi-14",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q16",
+     "psychology-2024-mc-q2"
+    ],
+    "basis": "Shading-based depth illusion requires knowing light and shadow cues; distractors are close."
+   }
+  },
+  {
+   "id": "psych12a3-dpi-15",
+   "a": {
+    "id": "psych12a3-dpi-15",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q1",
+     "psychology-2021-mc-q5",
+     "psychology-2023-mc-q5",
+     "psychology-2024-mc-q19",
+     "psychology-2022-mc-q5"
+    ],
+    "basis": "Horizontal-vertical illusion, a commonly taught illusion with a clear explanation option."
+   },
+   "b": {
+    "id": "psych12a3-dpi-15",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q14",
+     "psychology-2022-mc-q13"
+    ],
+    "basis": "Horizontal-vertical illusion needs the overestimation explanation over tempting alternatives."
+   }
+  },
+  {
+   "id": "psych12a3-dpi-18",
+   "a": {
+    "id": "psych12a3-dpi-18",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q1",
+     "psychology-2021-mc-q5",
+     "psychology-2023-mc-q5",
+     "psychology-2024-mc-q19",
+     "psychology-2022-mc-q5"
+    ],
+    "basis": "Autokinetic effect in darkness; the explanation needs lack of reference points."
+   },
+   "b": {
+    "id": "psych12a3-dpi-18",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2022-mc-q5"
+    ],
+    "basis": "Autokinetic effect explanation; the eye-movement and reference-point answer is less familiar."
+   }
+  }
+ ]
+}

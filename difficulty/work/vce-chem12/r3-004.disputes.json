@@ -1,0 +1,547 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-004.json",
+ "disputes": [
+  {
+   "id": "chem12a1-vs-16",
+   "a": {
+    "id": "chem12a1-vs-16",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Ethene needs the C=C counted as one region; four distinct shape options."
+   },
+   "b": {
+    "id": "chem12a1-vs-16",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Requires counting regions around each carbon in ethene; the 120 degree angle must be recalled."
+   }
+  },
+  {
+   "id": "chem12a1-vs-17",
+   "a": {
+    "id": "chem12a1-vs-17",
+    "p": 84,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Ethyne linear is common recall; distractors are clearly different shapes."
+   },
+   "b": {
+    "id": "chem12a1-vs-17",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two regions per carbon in ethyne gives linear, a one-step recall."
+   }
+  },
+  {
+   "id": "chem12a1-ep-2",
+   "a": {
+    "id": "chem12a1-ep-2",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Polar bonds in a non-polar molecule; CO2 linear symmetry must be recognised."
+   },
+   "b": {
+    "id": "chem12a1-ep-2",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Polar bonds but non-polar overall needs bond dipoles to cancel by symmetry; CO2 is the canonical example."
+   }
+  },
+  {
+   "id": "chem12a1-ep-3",
+   "a": {
+    "id": "chem12a1-ep-3",
+    "p": 90,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Water is the only polar liquid option; recognising molecular polarity."
+   },
+   "b": {
+    "id": "chem12a1-ep-3",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Water is the standard polar liquid in the deflection demonstration, which is familiar to Year 11 students."
+   }
+  },
+  {
+   "id": "chem12a1-ep-4",
+   "a": {
+    "id": "chem12a1-ep-4",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Greatest ionic character needs the largest electronegativity difference; Cs and F are the extremes."
+   },
+   "b": {
+    "id": "chem12a1-ep-4",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Greatest ionic character needs the largest electronegativity difference, which Cs and F give."
+   }
+  },
+  {
+   "id": "chem12a1-ep-5",
+   "a": {
+    "id": "chem12a1-ep-5",
+    "p": 90,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Definition recall of electronegativity; distractors are clearly different concepts."
+   },
+   "b": {
+    "id": "chem12a1-ep-5",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Definition recall of electronegativity; distractors describe ionisation energy and oxidation state."
+   }
+  },
+  {
+   "id": "chem12a1-ep-6",
+   "a": {
+    "id": "chem12a1-ep-6",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Non-polar CCl4 despite polar bonds; symmetry argument in a 2-mark answer."
+   },
+   "b": {
+    "id": "chem12a1-ep-6",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Two-mark explanation: polar bonds cancel by symmetry, a reasoning step many students state incompletely."
+   }
+  },
+  {
+   "id": "chem12a1-ep-10",
+   "a": {
+    "id": "chem12a1-ep-10",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Electronegativity trend across period 3 and group 17; the reversed option is a trap."
+   },
+   "b": {
+    "id": "chem12a1-ep-10",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Requires placing four elements by electronegativity across periods; the order is easy to reverse."
+   }
+  },
+  {
+   "id": "chem12a1-ep-13",
+   "a": {
+    "id": "chem12a1-ep-13",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "CH3Cl is polar because it is asymmetrical; the other options are symmetrical."
+   },
+   "b": {
+    "id": "chem12a1-ep-13",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "CH3Cl is polar because the C-Cl dipole does not cancel; tetrahedral CH4 and CCl4 are common distractors."
+   }
+  },
+  {
+   "id": "chem12a1-ep-15",
+   "a": {
+    "id": "chem12a1-ep-15",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Least polar bond is C-H by a small electronegativity difference; some ranking required."
+   },
+   "b": {
+    "id": "chem12a1-ep-15",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "C-H is the least polar bond by electronegativity difference, a direct comparison."
+   }
+  },
+  {
+   "id": "chem12a1-ep-16",
+   "a": {
+    "id": "chem12a1-ep-16",
+    "p": 88,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Polarity depends on bonds and shape; the correct statement is the standard rule."
+   },
+   "b": {
+    "id": "chem12a1-ep-16",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that molecular polarity depends on both bond polarity and shape; distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "chem12a1-ep-17",
+   "a": {
+    "id": "chem12a1-ep-17",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Across-period electronegativity trend from nuclear charge; distractors are clearly wrong."
+   },
+   "b": {
+    "id": "chem12a1-ep-17",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Electronegativity trend across a period explained by nuclear charge with same shell; distractors are plausible."
+   }
+  },
+  {
+   "id": "chem12a1-ep-18",
+   "a": {
+    "id": "chem12a1-ep-18",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Bond dipole arrow direction convention; towards the more electronegative atom."
+   },
+   "b": {
+    "id": "chem12a1-ep-18",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Dipole arrow direction convention is easy to reverse under exam pressure."
+   }
+  },
+  {
+   "id": "chem12a1-ep-19",
+   "a": {
+    "id": "chem12a1-ep-19",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "HCN polarity with a linear shape; the cancel-trap option requires care."
+   },
+   "b": {
+    "id": "chem12a1-ep-19",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Needs the non-cancelling dipoles in HCN; the idea that linear molecules are polar is a tempting error."
+   }
+  },
+  {
+   "id": "chem12a1-ep-20",
+   "a": {
+    "id": "chem12a1-ep-20",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "SO2 bent so dipoles do not cancel; CO2 contrast needed."
+   },
+   "b": {
+    "id": "chem12a1-ep-20",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Bent SO2 versus linear CO2 is a standard contrast, but the answer requires shape reasoning."
+   }
+  },
+  {
+   "id": "chem12a1-ep-21",
+   "a": {
+    "id": "chem12a1-ep-21",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Bond type ordering as electronegativity difference increases; direct recall."
+   },
+   "b": {
+    "id": "chem12a1-ep-21",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Requires recalling the bond type continuum as electronegativity difference increases."
+   }
+  },
+  {
+   "id": "chem12a1-ep-22",
+   "a": {
+    "id": "chem12a1-ep-22",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Partial positive atom is the less electronegative one; the 'because' distractors add some confusion."
+   },
+   "b": {
+    "id": "chem12a1-ep-22",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Requires recognising that sulfur is less electronegative than chlorine, so it carries the partial positive charge."
+   }
+  },
+  {
+   "id": "chem12a1-ep-28",
+   "a": {
+    "id": "chem12a1-ep-28",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Electronegativity down group 17; shielding and distance is the correct reasoning."
+   },
+   "b": {
+    "id": "chem12a1-ep-28",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Requires the atomic size or shielding explanation for the electronegativity trend down group 17."
+   }
+  },
+  {
+   "id": "chem12a1-ep-29",
+   "a": {
+    "id": "chem12a1-ep-29",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "SiF4 is the symmetric one among polar-bond molecules; shape recognition needed."
+   },
+   "b": {
+    "id": "chem12a1-ep-29",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Non-polar overall despite polar bonds; the same symmetry idea applied to a different molecule."
+   }
+  },
+  {
+   "id": "chem12a1-ep-31",
+   "a": {
+    "id": "chem12a1-ep-31",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Orders three bond polarities and labels partial charges in a 2-mark answer."
+   },
+   "b": {
+    "id": "chem12a1-ep-31",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two marks for ordering C-H, C-O and O-H by polarity, and a short reason for the order."
+   }
+  },
+  {
+   "id": "chem12a1-ep-32",
+   "a": {
+    "id": "chem12a1-ep-32",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "SO2 polar vs SO3 non-polar; shape-based symmetry in a 3-mark answer."
+   },
+   "b": {
+    "id": "chem12a1-ep-32",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Three-mark comparison of SO2 and SO3: one needs a bent shape, the other a symmetric planar shape."
+   }
+  },
+  {
+   "id": "vce-chem12-ep-c1",
+   "a": {
+    "id": "vce-chem12-ep-c1",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Polar molecule among four; CHCl3 asymmetry is clear once shape is known."
+   },
+   "b": {
+    "id": "vce-chem12-ep-c1",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q2"
+    ],
+    "basis": "Identifying the polar molecule among similar options requires checking shape and bond dipoles."
+   }
+  },
+  {
+   "id": "chem12a1-im-2",
+   "a": {
+    "id": "chem12a1-im-2",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q16",
+     "chem-2021-mc-Q15"
+    ],
+    "basis": "Noble gas boiling points from dispersion forces; polar and H-bond options are wrong."
+   },
+   "b": {
+    "id": "chem12a1-im-2",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q16",
+     "chem-2021-mc-Q15"
+    ],
+    "basis": "Noble gas boiling points rise with dispersion forces; students often wrongly cite bonding."
+   }
+  },
+  {
+   "id": "chem12a1-im-3",
+   "a": {
+    "id": "chem12a1-im-3",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q7"
+    ],
+    "basis": "Which molecule cannot hydrogen bond; CH3Cl has no H on N, O or F."
+   },
+   "b": {
+    "id": "chem12a1-im-3",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identifying which substance cannot hydrogen bond needs checking for O, N or F bonded to H."
+   }
+  },
+  {
+   "id": "chem12a1-im-4",
+   "a": {
+    "id": "chem12a1-im-4",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q16",
+     "chem-2021-mc-Q15"
+    ],
+    "basis": "Isomer boiling points from shape; the compact-shape reasoning is a multi-step judgement."
+   },
+   "b": {
+    "id": "chem12a1-im-4",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q16",
+     "chem-2021-mc-Q15"
+    ],
+    "basis": "Branching reduces surface area and dispersion force; the boiling point contrast is counter-intuitive."
+   }
+  },
+  {
+   "id": "chem12a1-im-5",
+   "a": {
+    "id": "chem12a1-im-5",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q16"
+    ],
+    "basis": "Water vs H2S boiling point from hydrogen bonding; the O-H bond strength distractor is a trap."
+   },
+   "b": {
+    "id": "chem12a1-im-5",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q16",
+     "chem-2021-mc-Q15"
+    ],
+    "basis": "Water versus H2S needs hydrogen bonding reasoning against the heavier molecule."
+   }
+  },
+  {
+   "id": "chem12a1-im-7",
+   "a": {
+    "id": "chem12a1-im-7",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q1e",
+     "chem-2018-wr-Q5b"
+    ],
+    "basis": "HF hydrogen bonding and dispersion trend across hydrogen halides; two-part 3-mark explanation."
+   },
+   "b": {
+    "id": "chem12a1-im-7",
+    "p": 25,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q16",
+     "chem-2021-mc-Q15"
+    ],
+    "basis": "Three-mark explanation of the HF boiling point anomaly requires hydrogen bonding and a comparison across the series."
+   }
+  }
+ ]
+}

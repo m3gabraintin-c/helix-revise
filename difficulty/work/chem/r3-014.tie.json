@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "chem-7-4-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci",
+    "chem-2023-wr-Q3aiv"
+   ],
+   "basis": "Judge A is closer on the easy exclusions (molar mass, nitrogen and digestion speed are clearly wrong), but Judge B is closer on the concept. Q4ci scored 50% on a 2-mark fuel energy-per-gram comparison, and many students argued that a longer chain stores more energy, so the concept is not secure. Q3aiv (25%) is a harder written skill and only anchors the oxidation idea. Settled between the two at 62."
+  },
+  {
+   "id": "chem-8-1-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Judge A holds up better. The contrast (sugar cane versus crude-oil ethene) names the feedstock directly, and catalysis is the only plausible distractor. Judge B underweights that cue. The matched renewable-versus-non-renewable item was 70% but is written and about timescale. chem-2023-mc-Q7 (73%) is about biofuel trade-offs, so it only anchors the area."
+  },
+  {
+   "id": "chem-8-1-13",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Judge A ignores the negated stem, and Judge B has no evidence for its low confidence. The catalyst-energy item scored 88% and makes the 400 C uncatalysed route recognisable. The LEAST wording, with three plausibly green options, pulls the estimate down from 70 to 66."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "items": [
+  {
+   "id": "chem-7-1-9",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q6",
+    "chem-2020-wr-Q7a"
+   ],
+   "basis": "Tie-break: judge B (65) is closer, but its reason is weak. The 20% on chem-2020-wr-Q7a (mean 0.6 of 3) comes mainly from explaining that heat triggers denaturation, not from knowing which bonds survive, so it does not show this MCQ is easier. The closest same-format item is chem-2021-mc-Q6 (61% correct, structural levels disrupted in denaturation), which supports a mid-60s estimate. Judge A's 78 leans on the harder written item. Settled at 68, medium."
+  },
+  {
+   "id": "chem-7-1-10",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2civ",
+    "chem-2018-wr-Q4ci"
+   ],
+   "basis": "Tie-break: neither judge has a close match. Judge A's closest skill is chem-2023-wr-Q2civ (identifying a chiral centre, mean 0.8 of 2, about 40%), which argues against 78. Judge B's chem-2018-wr-Q4ci (defining optical isomers, 50%) is a looser fit. The question is a 4-option recognition item where glycine is the only achiral option, so it is easier than the written evidence suggests. Settled at 70, medium, between the two judges."
+  },
+  {
+   "id": "chem-7-1-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q29",
+    "chem-2022-mc-Q12"
+   ],
+   "basis": "Tie-break: judge B's high confidence is not justified. chem-2022-mc-Q12 (42%) tests acidic conditions altering enzyme side groups, a different skill from identifying an ionic interaction at pH 7.4, so the confidence drops to medium. The closest skill is chem-2020-mc-Q29 (61%, distinguishing bonding types in protein structure), which is the same format. The stem names the charged groups and two distractors are plainly wrong, so the estimate sits above the 50% of judge B and below the 72% of judge A. Settled at 65, medium."
+  },
+  {
+   "id": "chem-7-1-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Tie-break: judge B (55) is better supported than judge A (40). Both cite the same item, chem-2023-wr-Q7ai (2 marks, mean 1.3, about 65%). Judge A's 40 is too harsh for a one-mark item that needs one water-addition step. The main trap is forgetting the added water, which gives C3H5NO rather than C3H7NO2, and the evidence is a written derivation rather than a 4-option MCQ. Settled at 55, medium."
+  }
+ ]
+}

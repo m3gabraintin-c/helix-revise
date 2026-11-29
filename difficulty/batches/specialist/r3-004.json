@@ -1,0 +1,805 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-3-2-7",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The range of y = cosec(x) is",
+   "options": [
+    "(−∞, −1] ∪ [1, ∞)",
+    "[−1, 1]",
+    "R \\ {0}",
+    "(−∞, −1) ∪ (1, ∞)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-8",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "written",
+   "prompt": "Given cot x = −2 and π/2 < x < π, find the exact values of sec x and cosec x.",
+   "model_answer": "sec x = −√5/2 and cosec x = √5.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-9",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The vertical asymptotes of y = cot(x) occur at",
+   "options": [
+    "x = (2k + 1)π/2, k ∈ Z",
+    "x = kπ, k ∈ Z",
+    "x = 2kπ, k ∈ Z",
+    "x = kπ/2, k ∈ Z"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-10",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The period of y = sec(2x) is",
+   "options": [
+    "π/2",
+    "2π",
+    "π",
+    "4π"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-11",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The expression 1 + tan²θ is equal to",
+   "options": [
+    "sin²θ",
+    "cosec²θ",
+    "cot²θ",
+    "sec²θ"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-12",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "written",
+   "prompt": "Solve tan²x = 3 sec x − 3 for 0 ≤ x ≤ 2π.",
+   "model_answer": "x = 0, π/3, 5π/3, 2π",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-13",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "If tan x = 3/4 and π < x < 3π/2, then sec x equals",
+   "options": [
+    "−5/4",
+    "5/4",
+    "−4/5",
+    "5/3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-14",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "If sin x = −5/13 and 3π/2 < x < 2π, then cot x equals",
+   "options": [
+    "12/5",
+    "−12/5",
+    "−5/12",
+    "−13/12"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-15",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "cosec²x − cot²x simplifies to",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "sec²x"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-16",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "written",
+   "prompt": "For −π/2 < x < 3π/2, state the turning points of y = sec x and the equation of the asymptote in this interval.",
+   "model_answer": "Local minimum (0, 1), local maximum (π, −1); asymptote x = π/2.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-17",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The period of y = 3 cosec(x/2) is",
+   "options": [
+    "6π",
+    "2π",
+    "π",
+    "4π"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-18",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The solutions of sec x = 2 for 0 ≤ x ≤ 2π are",
+   "options": [
+    "x = π/3, 5π/3",
+    "x = π/6, 11π/6",
+    "x = π/3, 2π/3",
+    "x = 2π/3, 4π/3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-19",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The range of y = 2 sec(x) + 1 is",
+   "options": [
+    "(−∞, −2] ∪ [2, ∞)",
+    "(−∞, −1] ∪ [3, ∞)",
+    "(−∞, −3] ∪ [1, ∞)",
+    "[−1, 3]"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-20",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "written",
+   "prompt": "Simplify (sec x − cos x)/sin x.",
+   "model_answer": "tan x",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-21",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of cot(3π/4) is",
+   "options": [
+    "−√3",
+    "1",
+    "−1",
+    "0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-22",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of sec(7π/6) is",
+   "options": [
+    "−√3/2",
+    "2/√3",
+    "−2",
+    "−2/√3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-23",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "sin x · sec x simplifies to",
+   "options": [
+    "tan x",
+    "cot x",
+    "1",
+    "cosec x"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-24",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "written",
+   "prompt": "The graph of y = a sec(bx), with a, b > 0, has period π and passes through (0, 3). Find a and b.",
+   "model_answer": "a = 3, b = 2",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-25",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "How many solutions does cot x = 1 have for 0 ≤ x ≤ 2π?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-c1",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "written",
+   "prompt": "Solve \\(\\sec^2 x - \\tan x - 1 = 0\\) for \\(x \\in [0, \\pi)\\).",
+   "model_answer": "\\(x = 0\\) or \\(x = \\frac{\\pi}{4}\\)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-1",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of sin⁻¹(1/2) is",
+   "options": [
+    "π/6",
+    "5π/6",
+    "π/3",
+    "30"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-2",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "written",
+   "prompt": "Find the exact value of cos(2 sin⁻¹(1/3)).",
+   "model_answer": "7/9",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-3",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of cos⁻¹(−1/2) is",
+   "options": [
+    "−π/3",
+    "2π/3",
+    "π/3",
+    "4π/3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-4",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "written",
+   "prompt": "State the maximal domain and range of f(x) = 2 cos⁻¹(1 − x).",
+   "model_answer": "Domain [0, 2]; range [0, 2π].",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-5",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of tan⁻¹(−1) is",
+   "options": [
+    "π/4",
+    "3π/4",
+    "−π/4",
+    "7π/4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-6",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The range of y = cos⁻¹(x) is",
+   "options": [
+    "[−1, 1]",
+    "[−π/2, π/2]",
+    "(−π/2, π/2)",
+    "[0, π]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-7",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The maximal domain of y = sin⁻¹(2x − 1) is",
+   "options": [
+    "[0, 1]",
+    "[−1, 1]",
+    "[−1/2, 1/2]",
+    "[0, 2]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-8",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "written",
+   "prompt": "Solve tan⁻¹(2x) = π/6.",
+   "model_answer": "x = √3/6 (= 1/(2√3))",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-9",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The range of y = 3 tan⁻¹(x) + π/2 is",
+   "options": [
+    "[−π, 2π]",
+    "(−π, 2π)",
+    "(−3π/2, 3π/2)",
+    "(0, π)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-10",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of cos(sin⁻¹(3/5)) is",
+   "options": [
+    "−4/5",
+    "3/5",
+    "4/5",
+    "3/4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-11",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of sin(cos⁻¹(−5/13)) is",
+   "options": [
+    "−5/13",
+    "−12/13",
+    "5/13",
+    "12/13"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-12",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "written",
+   "prompt": "Show that sin(tan⁻¹(x)) = x/√(1 + x²) for all real x.",
+   "model_answer": "Let θ = tan⁻¹x, θ ∈ (−π/2, π/2), so cos θ > 0 and sec θ = √(1 + x²). Then sin θ = tan θ cos θ = x/√(1 + x²).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-13",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of sin⁻¹(sin(5π/6)) is",
+   "options": [
+    "π/6",
+    "5π/6",
+    "−π/6",
+    "−5π/6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-14",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of cos⁻¹(cos(−π/3)) is",
+   "options": [
+    "−π/3",
+    "π/3",
+    "2π/3",
+    "5π/3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-15",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "For 0 < x ≤ 1, tan(cos⁻¹(x)) is equal to",
+   "options": [
+    "√(1 − x²)",
+    "x/√(1 − x²)",
+    "√(1 − x²)/x",
+    "1/x"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-16",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "written",
+   "prompt": "Find tan(tan⁻¹(2) + tan⁻¹(3)) and hence find the exact value of tan⁻¹(2) + tan⁻¹(3).",
+   "model_answer": "tan(sum) = (2 + 3)/(1 − 2×3) = −1. Both angles lie in (π/4, π/2), so the sum lies in (π/2, π); hence tan⁻¹2 + tan⁻¹3 = 3π/4.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-17",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The maximal domain of y = cos⁻¹(x/3) is",
+   "options": [
+    "[0, 3π]",
+    "[−1/3, 1/3]",
+    "[−1, 1]",
+    "[−3, 3]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-18",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The range of y = 2 sin⁻¹(x) is",
+   "options": [
+    "[−π, π]",
+    "[−π/2, π/2]",
+    "[−2, 2]",
+    "[0, 2π]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-19",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of tan⁻¹(√3) − tan⁻¹(1) is",
+   "options": [
+    "π/6",
+    "π/12",
+    "5π/12",
+    "π/4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-20",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "written",
+   "prompt": "Evaluate sin⁻¹(sin(2π/3)) and explain why it is not 2π/3.",
+   "model_answer": "π/3. sin(2π/3) = √3/2, and sin⁻¹ returns a value in [−π/2, π/2]; 2π/3 is outside this range.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-21",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "For −1 ≤ x ≤ 1, sin⁻¹(x) + cos⁻¹(x) is equal to",
+   "options": [
+    "0",
+    "π",
+    "π/2",
+    "π/4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-22",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of sec(tan⁻¹(2)) is",
+   "options": [
+    "√5/2",
+    "1/√5",
+    "2/√5",
+    "√5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-23",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "If sin⁻¹(x) = π/3, then x equals",
+   "options": [
+    "√3/2",
+    "1/2",
+    "1/√3",
+    "√3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-24",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "written",
+   "prompt": "Find the maximal domain and range of y = sin⁻¹(x² − 1).",
+   "model_answer": "Domain [−√2, √2]; range [−π/2, π/2].",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-25",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The horizontal asymptotes of y = tan⁻¹(x) are",
+   "options": [
+    "x = π/2 and x = −π/2",
+    "y = π/2 and y = −π/2",
+    "y = π and y = −π",
+    "y = 0 and y = π"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-3-c1",
+   "topic": "Functions & graphs",
+   "subtopic": "Inverse circular functions",
+   "type": "mcq",
+   "prompt": "The maximal domain of \\(f(x) = \\sin^{-1}(2x - 1)\\) is:",
+   "options": [
+    "\\([-1, 1]\\)",
+    "\\(\\left[-\\frac{1}{2}, \\frac{1}{2}\\right]\\)",
+    "\\([0, 1]\\)",
+    "\\([0, 2]\\)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-1",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "mcq",
+   "prompt": "The exact value of sin(75°) is",
+   "options": [
+    "(√6 + √2)/4",
+    "(√6 − √2)/4",
+    "(√3 + 1)/2",
+    "√3/2 + √2/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-2",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "written",
+   "prompt": "Prove that sin(A + B) + sin(A − B) = 2 sin A cos B.",
+   "model_answer": "LHS = (sin A cos B + cos A sin B) + (sin A cos B − cos A sin B) = 2 sin A cos B = RHS.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-3",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "mcq",
+   "prompt": "The exact value of cos(105°) is",
+   "options": [
+    "(√6 − √2)/4",
+    "(√2 − √6)/4",
+    "(√2 + √6)/4",
+    "−(√2 + √6)/4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-4",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "written",
+   "prompt": "Solve cos(2x) = cos x for 0 ≤ x ≤ 2π.",
+   "model_answer": "x = 0, 2π/3, 4π/3, 2π",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-5",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "mcq",
+   "prompt": "The exact value of tan(π/12) is",
+   "options": [
+    "√3 − 1",
+    "2 + √3",
+    "2 − √3",
+    "(√3 − 1)/2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-6",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "mcq",
+   "prompt": "sin(2x) is equal to",
+   "options": [
+    "sin x cos x",
+    "2 sin x",
+    "sin²x − cos²x",
+    "2 sin x cos x"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-7",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT equal to cos(2x)?",
+   "options": [
+    "1 − 2cos²x",
+    "cos²x − sin²x",
+    "1 − 2sin²x",
+    "2cos²x − 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-8",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "written",
+   "prompt": "Solve sin(2x) = sin x for 0 ≤ x ≤ 2π.",
+   "model_answer": "x = 0, π/3, π, 5π/3, 2π",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-9",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "mcq",
+   "prompt": "If sin x = 3/5 and π/2 < x < π, then sin(2x) equals",
+   "options": [
+    "24/25",
+    "−24/25",
+    "−12/25",
+    "6/5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-10",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "mcq",
+   "prompt": "If sin x = 3/5 and π/2 < x < π, then cos(2x) equals",
+   "options": [
+    "1/5",
+    "−7/25",
+    "7/25",
+    "16/25"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-11",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "mcq",
+   "prompt": "If tan x = 2, then tan(2x) equals",
+   "options": [
+    "−4/5",
+    "4/3",
+    "4",
+    "−4/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-12",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "written",
+   "prompt": "Use a double angle formula to find the exact value of cos(π/8).",
+   "model_answer": "cos(π/8) = √(2 + √2)/2",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-13",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "mcq",
+   "prompt": "cos²(3x) − sin²(3x) simplifies to",
+   "options": [
+    "cos(6x)",
+    "cos(9x)",
+    "sin(6x)",
+    "1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-4-14",
+   "topic": "Functions & graphs",
+   "subtopic": "Compound and double angle identities",
+   "type": "mcq",
+   "prompt": "sin(x + π/2) is equal to",
+   "options": [
+    "−cos x",
+    "cos x",
+    "sin x",
+    "−sin x"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

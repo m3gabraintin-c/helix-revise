@@ -1,0 +1,45 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-008.json",
+ "disputes": [
+  {
+   "id": "bio12a2-wb-10",
+   "a": {
+    "id": "bio12a2-wb-10",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q21"
+    ],
+    "basis": "Sequence ordering of four structures; the distractors differ only in the order of two steps."
+   },
+   "b": {
+    "id": "bio12a2-wb-10",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Sequence recall of nephron regions with plausible distractors; no matching statistic."
+   }
+  },
+  {
+   "id": "bio12a2-wb-22",
+   "a": {
+    "id": "bio12a2-wb-22",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q2c"
+    ],
+    "basis": "Two-mark mechanism of hydrostatic pressure in filtration; students tend to describe the outcome, not the cause."
+   },
+   "b": {
+    "id": "bio12a2-wb-22",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q1bii"
+    ],
+    "basis": "Two-point description of a transport process; similar 2-mark description scored about 55%."
+   }
+  }
+ ]
+}

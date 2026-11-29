@@ -1,0 +1,1249 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-007.json",
+ "items": [
+  {
+   "id": "methods12a2-expg-29",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q2",
+    "methods-2023-e2-1a",
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Two-step solve of 2^x = 4 for an exponential x-intercept; same area as asymptote items, no close match.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expg-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2b",
+    "methods-2022-e2-2h",
+    "methods-2022-mc-q3",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Three steps: substitute (2, 18), find a, then evaluate with a negative exponent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expg-31",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2h",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Recognising b = 4 from b^3 = 64, then a negative-exponent evaluation and an increasing/decreasing judgement.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expg-32",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Shared feature is easy, but describing the y-axis reflection of 2^x to (1/2)^x is a conceptual step with common wrong answers.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expg-33",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2022-mc-q2",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Four parts including an explanation of no x-intercept; asymptote, intercept and range are standard, the explanation lowers the mean.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expg-34",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Same skill as the cited 2-mark transformation item, but four marks with three ordered transformations and an asymptote.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expg-35",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2b",
+    "methods-2022-e2-2h",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Two point substitutions into a*2^x + c give two linear equations with 2^3 = 8; routine.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expg-36",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Equating two exponential expressions and simplifying to 2^x = 4, then a second substitution for y.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expg-37",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13",
+    "methods-2022-e2-2h",
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Evaluating 200 x 1.5^2 is routine, but the asymptote P = 0 is a common error where students give P = 200.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expg-38",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2022-mc-q2",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Negated exponent and a reflected, shifted graph make the asymptote y = 6 and range (-inf, 6) error-prone.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expg-39",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Reflection in the y-axis then a downward translation changes the asymptote and intercept; the reflection sign is a common error.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-eg-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q2",
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Three features (asymptote, x-intercept, y-intercept) of a shifted exponential from one MCQ; distractors are plausible.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Combining three log terms with product and quotient laws into log2 32 = 5; routine multi-step.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-2",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Rewriting 18 as 2 x 3^2 and applying the product and power laws; a common error is multiplying the logs.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-3",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Inverting a log equation to 5^-2; the negative index is the main error point.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Power law then quotient law to get log_a 6; the power-law step is the common error.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7",
+    "methods-2022-mc-q6",
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Inverse of an exponential with a shift needs swapping and solving for the log; the distractor log2(x) + 1 catches weak inverse reasoning.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Combine logs, solve a quadratic, then reject x = -2 by domain; the domain rejection is often missed.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-7",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Change of base for log4 32 and the product of two different-base logs; change of base is unfamiliar to many students.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-8",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2022-mc-q13",
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Domain, asymptote and x-intercept of a shifted log; the x-intercept needs solving log2(x - 3) = -1.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Index-based evaluation of log3 81 = 4; direct recall.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-10",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "log10 0.001 = -3 needs a power of ten; distractors 3 and -2 test sign and magnitude.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Converting a log statement to index form; one-step recall.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Product law then evaluating log6 36 = 2; distractor log6 13 catches adding arguments.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-13",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Quotient law then recognising log2 32 = 5; distractor 93 catches subtracting arguments.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Power law gives 3 x 2 = 6; the main error is multiplying 3 x 4 = 12.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "log7 1 = 0 and log7 7 = 1 are recall facts; one-step.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Solving 2^x = 20 exactly needs the log definition, the same skill as rearranging an exponential to make x the subject (64% in the 3&4 pack, which is an older cohort, so lower for Year 11). Judge A's 45 underweights the familiar notation and single step; Judge B's 60 ignores that the base-swap distractor log_20 2 and the 2x log 20 distractor catch students. Medium because the match is the same skill but only on the Units 3&4 pack.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-log-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Recognising 5^(log5 7) = 7 as an inverse-pair identity; recall-based.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-18",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "log9 27 = 3/2 needs rewriting 27 as 9^(3/2); the common error is inverting to 2/3.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-19",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q10",
+    "methods-2022-mc-q13"
+   ],
+   "basis": "Maximal domain of log2(x + 4) needs a positive argument; the sign of the shift is the trap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Combine logs, solve a quadratic and reject the negative root by domain; downgraded from high to medium for the Units 1&2 cap.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-21",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Inverse of log3 x is 3^x; recall of the log-exponential inverse pair.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Expressing log10 5 via log10(10/2) to get 1 - p; a two-step rewrite often guessed.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-23",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Quotient law recall; distractor log2(x - y) catches a common confusion.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-24",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Solving 3^(2x) = 7 needs a log and a division by 2; distractor log3 7 - 2 catches subtraction.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-25",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Vertical asymptote of a shifted log is x = 2; distractor y = 3 confuses it with the vertical shift.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Power and product laws with given values give 2 x 2 + 3 = 7; routine.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-27",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Evaluating log2(1/8) = -3 from a power of 2; one-mark recall.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-28",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Power law then cancellation to 0, leaving log3 9 = 2; the cancellation is the main step.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-29",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Converting a log equation to index form then solving a linear equation; domain check is minor.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-30",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Solving 3^x = 50 needs logs and a calculator with change of base; the calculator step is the main load.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Quotient law then solving a linear equation with domain check x > 0; the step to 2^2 = 4 is common.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-32",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Two parts using the power and quotient laws on given values; routine once the laws are known.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2023-e2-5b"
+   ],
+   "basis": "Four linked steps: swap, rearrange to a log, exponentiate with the coefficient, then state domain and range. 2022-e2-4d (inverse rule and its domain) averaged 73% of 3 marks, but domain and range was often omitted there; 2023-e2-5b (domain and range of an inverse) averaged 50% of 2 marks. Judge A's 30 is too low for a single-branch log inverse; Judge B's 55 ignores the domain/range omissions. 45 sits in the 4-star band.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-log-34",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Short proof using the quotient law and log_a 1 = 0, with the method stated in the prompt. No verified pack entry tests a log-law proof, so this is an estimate. Proof-writing is a known weakness, which pulls it below the easy band, but the hint keeps it above the 4-star floor. Judge A's 35 underweights the prompt's scaffold; Judge B's 60 is above the written-mean base rate of 51%.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-log-35",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13",
+    "methods-2022-e2-2d"
+   ],
+   "basis": "Solving 1.5^t = 8 with change of base and a calculator to two decimals; multi-step with rounding.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-36",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Two parts using power and quotient laws on given log values; routine but two results needed.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-37",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2022-e2-2d"
+   ],
+   "basis": "Unequal bases need logs of both sides, collecting x and a calculator step; four marks of steps.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-38",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "log_a(25a) = 2m + 1 needs the power law and log_a a = 1; distractor 2m catches dropping the extra log.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-log-39",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Combine logs, solve a quadratic and reject x = -5 by domain; the domain rejection is often missed.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-lg-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Combine logs, solve a quadratic and reject the negative root by domain in a one-mark item.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expm-1",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2022-e2-2d"
+   ],
+   "basis": "Exponential in disguise: substitute u = 2^x, solve a quadratic, then back-substitute; the x step is often missed.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expm-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Exact solution of 5^x = 12 as a log, the same skill and format as log-16 with a different base, so it gets the same rating for consistency. The base-swap distractor log_12 5 and the 12 log 5 distractor are the traps. Judge A's 45 and Judge B's 60 average to 52.5, and the same evidence gives 55 here.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-expm-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Reading the 1.04 base as 4% growth from $500; a conceptual reading of a growth model.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expm-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2d",
+    "methods-2022-e2-2h"
+   ],
+   "basis": "Recognising 12.5% = (1/2)^3 then solving t/20 = 3; the exact time step is the main demand.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expm-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Compound interest with 1.06^5 by calculator; routine, and distractor $2600 catches simple interest.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expm-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2b",
+    "methods-2022-e2-2d",
+    "methods-2022-e2-2h"
+   ],
+   "basis": "Four parts on a growth model; the last part needs recognising 27 as 3^3.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expm-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2d",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Four marks: a calculator value after three years, then solving 0.85^t = 0.5 with logs to 2 d.p.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-expm-8",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2019-mc-q2",
+    "methods-2022-e2-2d"
+   ],
+   "basis": "Quadratic in 3^x: substitute u = 3^x, reject u = -5, then solve for x; rejection and back-substitution are common errors.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

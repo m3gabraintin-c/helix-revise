@@ -1,0 +1,811 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-1-1-1",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "For the graph of y = (x − 2)²(x + 3), what happens at x = 2?",
+   "options": [
+    "The graph touches the x-axis and turns",
+    "The graph crosses the x-axis without turning",
+    "The graph has a stationary point of inflection on the x-axis",
+    "The graph has a vertical asymptote"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-2",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "What are the coordinates of the stationary point of inflection of y = (x + 1)³ − 8?",
+   "options": [
+    "(1, −8)",
+    "(−1, −8)",
+    "(−1, 8)",
+    "(1, 8)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-3",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "What is the y-intercept of y = (x − 1)(x + 2)(x − 3)?",
+   "options": [
+    "−6",
+    "1",
+    "6",
+    "−5"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-4",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "written",
+   "prompt": "Find the coordinates of the axis intercepts of y = x³ − x² − 6x.",
+   "model_answer": "x-intercepts: (−2, 0), (0, 0) and (3, 0); y-intercept: (0, 0).",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-5",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "Which statement describes the end behaviour of y = −2x(x − 1)²(x + 4)?",
+   "options": [
+    "y → +∞ as x → ±∞",
+    "y → +∞ as x → −∞ and y → −∞ as x → +∞",
+    "y → −∞ as x → −∞ and y → +∞ as x → +∞",
+    "y → −∞ as x → ±∞"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-6",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "Which describes the turning point of y = −(x − 3)⁴ + 2?",
+   "options": [
+    "A maximum turning point at (3, 2)",
+    "A minimum turning point at (3, 2)",
+    "A maximum turning point at (−3, 2)",
+    "A minimum turning point at (−3, 2)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-7",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "How many x-intercepts does the graph of y = x³ − 4x have?",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-8",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "written",
+   "prompt": "Find the coordinates and nature of the stationary points of y = x³ − 6x² + 9x + 1.",
+   "model_answer": "Local maximum at (1, 5) and local minimum at (3, 1).",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-9",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "A quartic graph touches the x-axis at x = −2, crosses it at x = 1 and x = 4, and has y-intercept 16. Which is its rule?",
+   "options": [
+    "y = (x − 2)²(x + 1)(x + 4)",
+    "y = −(x + 2)²(x − 1)(x − 4)",
+    "y = (x + 2)²(x − 1)(x − 4)",
+    "y = 2(x + 2)²(x − 1)(x − 4)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-10",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "Where is the local maximum of y = x³ − 3x?",
+   "options": [
+    "(1, −2)",
+    "(1, 2)",
+    "(−1, −2)",
+    "(−1, 2)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-11",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "What is the range of y = 2(x − 1)² − 5?",
+   "options": [
+    "[−5, ∞)",
+    "(−5, ∞)",
+    "[1, ∞)",
+    "(−∞, −5]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-12",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "written",
+   "prompt": "A cubic has x-intercepts at x = −1, 2 and 4, and a y-intercept of 16. Find its rule.",
+   "model_answer": "y = 2(x + 1)(x − 2)(x − 4)",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-13",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "What is the solution set of x³ − 4x² ≥ 0?",
+   "options": [
+    "[4, ∞)",
+    "{0} ∪ [4, ∞)",
+    "[0, 4]",
+    "(−∞, 0] ∪ [4, ∞)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-14",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "A cubic of the form y = a(x − h)³ + k has a stationary point of inflection at (2, −1) and passes through (3, 1). Which is its rule?",
+   "options": [
+    "y = 2(x + 2)³ − 1",
+    "y = (x − 2)³ − 1",
+    "y = 2(x − 2)³ − 1",
+    "y = 2(x − 2)³ + 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-15",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "How many real solutions does x⁴ − 5x² + 4 = 0 have?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-16",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "written",
+   "prompt": "Solve x⁴ − 13x² + 36 = 0 for x ∈ R.",
+   "model_answer": "x = −3, −2, 2, 3",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-17",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "What is the average rate of change of f(x) = x³ between x = 1 and x = 3?",
+   "options": [
+    "13",
+    "26",
+    "12",
+    "14"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-18",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "For what value of k does the graph of y = x² − 6x + k touch the x-axis exactly once?",
+   "options": [
+    "6",
+    "9",
+    "36",
+    "−9"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-19",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "What are the coordinates of the turning point of y = x² + 4x + 1?",
+   "options": [
+    "(2, −3)",
+    "(−2, 5)",
+    "(−2, −3)",
+    "(2, 13)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-20",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "written",
+   "prompt": "Find the values of k for which x³ − 3x + k = 0 has three distinct real solutions.",
+   "model_answer": "−2 < k < 2",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-21",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "Which statement about the graph of y = −x(x − 2)² is true?",
+   "options": [
+    "y > 0 for 0 < x < 2",
+    "The graph crosses the x-axis at x = 2",
+    "y → +∞ as x → +∞",
+    "y < 0 for all x > 0 except x = 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-22",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "What is the solution set of (x − 1)(x + 2)(x − 5) < 0?",
+   "options": [
+    "(−∞, −2) ∪ (1, 5)",
+    "(−2, 1) ∪ (5, ∞)",
+    "(−2, 5)",
+    "(1, 5)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-23",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "What is the maximum number of turning points the graph of a degree 5 polynomial can have?",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-24",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "written",
+   "prompt": "Describe the behaviour of the graph of y = (x − 1)³(x + 2)² at each of its x-intercepts.",
+   "model_answer": "At x = 1 it crosses the x-axis with a stationary point of inflection (odd multiplicity 3). At x = −2 it touches the x-axis and turns (even multiplicity 2).",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-1-25",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "written",
+   "prompt": "A Bendigo manufacturer makes open boxes from 30 cm × 20 cm sheets of card by cutting a square of side x cm from each corner and folding up the sides. Write the volume V in terms of x and state the domain.",
+   "model_answer": "V = x(30 − 2x)(20 − 2x) cm³, with domain 0 < x < 10.",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-1",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the remainder when P(x) = x³ − 2x² + 3x − 5 is divided by x − 2?",
+   "options": [
+    "−27",
+    "5",
+    "1",
+    "−1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-2",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "Which of the following is a factor of x³ − 7x + 6?",
+   "options": [
+    "x + 1",
+    "x − 3",
+    "x + 2",
+    "x + 3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-3",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "If x + 1 is a factor of 2x³ + kx² − 5x + 2, what is the value of k?",
+   "options": [
+    "−5",
+    "5",
+    "−9",
+    "1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-4",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Use the factor theorem to show that x − 2 is a factor of P(x) = x³ − 3x² − 6x + 16, and hence factorise P(x) and find all its roots.",
+   "model_answer": "P(2) = 8 − 12 − 12 + 16 = 0, so x − 2 is a factor. P(x) = (x − 2)(x² − x − 8), with roots x = 2 and x = (1 ± √33)/2.",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-5",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the remainder when 4x³ + x + 2 is divided by 2x − 1?",
+   "options": [
+    "1",
+    "3",
+    "7",
+    "36"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-6",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "Which is the full factorisation of x³ + 2x² − 5x − 6?",
+   "options": [
+    "(x − 1)(x + 2)(x − 3)",
+    "(x + 1)(x + 2)(x − 3)",
+    "(x + 1)(x − 2)(x + 3)",
+    "(x − 1)(x − 2)(x + 3)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-7",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "P(x) = x³ + ax + b is divisible by x − 1 and leaves a remainder of 6 when divided by x + 1. Find a and b.",
+   "options": [
+    "a = 4, b = −5",
+    "a = −3, b = 2",
+    "a = −4, b = −3",
+    "a = −4, b = 3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-8",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Solve 2x³ − x² − 13x − 6 = 0.",
+   "model_answer": "x = −2, −1/2, 3",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-9",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the quotient when x³ − 8 is divided by x − 2?",
+   "options": [
+    "x² + 2x + 4",
+    "x² − 2x + 4",
+    "x² + 4",
+    "x² + 4x + 4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-10",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "Which statement correctly expresses the division of 2x³ + 3x² − x + 5 by x + 1?",
+   "options": [
+    "2x³ + 3x² − x + 5 = (x + 1)(2x² + x − 2) − 7",
+    "2x³ + 3x² − x + 5 = (x + 1)(2x² + x − 2) + 7",
+    "2x³ + 3x² − x + 5 = (x + 1)(2x² + 5x + 4) + 1",
+    "2x³ + 3x² − x + 5 = (x + 1)(2x² − x + 2) + 3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-11",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "How many real solutions does x³ − x² + x − 1 = 0 have?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-12",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "P(x) = x³ + ax² + bx + 6. Given x − 1 is a factor of P(x) and the remainder when P(x) is divided by x − 2 is 12, find a and b.",
+   "model_answer": "a = 6, b = −13",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-13",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "Which of the following could NOT be a rational root of 2x³ − 3x² + 5x − 6 = 0?",
+   "options": [
+    "3/2",
+    "−2",
+    "6",
+    "1/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-14",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "If P(a) = 0 for a polynomial P(x), which statement must be true?",
+   "options": [
+    "(x − a) is a factor of P(x)",
+    "(x + a) is a factor of P(x)",
+    "P(x) leaves a remainder of a when divided by x",
+    "P(0) = a"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-15",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "For what value of a does x³ − ax² + 4 leave a remainder of 0 when divided by x − 2?",
+   "options": [
+    "−3",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-16",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Find the remainder when 3x⁴ − 2x³ + x − 7 is divided by x + 2.",
+   "model_answer": "55",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-17",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "Given that x − 3 is a factor of x³ − 4x² + x + 6, what is the solution set of x³ − 4x² + x + 6 = 0?",
+   "options": [
+    "{1, −2, 3}",
+    "{−1, −2, 3}",
+    "{−1, 2, 3}",
+    "{1, 2, 3}"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-18",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the remainder when x¹⁰⁰ − 1 is divided by x + 1?",
+   "options": [
+    "−2",
+    "2",
+    "1",
+    "0"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-19",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "When a polynomial P(x) is divided by x − 3, the remainder is 5. What is P(3)?",
+   "options": [
+    "5",
+    "0",
+    "−5",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-20",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Divide x³ + 4x² − 3x + 1 by x − 1, stating the quotient and remainder.",
+   "model_answer": "Quotient x² + 5x + 2, remainder 3, i.e. x³ + 4x² − 3x + 1 = (x − 1)(x² + 5x + 2) + 3.",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-21",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "Which is the factorisation of x³ + 27?",
+   "options": [
+    "(x + 3)(x² + 3x + 9)",
+    "(x + 3)(x² − 3x + 9)",
+    "(x − 3)(x² + 3x + 9)",
+    "(x + 3)³"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-22",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "Which is the full factorisation of x³ − 3x² − 4x + 12?",
+   "options": [
+    "(x + 3)(x − 2)(x + 2)",
+    "(x − 3)(x − 4)(x + 1)",
+    "(x − 3)(x − 2)(x + 2)",
+    "(x − 3)(x² + 4)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-23",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "For every real value of k, which is always a factor of P(x) = x³ + kx² + kx + 1?",
+   "options": [
+    "x − 1",
+    "x + k",
+    "x − k",
+    "x + 1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-24",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Find m and n such that x² − 1 is a factor of x³ + mx² + nx + 2.",
+   "model_answer": "m = −2, n = −1",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-25",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Explain why x³ + x + 1 = 0 has no rational solutions.",
+   "model_answer": "The only possible rational roots are ±1 (rational root theorem). P(1) = 3 and P(−1) = −1, neither is zero, so there are no rational roots.",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-1",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "The graph of y = x² is translated 3 units to the right and 2 units up. What is the rule of the image?",
+   "options": [
+    "y = (x − 3)² + 2",
+    "y = (x + 3)² + 2",
+    "y = (x − 3)² − 2",
+    "y = (x − 2)² + 3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-2",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "Which is the rule of the image of y = f(x) after a dilation by a factor of 2 from the y-axis?",
+   "options": [
+    "y = f(2x)",
+    "y = f(x/2)",
+    "y = 2f(x)",
+    "y = ½f(x)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-3",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "The graph of y = √x is dilated by a factor of 3 from the x-axis. What is the rule of the image?",
+   "options": [
+    "y = √(3x)",
+    "y = √(x/3)",
+    "y = 3√x",
+    "y = (1/3)√x"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-4",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "written",
+   "prompt": "Describe a sequence of transformations that maps the graph of y = √x onto the graph of y = 3√(2 − x).",
+   "model_answer": "Reflection in the y-axis, then a translation 2 units right, then a dilation by a factor of 3 from the x-axis.",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-5",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "What is the rule of the image of y = e^x after a reflection in the y-axis?",
+   "options": [
+    "y = −e^x",
+    "y = −e^(−x)",
+    "y = log_{e}(x)",
+    "y = e^(−x)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-6",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "The graph of y = 1/x is reflected in the x-axis and then translated 2 units to the left. What is the rule of the image?",
+   "options": [
+    "y = −1/(x + 2)",
+    "y = −1/(x − 2)",
+    "y = −1/x + 2",
+    "y = 1/(x + 2)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-7",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "What is the rule of the image of y = x³ after a dilation by a factor of ½ from the y-axis?",
+   "options": [
+    "y = ½x³",
+    "y = 8x³",
+    "y = (x/2)³",
+    "y = 2x³"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-8",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "written",
+   "prompt": "The graph of y = x³ is dilated by a factor of 2 from the y-axis, then translated 1 unit left and 4 units down. Find the rule of the image.",
+   "model_answer": "y = ((x + 1)/2)³ − 4, i.e. y = (x + 1)³/8 − 4",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-9",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "The graph of y = x² is translated 1 unit up and then dilated by a factor of 2 from the x-axis. What is the rule of the image?",
+   "options": [
+    "y = 2x² + 1",
+    "y = (2x)² + 1",
+    "y = 2x² + 2",
+    "y = 2(x + 1)²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-10",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "Which sequence of transformations maps y = x² onto y = −2(x + 1)² + 3?",
+   "options": [
+    "A dilation by factor 2 from the x-axis, a reflection in the x-axis, then a translation 1 unit right and 3 units up",
+    "A dilation by factor ½ from the x-axis, a reflection in the y-axis, then a translation 1 unit left and 3 units up",
+    "A dilation by factor 2 from the y-axis, a reflection in the x-axis, then a translation 1 unit left and 3 units up",
+    "A dilation by factor 2 from the x-axis, a reflection in the x-axis, then a translation 1 unit left and 3 units up"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

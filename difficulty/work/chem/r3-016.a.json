@@ -1,0 +1,265 @@
+{
+  "items": [
+    {
+      "id": "chem-8-4-6",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-mc-Q15",
+        "chem-2020-mc-Q16"
+      ],
+      "basis": "Recalls thermoplastic vs thermoset structure; distractors are easy to eliminate; only intermolecular-force-to-property evidence, no recycling statistic."
+    },
+    {
+      "id": "chem-8-4-7",
+      "p": 72,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recall of feedstock recycling; correct option is the only chemical-breakdown choice; no evidence in pack."
+    },
+    {
+      "id": "chem-8-4-8",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q6d",
+        "chem-2023-mc-Q7"
+      ],
+      "basis": "Written advantage and disadvantage of a biofuel; environmental comparison of fuels scored 40%, biofuel trade-off MCQ 73%."
+    },
+    {
+      "id": "chem-8-4-9",
+      "p": 76,
+      "confidence": "high",
+      "evidence": [
+        "chem-2023-mc-Q7"
+      ],
+      "basis": "Same skill (biofuel net CO2 and land trade-offs) in MCQ form; other options are clearly false."
+    },
+    {
+      "id": "chem-8-4-10",
+      "p": 80,
+      "confidence": "high",
+      "evidence": [
+        "chem-2023-mc-Q7"
+      ],
+      "basis": "Same biofuel land-use versus food concept; answer is the standard concern and other options are clearly wrong."
+    },
+    {
+      "id": "chem-8-4-11",
+      "p": 80,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recognises industrial symbiosis as exchange of by-products; no matching evidence."
+    },
+    {
+      "id": "chem-8-4-12",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-mc-Q15"
+      ],
+      "basis": "Explains cross-links vs weak forces for recyclability; closest structure-property evidence (IMF and flashpoint) 56%."
+    },
+    {
+      "id": "chem-8-4-13",
+      "p": 75,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Ordering the waste hierarchy from memory; three options are clearly illogical."
+    },
+    {
+      "id": "chem-8-4-14",
+      "p": 85,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recall of life cycle assessment term; other options are unrelated chemistry terms."
+    },
+    {
+      "id": "chem-8-4-15",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Answer follows from knowing steam reforming releases CO2; other options are clearly wrong; no close evidence."
+    },
+    {
+      "id": "chem-8-4-16",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Written explanation of by-product reuse as circular economy; no matching evidence in pack."
+    },
+    {
+      "id": "chem-8-4-17",
+      "p": 78,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Design for disassembly recognised from wording; distractors clearly poor."
+    },
+    {
+      "id": "chem-8-4-18",
+      "p": 62,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "PLA is renewable and industrially compostable; distractor B (rapid ocean biodegradation) is a common misconception."
+    },
+    {
+      "id": "chem-8-4-19",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Downcycling is recognised, but distractor B (always more energy) sounds plausible; no matching evidence."
+    },
+    {
+      "id": "chem-8-4-20",
+      "p": 58,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Written description of LCA stages requires listing several lifecycle steps; no matching evidence."
+    },
+    {
+      "id": "chem-8-4-21",
+      "p": 82,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recycling conserves a finite resource; option B is the only sensible choice; no matching evidence."
+    },
+    {
+      "id": "chem-8-4-22",
+      "p": 88,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Brundtland-style definition recall; other options are obviously wrong."
+    },
+    {
+      "id": "chem-8-4-23",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-mc-Q7"
+      ],
+      "basis": "Renewable-energy sustainability judgement; closest evidence is a sustainability trade-off MCQ at 73%, this item is easier with one clear best option."
+    },
+    {
+      "id": "chem-8-4-24",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Written explanation of renewable-electrolysis benefits; several valid points available, but must link to fossil-fuel and CO2 reduction; no matching evidence."
+    },
+    {
+      "id": "chem-8-4-25",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Explains waste hierarchy ordering using energy and material loss in recycling; no matching evidence."
+    },
+    {
+      "id": "chem-8-4-c1",
+      "p": 85,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Chemical recycling is the only option that keeps PET in use; distractors clearly poor."
+    },
+    {
+      "id": "chem-challenge-1",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q9e",
+        "chem-2022-mc-Q26"
+      ],
+      "basis": "Two-step calibration calculation (electrical energy, then scaled temperature rise); calibration interpretation evidence 50-57%, multi-step demand lowers it."
+    },
+    {
+      "id": "chem-challenge-2",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-wr-Q2cii",
+        "chem-2023-mc-Q10"
+      ],
+      "basis": "Compute Q from concentrations then compare with K; reaction quotient evidence 63%, K interpretation MCQ 26%; distractor A is a common error."
+    },
+    {
+      "id": "chem-challenge-3",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-wr-Q8a",
+        "chem-2021-mc-Q28"
+      ],
+      "basis": "Dilution shift requires counting particles on each side; distractor D (K changes with water) is a known misconception; factors-affecting-K recall 22%."
+    },
+    {
+      "id": "chem-challenge-4",
+      "p": 38,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q2e",
+        "chem-2023-wr-Q9b"
+      ],
+      "basis": "Series electrolysis stoichiometry via charge per mole of electrons; multi-step charge calculation 47%, charge from current and time 40%."
+    },
+    {
+      "id": "chem-challenge-5",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q3d",
+        "chem-2022-wr-Q1di"
+      ],
+      "basis": "Three-step reagent sequence to an ester; reagent identification evidence 40-50%, distractors are plausible."
+    },
+    {
+      "id": "chem-challenge-6",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-mc-Q21",
+        "chem-2018-wr-Q3a"
+      ],
+      "basis": "Needs IR (C=O, no O-H) plus a single NMR environment to identify propanone; IR peak matching 48%, IR bond identification 90%."
+    },
+    {
+      "id": "chem-challenge-7",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-wr-Q4ci",
+        "chem-2020-mc-Q27"
+      ],
+      "basis": "Per-gram energy for two fuels; comparing energy per gram scored 50%; distractor A (larger delta H) is a common error."
+    },
+    {
+      "id": "chem-challenge-8",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-wr-Q4d",
+        "chem-2022-mc-Q27"
+      ],
+      "basis": "Written contrast of theoretical atom economy with practical yield; atom economy calculations scored 46-75%, but the conceptual explanation is harder."
+    },
+    {
+      "id": "chem-challenge-9",
+      "p": 30,
+      "confidence": "high",
+      "evidence": [
+        "chem-2022-mc-Q13",
+        "chem-2021-wr-Q2c"
+      ],
+      "basis": "Same skill: predicting electrolysis cathode products from ions present; electrode-product prediction 29%, molten-electrolyte reasoning 23%."
+    },
+    {
+      "id": "chem-challenge-10",
+      "p": 30,
+      "confidence": "high",
+      "evidence": [
+        "chem-2022-wr-Q6e",
+        "chem-2020-wr-Q7a"
+      ],
+      "basis": "Same skill: heat-induced loss of protein shape and function; comparable explanations scored 35% and 20%."
+    }
+  ]
+}

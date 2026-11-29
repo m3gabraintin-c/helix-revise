@@ -1,0 +1,542 @@
+{
+ "items": [
+  {
+   "id": "physics-3-4-15",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7bi"
+   ],
+   "basis": "Momentum conservation with a mass ratio; inverse-ratio error is likely, close to the verified 3-mark collision item."
+  },
+  {
+   "id": "physics-3-4-16",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q7"
+   ],
+   "basis": "Conceptual condition for momentum conservation; the 'elastic' distractor is a common misconception."
+  },
+  {
+   "id": "physics-3-4-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Braking distance needs v squared; the 'x2' distractor is attractive and verified items show squaring errors."
+  },
+  {
+   "id": "physics-3-4-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Kinetic energy from momentum is multi-step; squaring and recall errors are common."
+  },
+  {
+   "id": "physics-3-4-19",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q7bi",
+    "physics-2022-e1-Q7bii"
+   ],
+   "basis": "Same momentum-then-KE-comparison skill as verified 3-mark collision items at 67-70%; two parts so slightly harder."
+  },
+  {
+   "id": "physics-3-4-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8c"
+   ],
+   "basis": "Impulse-time explanation for crumple zones; verified written explanation items run lower, about 25-50%."
+  },
+  {
+   "id": "physics-3-4-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Elastic energy to kinetic energy; energy-conservation skill verified at about 65%, with a grams-to-kg conversion."
+  },
+  {
+   "id": "physics-3-4-22",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Work-energy method for average braking force; energy-based method with distance and squaring risks."
+  },
+  {
+   "id": "physics-3-4-23",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q10ci"
+   ],
+   "basis": "Impulse as change in momentum and average force from it; same skill as the verified item at 57%, but a single momentum change so easier."
+  },
+  {
+   "id": "physics-3-4-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10ci",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Rebound impulse needs two speeds and a sign convention; combines skills beyond the verified single-step items."
+  },
+  {
+   "id": "physics-3-4-25",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Energy-conservation speed at a height; same skill as the verified 2-mark track problem at about 65%."
+  },
+  {
+   "id": "physics-3-4-c1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7bii"
+   ],
+   "basis": "Kinetic energy lost in a perfectly inelastic collision; MCQ with a final-KE distractor, comparable to verified inelastic-KE items."
+  },
+  {
+   "id": "physics-4-1-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Recall of the first postulate; conceptual MCQ with an aether distractor."
+  },
+  {
+   "id": "physics-4-1-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Recall of the second postulate; source-motion distractors are tempting."
+  },
+  {
+   "id": "physics-4-1-3",
+   "p": 84,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Identify an inertial frame; same skill and format as the verified item at 82%."
+  },
+  {
+   "id": "physics-4-1-4",
+   "p": 74,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Negated identification of a non-inertial frame; same skill, with a roundabout trap."
+  },
+  {
+   "id": "physics-4-1-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Light speed measured for a moving source; the 0.5c-addition error is the main trap."
+  },
+  {
+   "id": "physics-4-1-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Light speed measured by a moving observer; same postulate trap as 4-1-5."
+  },
+  {
+   "id": "physics-4-1-7",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Recall of the Michelson-Morley null result; factual MCQ in the same area."
+  },
+  {
+   "id": "physics-4-1-8",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Inertial observers cannot detect uniform motion; same skill as the verified item at 49%, slightly easier here."
+  },
+  {
+   "id": "physics-4-1-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Proper-time definition with wordy distractors; verified proper-time reasoning was weak at 45%."
+  },
+  {
+   "id": "physics-4-1-10",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b"
+   ],
+   "basis": "Proper length defined by the rest observer; related to verified proper-length items at about 65%."
+  },
+  {
+   "id": "physics-4-1-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Relativity of simultaneity; verified frame-reasoning item at 40%, and option A is tempting."
+  },
+  {
+   "id": "physics-4-1-12",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Historical recall of the Maxwell and Galilean conflict; no verified statistic covers this."
+  },
+  {
+   "id": "physics-4-1-13",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Recall that light speed is invariant; easy conceptual MCQ in the relativity area."
+  },
+  {
+   "id": "physics-4-1-14",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Galilean addition predicts c+v; no verified statistic covers this item."
+  },
+  {
+   "id": "physics-4-1-15",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Scope of special relativity (inertial frames); conceptual recall similar to the verified item at 82%."
+  },
+  {
+   "id": "physics-4-1-16",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Why mass cannot reach c (gamma diverges); needs Lorentz-factor understanding, verified at about 60%."
+  },
+  {
+   "id": "physics-4-1-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Relativity of simultaneity for a moving passenger; frame confusion as in the verified muon item at 40%."
+  },
+  {
+   "id": "physics-4-1-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Reciprocal time dilation and symmetry; conceptual, but verified reasoning on time was 45%."
+  },
+  {
+   "id": "physics-4-1-19",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10a"
+   ],
+   "basis": "Stating two postulates in writing; recall-based, similar to the verified relativistic-effect naming item at 60%."
+  },
+  {
+   "id": "physics-4-1-20",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Explain Galileo's ship using the first postulate; written reasoning, weak in verified items."
+  },
+  {
+   "id": "physics-4-1-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Explain the significance of the null result; written reasoning linked to the second postulate."
+  },
+  {
+   "id": "physics-4-1-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Explain relativity of simultaneity from the second postulate; difficult written reasoning with frame confusion in verified items."
+  },
+  {
+   "id": "physics-4-1-23",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Distinguish and exemplify inertial and non-inertial frames; written, related to the verified item at 82%."
+  },
+  {
+   "id": "physics-4-1-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Pulse from a 0.90c rocket still measured as c; postulate justification, with a 0.1c misconception."
+  },
+  {
+   "id": "physics-4-1-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Explain different time intervals without contradiction; written reasoning like the verified item at 45%."
+  },
+  {
+   "id": "physics-4-1-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Light speed for a 0.5c source; same postulate trap as 4-1-5."
+  },
+  {
+   "id": "physics-4-2-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Lorentz factor at 0.60c; one-step formula, with the 1.67 distractor."
+  },
+  {
+   "id": "physics-4-2-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Lorentz factor at 0.80c; same formula, with a reciprocal-speed distractor."
+  },
+  {
+   "id": "physics-4-2-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Lorentz factor at 0.99c to 3 s.f.; calculator-dependent and sensitive near c."
+  },
+  {
+   "id": "physics-4-2-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Speed from a given gamma (inverse step); verified speed-from-gamma item at 60%, MCQ format."
+  },
+  {
+   "id": "physics-4-2-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Direction of the time dilation relation; the divide-by-gamma distractor is common, verified time-dilation item at 30%."
+  },
+  {
+   "id": "physics-4-2-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Earth time from proper time; students who divide by gamma get 0.80 s."
+  },
+  {
+   "id": "physics-4-2-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Earth time for a 6.0 yr proper journey; inverse-direction errors likely."
+  },
+  {
+   "id": "physics-4-2-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Proper time from Earth time, a two-step inversion; errors as in the verified item at 30%."
+  },
+  {
+   "id": "physics-4-2-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Gamma magnitude for an aircraft needs a sense of scale near 1; the 'exactly 1' trap is strong."
+  },
+  {
+   "id": "physics-4-2-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Identify the proper-time observer; MCQ version of the verified proper-time reasoning item at 45%."
+  },
+  {
+   "id": "physics-4-2-11",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Recall that gamma is always at least 1; conceptual MCQ, easier than calculations."
+  },
+  {
+   "id": "physics-4-2-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Gamma at 0.50c; one-step calculator formula, with 1/v and root errors."
+  },
+  {
+   "id": "physics-4-2-13",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Speed from gamma = 5 (inverse step); verified speed-from-gamma item at 60%, MCQ with algebra."
+  },
+  {
+   "id": "physics-4-2-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Lab lifetime from rest lifetime and gamma (about 3.2); multiplicative direction, with an 8.1 ns trap."
+  },
+  {
+   "id": "physics-4-2-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "GPS clocks under special relativity alone; direction of the effect is a known misconception."
+  },
+  {
+   "id": "physics-4-2-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Two gamma values compared; multi-step calculation within an MCQ."
+  },
+  {
+   "id": "physics-4-2-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Spacecraft clock time from Earth time (divide by gamma); the 62.5 min trap comes from multiplying."
+  },
+  {
+   "id": "physics-4-2-18",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Twin paradox asymmetry from acceleration; conceptual with obvious distractors."
+  },
+  {
+   "id": "physics-4-2-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b"
+   ],
+   "basis": "Single-step gamma at 0.90c; verified gamma calculation item at 65% noted miscomputed gamma."
+  },
+  {
+   "id": "physics-4-2-20",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Proper time for a 0.70c trip; same time-dilation-with-proper-time skill as the verified written item at 30%, two steps."
+  },
+  {
+   "id": "physics-4-2-21",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Gamma from a lifetime ratio, then speed; speed-from-gamma written skill matches the verified item at 60%, with an extra step."
+  },
+  {
+   "id": "physics-4-2-22",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Light-clock explanation of time dilation; written explanation, with weak reasoning in the verified item."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "items": [
+  {
+   "id": "methods12a3-rc-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": ["methods-2019-mc-q3", "methods-2021-mc-q13"],
+   "basis": "Tie-break. Both judges agree on a one-step average-rate calculation with a sign-free distractor set. Judge B's 82 leaned on the 78 item (2017-mc-q9), which solves for an endpoint and is harder than a direct substitution. The cited 80 percent items (2019-mc-q3, 2021-mc-q13) are the closer analogues, so 80. Units 1&2 Year 11 cohort, medium cap applies."
+  },
+  {
+   "id": "methods12a3-rc-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": ["methods-2021-mc-q13"],
+   "basis": "Tie-break. Judge B (78) overstates: the 'minutes per litre' distractor is an inverted quotient that catches students who have not connected rate with 'per'. Judge A (60) overstates the difficulty since the other distractors are obviously not rates. Midpoint-leaning 70. Evidence is same area (average rate) with no close units item, so medium."
+  },
+  {
+   "id": "methods12a3-rc-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": ["methods-2019-mc-q3"],
+   "basis": "Tie-break. Two-point gradient with the sign trap (distractors -30 from skipping the division, 30 and 3 from sign and division errors). Judge A's 62 under-weights a two-step calculation that most Year 11 students can do; Judge B's 75 ignores that the sign is a known error. 70 is the midpoint; the cited 80 percent average-rate item is a slightly easier analogue."
+  },
+  {
+   "id": "methods12a3-rc-12",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": ["methods-2022-mc-q17"],
+   "basis": "Tie-break. Judge A is better grounded: methods-2022-mc-q17 (39 percent, examiner note says the average versus instantaneous rate reasoning was misjudged) is the closest verified evidence on the same average-versus-instantaneous concept. Judge B's 78 has no statistic (low confidence, evidence []) and ignores that distractor C is the average rate itself. Set to 66, medium, slightly above Judge A because the item is a recognition of a stated definition rather than a deduction."
+  },
+  {
+   "id": "methods12a3-rc-13",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": ["methods-2022-e2-4bi", "methods-2022-mc-q3"],
+   "basis": "Tie-break. Judge B's citation (2022-e2-4bi, derivative then substitute, 90 percent) is the closer skill match; Judge A's 55 is anchored to a harder exponential-gradient MCQ (73 percent). Three traps (21 is displacement, 7 is average velocity, 9 is a common slip) hold this below the simple derivative-and-substitute rate. Set between the two judges, 66, medium."
+  },
+  {
+   "id": "methods12a3-rc-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": ["methods-2017-mc-q9"],
+   "basis": "Tie-break. Judge B is better grounded: methods-2017-mc-q9 (78 percent) is a close analogue, a reverse average-rate problem with the endpoint unknown. Judge A's main citation (2022-mc-q17, 39 percent) tests function-type deduction, a different skill, so Judge A's 52 is too low. Reverse linear algebra here is two steps with several distractors, so 70 rather than 78."
+  },
+  {
+   "id": "methods12a3-rc-20",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": ["methods-2019-mc-q3"],
+   "basis": "Tie-break. The gradient of a linear rule is read directly from the formula, one step, with the sign trap and a distractor (400) that picks up the intercept. Judge B's 75 is closer than Judge A's 62, which over-weights the sign trap given the direct reading. Set to 74, medium."
+  },
+  {
+   "id": "methods12a3-rc-29",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": ["methods-2022-e2-2f", "methods-2017-mc-q9"],
+   "basis": "Tie-break. Judge A's 70 is closer than Judge B's 85. methods-2022-e2-2f is the same skill and format (average rate of population between two times, 2 marks, 45 percent of marks), but the demand is higher in a multi-part model context, and its examiner note flags mixing average rate with average value. The rc-29 item has given numbers and only a subtraction and a division, so 72 rather than 70, medium."
+  },
+  {
+   "id": "methods12a3-rc-33",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": ["methods-2019-mc-q3", "methods-2022-e2-2f"],
+   "basis": "Tie-break. One-mark average growth from two points is a single subtraction and division, with the wrong-interval trap (using 8 or 2 as the time span). Judge B's 90 is slightly high given the trap; Judge A's 75 under-weights a one-step item. The cited 80 percent average-rate item (2019-mc-q3) is the closest analogue; set to 80, medium."
+  },
+  {
+   "id": "methods12a3-rc-36",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": ["methods-2022-e2-2f"],
+   "basis": "Tie-break. Three marks requiring expansion of 3(1+h)^2 - 2(1+h), cancellation of h, and a limit. The pack has no verified first-principles item, so the evidence is only the same family (average rate of change, written, 45 percent). Judge A's 40 is slightly low and its 'low' rating is defensible but the average-rate family counts as the same skill type, so medium. Judge B's 55 is slightly high for a multi-step expansion with a limit. Set to 48."
+  },
+  {
+   "id": "methods12a3-fp-12",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break. Conceptual meaning of h as the horizontal distance between the two secant points. The correct option is stated explicitly and the distractors (tangent gradient, f(x), vertical change) are recognisable as wrong. No verified statistic tests this recognition, so low. Set between the judges (65 and 80), leaning to Judge B because the wording is direct."
+  }
+ ]
+}

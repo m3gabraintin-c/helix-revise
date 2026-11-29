@@ -1,0 +1,305 @@
+2022 VCE Physics external assessment report
+General comments
+Students are missing out on marks because they are not showing sufficient working, even if their answer is correct. For calculation questions worth more than two marks (i.e., questions requiring multiple steps), students should plan the layout of their work to both make the best use of the available space and ensure the assessor can follow their working.
+Students must be careful when writing indices. As these numerals are smaller, poor handwriting may make them appear to be incorrect. Students are advised not to write in pencil, as it is very hard to read when scanned; they risk not being awarded marks if the assessors cannot read their work.
+Where students are required to annotate a diagram, they need to ensure they annotate the correct diagram, otherwise it is not be possible to verify the student’s understanding.
+With questions requiring the drawing of a graph, students must make sure that the graph makes full use of all the available grid space. Graphs that are reduced in size due to poor choice of axes units will not score full marks. Where a question states ‘From the graph …’, students must refer to the relevant graph, otherwise marks will not be awarded.
+Students seemed to struggle with the difference between ‘diffraction’ and ‘interference’ and when to reference each phenomenon. For example, many students incorrectly referenced diffraction when referring to Young’s double slit experiment, which was based on interference.
+Students are advised not to copy definitions from their A3 reference sheet when they do not know how to answer a question. Not only does it take valuable time to copy this material but it will not score any marks as it will not address the specifics of the question.
+Specific information
+This report provides sample answers or an indication of what answers may have been included. Unless otherwise stated, these are not intended to be exemplary or complete responses.
+The statistics in this report may be subject to rounding resulting in a total of more or less than 100 per cent.
+
+Section A – Multiple-choice questions
+The table below indicates the percentage of students who chose each option. Grey shading indicates the correct answer.
+Question | Correct answer | % A | % B | % C | % D | % No answer | Comments
+1 | C | 2 | 3 | 80 | 15 | 0 | Application of the right-hand grip rule shows the field is into the page inside the loop.
+2 | D | 7 | 6 | 13 | 73 | 0 | 
+3 | A | 83 | 2 | 14 | 1 | 0 | Application of the right-hand slap rule shows that K must be positive, L must be neutral and M must be negative.
+4 | D | 26 | 31 | 25 | 18 | 0 | From :     
+5 | C | 1 | 33 | 62 | 4 | 0 | If frequency is doubled then from , if  is halved,  is doubled. Therefore, the waveform will have half the period and twice the amplitude.
+6 | B | 4 | 78 | 6 | 11 | 0 |        
+7 | C | 5 | 19 | 47 | 29 | 0 | Newton’s third law: the two forces are equal in magnitude and opposite in direction.
+8 | B | 14 | 72 | 9 | 5 | 1 |      
+9 | B | 33 | 52 | 2 | 13 | 0 | Newton’s third law: the force of the rope on the student is equal and opposite to the force of the student on the rope.
+10 | C | 4 | 4 | 85 | 7 | 0 | The Doppler effect results in an increase in received frequency when there is relative motion towards the source and a decrease in received frequency when there is relative motion away from the source.
+11 | C | 3 | 2 | 85 | 10 | 0 | Transverse waves travel in a direction that is perpendicular to the direction of their vibration. Longitudinal waves travel in a direction that is parallel to the direction of their vibration.
+12 | D | 19 | 22 | 8 | 51 | 0 |     
+13 | A | 63 | 4 | 27 | 4 | 0 | 
+14 | D | 12 | 12 | 7 | 68 | 0 | Electrons demonstrate wave behaviour when they diffract through a crystal.
+15 | A | 81 | 4 | 6 | 8 | 0 | Light demonstrates particle behaviour through the photoelectric effect.
+16 | A | 80 | 9 | 4 | 7 | 0 | Only transverse waves can be polarised.Longitudinal waves such as sound waves can demonstrate interference.
+17 | B | 5 | 73 | 14 | 7 | 0 |     
+18 | A | 82 | 7 | 6 | 5 | 0 | A bus travelling at a constant speed is an example of an inertial frame of reference. All the others are accelerating in some way.
+19 | C | 3 | 6 | 85 | 6 | 0 | 
+20 | D | 6 | 3 | 6 | 84 | 0 | Uncertainty represents the maximum likely difference between the measurement and the true value.
+
+Section B
+Question 1a.
+Mark | 0 | 1 | 2 | Average
+% | 27 | 25 | 49 | 1.2
+Applying the right-hand slap rule (fingers to right, palm up), the current flows from K to L.
+The most common reason for not awarding full marks was to refer to a ‘right-hand rule’ with no context or explanation. As there is also a right-hand grip rule, which is not applicable here, failure to make the identification of the applied rule clear meant that the mark could not be awarded. 
+Alternative names such as ‘right-hand push’ or ‘right-hand force’ were also accepted.
+Question 1b.
+Mark | 0 | 1 | Average
+% | 34 | 66 | 0.7
+The current will flow from L to K. No explanation was required.
+Question 1c.
+Mark | 0 | 1 | 2 | Average
+% | 15 | 3 | 82 | 1.7
+
+The most common errors were mathematical. Many students had the correct substitution but incorrect answers.
+Question 2a.
+Mark | 0 | 1 | 2 | Average
+% | 67 | 31 | 2 | 0.4
+The satellite must orbit the centre of mass or the gravitational/centripetal force must be directed towards the centre of Earth and the satellite must orbit the same axis or be in the same plane as Earth’s rotation.
+Most students were able to identify the same plane / axis of rotation but few referred to the gravitational force.
+Question 2b.
+Mark | 0 | 1 | 2 | 3 | 4 | Average
+% | 29 | 6 | 4 | 4 | 56 | 2.5
+Combining Newton’s law of gravitation with circular motion.
+
+Subtracting the radius of Earth:
+
+The most common errors were to incorrectly transpose the original equations and to forget to subtract the radius of Earth to get the altitude.
+Question 2c.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 19 | 24 | 3 | 54 | 1.9
+
+A number of students used , which was also valid.
+The most common error was to use the radius of Earth.
+
+Question 3a.
+Mark | 0 | 1 | 2 | Average
+% | 26 | 3 | 72 | 1.5
+
+The most common error was to use the wrong formula (freq ) with either an incorrect substitution or no further attempt.
+Question 3b.
+Mark | 0 | 1 | 2 | Average
+% | 26 | 4 | 71 | 1.5
+
+Question 3c.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 32 | 4 | 12 | 52 | 1.9
+
+Diameter is twice the radius.
+
+The most common error was to fail to double the radius.
+
+Question 4
+Mark | 0 | 1 | 2 | 3 | 4 | 5 | 6 | Average
+% | 15 | 18 | 19 | 15 | 14 | 12 | 7 | 2.6
+
+There was a range of errors indicating that induction is only understood at a superficial level and questions like this, which are not covered in textbooks, were difficult for students to answer.
+Of note, there were a number of responses in which no graph was drawn for B. As it was not possible to determine what the student intended, these were scored as zero.
+While the direction of the field around a current-carrying wire is in the study design, a quantitative understanding of its shape is not in the study design and so a range of graphs for C was accepted.
+
+Question 5a.
+Mark | 0 | 1 | Average
+% | 17 | 83 | 0.9
+
+There was no common error for this question.
+Question 5b.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 22 | 5 | 8 | 65 | 2.2
+
+No, 21.5 kW is less than the 40 kW required.
+
+The most common errors were mathematical and involved miscalculating the powers of 10. For example: 
+
+Question 5c.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 34 | 6 | 5 | 55 | 1.8
+
+The most common errors were mathematical.
+Question 6a.
+Mark | 0 | 1 | 2 | Average
+% | 21 | 2 | 77 | 1.6
+
+This question was generally well done with mathematical errors being most common. Of concern were the number of students who included the number of turns in the equation. Students need to remember that the number of turns is not a part of this equation.
+
+Question 6b.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 24 | 21 | 1 | 53 | 1.9
+
+The most common error was to incorrectly calculate the  value. Most commonly this was left at 0.4 sec.
+Question 7ai.
+Mark | 0 | 1 | 2 | Average
+% | 22 | 1 | 77 | 1.6
+
+The most common errors were mathematical and usually involved the wrong trigonometry identity.
+Question 7aii.
+Mark | 0 | 1 | 2 | Average
+% | 47 | 1 | 52 | 1.1
+
+There was no common error. Students who failed to score marks for this question generally could not demonstrate any suitable strategy to solve the problem.
+
+Question 7bi.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 21 | 4 | 28 | 47 | 2.0
+The problem required ‘conservation of momentum’.
+
+Students who were not able to score full marks could, generally, identify the principle as conservation of momentum but were unable to express it in mathematical form.
+Question 7bii.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 21 | 11 | 7 | 61 | 2.1
+
+The decrease in kinetic energy means the collision is inelastic.
+The most common errors were mathematical. Students frequently forgot to square the velocity.
+
+Question 8a.
+Mark | 0 | 1 | 2 | Average
+% | 20 | 3 | 78 | 1.6
+
+The most common errors were to forget to square the velocity or to attempt to use a different force formula.
+Question 8b.
+Mark | 0 | 1 | Average
+% | 16 | 84 | 0.9
+
+A number of students put the arrow on figure 8a, rather than on figure 8b. Students must ensure they read the question carefully and respond appropriately.
+Question 8c.
+Mark | 0 | 1 | 2 | Average
+% | 37 | 42 | 21 | 0.9
+A net horizontal force is required to maintain circular motion. The horizontal force is provided by the friction force on the tires, by the road.
+While most students were able to identify the tire/road interface as the source of the friction, many were unable to link this to circular motion. Students also seemed confused as to the direction that the friction force acted and had difficulty linking the frictional force to a centripetal force.
+
+Question 9
+Mark | 0 | 1 | 2 | Average
+% | 38 | 30 | 32 | 1.0
+The transformation is a mass–energy transformation due to nuclear fusion. As the energy is radiated away the mass of the star will decrease.
+This question was not answered well. Almost 40% of students either did not respond to the question or gave a response that demonstrated no understanding of stellar processes. There was a group of students who explained the solar fusion process in detail but did not address the change in mass of the star and, conversely, a group who knew the mass would decrease but could not provide a coherent reason. The fission process was identified a number of times.
+Question 10a.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 5 | 9 | 12 | 73 | 2.6
+The controlled variable could be either the mass of the ball or the launch speed.
+The dependent variable is the range.
+The independent variable could be either the launch speed or the launch angle.
+The study design (p. 46) states ‘The student is expected to design and undertake an investigation involving two continuous independent variables’. The question stem clearly identifies two continuous variables associated with the launcher: ‘The tennis ball launcher can be set to project tennis balls at speeds, u, between 8 m s-1 and 30 m s-1 and at angles, , between 10˚ and 80˚’. 
+It was decided that students could identify the mass of the ball as controlled throughout the experiment or the speed of the ball as controlled for this set of trials. Students could also identify either angle or speed as independent variables as these are clearly identified as independent variables within this experiment, as described in the study design.
+
+Question 10b.
+Mark | 0 | 1 | 2 | 3 | 4 | 5 | 6 | Average
+% | 2 | 0.5 | 1 | 3 | 10 | 33 | 51 | 5.2
+
+Students were required to show uncertainty bars on three data points.
+Question 10c.
+Mark | 0 | 1 | 2 | Average
+% | 16 | 27 | 57 | 1.4
+Students were required to refer to their graphs when answering this question. Referring to the graph above, the correct answers would be:
+Maximum range: 40.5 m
+Angle for maximum range: 45˚
+
+Question 10di.
+Mark | 0 | 1 | 2 | Average
+% | 15 | 5 | 81 | 1.7
+
+The most common error was to use 30˚ for the  rather than 60˚.
+Question 10dii.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 26 | 24 | 45 | 4 | 1.3
+No, air resistance cannot be ignored.
+The theoretical range is greater than the actual range.
+The difference lies outside the limits of uncertainty.
+Most students stated that air resistance could not be ignored and cited the difference between the two values. Very few, however, were able to provide a reason why the difference was significant. Uncertainty remains a difficult concept for students, and teachers should consider spending more time explaining how uncertainty is used to determine whether two results can be considered as different.
+Question 11
+Mark | 0 | 1 | 2 | Average
+% | 52 | 15 | 33 | 0.8
+This is due to time dilation. The half-life of the muon as measured in the Earth frame of reference is longer than the half-life measured in the muon’s frame of reference. This explains why muons travel further before they decay.
+OR
+This is due to length contraction. The distance to the surface as measured in the muon’s frame of reference is shorter than the distance measured in the Earth’s frame of reference. This explains why muons can reach the surface before they decay.
+This question was not done well. Students had difficulty identifying the two frames of reference and how observations from one to the other are affected. Teachers and students need to spend more time reviewing these situations.
+
+Question 12a.
+Mark | 0 | 1 | 2 | Average
+% | 61 | 19 | 20 | 0.6
+The point C is bright because the path difference is zero resulting in constructive interference. The dark band to the left of C has a path difference of , which results in destructive interference.
+Many students referred only to the process that gives rise to constructive and destructive interference. This does not explain the two specific regions identified in the question stem. Students are reminded that copying generic information from their A3 sheet will not score marks as it will not be specific enough to respond to the question.
+Question 12b.
+Mark | 0 | 1 | 2 | Average
+% | 27 | 17 | 55 | 1.3
+The experiment demonstrates interference. Interference is a wave phenomenon.
+The study design (p.44) states that students must be able to ‘explain the results of Young’s double slit experiment with reference to constructive and destructive interference of coherent light’. Many students made reference to diffraction and while Young’s original apparatus made use of diffraction to create his coherent light source, diffraction is not a finding of the experiment. As such, these responses were not awarded marks. Students are expected to be familiar with the keystone experiments in physics and their findings especially when they are articulated in the study design.
+Question 12c.
+Mark | 0 | 1 | 2 | Average
+% | 46 | 3 | 51 | 1.1
+
+The most common errors were mathematical and involved incorrectly converting frequency to wavelength or using frequency in place of wavelength.
+
+Question 12d.
+Mark | 0 | 1 | 2 | Average
+% | 50 | 16 | 34 | 0.9
+If the refractive index of the medium increases, then the velocity of the light decreases. If the velocity decreases, then the wavelength decreases. If the wavelength decreases, then the spacing will decrease.
+Students who did not receive full marks generally had difficulty explaining the relationships given above.
+Question 13a.
+Mark | 0 | 1 | 2 | 3 | 4 | Average
+% | 21 | 13 | 40 | 1 | 25 | 2.0
+The angle of incidence is .
+
+The most common errors were to use 40˚ or 60˚ as the incident angle.
+Question 13b.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 24 | 21 | 14 | 41 | 1.7
+
+RedRedGreenGreenBlueBlue
+
+Question 14a.
+Mark | 0 | 1 | Average
+% | 27 | 73 | 0.8
+Accepted responses were stopping voltage, cut-off voltage or stopping potential.
+Question 14b.
+Mark | 0 | 1 | 2 | Average
+% | 9 | 5 | 86 | 1.8
+
+Any value of photocurrent greater than the initial value was accepted.
+Question 14c.
+Mark | 0 | 1 | 2 | Average
+% | 17 | 34 | 50 | 1.4
+Photocurrent I (mA)PV (volts)Photocurrent I (mA)PV (volts)Any stopping voltage beyond P and any photocurrent greater than the original were accepted.
+Question 14d.
+Mark | 0 | 1 | Average
+% | 35 | 65 | 0.7
+The work function is found from the y-intercept of the graph. The value is 3.4 eV.
+Many students chose to calculate the work function using ; however, this assumes the gradient of the graph is 4.14 x 10 -15 eV s, which may not be the case.
+Question 14e.
+Mark | 0 | 1 | 2 | Average
+% | 40 | 12 | 48 | 1.1
+
+ to convert eV s to J s
+
+The most common errors were to calculate the gradient incorrectly as run over rise or to leave the result in eV s.
+There were a few students who used other, arbitrary points on the graph to calculate the gradient. Students are advised to use existing points.
+Question 14f.
+Mark | 0 | 1 | Average
+% | 37 | 63 | 0.7
+Students could identify the existence of a threshold frequency, the absence of a time delay or that the energy of the photoelectrons is independent of the intensity of the light source.
+Question 15a.
+Mark | 0 | 1 | Average
+% | 34 | 66 | 0.7
+
+There were a number of students who identified that 21.74 – 19.80 = 1.94, however, this only identifies the levels for the transition. It does not relate this transition to the wavelength.
+
+Question 15b.
+Mark | 0 | 1 | Average
+% | 28 | 72 | 0.7
+
+Question 16a.
+Mark | 0 | 1 | Average
+% | 37 | 63 | 0.7
+To form a diffraction pattern the mesh must have tiny gaps for the light to pass through. There was no quantitative data given in the question and students are not required to know the  ratio that yields the optimum diffraction.
+Question 16b.
+Mark | 0 | 1 | 2 | Average
+% | 52 | 16 | 32 | 0.8
+The window represents a w value that is much greater than the w value associated with the mesh. Since the  ratio is now much smaller, there will be much less diffraction.
+
+Question 17a.
+Mark | 0 | 1 | 2 | 3 | 4 | Average
+% | 39 | 18 | 8 | 6 | 29 | 1.7
+
+Some students chose to start with . 
+As is often the case with these multi-step problems, students have trouble working methodically from the start to the end. Of particular concern was the number of students who could not convert from m to nm.
+Question 17b.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 30 | 9 | 7 | 54 | 1.9
+If the speed is increased then the momentum will increase. Since , if v increases,  will decrease.
+The most common error was to claim that the wavelength would increase as it is directly related to the speed.

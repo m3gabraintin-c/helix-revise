@@ -1,0 +1,1216 @@
+{
+ "batch": "difficulty/batches/chem/r3-003.json",
+ "items": [
+  {
+   "id": "chem-3-1-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2020-wr-Q9b"
+   ],
+   "basis": "Recall of collision theory's two conditions; no close statistic.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     92,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8fi",
+    "chem-2021-wr-Q8c"
+   ],
+   "basis": "Concentration raises collision frequency; the written concentration explanations scored 20-40%, so students struggle to articulate it, but this is a recognition item and the energy-proportion distractor is the main trap.",
+   "judges": {
+    "a": [
+     66,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-1-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area effect is standard recall; no matching statistic.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-4",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2022-wr-Q8fi"
+   ],
+   "basis": "Short written collision explanation; students often cite collisions without the rate link.",
+   "judges": {
+    "a": [
+     66,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8fi"
+   ],
+   "basis": "Halving volume doubles gas concentration so collision frequency rises; the kinetic-energy distractor is a misconception but the stem's 'mainly' keeps it manageable.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-1-6",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-mc-Q19",
+    "chem-2020-wr-Q9di"
+   ],
+   "basis": "Temperature and proportion of energetic collisions; distractors are plausible.",
+   "judges": {
+    "a": [
+     66,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-7",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9b"
+   ],
+   "basis": "Identifying the factor that does not change rate; variable-identification item.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-wr-Q9di"
+   ],
+   "basis": "Written explanation beyond collision frequency; evidence shows the energy link is often missed.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-9",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9c",
+    "chem-2020-wr-Q9dii"
+   ],
+   "basis": "Mass-loss method for CO2; direction of mass change is the key point.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-10",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Definition recall of activation energy; energy-term items score high.",
+   "judges": {
+    "a": [
+     86,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11",
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Two-step reverse Ea reasoning; the sign of ΔH is a trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-12",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11",
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Written reverse Ea calculation, one step beyond recall.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-13",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11",
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Endothermic reverse Ea needs subtraction; the 130 distractor is strong.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2021-wr-Q8c",
+    "chem-2022-wr-Q8fi"
+   ],
+   "basis": "Falling rate as reactants are used up; concentration-over-time idea.",
+   "judges": {
+    "a": [
+     66,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-15",
+   "p": 44,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trap: argon changes total pressure but not reactant concentrations; no matching statistic.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-16",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Mass to moles then rate; amount-from-mass is a similar skill.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-17",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2c",
+    "chem-2021-mc-Q17",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Mass to moles to gas volume at molar volume; several steps.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q9",
+    "chem-2021-mc-Q25",
+    "chem-2023-mc-Q11"
+   ],
+   "basis": "Average rate over cumulative gas volume; adding volumes is a common slip.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-19",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-mc-Q19"
+   ],
+   "basis": "Lower temperature reduces energetic collisions; applied context.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-20",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2d",
+    "chem-2020-wr-Q9f"
+   ],
+   "basis": "Describing two rate methods; close to method-design evidence that scored 33%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-21",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area explanation of dust explosion; no matching statistic.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-mc-Q19"
+   ],
+   "basis": "Temperature is the only option that raises both frequency and proportion; the temperature-rate evidence (57% written, 22% MCQ mixing equilibrium) pulls p below the single-factor distractors' appeal.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-1-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Orientation is the standard reason for ineffective energetic collisions; students in the pack tend to reason from collision counts, but no direct statistic exists for this recall.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-1-24",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8c",
+    "chem-2021-mc-Q25"
+   ],
+   "basis": "A one-mark shape explanation (reactant used up, rate falls) is more direct than the graph-reading items, which scored 13-34%, so p sits between the two judges' bases.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-1-25",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "A written correction must say Ea is unchanged and cite the distribution; the pack's temperature-rate item scored 57% and students often cite only more collisions.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem34a1-ctr-1",
+   "p": 89,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9b",
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Standard collision theory conditions recall.",
+   "judges": {
+    "a": [
+     86,
+     "medium"
+    ],
+    "b": [
+     92,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ctr-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9b"
+   ],
+   "basis": "Identifying the variable that does not change rate is standard (Q9b scored 90%), but the NOT stem and the volume distractor reduce it.",
+   "judges": {
+    "a": [
+     74,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem34a1-ctr-3",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-mc-Q19"
+   ],
+   "basis": "The collisions-per-second distractor is the documented trap (students cite only more collisions), so p stays in the 60s.",
+   "judges": {
+    "a": [
+     66,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem34a1-ctr-4",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q9",
+    "chem-2021-mc-Q25"
+   ],
+   "basis": "Reading the gradient of a mass-loss graph; graph items scored low in evidence.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ctr-5",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8c",
+    "chem-2022-wr-Q8fi"
+   ],
+   "basis": "Higher gas particle concentration raises collision frequency.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ctr-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2022-wr-Q8fi"
+   ],
+   "basis": "Two-mark surface-area explanation linked to collision frequency.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ctr-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-wr-Q1a",
+    "chem-2021-wr-Q8c"
+   ],
+   "basis": "Three-mark graph comparison: gradient, levelling time and equal final volume.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ctr-8",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Two-mark spoilage explanation linking temperature, collisions and activation energy.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-1-c1",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q19",
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "The stem states frequency rises only a few percent, which removes the main distractor; the remaining traps are weaker than in chem34a1-ctr-3.",
+   "judges": {
+    "a": [
+     64,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-2-1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Total area equals particle number is standard recall; the 'particles above Ea' distractor is the only real trap. No matching statistic.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-2-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distribution shape at higher temperature; several plausible distractors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-3",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area beyond Ea as particles with enough energy; the other three options are easy to eliminate. No matching statistic.",
+   "judges": {
+    "a": [
+     62,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-2-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-wr-Q9di"
+   ],
+   "basis": "Written description of distribution change plus rate effect.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Catalyst lowers Ea and enlarges the area beyond it; similar catalyst diagram scored 38%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-6",
+   "p": 89,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Alternative pathway with lower Ea; catalyst role recall.",
+   "judges": {
+    "a": [
+     86,
+     "medium"
+    ],
+    "b": [
+     92,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2021-mc-Q28"
+   ],
+   "basis": "Catalysts do not change ΔH; related to factors that do not change equilibrium quantities.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "One-mark catalyst role scored 90% (Q2b), but requiring the MB distribution link and the energy-profile item (38%) lowers p.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-2-9",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q28",
+    "chem-2022-wr-Q3bii"
+   ],
+   "basis": "Catalyst at equilibrium: equal rate change; shift distractors are common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Solid catalysts in a gas reaction are heterogeneous; the distractors are clearly weaker. The catalysis MCQ scored 66%, a related but different skill.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-2-11",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6e"
+   ],
+   "basis": "Denaturation is the cause; the written structural explanation scored 35%, but this MCQ asks only for the main cause and the distractors are weak.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-2-12",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written definition with examples; no matching statistic.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-13",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Total area is the particle count and does not change; the peak-height and average-energy distractors change, but the proportion-above-Ea option is a tempting trap in a NOT stem. No matching statistic.",
+   "judges": {
+    "a": [
+     58,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-2-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparing two MB curves needs both height and position; the total-area distractor is easy to reject, leaving a two-way choice. No matching statistic.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-2-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Catalyst also lowers the reverse Ea; related catalyst diagram item.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2021-mc-Q28"
+   ],
+   "basis": "Explaining no change in yield with a catalyst; K-related recall.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1di"
+   ],
+   "basis": "Sulfuric acid in the liquid esterification is the only non-solid option, but the closest pack item (acid catalyst for esterification) scored 40%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-2-18",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adsorption mechanism for a heterogeneous catalyst; no matching statistic.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-19",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area of a finely divided catalyst; no matching statistic.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-20",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining catalyst poisoning; no matching statistic.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-21",
+   "p": 44,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Energy profile for a catalysed reaction; same skill as a catalyst diagram item at 38%.",
+   "judges": {
+    "a": [
+     42,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-22",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11",
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Catalysed reverse Ea adds |ΔH| to the new forward value.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "The stem's 3% KE hint helps, but the high-energy tail argument is needed; the rate-temperature item scored 57% and many students cite only collisions.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-3-2-24",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11",
+    "chem-2022-mc-Q29",
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Written reverse Ea calculation for a catalysed reaction; two steps.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-2-25",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining the distribution's origin and tail; no matching statistic.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-mbc-1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area to the right of Ea equals particles with at least Ea energy; the total-number distractor is a plausible confusion. No matching statistic.",
+   "judges": {
+    "a": [
+     62,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

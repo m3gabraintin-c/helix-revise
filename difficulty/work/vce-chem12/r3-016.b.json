@@ -1,0 +1,356 @@
+{
+  "items": [
+    {
+      "id": "vce-chem12-uv-c1",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-mc-Q18"
+      ],
+      "basis": "Two-step calibration read-off plus dilution correction; the dilution factor is an easy point to miss."
+    },
+    {
+      "id": "chem12a3-go-1",
+      "p": 80,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recall that N2 is not a greenhouse gas; the other three options are familiar greenhouse gases."
+    },
+    {
+      "id": "chem12a3-go-2",
+      "p": 78,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recall-level conceptual MCQ; the IR absorption and re-emission mechanism is the standard textbook idea."
+    },
+    {
+      "id": "chem12a3-go-3",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q1bii"
+      ],
+      "basis": "Requires equilibrium reasoning about H3O+ removing CO3^2- and the plausible distractor A."
+    },
+    {
+      "id": "chem12a3-go-4",
+      "p": 85,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recall that calcium carbonate shell builders are most affected; the distractors are clearly off-topic."
+    },
+    {
+      "id": "chem12a3-go-5",
+      "p": 35,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Needs the logarithmic pH scale to find the 10^0.1 ratio (about 26%), and the 1% and 10% distractors are tempting."
+    },
+    {
+      "id": "chem12a3-go-6",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-wr-Q3aii"
+      ],
+      "basis": "Three equations with states and equilibrium arrows; students often miss states or the HCO3- step."
+    },
+    {
+      "id": "chem12a3-go-7",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q2a"
+      ],
+      "basis": "Multi-part explanation linking H3O+ to carbonate loss and shell dissolution, with an equation required."
+    },
+    {
+      "id": "chem12a3-go-8",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q6d"
+      ],
+      "basis": "Three-mark distinction plus methane GWP reasoning; environmental-effect answers in the pack score low."
+    },
+    {
+      "id": "chem12a3-go-9",
+      "p": 45,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recall of the -18 C figure; 0 C and 15 C (the actual average) are tempting distractors."
+    },
+    {
+      "id": "chem12a3-go-10",
+      "p": 90,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recall that fossil fuel combustion and land clearing drive CO2 rise; the other options are clearly wrong."
+    },
+    {
+      "id": "chem12a3-go-11",
+      "p": 68,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q8cii",
+        "chem-2020-wr-Q6b"
+      ],
+      "basis": "Single mole-ratio stoichiometry (1:1) from mass to mass; the 22 g and 32 g distractors catch half-step errors."
+    },
+    {
+      "id": "chem12a3-go-12",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q8cii"
+      ],
+      "basis": "Multi-step: moles of octane, then 8:1 ratio to CO2 with a 2:16 coefficient trap; 352 g is a tempting distractor."
+    },
+    {
+      "id": "chem12a3-go-13",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-mc-Q24"
+      ],
+      "basis": "Requires inverting pH to [H3O+] = 10^-8.1 on a calculator; the 8.1 x 10^-7 distractor catches misuse."
+    },
+    {
+      "id": "chem12a3-go-14",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Conceptual: pH falling means moving towards neutral; the pH below 7 misconception is a tempting distractor."
+    },
+    {
+      "id": "chem12a3-go-15",
+      "p": 58,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-mc-Q14"
+      ],
+      "basis": "Le Chatelier shift for a gas dissolving; the 'K increases' distractor is a common misconception."
+    },
+    {
+      "id": "chem12a3-go-16",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-mc-Q11"
+      ],
+      "basis": "Temperature effect on gas solubility via the exothermic equilibrium; the 'increases' distractor is plausible."
+    },
+    {
+      "id": "chem12a3-go-17",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recall that fertiliser use is the N2O source; rice and livestock are tempting CH4 distractors."
+    },
+    {
+      "id": "chem12a3-go-18",
+      "p": 30,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Multi-step equilibrium reasoning across several species; the correct option needs two linked steps."
+    },
+    {
+      "id": "chem12a3-go-19",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-mc-Q17"
+      ],
+      "basis": "Two steps (mass to 0.500 mol, then times 24.8 L/mol); the 24.8 L distractor catches skipping the mole step."
+    },
+    {
+      "id": "chem12a3-go-20",
+      "p": 72,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Conceptual: Earth's cooler surface radiates infrared; the distractors are easy to rule out."
+    },
+    {
+      "id": "chem12a3-go-21",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q6c"
+      ],
+      "basis": "Single multiplication by the given GWP; the 0.071 t and 30 t distractors catch divide or add errors."
+    },
+    {
+      "id": "chem12a3-go-22",
+      "p": 28,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-wr-Q5cii"
+      ],
+      "basis": "Three-mark pH log calculation converting both pH values and comparing ratios; few reach a full answer."
+    },
+    {
+      "id": "chem12a3-go-23",
+      "p": 68,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-wr-Q5a"
+      ],
+      "basis": "Recall one source for each gas, with three one-mark items; most students know fossil fuels, livestock and fertiliser."
+    },
+    {
+      "id": "chem12a3-go-24",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q8cii",
+        "chem-2022-wr-Q7b"
+      ],
+      "basis": "Four-mark stoichiometry: equation, moles, 3:1 ratio and molar volume; the ratio step is commonly missed."
+    },
+    {
+      "id": "chem12a3-go-25",
+      "p": 58,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q8cii"
+      ],
+      "basis": "Mole calculation with a 2:1 CO2 ratio; 22 g distractor catches forgetting the ratio."
+    },
+    {
+      "id": "chem12a3-go-26",
+      "p": 30,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Needs 10^0.2 = 1.6 from the log scale; the 2.0 and 0.2 distractors catch approximate or naive reasoning."
+    },
+    {
+      "id": "chem12a3-go-27",
+      "p": 38,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q1bii"
+      ],
+      "basis": "Equilibrium explanation of CO3^2- removal shifting CaCO3 dissolution; D is correct among plausible wrong reasons."
+    },
+    {
+      "id": "chem12a3-go-28",
+      "p": 38,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-mc-Q11",
+        "chem-2023-mc-Q14"
+      ],
+      "basis": "Needs the exothermic sign of dissolving, the temperature shift and the atmospheric consequence (3 marks)."
+    },
+    {
+      "id": "chem12a3-go-29",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q6c",
+        "chem-2021-wr-Q5a"
+      ],
+      "basis": "Two multiplications and a sum, but needs GWP use and tonne units across two gases."
+    },
+    {
+      "id": "chem12a3-go-30",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-wr-Q3bi"
+      ],
+      "basis": "Four-mark carbon combustion with large-number mole, mass and volume steps; errors compound across parts."
+    },
+    {
+      "id": "vce-chem12-gg-c1",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Explains shell difficulty via carbonate loss; the 'CO2 reacts with calcium' distractor is plausible."
+    },
+    {
+      "id": "vce-chem12-challenge-1",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Weighted average of isotopic masses; a percentage-weighted calculation that students often estimate wrongly."
+    },
+    {
+      "id": "vce-chem12-challenge-2",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-wr-Q7ai"
+      ],
+      "basis": "Mole ratio from masses of Mg and O to give MgO; the 1-mark answer requires two conversions."
+    },
+    {
+      "id": "vce-chem12-challenge-3",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-mc-Q2"
+      ],
+      "basis": "Polarity from molecular shape and dipole cancellation; the distractors depend on a shape misconception."
+    },
+    {
+      "id": "vce-chem12-challenge-4",
+      "p": 42,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q7cii"
+      ],
+      "basis": "Limiting-reagent reasoning for AgCl; students often use 0.015 mol NaCl instead of 0.010 mol Ag+."
+    },
+    {
+      "id": "vce-chem12-challenge-5",
+      "p": 22,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-mc-Q24"
+      ],
+      "basis": "Multi-step neutralisation with limiting reagent, excess H+, dilution and a pH log; very demanding."
+    },
+    {
+      "id": "vce-chem12-challenge-6",
+      "p": 38,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-mc-Q17"
+      ],
+      "basis": "Ideal gas law with kPa to Pa and R; the 24.8 L distractor is a strong trap from memorised molar volume."
+    },
+    {
+      "id": "vce-chem12-challenge-7",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-mc-Q4"
+      ],
+      "basis": "Oxidant and reductant identification from a displacement reaction; Cl2 is a tempting wrong choice."
+    },
+    {
+      "id": "vce-chem12-challenge-8",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Qualitative ion identification by precipitation; BaSO4 is recognised by most but needs elimination logic."
+    },
+    {
+      "id": "vce-chem12-challenge-9",
+      "p": 35,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Same pH-ratio calculation as go-5, needing the log scale to get 26%."
+    },
+    {
+      "id": "vce-chem12-challenge-10",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-mc-Q16"
+      ],
+      "basis": "One-mark explanation requiring both similar dispersion forces and hydrogen bonding in the alcohol."
+    }
+  ]
+}

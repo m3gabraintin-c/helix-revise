@@ -1,0 +1,14 @@
+{
+ "items": [
+  {
+   "id": "bio34a2-pb-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q8",
+    "biology-2020-e1-q5a"
+   ],
+   "basis": "Plant barrier recall is verified at 72% as a one-answer MCQ, but this is a 2-mark written item needing two described barriers. Verified 2-mark immunity written item at 75%; the pack written 2-mark mean is about 56%. Judge A overstated confidence (high) since the format differs, so medium with p=60."
+  }
+ ]
+}

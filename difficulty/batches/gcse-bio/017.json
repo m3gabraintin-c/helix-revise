@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "g20-dec-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "mcq",
+   "prompt": "Why does decay happen more slowly in a waterlogged bog than in a garden compost heap?",
+   "options": [
+    "There are too many fungi",
+    "Compost heaps are acidic",
+    "Bog water is too warm",
+    "There is little oxygen, so fewer aerobic decomposers can respire"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g20-dec-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "mcq",
+   "prompt": "A gardener makes compost. Which carbon compound is released into the air by the respiration of decomposers?",
+   "options": [
+    "Glucose",
+    "Carbon monoxide",
+    "Methane",
+    "Carbon dioxide"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g20-dec-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "written",
+   "prompt": "Explain why a compost heap decays faster in summer than in winter. (3 marks)",
+   "model_answer": "Higher temperature in summer; increases enzyme activity / rate of respiration and reproduction of decomposers; so dead material is broken down faster (enzymes work at a lower rate when cold).",
+   "marks": 3
+  },
+  {
+   "id": "g20-dec-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "written",
+   "prompt": "Describe how decomposers help to maintain the carbon cycle and the mineral supply in a woodland. (3 marks)",
+   "model_answer": "Decomposers break down dead leaves and animals; respire and release carbon dioxide into the air for photosynthesis; release minerals/nitrates into the soil which plants absorb for growth.",
+   "marks": 3
+  },
+  {
+   "id": "g20-dec-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "written",
+   "prompt": "A student sets up bottles of milk at 5 °C, 25 °C and 60 °C and records how long each takes to go sour. Predict the order of the fastest to slowest and explain. (3 marks)",
+   "model_answer": "25 °C fastest, then 5 °C, then 60 °C slowest (or 60 °C may be near zero); at 25 °C bacteria are near optimum so reproduce and respire quickly; at 5 °C enzyme activity is slow; at 60 °C bacterial enzymes denature / bacteria are killed.",
+   "marks": 3
+  },
+  {
+   "id": "ind-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "mcq",
+   "prompt": "Lichens are used to indicate levels of:",
+   "options": [
+    "Water pollution",
+    "Air pollution (sulfur dioxide)",
+    "Soil pH",
+    "Light"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "ind-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "mcq",
+   "prompt": "Stonefly larvae in a river indicate:",
+   "options": [
+    "Clean, well-oxygenated water",
+    "Polluted water",
+    "Salty water",
+    "Warm water"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "ind-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "mcq",
+   "prompt": "Bloodworms and sludgeworms indicate:",
+   "options": [
+    "Clean water",
+    "Polluted, low-oxygen water",
+    "High light levels",
+    "Acid rain"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "ind-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "written",
+   "prompt": "Give one advantage and one disadvantage of using indicator species instead of chemical tests.",
+   "model_answer": "Advantages: cheap; shows long-term effects. Disadvantages: less precise; doesn't identify the exact pollutant or its concentration.",
+   "marks": 1
+  },
+  {
+   "id": "g20-ind-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "mcq",
+   "prompt": "What is an indicator species?",
+   "options": [
+    "A species that is always the largest in a habitat",
+    "A species whose presence or absence shows the level of an environmental factor",
+    "A species that feeds only on algae",
+    "A species that can survive anywhere"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g20-ind-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "mcq",
+   "prompt": "A stream contains only rat-tailed maggots and sludgeworms. What does this suggest?",
+   "options": [
+    "The water is polluted with low oxygen",
+    "The water is too cold",
+    "The water is very salty",
+    "The water is clean and oxygen-rich"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g20-ind-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "mcq",
+   "prompt": "Why do sewage and fertiliser run-off reduce oxygen levels in a river?",
+   "options": [
+    "They dissolve oxygen gas",
+    "They raise the pH",
+    "They make plants release more oxygen",
+    "Bacteria multiply and use up oxygen decomposing the material"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g20-ind-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "mcq",
+   "prompt": "Which is a disadvantage of using indicator species rather than measuring dissolved oxygen directly?",
+   "options": [
+    "It needs no equipment",
+    "It gives a long-term picture",
+    "It is cheaper",
+    "It does not give an exact numerical value"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g20-ind-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "mcq",
+   "prompt": "Which would be found on trees in an area with very clean air?",
+   "options": [
+    "Only crusty lichens",
+    "Leafy and bushy lichens",
+    "No lichens at all",
+    "Only algae in water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g20-ind-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "written",
+   "prompt": "A river is sampled upstream and downstream of a sewage outlet. Stonefly larvae are found upstream only. Explain this result. (3 marks)",
+   "model_answer": "Stonefly larvae need high oxygen levels; sewage causes bacterial growth that uses up oxygen downstream; so stoneflies cannot survive downstream (indicating pollution).",
+   "marks": 3
+  },
+  {
+   "id": "g20-ind-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "written",
+   "prompt": "Explain why indicator species can give a better picture of pollution than a single chemical test. (2 marks)",
+   "model_answer": "Organisms are exposed to conditions over a long time / reflect average pollution over weeks or months; a chemical test only shows the level at the moment of sampling and pollution may be intermittent.",
+   "marks": 2
+  },
+  {
+   "id": "g20-ind-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "written",
+   "prompt": "Describe how you could use lichens to compare air pollution at two sites. (3 marks)",
+   "model_answer": "Use a quadrat on tree trunks at each site; record the types of lichen present (crusty, leafy, bushy) and percentage cover; more leafy/bushy lichens means cleaner air; repeat on several trees and compare means.",
+   "marks": 3
+  },
+  {
+   "id": "cpm-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "mcq",
+   "prompt": "Which objective lens should you start with when focusing?",
+   "options": [
+    "The highest power",
+    "The lowest power",
+    "Any",
+    "The ×40 lens"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpm-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "mcq",
+   "prompt": "Why are stains such as iodine added to slides?",
+   "options": [
+    "To kill cells",
+    "To make structures more visible",
+    "To magnify",
+    "To dry the sample"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpm-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "mcq",
+   "prompt": "When using a high-power lens you should only use the:",
+   "options": [
+    "Coarse focus",
+    "Fine focus",
+    "Stage clips",
+    "Mirror"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpm-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "written",
+   "prompt": "Describe how to prepare a slide of onion epidermis.",
+   "model_answer": "Peel a thin layer of epidermis; place on a slide in a drop of water/iodine; lower a coverslip at an angle to avoid air bubbles; view under the microscope.",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpm-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "mcq",
+   "prompt": "A student uses a ×10 eyepiece and a ×40 objective lens. What is the total magnification?",
+   "options": [
+    "×30",
+    "×400",
+    "×4",
+    "×50"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpm-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "mcq",
+   "prompt": "Why is a coverslip placed over the specimen?",
+   "options": [
+    "To stain the cells",
+    "To increase light",
+    "To magnify the image",
+    "To hold the specimen flat and protect the objective lens"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpm-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "mcq",
+   "prompt": "Why should the coverslip be lowered at an angle using a mounted needle?",
+   "options": [
+    "To increase magnification",
+    "To avoid trapping air bubbles",
+    "To warm the slide",
+    "To kill the cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpm-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "mcq",
+   "prompt": "In a scientific drawing of cells, which is correct?",
+   "options": [
+    "Use shading to show depth",
+    "Use sharp, continuous pencil lines and label with ruled lines",
+    "Colour the nucleus in",
+    "Draw overlapping outlines"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpm-5",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "mcq",
+   "prompt": "A cell image is 6 mm wide and the real cell is 30 µm wide. What is the magnification?",
+   "options": [
+    "×20",
+    "×200",
+    "×180",
+    "×5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpm-6",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "written",
+   "prompt": "Describe how to focus a microscope on a specimen, starting from a prepared slide. (4 marks)",
+   "model_answer": "Place slide on the stage and clip it; select the lowest power objective; use the coarse focus to move the stage/lens until the image is roughly clear (viewing from the side first to avoid contact); use the fine focus to sharpen; change to higher power if needed and use fine focus only.",
+   "marks": 4
+  },
+  {
+   "id": "g20-cpm-7",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "written",
+   "prompt": "A cell appears 45 mm long in a drawing. The magnification is ×300. Calculate the real length in µm. (2 marks)",
+   "model_answer": "Real size = image size ÷ magnification; 45 mm = 45 000 µm; 45 000 ÷ 300 = 150 µm.",
+   "marks": 2
+  },
+  {
+   "id": "g20-cpm-8",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "written",
+   "prompt": "Explain why a thin specimen is needed to view cells with a light microscope. (2 marks)",
+   "model_answer": "Light must pass through the specimen; if it is too thick, light cannot pass through / layers overlap, so the image is dark or unclear.",
+   "marks": 2
+  },
+  {
+   "id": "cpa-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "mcq",
+   "prompt": "Which reagent shows that starch is still present?",
+   "options": [
+    "Benedict's",
+    "Iodine turning blue-black",
+    "Biuret",
+    "Limewater"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpa-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "mcq",
+   "prompt": "What is the independent variable?",
+   "options": [
+    "Temperature",
+    "pH",
+    "Time taken",
+    "Volume of amylase"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpa-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "mcq",
+   "prompt": "Why use a water bath at a fixed temperature?",
+   "options": [
+    "To control temperature as a variable",
+    "To heat the iodine",
+    "To change pH",
+    "To kill amylase"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpa-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "written",
+   "prompt": "Describe how to time when starch is fully digested.",
+   "model_answer": "Put iodine drops on a spotting tile; every 10–30 s take a drop of the mixture and add to iodine; record when the iodine no longer turns blue-black.",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpa-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "mcq",
+   "prompt": "Why is a buffer solution added to the amylase and starch mixture?",
+   "options": [
+    "To keep the pH at a set value",
+    "To speed up the reaction at all pH values",
+    "To change the colour of iodine",
+    "To provide energy"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpa-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "mcq",
+   "prompt": "Amylase is added to starch at pH 2. After 10 minutes iodine still turns blue-black. What is the best conclusion?",
+   "options": [
+    "Amylase works best at pH 2",
+    "Iodine is faulty",
+    "Starch has been fully digested",
+    "Amylase is denatured or inactive at pH 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpa-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "mcq",
+   "prompt": "Which is the dependent variable in this investigation?",
+   "options": [
+    "Temperature of the water bath",
+    "pH of the buffer",
+    "Concentration of starch",
+    "Time taken for starch to disappear"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpa-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "mcq",
+   "prompt": "Amylase was fastest at pH 7 (30 s) and slower at pH 5 (120 s). Which calculation gives the rate at pH 7?",
+   "options": [
+    "30 × 1000",
+    "1000 ÷ 30",
+    "30 ÷ 1000",
+    "1000 − 30"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpa-5",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "mcq",
+   "prompt": "Why is it important to mix the enzyme and substrate only after both have reached the water bath temperature?",
+   "options": [
+    "To make the solution colourless",
+    "To increase the amount of enzyme",
+    "To lower the pH",
+    "So the reaction starts at the correct temperature"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g20-cpa-6",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "written",
+   "prompt": "Describe how the effect of pH on the rate of amylase can be investigated. (4 marks)",
+   "model_answer": "Add starch solution and buffer of a set pH to a tube in a water bath at constant temperature; add amylase and start the timer; every 30 s remove a drop and add to iodine on a spotting tile; record time when iodine stays orange-brown; repeat at other pH values.",
+   "marks": 4
+  },
+  {
+   "id": "g20-cpa-7",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "written",
+   "prompt": "Name two variables that must be controlled and explain why. (2 marks)",
+   "model_answer": "Temperature, volume/concentration of amylase or starch; these also affect the rate of reaction so would affect results / make the test unfair.",
+   "marks": 2
+  },
+  {
+   "id": "g20-cpa-8",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "written",
+   "prompt": "Explain, using the shape of an enzyme, why amylase activity falls at very low or very high pH. (3 marks)",
+   "model_answer": "Extreme pH disrupts the bonds holding the enzyme's shape; the active site changes shape / enzyme denatures; the substrate (starch) can no longer fit so fewer reactions occur.",
+   "marks": 3
+  },
+  {
+   "id": "cpo-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "mcq",
+   "prompt": "Why are potato pieces blotted dry before weighing?",
+   "options": [
+    "To remove excess surface water that would affect mass",
+    "To kill them",
+    "To add sugar",
+    "To speed osmosis"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpo-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "mcq",
+   "prompt": "Why calculate percentage change in mass rather than change in mass?",
+   "options": [
+    "It's faster",
+    "The starting masses differ, so percentages allow fair comparison",
+    "It's always positive",
+    "It shows volume"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpo-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "mcq",
+   "prompt": "At which point on the graph is the sucrose concentration equal to the potato cell sap concentration?",
+   "options": [
+    "Where the line crosses 0% change in mass",
+    "At the highest point",
+    "At 0 M sucrose",
+    "Where the line is steepest"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpo-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "written",
+   "prompt": "A potato piece loses mass in 1.0 M sucrose solution. Explain why.",
+   "model_answer": "The sucrose solution is more concentrated than the cell sap, so water leaves the cells by osmosis.",
+   "marks": 1
+  },
+  {
+   "id": "g21-pot-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "mcq",
+   "prompt": "Potato cylinders are cut with a cork borer rather than with a knife freehand. Why?",
+   "options": [
+    "It removes the potato skin cells",
+    "It makes the cylinders sterile",
+    "It gives cylinders of the same diameter, so surface area is controlled",
+    "It stops osmosis happening during cutting"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g21-pot-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "mcq",
+   "prompt": "A potato cylinder increases in mass in a solution. What does this show?",
+   "options": [
+    "The solution is more concentrated than the cell sap",
+    "The solution is less concentrated than the cell sap",
+    "The solution has the same concentration as the cell sap",
+    "Water left the cells by active transport"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g21-pot-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "mcq",
+   "prompt": "In this investigation, which is the dependent variable?",
+   "options": [
+    "Time in the solution",
+    "Percentage change in mass of the potato",
+    "Temperature of the room",
+    "Concentration of sucrose solution"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g21-pot-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "mcq",
+   "prompt": "Potato cylinder A starts at 2.50 g and ends at 2.20 g. What is the percentage change in mass?",
+   "options": [
+    "−0.3%",
+    "−13.6%",
+    "+12%",
+    "−12%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g21-pot-5",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "mcq",
+   "prompt": "Why should the experiment include a potato piece in distilled water?",
+   "options": [
+    "To prevent the cylinders from drying out",
+    "To act as a control showing the effect of pure water with no solute",
+    "To make the sucrose less concentrated",
+    "To kill bacteria on the potato"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g21-pot-6",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "written",
+   "prompt": "Describe how you would use a graph of percentage change in mass against sucrose concentration to estimate the concentration of the potato cell sap. (2 marks)",
+   "model_answer": "Find where the line of best fit crosses the x-axis / 0% change in mass; read the sucrose concentration at that point, which equals the concentration of the cell sap because there is no net movement of water.",
+   "marks": 2
+  },
+  {
+   "id": "g21-pot-7",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "written",
+   "prompt": "Give three variables that should be controlled in the potato osmosis investigation. (3 marks)",
+   "model_answer": "Any three from: volume of solution; temperature; time left in solution; size / surface area / diameter of potato cylinders; type / same potato; method of blotting; same number of cylinders per beaker.",
+   "marks": 3
+  },
+  {
+   "id": "g21-pot-8",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "written",
+   "prompt": "A student says the results are more reliable if repeated. Explain how the student could improve reliability and how they should process the repeats. (2 marks)",
+   "model_answer": "Use several cylinders (e.g. three) in each concentration / repeat the experiment; calculate a mean percentage change for each concentration; identify and ignore anomalies.",
+   "marks": 2
+  },
+  {
+   "id": "cpf-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "mcq",
+   "prompt": "Which test needs heating in a water bath?",
+   "options": [
+    "Iodine test",
+    "Benedict's test",
+    "Biuret test",
+    "Emulsion test"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpf-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "mcq",
+   "prompt": "The ethanol emulsion test for lipids gives:",
+   "options": [
+    "A purple colour",
+    "A cloudy white layer",
+    "Brick red precipitate",
+    "Blue-black colour"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpf-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "written",
+   "prompt": "Give one safety precaution for food tests.",
+   "model_answer": "Wear eye protection; keep ethanol away from flames; use a water bath not a direct flame to heat Benedict's.",
+   "marks": 1
+  },
+  {
+   "id": "g21-food-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "mcq",
+   "prompt": "Which result shows that starch is present in a food sample?",
+   "options": [
+    "Brick-red precipitate with Benedict's reagent",
+    "Blue-black colour with iodine solution",
+    "Purple colour with biuret reagent",
+    "Cloudy emulsion with ethanol then water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g21-food-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "mcq",
+   "prompt": "A food sample is tested with Benedict's reagent and heated. The mixture stays blue. What can you conclude?",
+   "options": [
+    "No sugar of any kind is present",
+    "Protein is present",
+    "Starch is present",
+    "No reducing sugar is present"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g21-food-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "mcq",
+   "prompt": "What is the positive result for the biuret test for protein?",
+   "options": [
+    "Orange-brown to blue-black",
+    "Colourless to cloudy white",
+    "Blue to purple / lilac",
+    "Blue to brick red"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g21-food-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "mcq",
+   "prompt": "In the emulsion test for lipids, why is the food first ground up and shaken with ethanol?",
+   "options": [
+    "To neutralise the acid",
+    "To dissolve any lipid in the ethanol",
+    "To turn the lipid into starch",
+    "To kill microorganisms"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

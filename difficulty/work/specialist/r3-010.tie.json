@@ -1,0 +1,67 @@
+{
+ "items": [
+  {
+   "id": "specialist-6-4-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": ["specialist-2020-e2-5bi"],
+   "basis": "Conceptual airbag MCQ; D is the textbook answer and B, C are clearly wrong, but A is a real misconception. Judge A's cited item is Newton's second law on a plane, judge B's are Exam 1 force and displacement items; neither matches closely. 70 sits between the two judges, closer to the stronger reasoning of judge B."
+  },
+  {
+   "id": "specialist-6-4-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": ["specialist-2019-e2-4a"],
+   "basis": "Impulse divided by mass, vector addition to velocity, then magnitude; 7 and 7.21 distractors catch component addition and the missed mass division. Judge A's cited item (vector components by addition, 45% mean) is the closer skill match, so 45 is nearer judge A than judge B's 55."
+  },
+  {
+   "id": "specialist-6-4-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": ["specialist-2019-e2-5b", "specialist-2020-e2-5bi"],
+   "basis": "One-dimensional momentum with sign reversal; the east-direction distractor catches sign slips. Cited mechanics items are routine show-that results, so only area-level support. 60 sits between the judges."
+  },
+  {
+   "id": "specialist-7-1-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": ["specialist-2020-e1-5a", "specialist-2017-e1-5"],
+   "basis": "Scalar resolute needs the dot product, a sign check and division by |b|; the -2/25 distractor catches dividing by |b| squared. Judge A's resolute-formula item is the same skill but parameter-solving, so 50 balances it against judge B's dot-product evidence."
+  },
+  {
+   "id": "specialist-7-1-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": ["specialist-2019-e2-4a", "specialist-2020-e2-1bii"],
+   "basis": "Parallel vectors need a scalar multiple found from one component, then two unknowns; sign flips give the wrong options. Judge A's cited item (cross product with a parameter, 30% mean) is not a close match, so 45 sits between the judges and nearer judge B's routine vector evidence."
+  },
+  {
+   "id": "specialist-7-1-19",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": ["specialist-2019-e2-4b"],
+   "basis": "One-mark show-that with a zero scalar product after forming two vectors from B. Judge B's high confidence overstates the match, since the cited item is a cosine calculation rather than a perpendicularity proof. Judge A's 65 is too low for a routine 1-mark item, so 75 is the tie-break."
+  },
+  {
+   "id": "specialist-7-1-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": ["specialist-2017-e1-5"],
+   "basis": "Modulus equation squares to m^2 = 10, with the ±√10 pair as the trap for 'all real values'. Neither judge's cited item matches the modulus skill closely; judge B's note about losing the negative root is plausible but not in the cited examiner note. 62 sits between the judges."
+  },
+  {
+   "id": "specialist-7-2-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": ["specialist-2019-e2-4c", "specialist-2023-e2-5a"],
+   "basis": "Cross product of two in-plane vectors; sign tracking of i, j and k gives the 7k and k distractors. Cited items are area-level only (30% and 80% means, so the spread is wide). 60 sits between the judges."
+  },
+  {
+   "id": "specialist-7-2-5",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": ["specialist-2019-e2-4c", "specialist-2023-e2-5a"],
+   "basis": "Edge vectors, cross product, magnitude, then halving: four steps. The sqrt(26) and 13 distractors catch the missed halving and the squared magnitude. Cited items are area-level, with the parallelogram item at 30%, so 42 leans toward judge A's 40."
+  }
+ ]
+}

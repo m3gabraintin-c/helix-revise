@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "id": "psych12a3-gp-21",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": ["psychology-2021-mc-q6", "psychology-2021-mc-q1", "psychology-2021-mc-q5"],
+   "basis": "Single-step recall that temperature is somatosensory, not taste. The three distractors are all taste qualities, so the contrast is easy. Judge B (85) is a little high for a four-option item with a plausible taste-versus-touch trap. Judge A (70) is too low. The cited nervous-system MCQs run 64-88%. Judge A's 2022-mc-q5 (neurotransmitter receptor shape) is off-skill and is dropped."
+  },
+  {
+   "id": "psych12a3-dpi-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": ["psychology-2021-e2-2a", "psychology-2023-e2-1c", "psychology-2024-e2-2b"],
+   "basis": "Three-mark describe-and-explain of the Muller-Lyer illusion. The pack's written explain items score 40-58% of marks, and the depth-cue reason is standard, so the item sits mid-band. Judge A (55) is close. Judge B (40) leans on a two-mark item and overstates how hard the fin-as-depth-cue reason is to produce."
+  },
+  {
+   "id": "psych12a3-dpi-14",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The pack has no verified perception or depth-cue entry. Both judges' cited MCQs test other skills (brain structure, synaptic release, a 27-28% item), so they are not a valid anchor. The stem's own wording points to shading and light, and the other options are different depth cues that can confuse. Adjusted up from the MCQ base rate of 62. Judge A (55) is low and Judge B (40) is driven by off-skill evidence."
+  },
+  {
+   "id": "psych12a3-dpi-15",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified perception or illusion evidence in the pack. The stem says the vertical line looks longer, which telegraphs the overestimation answer, and the physical-thickness option is clearly wrong. Judge B's cited items (cerebellum and habit, operant discrimination) test different skills and are not valid support. Judge A (65) is close. Judge B (50) is too low."
+  },
+  {
+   "id": "psych12a3-dpi-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified perception evidence in the pack. The correct option is the most specific and matches the stem's completely dark room, but the autokinetic effect is a less familiar concept, and the fatigue and hallucination distractors are plausible. Judge A (50) is close. Judge B (35) relies on off-skill evidence (the neurotransmitter and synapse MCQs) and underweights the stem cue."
+  }
+ ]
+}

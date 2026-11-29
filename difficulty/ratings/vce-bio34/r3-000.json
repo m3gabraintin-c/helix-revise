@@ -1,0 +1,1221 @@
+{
+ "batch": "difficulty/batches/vce-bio34/r3-000.json",
+ "items": [
+  {
+   "id": "bio34a1-nas-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Basic recall of DNA nucleotide components; the closest verified item (71%) tests harder DNA-versus-RNA classification, so estimate is upward.",
+   "judges": {
+    "a": [
+     78,
+     "high"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-nas-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Two-step Chargaff base-pairing calculation; no verified calculation item, related base-identification item at 71%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-nas-3",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q1",
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Recall of the phosphodiester linkage within a strand; distractors are clearly wrong.",
+   "judges": {
+    "a": [
+     86,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-nas-4",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1",
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Basic RNA-versus-DNA recall; the nucleic acid matching item averaged 86%.",
+   "judges": {
+    "a": [
+     85,
+     "high"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-nas-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual application of G-C content to DNA melting; no verified statistic covers this.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-nas-6",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2b",
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "Two-mark definition of antiparallel strands; related 2020 written item on nucleic acid roles averaged 45%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-nas-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2a",
+    "biology-2021-mc-q4"
+   ],
+   "basis": "Writing a labelled complementary strand and naming hydrogen bonds; related 2020 nucleotide labelling item averaged 40%.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-nas-8",
+   "p": 44,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q2b"
+   ],
+   "basis": "Compare structure and role of mRNA and tRNA; the 2020 roles item averaged 45% on 2 marks, and this asks for more.",
+   "judges": {
+    "a": [
+     43,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio34-nas-c1",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Base ratios (U present, A not equal to U, G not equal to C) imply single-stranded RNA; a reasoning step beyond recall.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-trp-1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q3"
+   ],
+   "basis": "Role of RNA polymerase in eukaryotic transcription; the 2023 transcription-diagram item averaged 39%, suggesting confusion with processing steps.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-trp-2",
+   "p": 49,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q4"
+   ],
+   "basis": "Complementary mRNA from a template read 3 to 5 with antiparallel direction; a matching complementary-sequence MCQ averaged 37%.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-trp-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q3"
+   ],
+   "basis": "Single-fact recall of the poly-A tail. Judge B's MCQ evidence (39%, 5-prime cap, same methyl-guanine distractor) is the closer format, but that item also required reading a diagram, so the poly-A recall should sit above it. Judge A's 47% written item is a two-part outline and a weaker match.",
+   "judges": {
+    "a": [
+     76,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio34a1-trp-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Mature mRNA contains only exons; the related exon-length calculation item averaged 77%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-trp-5",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Gene-to-mRNA length gap explained by intron removal; related exon-length item at 77%.",
+   "judges": {
+    "a": [
+     74,
+     "high"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-trp-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "Three named steps for 3 marks. The 2020 item (47.5% of 4 marks) also demanded an explanation of importance, which is the likely source of lost marks, so plain recall of three steps should score higher. Both judges marked high confidence, but the format and demand only partly match, so medium.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio34a1-trp-7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2c",
+    "biology-2021-e1-q2d",
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Explaining alternative splicing as the mechanism for protein diversity; related expression item at 75%, but the written mechanism is harder.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-trp-8",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "Two-part written answer: a structural reason (no nuclear envelope) and a processing consequence. The consequence needs a second inference, so it sits near the 2020 processing item rather than above it. Judge B's 55 is slightly high; Judge A's 40 is slightly low.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-bio34-trp-c1",
+   "p": 49,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q4"
+   ],
+   "basis": "Same template-to-mRNA reasoning as bio34a1-trp-2 (AUG CCU AAG); matching item averaged 37%.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-tgc-1",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q4"
+   ],
+   "basis": "Definitional MCQ on degeneracy with a plausible but wrong 'one codon, many amino acids' distractor. The 33% item is about codon-to-amino-acid counting, a different skill, but it covers the same genetic-code concept. Judge B's 88% diagram item is a weaker match, so the answer is kept nearer Judge A.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio34a1-tgc-2",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q4"
+   ],
+   "basis": "Anticodon-to-codon pairing with several direction traps (UAC copied, reversed CAU, DNA-style ATG). Judge A's 37% item is about complementary DNA probes and its examiner note concerns T versus U rather than direction, so 'high' overstates the match. Judge B's 88% diagram item is an easier skill. Medium confidence, 4-star band.",
+   "judges": {
+    "a": [
+     42,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio34a1-tgc-3",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q4"
+   ],
+   "basis": "900 nt gives 300 codons, less the stop codon, so 299 amino acids; the matching codon-to-amino-acid item averaged 33%.",
+   "judges": {
+    "a": [
+     35,
+     "high"
+    ],
+    "b": [
+     35,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-tgc-4",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q3"
+   ],
+   "basis": "Event at the ribosome during translation; matching ribosome and rRNA role item averaged 36%, but this is broader recall.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-tgc-5",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7a"
+   ],
+   "basis": "Two steps: recognise UAA as a stop codon from the code table, then infer a truncated polypeptide. The 2020 mutation-type item (70% of 1 mark) is recall, so it is a loose match for the consequence step. Judge A's 88% translation-diagram evidence is a different skill and too high. Final value sits between the two judges.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio34a1-tgc-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q2b"
+   ],
+   "basis": "Three-mark role of tRNA in translation; the 2020 tRNA and mRNA roles item averaged 45%.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-tgc-7",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q5"
+   ],
+   "basis": "Translating an mRNA sequence and explaining why UGA adds no amino acid; the translation item is at 88% but the written explanation is harder.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-tgc-8",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10a",
+    "biology-2021-e1-q10c",
+    "biology-2023-e1-q6a"
+   ],
+   "basis": "Universality of the genetic code enabling bacterial expression of a jellyfish gene; related recombinant-DNA item averaged 30% on a different point.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio34-tgc-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q4"
+   ],
+   "basis": "Met and Trp each have one codon, so only one mRNA sequence exists; the codon-to-amino-acid item averaged 33%, and the trap is thinking of degeneracy.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gro-1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Same trp operon concept as the 6-mark 2023 item (58% on written marks), but the format differs and the MCQ asks only the corepressor role. The inducer distractor is a common confusion. Judge A's 'high' overstates a different format, so medium.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio34a1-gro-2",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2c"
+   ],
+   "basis": "Distinguishing regulatory from structural genes; the related regulatory-gene identification item averaged 50%.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gro-3",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "A repressor that cannot bind tryptophan leaves the operon switched on at high tryptophan; a reasoning step on repression, related item at 58%.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gro-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Attenuation at high tryptophan causes early termination; related 6-mark trp item averaged 58%.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gro-5",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1b",
+    "biology-2023-mc-q24"
+   ],
+   "basis": "Reading a time-course of trpE mRNA after tryptophan is added; related graph-conclusion item at 49%.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gro-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Inactive repressor under low tryptophan lets transcription proceed; related trp item averaged 58% on 6 marks.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gro-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "Advantage of regulated versus constant expression (energy and resource saving); related regulation justification item averaged 33%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gro-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Three-mark attenuation explanation with early termination despite begun transcription; same skill as the 2023 trp item at 58%.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio34-gr-c1",
+   "p": 53,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "An operator mutation stopping repressor binding gives constitutive transcription at high tryptophan; reasoning similar to the 2023 trp item.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-psp-1",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q6ci"
+   ],
+   "basis": "Recall that primary structure is the amino acid sequence; the insulin structure-level item averaged 70%.",
+   "judges": {
+    "a": [
+     80,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-psp-2",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q1",
+    "biology-2023-e1-q6cii"
+   ],
+   "basis": "Hydrogen bonds maintain secondary structure; common distractors are ionic and disulfide bonds; related structure-level MCQ averaged 61%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-psp-3",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q1",
+    "biology-2023-e1-q6ci"
+   ],
+   "basis": "Quaternary structure is unique to haemoglobin among these; the insulin structure-level item averaged 70%.",
+   "judges": {
+    "a": [
+     80,
+     "high"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-psp-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1a",
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Definition of proteome as the full set of proteins; related protein-diversity item averaged 75%.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-psp-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6cii",
+    "biology-2023-mc-q20"
+   ],
+   "basis": "Heat-stable enzyme explained by structural adaptation versus denaturation; related denaturation item averaged 91%, but the adaptation idea adds a step.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-psp-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q1",
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "Peptide bond formed by condensation with water removed; the related condensation MCQ averaged 84%, but the written answer needs detail on groups.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-psp-7",
+   "p": 34,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q6cii"
+   ],
+   "basis": "Explain how a charge change alters tertiary structure and function; the related structure-to-function item averaged 30%.",
+   "judges": {
+    "a": [
+     32,
+     "high"
+    ],
+    "b": [
+     35,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-psp-8",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Same genome, different proteomes through selective gene expression; the same concept item averaged 75%.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio34-ps-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "More proteins than genes explained by alternative splicing and modification; related protein-diversity item at 75%.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-sec-1",
+   "p": 74,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Sequence of the secretory path through rough ER, Golgi and vesicle to membrane; the exocytosis organelle-role item averaged 74%.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-sec-2",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Golgi role of modifying, sorting and packaging proteins; related organelle-role item at 74%.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-sec-3",
+   "p": 88,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q1bi"
+   ],
+   "basis": "Naming exocytosis as vesicle release from the cell; the 2020 vesicle-release item averaged 80% on 1 mark.",
+   "judges": {
+    "a": [
+     90,
+     "high"
+    ],
+    "b": [
+     85,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-sec-4",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Order of radioactive label appearance through rough ER, Golgi and vesicles over 5 minutes; related pathway item at 74%.",
+   "judges": {
+    "a": [
+     66,
+     "high"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-sec-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1bii",
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Vesicle budding blocked at rough ER leads to protein accumulating in the ER; reasoning from pathway knowledge.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-sec-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Role of rough ER in insulin production (synthesis, folding, packaging); the 2020 secretory-cell organelle function item averaged 55% on 2 marks.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-sec-7",
+   "p": 59,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Explain rough ER and mitochondria features in a secretory cell; the same secretory-cell item averaged 55%.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-sec-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1bii",
+    "biology-2020-e1-q2c",
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Outline a multi-step export pathway from transcription; related 2020 vesicle-exit and RNA-processing items averaged 55% and 48%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio34-psp-c1",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Order of radioactive label appearance in pancreatic secretory pathway; same concept as bio34a1-sec-4.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-edm-1",
+   "p": 64,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q6"
+   ],
+   "basis": "EcoRI cuts G^AATTC to leave sticky ends; the restriction enzyme diagram item averaged 79%.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-edm-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q4"
+   ],
+   "basis": "Recall that reverse transcriptase makes cDNA from mRNA, with RNA polymerase as a plausible trap. The closest verified item is the 2021 cDNA MCQ (37%), which shares the concept and format but tests a different trap. Judge A's 3-mark insulin cloning item is a multi-step outline and a weaker match.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio34a1-edm-3",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c",
+    "biology-2022-mc-q6"
+   ],
+   "basis": "DNA ligase joins backbone ends; related restriction-enzyme item at 79%, with ligase a common confusion point.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-edm-4",
+   "p": 49,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting fragments from three sites in linear versus circular DNA (4 and 3); related cutting-diagram item at 79%.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-edm-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c",
+    "biology-2022-mc-q6"
+   ],
+   "basis": "Same enzyme on insert and plasmid gives matching sticky ends for ligation; related restriction enzyme item at 79%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-edm-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q28",
+    "biology-2021-mc-q30"
+   ],
+   "basis": "Distinguish polymerase (synthesis) from ligase (joining); related enzyme-identification item averaged 72%, written answer needs both functions.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

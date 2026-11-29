@@ -1,0 +1,66 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-014.json",
+ "disputes": [
+  {
+   "id": "chem12a3-gl-5",
+   "a": {
+    "id": "chem12a3-gl-5",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Avogadro concept with a plausible mass distractor; no close verified statistic."
+   },
+   "b": {
+    "id": "chem12a3-gl-5",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q17"
+    ],
+    "basis": "Equal volumes at same T and P imply equal molecule counts; one reasoning step with a tempting mass distractor."
+   }
+  },
+  {
+   "id": "chem12a3-gl-12",
+   "a": {
+    "id": "chem12a3-gl-12",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q8bii"
+    ],
+    "basis": "Combined gas law with two variables changing at once."
+   },
+   "b": {
+    "id": "chem12a3-gl-12",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q17"
+    ],
+    "basis": "Combined gas law with pressure and temperature both doubled; the cancellation is short but the 16 L and 2.0 L distractors tempt."
+   }
+  },
+  {
+   "id": "chem12a3-vt-13",
+   "a": {
+    "id": "chem12a3-vt-13",
+    "p": 48,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q4"
+    ],
+    "basis": "Effect of water in the flask on the titre; a common misconception that dilution changes the result."
+   },
+   "b": {
+    "id": "chem12a3-vt-13",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q4"
+    ],
+    "basis": "Water in the conical flask does not change moles of analyte; a conceptual point with a clear answer."
+   }
+  }
+ ]
+}

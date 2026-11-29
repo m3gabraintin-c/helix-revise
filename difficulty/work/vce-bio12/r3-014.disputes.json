@@ -1,0 +1,402 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-014.json",
+ "disputes": [
+  {
+   "id": "bio12a3-adapt-15",
+   "a": {
+    "id": "bio12a3-adapt-15",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q15"
+    ],
+    "basis": "Pneumatophore function needs recall; anchoring is a plausible distractor."
+   },
+   "b": {
+    "id": "bio12a3-adapt-15",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q16"
+    ],
+    "basis": "Recall of pneumatophore function; the anchoring distractor (anchoring in mud) is tempting."
+   }
+  },
+  {
+   "id": "bio12a3-adapt-16",
+   "a": {
+    "id": "bio12a3-adapt-16",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q36"
+    ],
+    "basis": "Classifying a nomadic movement by type requires the term distinction; weak analogue."
+   },
+   "b": {
+    "id": "bio12a3-adapt-16",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q31"
+    ],
+    "basis": "Classify a behaviour as behavioural against three other categories; the movement is an obvious action."
+   }
+  },
+  {
+   "id": "bio12a3-adapt-26",
+   "a": {
+    "id": "bio12a3-adapt-26",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q4b",
+     "biology-2021-e1-q3b"
+    ],
+    "basis": "Four marks needing two physiological examples each explained; similar multi-mark explain items scored roughly 33 to 45 percent."
+   },
+   "b": {
+    "id": "bio12a3-adapt-26",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q3b"
+    ],
+    "basis": "Two named physiological mechanisms with explanation of each over 4 marks; multi-mark explanation items scored about 45%."
+   }
+  },
+  {
+   "id": "bio12a3-adapt-27",
+   "a": {
+    "id": "bio12a3-adapt-27",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q4b"
+    ],
+    "basis": "Latent heat mechanism is a conceptual explanation that students often state vaguely."
+   },
+   "b": {
+    "id": "bio12a3-adapt-27",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q4b"
+    ],
+    "basis": "Two-mark explanation; latent heat is often stated without the energy-transfer link. The explanation item scored 65%."
+   }
+  },
+  {
+   "id": "bio12a3-aus-3",
+   "a": {
+    "id": "bio12a3-aus-3",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q15"
+    ],
+    "basis": "Combination of several adaptations in one option set; distractors are plausible."
+   },
+   "b": {
+    "id": "bio12a3-aus-3",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q17"
+    ],
+    "basis": "Best combination of adaptations; the correct option is the only one with plausible content, though the stem is wordy."
+   }
+  },
+  {
+   "id": "bio12a3-aus-4",
+   "a": {
+    "id": "bio12a3-aus-4",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Cluster roots and Proteaceae soil adaptation is specialised vocabulary with no verified analogue."
+   },
+   "b": {
+    "id": "bio12a3-aus-4",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q16"
+    ],
+    "basis": "Proteoid roots for phosphorus; the correct option is the most detailed and the other distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "bio12a3-aus-5",
+   "a": {
+    "id": "bio12a3-aus-5",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q15"
+    ],
+    "basis": "Capillary water collection is an unfamiliar mechanism needing transfer of the idea."
+   },
+   "b": {
+    "id": "bio12a3-aus-5",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q31"
+    ],
+    "basis": "Classification of capillary water-collecting scales; the 'behavioural only' and 'physiological only' options are partial traps."
+   }
+  },
+  {
+   "id": "bio12a3-aus-13",
+   "a": {
+    "id": "bio12a3-aus-13",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q15"
+    ],
+    "basis": "Cushion-plant function (heat and wind protection) needs transfer to an alpine context."
+   },
+   "b": {
+    "id": "bio12a3-aus-13",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q34"
+    ],
+    "basis": "Microclimate reasoning for cushion plants; the wind distractor has some surface plausibility."
+   }
+  },
+  {
+   "id": "bio12a3-aus-16",
+   "a": {
+    "id": "bio12a3-aus-16",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q36"
+    ],
+    "basis": "Basking as behavioural thermoregulation; students confuse it with physiological control."
+   },
+   "b": {
+    "id": "bio12a3-aus-16",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q31"
+    ],
+    "basis": "Basking classed as a behavioural temperature regulation; the other categories are clearly off."
+   }
+  },
+  {
+   "id": "bio12a3-aus-19",
+   "a": {
+    "id": "bio12a3-aus-19",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q24"
+    ],
+    "basis": "Migration to cool caves as avoidance of heat; needs reasoning about advantage."
+   },
+   "b": {
+    "id": "bio12a3-aus-19",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q34"
+    ],
+    "basis": "Migration to avoid heat and dryness; the correct option is the only one with a sensible cost-saving rationale."
+   }
+  },
+  {
+   "id": "bio12a3-aus-22",
+   "a": {
+    "id": "bio12a3-aus-22",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q36"
+    ],
+    "basis": "Three classifications in one item; errors on the nomadic and physiological cases are common."
+   },
+   "b": {
+    "id": "bio12a3-aus-22",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q9a"
+    ],
+    "basis": "Two simple classifications (migration as behavioural, fur as structural); the identify item scored 80% on 1 mark."
+   }
+  },
+  {
+   "id": "bio12a3-aus-27",
+   "a": {
+    "id": "bio12a3-aus-27",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q3b"
+    ],
+    "basis": "Four features each explained for four marks; similar multi-mark explain items scored about 45 percent."
+   },
+   "b": {
+    "id": "bio12a3-aus-27",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q4a"
+    ],
+    "basis": "Four features over 4 marks; students usually list fleshy leaves and low growth but struggle with the remaining specific features."
+   }
+  },
+  {
+   "id": "bio12a3-aus-28",
+   "a": {
+    "id": "bio12a3-aus-28",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q1a"
+    ],
+    "basis": "Cocoon water-loss mechanism is specific to this frog; explanation items scored about 35 percent."
+   },
+   "b": {
+    "id": "bio12a3-aus-28",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q7b"
+    ],
+    "basis": "Two-mark explanation of how a cocoon reduces water loss; the explain item scored 50%."
+   }
+  },
+  {
+   "id": "bio12a3-aus-29",
+   "a": {
+    "id": "bio12a3-aus-29",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q36"
+    ],
+    "basis": "Silvery hairy leaves are structural, but reflection and humid air layer add a classification step."
+   },
+   "b": {
+    "id": "bio12a3-aus-29",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q31"
+    ],
+    "basis": "Hairs and leaf shape are structural; the other categories are clearly wrong."
+   }
+  },
+  {
+   "id": "vce-bio12-au-c1",
+   "a": {
+    "id": "vce-bio12-au-c1",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q24"
+    ],
+    "basis": "Fire-triggered seed release as an advantage is a moderate-demand reasoning item."
+   },
+   "b": {
+    "id": "vce-bio12-au-c1",
+    "p": 84,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q16"
+    ],
+    "basis": "Seed release after fire; the correct option is clear and the others contain obvious errors."
+   }
+  },
+  {
+   "id": "bio12a3-inter-1",
+   "a": {
+    "id": "bio12a3-inter-1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Keystone species definition has a common misconception (abundance) but no verified analogue."
+   },
+   "b": {
+    "id": "bio12a3-inter-1",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q33"
+    ],
+    "basis": "Definition discrimination; the 'top predator' distractor is plausible but the abundance contrast is standard."
+   }
+  },
+  {
+   "id": "bio12a3-inter-3",
+   "a": {
+    "id": "bio12a3-inter-3",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q7"
+    ],
+    "basis": "Trophic cascade chain of effects; a multi-step prediction with plausible distractors."
+   },
+   "b": {
+    "id": "bio12a3-inter-3",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q23"
+    ],
+    "basis": "Trophic cascade term; biomagnification and competitive exclusion are attractive distractors."
+   }
+  },
+  {
+   "id": "bio12a3-inter-6",
+   "a": {
+    "id": "bio12a3-inter-6",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q8b"
+    ],
+    "basis": "Three marks contrasting two competition types with two examples; students often give one correct example only."
+   },
+   "b": {
+    "id": "bio12a3-inter-6",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q4c"
+    ],
+    "basis": "Compare two concepts over 3 marks, plus two Australian examples; the compare item scored 63%."
+   }
+  },
+  {
+   "id": "bio12a3-inter-8",
+   "a": {
+    "id": "bio12a3-inter-8",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q7",
+     "biology-2021-e1-q3b"
+    ],
+    "basis": "Predicting population change in a food web and explaining it in two marks; prediction errors are common."
+   },
+   "b": {
+    "id": "bio12a3-inter-8",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q3b"
+    ],
+    "basis": "Predict a population change from a food-web link and justify it; the simple food-loss chain is familiar."
+   }
+  }
+ ]
+}

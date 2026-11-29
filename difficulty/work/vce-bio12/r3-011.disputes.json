@@ -1,0 +1,149 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-011.json",
+ "disputes": [
+  {
+   "id": "bio12a3-mono-16",
+   "a": {
+    "id": "bio12a3-mono-16",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recessive phenotype implies two recessive alleles; a direct inference, with distractors that are easy to reject."
+   },
+   "b": {
+    "id": "bio12a3-mono-16",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q30"
+    ],
+    "basis": "Recessive phenotype implies two recessive alleles, but the 'recessive is hidden' misconception attracts many students."
+   }
+  },
+  {
+   "id": "bio12a3-dihy-4",
+   "a": {
+    "id": "bio12a3-dihy-4",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recombination frequency is 170/1000 as a percentage; simple calculation with a clear key."
+   },
+   "b": {
+    "id": "bio12a3-dihy-4",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q30"
+    ],
+    "basis": "Recombination frequency is 170/1000 with one step, but the total must be used correctly."
+   }
+  },
+  {
+   "id": "bio12a3-dihy-9",
+   "a": {
+    "id": "bio12a3-dihy-9",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Probability of aabb from two unlinked Aa x Aa and Bb x Bb crosses is a standard product-rule calculation."
+   },
+   "b": {
+    "id": "bio12a3-dihy-9",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q30"
+    ],
+    "basis": "aabb probability for unlinked AaBb x AaBb is 1/16, with 1/4 and 3/16 as errors."
+   }
+  },
+  {
+   "id": "bio12a3-dihy-21",
+   "a": {
+    "id": "bio12a3-dihy-21",
+    "p": 35,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three unlinked genes give 2^3 = 8 gamete types; students confuse this with 16 genotypes or 6."
+   },
+   "b": {
+    "id": "bio12a3-dihy-21",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q30"
+    ],
+    "basis": "Three unlinked genes give 2^3 = 8 gamete genotypes, with 6 and 16 as errors."
+   }
+  },
+  {
+   "id": "bio12a3-dihy-23",
+   "a": {
+    "id": "bio12a3-dihy-23",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "2-mark recombination frequency and linkage call from a test-cross dataset; the calculation is direct."
+   },
+   "b": {
+    "id": "bio12a3-dihy-23",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recombination from 150 of 1000 and linkage reasoning; two marks with clear steps."
+   }
+  },
+  {
+   "id": "bio12a3-dihy-24",
+   "a": {
+    "id": "bio12a3-dihy-24",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "3-mark explanation of when and how crossing over produces recombinants; textbook content with three linked points."
+   },
+   "b": {
+    "id": "bio12a3-dihy-24",
+    "p": 35,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three marks requiring prophase I, chiasma and exchange of segments explained in sequence."
+   }
+  },
+  {
+   "id": "bio12a3-ped-1",
+   "a": {
+    "id": "bio12a3-ped-1",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Unaffected parents with an affected child point to autosomal recessive; a familiar pedigree pattern."
+   },
+   "b": {
+    "id": "bio12a3-ped-1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Unaffected parents with affected daughter points to autosomal recessive; X-linked recessive is a plausible distractor."
+   }
+  },
+  {
+   "id": "bio12a3-ped-2",
+   "a": {
+    "id": "bio12a3-ped-2",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Affected female with unaffected son rules out X-linked recessive; the logic needs a short step with two plausible distractors."
+   },
+   "b": {
+    "id": "bio12a3-ped-2",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Requires knowing an affected mother passes the allele to all sons in X-linked recessive inheritance."
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "id": "general-challenge-9",
+      "p": 50,
+      "confidence": "high",
+      "evidence": [
+        "general-2024-e2-3gi"
+      ],
+      "basis": "Written 1-mark item on residuals and points away from the line; closest verified entry (residual related to a scatterplot point) averaged 0.5 of 1, and r alone does not guarantee small residuals."
+    },
+    {
+      "id": "general-challenge-10",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-17",
+        "general-2023-e1-17"
+      ],
+      "basis": "4-option MCQ requiring the sign convention of a loan recurrence (repayment subtracted) rather than an investment with additions; similar recurrence-form MCQs scored 36% and 43%, with a plausible investment distractor."
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+ "items": [
+  {
+   "id": "physics-7-2-11",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q14"
+   ],
+   "basis": "Electron diffraction as evidence of wave behaviour; weak distractors, single conceptual step."
+  },
+  {
+   "id": "physics-7-2-12",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2023-e1-Q14a"
+   ],
+   "basis": "Equal wavelength gives momentum, then KE in J and conversion to eV across several steps for one mark."
+  },
+  {
+   "id": "physics-7-2-13",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q17"
+   ],
+   "basis": "Single de Broglie calculation with a large-magnitude answer that is easy to misplace in powers of ten."
+  },
+  {
+   "id": "physics-7-2-14",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q17"
+   ],
+   "basis": "Direct rearrangement p = h/λ with unit-conversion distractors only."
+  },
+  {
+   "id": "physics-7-2-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14a"
+   ],
+   "basis": "Two-step rearrangement for speed; factor-of-two and unit-error distractors catch some students."
+  },
+  {
+   "id": "physics-7-2-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q16b"
+   ],
+   "basis": "Conceptual explanation linking shorter wavelength to less diffraction and finer resolution; vague answers common."
+  },
+  {
+   "id": "physics-7-2-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Multi-step momentum-to-kinetic-energy calculation with eV conversion; the factor-of-two distractor is tempting."
+  },
+  {
+   "id": "physics-7-2-18",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Recall that diffraction needs wavelength comparable to the gap, applied to atomic spacing."
+  },
+  {
+   "id": "physics-7-2-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Reasoning chain voltage to speed to wavelength to ring spacing; the intuitive 'further apart' distractor is tempting."
+  },
+  {
+   "id": "physics-7-2-20",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q14a"
+   ],
+   "basis": "Single rearrangement v = h/(mλ) with a nm-to-m conversion."
+  },
+  {
+   "id": "physics-7-2-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14c"
+   ],
+   "basis": "Conceptual comparison of photon and electron at equal wavelength; all four options look plausible."
+  },
+  {
+   "id": "physics-7-2-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2020-e1-Q17b"
+   ],
+   "basis": "Single inverse-energy-wavelength step with hc given, but keV-to-eV conversion and inversion errors are common."
+  },
+  {
+   "id": "physics-7-2-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14a",
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Several steps (momentum, KE, voltage) with multiple trap distractors such as 12 400 V and 75 V."
+  },
+  {
+   "id": "physics-7-2-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14b"
+   ],
+   "basis": "Explain why diffraction is negligible using the tiny wavelength of a car; requires interpreting a ratio."
+  },
+  {
+   "id": "physics-7-2-25",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q17b"
+   ],
+   "basis": "Qualitative explanation that wavelength halves with doubled speed and rings shrink; a common reasoning gap."
+  },
+  {
+   "id": "physics-7-2-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14c"
+   ],
+   "basis": "Equal kinetic energy gives wavelength ratio of sqrt(1840), a multi-step comparison; the 43-times-shorter distractor is tempting."
+  },
+  {
+   "id": "physics-7-3-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16a",
+    "physics-2020-mc-Q17"
+   ],
+   "basis": "One subtraction of energy levels to get the photon energy; distractors are simple."
+  },
+  {
+   "id": "physics-7-3-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17b",
+    "physics-2023-e1-Q16a"
+   ],
+   "basis": "Two steps: energy gap then wavelength via hc/E with unit conversion to nm."
+  },
+  {
+   "id": "physics-7-3-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q15b"
+   ],
+   "basis": "Recall that ionisation energy equals the magnitude of the ground-state level; the 10.2 eV distractor is a known trap."
+  },
+  {
+   "id": "physics-7-3-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16a"
+   ],
+   "basis": "Energy gap then f = ΔE/h in eV s; a two-step calculation for one mark."
+  },
+  {
+   "id": "physics-7-3-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16c"
+   ],
+   "basis": "Counting distinct transitions (6 for n = 4) with the trap of counting only the 3 transitions to n = 1."
+  },
+  {
+   "id": "physics-7-3-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c"
+   ],
+   "basis": "Photon absorption requires an exact energy match; the 'partial absorption' distractor catches students who think of electrons."
+  },
+  {
+   "id": "physics-7-3-7",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c"
+   ],
+   "basis": "Recall absorption spectrum features; emission-versus-absorption confusion is the main distractor."
+  },
+  {
+   "id": "physics-7-3-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q17c"
+   ],
+   "basis": "One-mark explanation requiring quantised levels and E = hf; examiners note vague answers."
+  },
+  {
+   "id": "physics-7-3-9",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c"
+   ],
+   "basis": "Recall that discrete spectra arise from quantised energy levels; other options are clearly wrong."
+  },
+  {
+   "id": "physics-7-3-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Requires recognising the n = 1 gaps (≥10.2 eV) as ultraviolet; the other regions are easy to rule out."
+  },
+  {
+   "id": "physics-7-3-11",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q17"
+   ],
+   "basis": "Compare energy gaps to find the largest emission; the n = 4 to 1 gap is the largest, distractors are easy to reject."
+  },
+  {
+   "id": "physics-7-3-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c"
+   ],
+   "basis": "Explain absorption spectrum formation with matching energies and re-emission in all directions; a two-idea explanation."
+  },
+  {
+   "id": "physics-7-3-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16c"
+   ],
+   "basis": "Requires computing all six differences and checking which is missing; 7 eV is the only non-difference."
+  },
+  {
+   "id": "physics-7-3-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q15b"
+   ],
+   "basis": "Ionisation energy from ground state is 0 minus the level; the 21 eV and 9 eV distractors catch sign errors."
+  },
+  {
+   "id": "physics-7-3-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the de Broglie standing-wave condition for Bohr orbits; no close verified statistic in the pack."
+  },
+  {
+   "id": "physics-7-3-16",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q16c"
+   ],
+   "basis": "List all three possible emission energies from the level pattern; students often miss one."
+  },
+  {
+   "id": "physics-7-3-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q17"
+   ],
+   "basis": "Conceptual fluorescence explanation via transitions; the other options are clearly off-target."
+  },
+  {
+   "id": "physics-7-3-18",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Single step λ = hc/E with hc given; common factor-of-ten distractors."
+  },
+  {
+   "id": "physics-7-3-19",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2020-e1-Q17b"
+   ],
+   "basis": "Single inverse calculation but needs nm-to-m conversion; the 0.475 eV distractor shows the inversion trap."
+  },
+  {
+   "id": "physics-7-3-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c"
+   ],
+   "basis": "Explain why a photon and an electron differ in excitation; requires the all-or-nothing photon idea and partial energy transfer by electrons."
+  },
+  {
+   "id": "physics-7-3-21",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q15b"
+   ],
+   "basis": "Conceptual meaning of negative bound-state energies; the correct option is clearly distinguishable."
+  },
+  {
+   "id": "physics-7-3-22",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c"
+   ],
+   "basis": "Recall that each element's unique absorption lines identify it; the distractors are clearly wrong."
+  },
+  {
+   "id": "physics-7-3-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q15b"
+   ],
+   "basis": "Requires noticing 12.5 eV is below the n = 4 gap (12.75 eV) and that a colliding electron can give partial energy."
+  },
+  {
+   "id": "physics-7-3-24",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16a"
+   ],
+   "basis": "Compute ΔE = 10.2 eV, convert to wavelength of about 122 nm, then name ultraviolet; a multi-part one-mark item."
+  },
+  {
+   "id": "physics-7-3-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q11b"
+   ],
+   "basis": "Explain orbit quantisation using standing waves and whole-number wavelengths; a conceptual link students find hard."
+  },
+  {
+   "id": "physics-7-3-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16c",
+    "physics-2023-e1-Q16a"
+   ],
+   "basis": "Two-part MCQ: count six transitions from n = 4 and compute the 3→2 wavelength (656 nm); both parts must be right."
+  },
+  {
+   "id": "physics-7-4-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12b"
+   ],
+   "basis": "Recall that Young's double-slit supports the wave model; the other options are clearly unrelated."
+  },
+  {
+   "id": "physics-7-4-2",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "Recall that the photoelectric effect gives the clearest particle evidence."
+  },
+  {
+   "id": "physics-7-4-3",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Recognise the duality statement; the other options are recognisable misconceptions."
+  },
+  {
+   "id": "physics-7-4-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14f"
+   ],
+   "basis": "Describe duality and give one piece of evidence for each model; a two-part written answer for one mark."
+  },
+  {
+   "id": "physics-7-4-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Single-photon build-up of an interference pattern is conceptual; the 'two bright bands' distractor is a Newtonian trap."
+  },
+  {
+   "id": "physics-7-4-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "Recall that light slows in water, supporting the wave model; the two 'speeds up' options are confusable."
+  },
+  {
+   "id": "physics-7-4-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13a",
+    "physics-2023-e1-Q13a"
+   ],
+   "basis": "Single λL/d calculation with mm conversion; the 0.40 mm and 40 mm distractors trap unit errors."
+  },
+  {
+   "id": "physics-7-4-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "One-mark explanation linking single-photon landing points to accumulated interference; a two-idea answer."
+  },
+  {
+   "id": "physics-7-4-9",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q13a"
+   ],
+   "basis": "Path difference for the second dark band is 1.5λ; the bright-band 2λ distractor catches many students."
+  },
+  {
+   "id": "physics-7-4-10",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Recall that diffraction is greatest when wavelength is comparable to the gap."
+  },
+  {
+   "id": "physics-7-4-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q17b"
+   ],
+   "basis": "Conceptual that photons carry momentum transferred on reflection; the solar-sail context is familiar."
+  },
+  {
+   "id": "physics-7-4-12",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q13a"
+   ],
+   "basis": "Single λL/d calculation with a 0.25 mm slit spacing needing unit conversion."
+  },
+  {
+   "id": "physics-7-4-13",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Narrower slit gives wider central band from the diffraction ratio; the 'disappears' distractor is easy to reject."
+  },
+  {
+   "id": "physics-7-4-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "Recall that E is the particle property and f the wave property in E = hf."
+  },
+  {
+   "id": "physics-7-4-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Fringe spacing is proportional to L; the doubling-versus-halving distractors are the main trap."
+  },
+  {
+   "id": "physics-7-4-16",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Explain why particle models cannot give dark bands from interference; examiners note students do not contrast predictions."
+  },
+  {
+   "id": "physics-7-4-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Shorter wavelength gives closer fringes from Δx = λL/d; a conceptual one-step reasoning item."
+  },
+  {
+   "id": "physics-7-4-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Identify the observation that particles cannot explain, namely dark bands from interference; the other options are explicable by particles."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "batch": "difficulty/batches/vce-chinese-sl34/r3-000.json",
+ "disputes": [
+  {
+   "id": "vce-chinese-sl34-challenge-3",
+   "a": {
+    "id": "vce-chinese-sl34-challenge-3",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: abstract proverb prompt requiring an argued agreement or disagreement."
+   },
+   "b": {
+    "id": "vce-chinese-sl34-challenge-3",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Agree or disagree with a proverb and justify; no verified statistic."
+   }
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-4",
+   "a": {
+    "id": "vce-chinese-sl34-challenge-4",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: narration of a memorable experience and its impact, requiring reflection."
+   },
+   "b": {
+    "id": "vce-chinese-sl34-challenge-4",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Personal past experience with a reflection; no verified statistic."
+   }
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-6",
+   "a": {
+    "id": "vce-chinese-sl34-challenge-6",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: four-option 把 sentence-order item; distractors differ only in word order."
+   },
+   "b": {
+    "id": "vce-chinese-sl34-challenge-6",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Four-option 把 sentence-structure MCQ; ungrammatical distractors are fairly easy to reject; no verified statistic."
+   }
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-7",
+   "a": {
+    "id": "vce-chinese-sl34-challenge-7",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: four-option experiential 过 item; 了 is a plausible distractor."
+   },
+   "b": {
+    "id": "vce-chinese-sl34-challenge-7",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Four-option experiential 过 MCQ; no verified statistic."
+   }
+  }
+ ]
+}

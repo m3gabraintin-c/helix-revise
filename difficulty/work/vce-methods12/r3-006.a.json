@@ -1,0 +1,602 @@
+{
+ "items": [
+  {
+   "id": "methods12a3-ts-4",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Two-step normal gradient (negative reciprocal), with the tangent gradient as a common distractor."
+  },
+  {
+   "id": "methods12a3-ts-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q5"
+   ],
+   "basis": "Stationary point from the derivative then substitution to find k, a multi-step parameter problem."
+  },
+  {
+   "id": "methods12a3-ts-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2023-e2-3ci",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Four-mark tangent and normal at a point, several steps with algebra to finish."
+  },
+  {
+   "id": "methods12a3-ts-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Cubic stationary points and nature, familiar routine but four marks of working."
+  },
+  {
+   "id": "methods12a3-ts-8",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Parameter found from a gradient condition, then a tangent equation over three marks."
+  },
+  {
+   "id": "methods12a3-ts-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "One derivative evaluation at a negative x, with the sign of the cube a likely error."
+  },
+  {
+   "id": "methods12a3-ts-10",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2018-mc-q17"
+   ],
+   "basis": "Single-step stationary point of a parabola; the x-value is the common error."
+  },
+  {
+   "id": "methods12a3-ts-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7",
+    "methods-2018-mc-q9"
+   ],
+   "basis": "Tangent equation at a point needing y-value, gradient and rearrangement."
+  },
+  {
+   "id": "methods12a3-ts-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q17",
+    "methods-2022-e2-1di"
+   ],
+   "basis": "Normal line needs y-value, gradient and negative reciprocal; distractors are close."
+  },
+  {
+   "id": "methods12a3-ts-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Recognising no stationary points from a strictly positive derivative."
+  },
+  {
+   "id": "methods12a3-ts-14",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Maximum of a downward parabola; the x-value 3 is a plausible distractor."
+  },
+  {
+   "id": "methods12a3-ts-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q9",
+    "methods-2018-mc-q5"
+   ],
+   "basis": "Parallel tangent gives a linear gradient equation; distractors are near-miss values."
+  },
+  {
+   "id": "methods12a3-ts-16",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Perpendicular-gradient condition followed by solving for x, a two-step chain."
+  },
+  {
+   "id": "methods12a3-ts-17",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3cii",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Tangent then x-intercept, a multi-step chain with a sign-prone answer."
+  },
+  {
+   "id": "methods12a3-ts-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Factorising the derivative to get two stationary x-values; the distractors are paired."
+  },
+  {
+   "id": "methods12a3-ts-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Find stationary points and select the local maximum, which requires a nature check."
+  },
+  {
+   "id": "methods12a3-ts-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Concept that a stationary point with no sign change is an inflection point."
+  },
+  {
+   "id": "methods12a3-ts-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5c",
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Reciprocal-function tangent with negative gradient; the intercept distractors are close."
+  },
+  {
+   "id": "methods12a3-ts-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q5",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Two-step: derivative at x=2 gives a linear equation in a."
+  },
+  {
+   "id": "methods12a3-ts-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Two simultaneous conditions from a stationary point; answer options are close."
+  },
+  {
+   "id": "methods12a3-ts-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q19",
+    "methods-2017-mc-q15"
+   ],
+   "basis": "Minimum of a quartic needs the stationary points and a check against x=0."
+  },
+  {
+   "id": "methods12a3-ts-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Normal at a turning point is vertical; a conceptual step after finding the point."
+  },
+  {
+   "id": "methods12a3-ts-26",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q14"
+   ],
+   "basis": "Tangent to a cubic meeting the curve again needs factorising a repeated-root cubic."
+  },
+  {
+   "id": "methods12a3-ts-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Three-mark tangent equation with a y-value, gradient and rearrangement."
+  },
+  {
+   "id": "methods12a3-ts-28",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2018-mc-q17"
+   ],
+   "basis": "Stationary point of a parabola with coordinates and nature, three marks."
+  },
+  {
+   "id": "methods12a3-ts-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Four marks: factorise the derivative, two y-values and a nature check across intervals."
+  },
+  {
+   "id": "methods12a3-ts-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q9",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Find the point where the gradient matches, then the tangent equation."
+  },
+  {
+   "id": "methods12a3-ts-31",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2023-e2-3cii"
+   ],
+   "basis": "Tangent then axis intercepts, a multi-step chain worth three marks."
+  },
+  {
+   "id": "methods12a3-ts-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Show-that argument: a positive derivative for all x, a short but reasoned proof."
+  },
+  {
+   "id": "methods12a3-ts-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Four-mark normal line needing a y-value, derivative and reciprocal gradient."
+  },
+  {
+   "id": "methods12a3-ts-34",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d",
+    "methods-2023-e2-3h"
+   ],
+   "basis": "Parameter c from a local minimum on the x-axis; the nature check is often missed."
+  },
+  {
+   "id": "methods12a3-ts-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Two linear equations from a point and a gradient, with a four-mark setup."
+  },
+  {
+   "id": "methods12a3-ts-36",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2018-mc-q5"
+   ],
+   "basis": "Horizontal tangents from the derivative, then both points and equations."
+  },
+  {
+   "id": "methods12a3-ts-37",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2",
+    "methods-2023-e2-3e",
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Show-that proof distinguishing an inflection point from a turning point."
+  },
+  {
+   "id": "methods12a3-ts-38",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Local maximum of a cubic requires choosing the right stationary point and evaluating it."
+  },
+  {
+   "id": "vce-methods12-ts-c1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Multi-part tangent and stationary-point question; the marks field says 1 but the content needs several parts, so the rating reflects the content."
+  },
+  {
+   "id": "methods12a3-ad-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2017-mc-q15"
+   ],
+   "basis": "Recognise a square maximises a rectangle's area under a perimeter constraint."
+  },
+  {
+   "id": "methods12a3-ad-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Velocity zeros from the derivative; the distractors include the t=0 endpoint."
+  },
+  {
+   "id": "methods12a3-ad-3",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q19",
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Open-box volume maximisation with a product-rule derivative; the same type as a 34% item."
+  },
+  {
+   "id": "methods12a3-ad-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Marginal cost is one derivative evaluation, with the total cost as the distractor."
+  },
+  {
+   "id": "methods12a3-ad-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q18",
+    "methods-2020-mc-q16"
+   ],
+   "basis": "Greatest value on a closed interval; students often forget the endpoint check."
+  },
+  {
+   "id": "methods12a3-ad-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2017-mc-q15",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Four-mark fencing optimisation with a domain statement and a maximum area."
+  },
+  {
+   "id": "methods12a3-ad-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Profit maximisation from a downward quadratic; three marks with a verification step."
+  },
+  {
+   "id": "methods12a3-ad-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c",
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Four marks mixing velocity, rest times and direction intervals, with a sign-analysis part."
+  },
+  {
+   "id": "methods12a3-ad-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Stationary x-values of a cubic from a factorised derivative."
+  },
+  {
+   "id": "methods12a3-ad-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "One-step derivative evaluation at a point of a quadratic."
+  },
+  {
+   "id": "methods12a3-ad-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Two-step tangent equation; the distractors are common algebra slips."
+  },
+  {
+   "id": "methods12a3-ad-12",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Derivative of a standard formula then substitution; one-step with a clear answer."
+  },
+  {
+   "id": "methods12a3-ad-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2g",
+    "methods-2023-e2-3b"
+   ],
+   "basis": "Second derivative then substitution; the second derivative step is a common gap."
+  },
+  {
+   "id": "methods12a3-ad-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Minimum value of a parabola needs the vertex y-value, not the x-value."
+  },
+  {
+   "id": "methods12a3-ad-15",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Recognise a stationary point of inflection from the form of a cubic."
+  },
+  {
+   "id": "methods12a3-ad-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q18",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Least value on a closed interval needs endpoint and turning-point checks."
+  },
+  {
+   "id": "methods12a3-ad-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q15",
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Constrained optimisation: substitute the sum and minimise a quadratic."
+  },
+  {
+   "id": "methods12a3-ad-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9",
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Average rate of change over an interval, one formula application."
+  },
+  {
+   "id": "methods12a3-ad-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Derivative of a volume formula then substitution; a V-versus-dV/dr slip is the likely error."
+  },
+  {
+   "id": "methods12a3-ad-20",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2",
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Horizontal tangent from the derivative, a single-step x-value."
+  },
+  {
+   "id": "methods12a3-ad-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q18",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Local maximum of a cubic: pick the stationary point with the larger value."
+  },
+  {
+   "id": "methods12a3-ad-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q9",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Point of tangency from a parallel-gradient condition, then evaluation."
+  },
+  {
+   "id": "methods12a3-ad-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c",
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Direction change occurs where velocity is zero; a single derivative step."
+  },
+  {
+   "id": "methods12a3-ad-24",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Marginal cost from a quadratic cost function, one derivative and substitution."
+  }
+ ]
+}

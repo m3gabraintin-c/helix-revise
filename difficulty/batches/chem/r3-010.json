@@ -1,0 +1,805 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-6-1-4",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "The mass spectrum of bromoethane (CH₃CH₂Br) would be expected to show molecular ion peaks at:",
+   "options": [
+    "m/z 108 and 110 in a 3:1 ratio",
+    "m/z 109 only",
+    "m/z 29 and 79 of equal height",
+    "m/z 108 and 110 of almost equal height"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-5",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "A peak at m/z 15 in the mass spectrum of an organic compound is most likely due to:",
+   "options": [
+    "CH₃⁺",
+    "NH⁺",
+    "CH₂⁺",
+    "OH⁺"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-6",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "The difference between the molecular ion peak and a fragment peak is 15 m/z units. This suggests the molecule lost:",
+   "options": [
+    "an ethyl group (C₂H₅)",
+    "a methyl group (CH₃)",
+    "a hydroxyl group (OH)",
+    "a water molecule (H₂O)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-7",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "What is the m/z of the molecular ion of ethanol, CH₃CH₂OH?",
+   "options": [
+    "45",
+    "31",
+    "46",
+    "47"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-8",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "Primary alcohols such as propan-1-ol commonly show a fragment peak at m/z 31. This fragment is:",
+   "options": [
+    "CH₃O⁻",
+    "C₂H₇⁺",
+    "CH₃CH₂⁺",
+    "CH₂OH⁺"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-9",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "In the mass spectrum of butane (M = 58), a large peak at m/z 43 is due to:",
+   "options": [
+    "C₃H₇⁺ formed by loss of a CH₃ radical",
+    "C₂H₅⁺ formed by loss of a C₂H₅ radical",
+    "C₄H₁₀⁺ formed by ionisation",
+    "C₃H₇⁺ formed by loss of a CH₄ molecule"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-10",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "Only positively charged fragments appear in a mass spectrum because:",
+   "options": [
+    "neutral fragments are too heavy to be detected",
+    "only ions are accelerated, deflected and detected; neutral radicals are not",
+    "negative ions are destroyed by the magnetic field",
+    "radicals always recombine to reform the molecular ion"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-11",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "The base peak in the mass spectrum of propanone (CH₃COCH₃) is at m/z 43. The ion responsible is:",
+   "options": [
+    "C₃H₆O⁺",
+    "CH₃⁺",
+    "CH₃CO⁺",
+    "C₂H₃⁺"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-12",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "A small peak at one m/z unit above the molecular ion (the M+1 peak) in organic compounds is mainly due to:",
+   "options": [
+    "the presence of the ³⁷Cl isotope",
+    "a molecule gaining a hydrogen atom in the instrument",
+    "a doubly charged molecular ion",
+    "the presence of the ¹³C isotope"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-13",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "An organic compound containing C, H and O shows a molecular ion peak at m/z 60. Which compound could it be?",
+   "options": [
+    "propan-1-ol",
+    "propanal",
+    "butane",
+    "ethyl ethanoate"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-14",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "A ketone with molecular ion at m/z 86 shows its base peak at m/z 57. Which ketone is most consistent with this?",
+   "options": [
+    "pentan-2-one",
+    "pentan-3-one",
+    "propanone",
+    "butanone"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-15",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "Which equation correctly represents a fragmentation that occurs in a mass spectrometer?",
+   "options": [
+    "[CH₃CH₂OH]⁺ → CH₂OH⁺ + CH₃⁺",
+    "CH₃CH₂OH → CH₂OH⁺ + CH₃•",
+    "[CH₃CH₂OH]⁺ → CH₂OH⁺ + CH₃•",
+    "[CH₃CH₂OH]⁺ → CH₂OH• + CH₃•"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-16",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "A peak at m/z 45 in the mass spectrum of an organic acid is most likely due to:",
+   "options": [
+    "C₂H₅⁺",
+    "CH₂OH⁺",
+    "CH₃CO⁺",
+    "COOH⁺"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-17",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "A compound has a molecular ion at m/z 74 and fragment peaks at m/z 45 and 29. The compound is most likely:",
+   "options": [
+    "propanoic acid",
+    "ethanoic acid",
+    "propan-1-ol",
+    "butanoic acid"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-18",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "Why is it often difficult to distinguish structural isomers such as propan-1-ol and propan-2-ol by their molecular ion peak alone?",
+   "options": [
+    "isomers never form molecular ions",
+    "isomers have the same molecular formula and therefore the same molecular ion m/z",
+    "isomers always produce identical fragment patterns",
+    "isomers contain different isotopes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-19",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "written",
+   "prompt": "Explain why the molecular ion peak of some organic compounds, such as certain alcohols, is very small or missing from the mass spectrum.",
+   "model_answer": "The molecular ion is unstable and fragments readily before it reaches the detector, so very few intact molecular ions are detected.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-20",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "written",
+   "prompt": "Calculate the m/z value of the fragment ion CH₃CH₂CH₂⁺ and name a compound in whose mass spectrum it would be expected.",
+   "model_answer": "m/z = 3(12) + 7(1) = 43. It would be expected in the spectrum of butane (or propan-1-ol, 1-chloropropane, etc.).",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-21",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "written",
+   "prompt": "The mass spectrum of propane has a large peak at m/z 29. Identify the ion responsible and write an equation for its formation from the molecular ion.",
+   "model_answer": "C₂H₅⁺ (CH₃CH₂⁺). [CH₃CH₂CH₃]⁺ → CH₃CH₂⁺ + CH₃•",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-22",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "written",
+   "prompt": "Chloroethane, C₂H₅Cl, shows two molecular ion peaks. State their m/z values and the approximate ratio of their heights, and explain the pattern.",
+   "model_answer": "m/z 64 and 66 in about a 3:1 ratio, because chlorine occurs naturally as ³⁵Cl (about 75%) and ³⁷Cl (about 25%).",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-23",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "written",
+   "prompt": "The mass spectrum of ethanal (CH₃CHO) shows a significant peak at m/z 29. Identify the ion and the neutral species lost.",
+   "model_answer": "The ion is CHO⁺ (m/z 29), formed when the molecular ion (m/z 44) loses a methyl radical, CH₃• (mass 15).",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-24",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "written",
+   "prompt": "The mass spectrum of butanone (CH₃COCH₂CH₃, M = 72) shows peaks at m/z 57 and 43. Identify the ion causing each peak.",
+   "model_answer": "m/z 57: CH₃CH₂CO⁺ (loss of CH₃•, 72 − 15). m/z 43: CH₃CO⁺ (loss of C₂H₅•, 72 − 29).",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-25",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "written",
+   "prompt": "Outline the main steps that occur inside a mass spectrometer, from the sample entering to the spectrum being produced.",
+   "model_answer": "The sample is vaporised and ionised (an electron is knocked off to form positive ions, some of which fragment). The ions are accelerated, then deflected by a magnetic field according to their mass-to-charge ratio, and detected; the detector records relative abundance against m/z.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-ms-1",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "In the mass spectrum of an organic compound, the molecular ion peak (M⁺) is best described as the peak that",
+   "options": [
+    "is always the tallest peak in the spectrum",
+    "corresponds to the whole molecule that has lost one electron",
+    "corresponds to the most stable fragment cation formed",
+    "appears at m/z = 1 more than the molar mass because of ¹³C"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-ms-2",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "A mass spectrum of a haloalkane shows two molecular ion peaks at m/z = 64 and m/z = 66, with relative heights of about 3 : 1. The compound is most likely",
+   "options": [
+    "bromomethane",
+    "chloromethane",
+    "chloroethane",
+    "fluoroethane"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-ms-3",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "The base peak in the mass spectrum of butanone, CH₃COCH₂CH₃, occurs at m/z = 43. Which species is responsible for this peak?",
+   "options": [
+    "CH₃CO⁺",
+    "CH₃CO•",
+    "C₂H₅⁺",
+    "CH₃CH₂CO⁺"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-ms-4",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "A student notices a very small peak at m/z = 47 in the mass spectrum of ethanol (M = 46). The best explanation for this peak is",
+   "options": [
+    "the presence of an impurity with a higher molar mass",
+    "a fragment ion that has gained a hydrogen atom",
+    "the presence of molecules containing one ¹³C atom",
+    "a doubly charged ion of a fragment with mass 94"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-ms-5",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "An unknown compound has its molecular ion at m/z = 60 and prominent peaks at m/z = 45 and m/z = 15. Which compound is consistent with these data?",
+   "options": [
+    "propan-1-ol",
+    "ethanoic acid",
+    "methyl methanoate",
+    "propanal"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-ms-6",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "written",
+   "prompt": "Explain why the m/z value of the molecular ion peak can be used to find the relative molecular mass of a compound, and state one reason why a molecular ion peak may be very small or absent. (2 marks)",
+   "model_answer": "The molecular ion is the whole molecule with one electron removed (charge 1+), so its m/z equals its mass, which is the relative molecular mass (the lost electron has negligible mass); the molecular ion may be unstable and fragment almost completely before reaching the detector, so the M⁺ peak is small or missing.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a3-ms-7",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "written",
+   "prompt": "Bromoethane, CH₃CH₂Br, is analysed by mass spectrometry. Bromine exists as ⁷⁹Br and ⁸¹Br in roughly equal amounts. (a) Predict the m/z values and relative heights of the molecular ion peaks. (b) Identify the cation responsible for a peak at m/z = 29. (3 marks)",
+   "model_answer": "(a) Peaks at m/z = 108 (CH₃CH₂⁷⁹Br⁺) and m/z = 110 (CH₃CH₂⁸¹Br⁺); approximately equal heights (1 : 1) because the two isotopes are about equally abundant; (b) m/z = 29 is CH₃CH₂⁺ (C₂H₅⁺), formed by loss of a Br atom from the molecular ion.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a3-ms-8",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "written",
+   "prompt": "A compound containing only C, H and O has a molecular ion at m/z = 58 and a base peak at m/z = 43. A peak at m/z = 15 is also present, but there is no peak at m/z = 29. Suggest the identity of the compound and justify using the fragments. (3 marks)",
+   "model_answer": "Propanone, CH₃COCH₃ (M = 58); the base peak at 43 is CH₃CO⁺ formed by loss of a CH₃ group (58 − 15 = 43); the peak at 15 is CH₃⁺; the absence of a peak at 29 (C₂H₅⁺ or CHO⁺) argues against propanal, CH₃CH₂CHO, which has the same molar mass.",
+   "marks": 3
+  },
+  {
+   "id": "chem-6-1-c1",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "A mass spectrum shows peaks at m/z 78 and 80 in an intensity ratio of about 3 : 1. This suggests the molecule:",
+   "options": [
+    "Contains one bromine atom",
+    "Contains one chlorine atom",
+    "Contains two chlorine atoms",
+    "Has a molar mass of 79 g/mol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-1",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "A broad absorption between 3200 and 3600 cm⁻¹ in an infrared spectrum indicates the presence of:",
+   "options": [
+    "a C=O bond in a ketone",
+    "a C–H bond in an alkane",
+    "an O–H bond in an alcohol",
+    "a C=C bond in an alkene"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-2",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "A bond will absorb infrared radiation only if its vibration:",
+   "options": [
+    "breaks the bond",
+    "causes an electron to move to a higher energy level",
+    "involves a carbon atom",
+    "causes a change in the dipole moment of the molecule"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-3",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "A strong, sharp absorption at about 1715 cm⁻¹ is most characteristic of:",
+   "options": [
+    "a C=O bond",
+    "an O–H bond",
+    "an N–H bond",
+    "a C–O bond"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-4",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "How can IR spectroscopy distinguish ethanoic acid from ethanol?",
+   "options": [
+    "ethanol shows a C=O absorption near 1700 cm⁻¹ but ethanoic acid does not",
+    "ethanoic acid shows a C=O absorption near 1700 cm⁻¹ and a very broad O–H absorption around 2500–3000 cm⁻¹",
+    "only ethanol shows C–H absorptions near 3000 cm⁻¹",
+    "ethanoic acid has no O–H absorption at all"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-5",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "The fingerprint region of an IR spectrum (below about 1500 cm⁻¹) is most useful for:",
+   "options": [
+    "identifying O–H groups",
+    "determining molecular mass",
+    "confirming the identity of a compound by matching against a reference spectrum",
+    "counting hydrogen environments"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-6",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "In IR spectroscopy, absorptions are reported as wavenumbers in cm⁻¹. A higher wavenumber corresponds to:",
+   "options": [
+    "longer wavelength radiation",
+    "lower frequency radiation",
+    "lower energy radiation",
+    "higher energy radiation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-7",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "When an organic molecule absorbs infrared radiation, the energy is used to:",
+   "options": [
+    "increase the vibrational energy of its bonds",
+    "ionise the molecule",
+    "change the spin state of its nuclei",
+    "promote electrons to higher energy levels"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-8",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "Propan-1-ol is oxidised with excess acidified dichromate. Which change in the IR spectrum confirms that propanoic acid has formed?",
+   "options": [
+    "all absorptions above 2500 cm⁻¹ disappear",
+    "a new strong absorption appears near 1700 cm⁻¹ and the O–H band becomes very broad around 2500–3000 cm⁻¹",
+    "a new absorption appears around 3350–3500 cm⁻¹ due to N–H",
+    "the C–H absorption near 3000 cm⁻¹ disappears"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-9",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "Which of these molecules does NOT absorb infrared radiation?",
+   "options": [
+    "CO₂",
+    "H₂O",
+    "N₂",
+    "CO"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-10",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "An IR spectrum shows absorptions at about 1650 cm⁻¹ and in the 2850–3300 cm⁻¹ region, with no absorptions above 3300 cm⁻¹ or near 1700 cm⁻¹. The compound is most likely:",
+   "options": [
+    "propan-1-ol",
+    "propanal",
+    "propanoic acid",
+    "propene"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-11",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "How could IR spectroscopy distinguish ethyl ethanoate from butanoic acid?",
+   "options": [
+    "both show C=O near 1700 cm⁻¹, but only butanoic acid shows a broad O–H absorption at 2500–3000 cm⁻¹",
+    "only ethyl ethanoate shows a C=O absorption",
+    "only butanoic acid shows C–H absorptions",
+    "the two compounds would give identical IR spectra"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-12",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "An absorption in the 3350–3500 cm⁻¹ region in the spectrum of a compound containing nitrogen most likely indicates:",
+   "options": [
+    "a C≡N bond",
+    "an N–H bond",
+    "a C=O bond",
+    "a C–N bond"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-13",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "On a typical IR spectrum with percentage transmittance on the vertical axis, an absorption appears as:",
+   "options": [
+    "an upward peak where more radiation is transmitted",
+    "a horizontal line at 100% transmittance",
+    "a downward dip where less radiation is transmitted",
+    "a shift of the whole baseline to the left"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-14",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "The C=O bond absorbs at a higher wavenumber (about 1700 cm⁻¹) than the C–O bond (about 1000–1300 cm⁻¹) mainly because:",
+   "options": [
+    "the C=O bond contains heavier atoms",
+    "the C–O bond is more polar",
+    "single bonds do not absorb infrared radiation",
+    "the double bond is stronger, so it vibrates at a higher frequency"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-15",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "How would the IR spectrum of propanone differ from that of propan-2-ol?",
+   "options": [
+    "propanone shows a strong absorption near 1700 cm⁻¹ and no broad band at 3200–3600 cm⁻¹",
+    "propanone shows a broad band at 3200–3600 cm⁻¹ and no absorption near 1700 cm⁻¹",
+    "propanone shows no C–H absorptions",
+    "the spectra would be identical because both contain three carbon atoms"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-16",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "Propan-1-ol and propan-2-ol have very similar IR spectra above 1500 cm⁻¹. The best way to tell them apart using IR is to:",
+   "options": [
+    "look for a C=O absorption",
+    "compare their fingerprint regions with reference spectra",
+    "measure the height of the O–H band",
+    "look for an absorption at 2500–3000 cm⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-17",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "Absorptions in the 2850–3300 cm⁻¹ region appear in the IR spectra of almost all organic compounds. They are due to:",
+   "options": [
+    "C–C bonds",
+    "C=O bonds",
+    "C–H bonds",
+    "O–H bonds in water"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-18",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "A sample of ethyl ethanoate is hydrolysed completely in acidic solution. Compared with the spectrum of pure ethyl ethanoate, the IR spectrum of the product mixture would show:",
+   "options": [
+    "the loss of all C–H absorptions",
+    "the loss of all absorptions near 1700 cm⁻¹",
+    "a new N–H absorption",
+    "new broad O–H absorptions from ethanol and ethanoic acid"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-19",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "written",
+   "prompt": "Explain why the O–H absorption in the IR spectrum of a carboxylic acid is very broad.",
+   "model_answer": "Carboxylic acid molecules form strong hydrogen bonds with each other (often as dimers). This gives a range of O–H bond strengths, so the O–H absorbs over a wide range of wavenumbers (about 2500–3000 cm⁻¹).",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-20",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "written",
+   "prompt": "Describe how IR spectroscopy could be used to distinguish butan-1-ol from butanal.",
+   "model_answer": "Butan-1-ol shows a broad O–H absorption at about 3200–3600 cm⁻¹ and no C=O peak. Butanal shows a strong, sharp C=O absorption at about 1700 cm⁻¹ and no broad O–H band.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-21",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "written",
+   "prompt": "Carbon dioxide is a non-polar molecule, yet it absorbs infrared radiation. Explain why.",
+   "model_answer": "Although the molecule has no overall dipole, its asymmetric stretching and bending vibrations create a temporary change in dipole moment, so those vibrations absorb IR radiation.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-22",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "written",
+   "prompt": "Explain how the fingerprint region of an IR spectrum is used in chemical analysis.",
+   "model_answer": "The region below about 1500 cm⁻¹ contains complex absorptions from bending and skeletal vibrations that are unique to each compound. Matching a sample's fingerprint region to a reference spectrum confirms its identity.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-23",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "written",
+   "prompt": "Propan-2-ol is heated with acidified potassium dichromate. Name the organic product and describe two changes in the IR spectrum showing the reaction has occurred.",
+   "model_answer": "Propanone forms. A strong C=O absorption appears at about 1700 cm⁻¹ and the broad alcohol O–H absorption at 3200–3600 cm⁻¹ disappears.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-24",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "written",
+   "prompt": "State one limitation of using IR spectroscopy alone to determine the structure of an unknown organic compound.",
+   "model_answer": "IR mainly identifies the functional groups present; it does not give the molecular mass, the number of carbon atoms or how the carbon skeleton is arranged, so isomers can be hard to tell apart.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-2-25",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "written",
+   "prompt": "Explain why a given bond absorbs infrared radiation only at particular wavenumbers rather than across the whole IR range.",
+   "model_answer": "Vibrational energy levels are quantised. A bond absorbs only photons whose energy exactly matches the gap between its vibrational levels, and that gap depends on bond strength and the masses of the atoms.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-ir-1",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "Absorption of infrared radiation by an organic molecule causes",
+   "options": [
+    "electrons to move to higher energy levels",
+    "bonds to vibrate with greater energy (stretching or bending)",
+    "nuclei to flip their spin in a magnetic field",
+    "the molecule to ionise and fragment"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-ir-2",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "An IR spectrum shows a very broad absorption from about 2500 to 3300 cm⁻¹ and a strong, sharp absorption near 1710 cm⁻¹. The compound is most likely",
+   "options": [
+    "butan-1-ol",
+    "butanal",
+    "butanoic acid",
+    "butan-1-amine"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-ir-3",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "Propan-1-ol is oxidised by acidified potassium dichromate and the product is analysed by IR. Which change in the spectrum would confirm that some propanal has formed while some propan-1-ol remains?",
+   "options": [
+    "The O–H band disappears and a C=O band appears",
+    "A C=O band appears near 1730 cm⁻¹ while a broad band near 3200–3600 cm⁻¹ is still present",
+    "A C≡N band appears near 2250 cm⁻¹",
+    "Only the C–H band near 2900 cm⁻¹ is present"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-ir-4",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "The region of an IR spectrum below about 1500 cm⁻¹ is called the fingerprint region because",
+   "options": [
+    "it only contains absorptions from O–H bonds",
+    "its complex pattern of absorptions is unique to a particular compound",
+    "it is the only region where C=O bonds absorb",
+    "no absorptions occur there for organic compounds"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

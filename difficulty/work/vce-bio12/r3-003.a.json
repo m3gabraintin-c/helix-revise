@@ -1,0 +1,478 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-bf-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Six doublings in two hours is a multi-step calculation; a bacterial growth table question averaged 57%."
+  },
+  {
+   "id": "bio12a1-bf-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identical daughters from one replicated chromosome; no comparable verified item, distractors are recall-based."
+  },
+  {
+   "id": "bio12a1-bf-5",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the absence of spindle formation; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-bf-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Three-mark sequenced process description; a 3-mark outline-steps question averaged 40%."
+  },
+  {
+   "id": "bio12a1-bf-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Eight-generation calculation plus a reason; a 3-mark growth-data question averaged 57%."
+  },
+  {
+   "id": "bio12a1-bf-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q3d"
+   ],
+   "basis": "Two-mark reasons question on rapid infection; a similar 2-mark reasons item averaged 70%, lowered for the growth link."
+  },
+  {
+   "id": "bio12a1-bf-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall definition of plasmids; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-bf-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Reverse calculation to 12 generations; a similar growth calculation averaged 57%."
+  },
+  {
+   "id": "bio12a1-bf-11",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of pre-division cell growth; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-bf-12",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of E. coli single circular chromosome; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-bf-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11b"
+   ],
+   "basis": "Mutation and plasmid transfer as sources of variation; a bacterial mutation item averaged 70%."
+  },
+  {
+   "id": "bio12a1-bf-14",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall fact with mitosis and meiosis distractors; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-bf-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Reverse doubling calculation to 256 cells; a similar growth calculation averaged 57%."
+  },
+  {
+   "id": "bio12a1-bf-16",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall definition of generation time; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-bf-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q6"
+   ],
+   "basis": "Choosing an unlimited-growth graph shape; a graph-selection MCQ averaged 86%, lowered for the J-shape."
+  },
+  {
+   "id": "bio12a1-bf-18",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20"
+   ],
+   "basis": "Temperature slowing enzyme-driven processes; a temperature-enzyme MCQ averaged 91%, lowered for the multi-step link."
+  },
+  {
+   "id": "bio12a1-bf-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of septum location; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-bf-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Two-population exponential comparison over two hours; a 4-mark prediction item averaged 45%."
+  },
+  {
+   "id": "bio12a1-bf-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Count of separate DNA molecules; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-bf-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q7b"
+   ],
+   "basis": "Two-mark explanation that DNA is replicated first; a 2-mark explanation item averaged 45%."
+  },
+  {
+   "id": "bio12a1-bf-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Three-step generation-time calculation with unit conversion; a growth-data item averaged 57%."
+  },
+  {
+   "id": "bio12a1-bf-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11b"
+   ],
+   "basis": "Three-mark plasmid resistance chain; a bacterial generations item averaged 70%, lowered for the multi-step reasoning."
+  },
+  {
+   "id": "bio12a1-bf-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Four-mark two-similarity, two-difference comparison; a 3-mark compare item averaged 63%."
+  },
+  {
+   "id": "bio12a1-bf-26",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of full replication; no comparable verified item."
+  },
+  {
+   "id": "vce-bio12-bf-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Nine-generation calculation over three hours; a growth-data item averaged 57%."
+  },
+  {
+   "id": "bio12a1-cc-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the phase where DNA is replicated; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of anaphase sister chromatid separation; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of chromosome number after mitosis; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-4",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Proportion-of-sample time calculation; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-5",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of cell plate formation in plants; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Three-mark description of a sequence of events; a 3-mark outline-steps item averaged 40%."
+  },
+  {
+   "id": "bio12a1-cc-7",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark checkpoint role; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-8",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of mitosis function; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-9",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of cell cycle stage order; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting chromatids at metaphase; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-11",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of centromere function; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-12",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of telophase events; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-13",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of centrosome role; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-14",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of tubulin as spindle protein; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-15",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cyclin function needs regulatory concepts; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-16",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of mitotic index formula; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-17",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguishing mitosis from cytokinesis; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-18",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interphase share of the cycle; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identical sister chromatids from replication; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-20",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Spindle checkpoint delay is a regulatory concept; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-21",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Three doublings to eight cells; a simpler growth calculation than the cited 3-mark item averaged 57%."
+  },
+  {
+   "id": "bio12a1-cc-22",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of cleavage furrow; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark definition of interphase; a 2-mark definition item averaged 40%."
+  },
+  {
+   "id": "bio12a1-cc-24",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromosome versus chromatid distinction; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Three-mark description of telophase and cytokinesis; a 3-mark sequenced-steps item averaged 40%."
+  },
+  {
+   "id": "bio12a1-cc-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Three-mark description of G1, S and G2; a 3-mark sequenced-steps item averaged 40%."
+  },
+  {
+   "id": "bio12a1-cc-27",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two errors to identify and correct; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Four-mark explanation of mitotic index; a 4-mark reasoning item averaged 45%."
+  },
+  {
+   "id": "bio12a1-cc-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Three-mark time and percentage calculation; a growth-data item averaged 57%, lowered for the extra step."
+  },
+  {
+   "id": "vce-bio12-mi-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromatid count at metaphase; no comparable verified item."
+  },
+  {
+   "id": "bio12a1-ap-1",
+   "p": 92,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Same recall of programmed cell death; the matching MCQ averaged 96%."
+  },
+  {
+   "id": "bio12a1-ap-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q10"
+   ],
+   "basis": "Apoptosis hallmarks in MCQ form; a related apoptosis-protein MCQ averaged 70%."
+  },
+  {
+   "id": "bio12a1-ap-3",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q10"
+   ],
+   "basis": "Same caspase-role skill as the matching MCQ, which averaged 70%."
+  },
+  {
+   "id": "bio12a1-ap-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q11"
+   ],
+   "basis": "Cancer mechanism via checkpoints and apoptosis; an apoptosis-role MCQ averaged 50%."
+  },
+  {
+   "id": "bio12a1-ap-5",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q11"
+   ],
+   "basis": "Same apoptosis-in-development skill; the matching MCQ averaged 50%."
+  }
+ ]
+}

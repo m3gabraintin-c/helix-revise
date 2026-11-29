@@ -1,0 +1,45 @@
+{
+ "items": [
+  {
+   "id": "physics-1-1-3",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One substitution into GMm/R² with a final multiplication by mass; the 2020 moon field item (86%) is the same skill but one step shorter, and the 6.87 N and 70 N distractors catch power-of-ten and unit slips."
+  },
+  {
+   "id": "physics-1-1-7",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the SI units of G from F = Gm1m2/r²; no verified statistic, and the N m kg⁻² distractor catches students who forget the squared metre."
+  },
+  {
+   "id": "physics-1-1-23",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Direct F = Gm²/r² with the radius squared, a trap that Judge A's 55 weighs more heavily; the 3.3 × 10⁻⁹ N distractor (radius not squared) is a common slip, so it sits between the two judges."
+  },
+  {
+   "id": "physics-1-2-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit algebra from N = kg m s⁻² to N kg⁻¹ = m s⁻²; no verified statistic, and the m s⁻¹ and kg m s⁻¹ distractors are plausible for students who divide incompletely."
+  },
+  {
+   "id": "physics-1-2-5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Forward field calculation at altitude R (r = 2R, g = g0/4) rather than the inverse altitude problem in 2023 Q3 (39%), so it is medium not high; the 4.9 N distractor catches the forgot-to-add-radius error the examiner flagged."
+  }
+ ]
+}

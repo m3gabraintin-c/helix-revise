@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "chem-8-4-19",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: 4-option MCQ on the standard downcycling disadvantage of mechanical recycling. No verified evidence on this topic, so anchored on the chem MCQ mean (53.8%) and nudged up for a one-step recall item. Judge B's 75 overstates it: distractor B (recycling always needs more energy than new plastic) is a real misconception trap, and the 'clearly wrong' claim does not hold. Judge A's 60 holds up better; 62 keeps the item in the 50-69 band."
+  },
+  {
+   "id": "chem-challenge-1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q19",
+    "chem-2022-wr-Q6b",
+    "chem-2018-wr-Q9e"
+   ],
+   "basis": "Tie-break: two-stage calorimeter calibration (VIt = 1200 J, factor 800 J/C, then 2240 J) with both values needed for the single mark. Same skill exists only as an MCQ (chem-2021-mc-Q19, 66%), which is guessable and has no written format match, so confidence is medium, not high. Written calibration evidence is weaker (chem-2018-wr-Q9e, 50%; examiners noted unfamiliarity with calibration). Judge A's reasoning on multi-step demand holds up; Judge B's 55 leans on the MCQ figure. Final 42 sits in the 30-49 band."
+  },
+  {
+   "id": "chem-challenge-10",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q6e",
+    "chem-2020-wr-Q7a"
+   ],
+   "basis": "Tie-break: molecular explanation of heat-induced enzyme denaturation (tertiary structure, active site change, irreversible). chem-2022-wr-Q6e tests the same skill and format (enzyme heating explained through protein structure; 2 marks, 35%), and chem-2020-wr-Q7a is a close heat-denaturation written item (3 marks, 20%). Judge A's evidence matches the skill better, but 30 is slightly harsh for a single mark with one core idea. Judge B's 45 relies on one entry and an 'easier' assumption. Final 40 is in the 30-49 band."
+  }
+ ]
+}

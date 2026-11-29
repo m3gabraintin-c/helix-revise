@@ -1,0 +1,140 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-008.json",
+ "disputes": [
+  {
+   "id": "methods12a2-expm-12",
+   "a": {
+    "id": "methods12a2-expm-12",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q10"
+    ],
+    "basis": "Quadratic in 2^x needs substitution, factoring and back-substitution to both roots."
+   },
+   "b": {
+    "id": "methods12a2-expm-12",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q10"
+    ],
+    "basis": "Quadratic-in-2^x substitution with two roots; 4 options, distractors plausible."
+   }
+  },
+  {
+   "id": "methods12a2-expm-13",
+   "a": {
+    "id": "methods12a2-expm-13",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q8"
+    ],
+    "basis": "Requires log base 2 and division by 3; log base 6 and 3 distractors are plausible."
+   },
+   "b": {
+    "id": "methods12a2-expm-13",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q8"
+    ],
+    "basis": "Isolate 2^x then express as a log base 2; exact-form answer needed."
+   }
+  },
+  {
+   "id": "methods12a2-expm-15",
+   "a": {
+    "id": "methods12a2-expm-15",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-2d"
+    ],
+    "basis": "Reading a decay factor as a percentage of the current value; the flat-dollar distractor is tempting."
+   },
+   "b": {
+    "id": "methods12a2-expm-15",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q13"
+    ],
+    "basis": "Conceptual reading of a decay factor 0.9; the 'falls by $5000' distractor is tempting."
+   }
+  },
+  {
+   "id": "methods12a2-uc-2",
+   "a": {
+    "id": "methods12a2-uc-2",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Radian to degree conversion of 7π/9 with a x180/π calculation; no close pack entry."
+   },
+   "b": {
+    "id": "methods12a2-uc-2",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Radian-to-degree conversion of 7π/9; a single arithmetic step with plausible distractors."
+   }
+  },
+  {
+   "id": "methods12a2-uc-5",
+   "a": {
+    "id": "methods12a2-uc-5",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Arc length rθ with θ=2π/3 gives 4π; direct formula, no close pack entry."
+   },
+   "b": {
+    "id": "methods12a2-uc-5",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Arc length rθ with θ = 2π/3; direct formula, distractor 12π is a common slip."
+   }
+  },
+  {
+   "id": "methods12a2-uc-22",
+   "a": {
+    "id": "methods12a2-uc-22",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q16"
+    ],
+    "basis": "Product of two exact values giving √2/4; several close distractors."
+   },
+   "b": {
+    "id": "methods12a2-uc-22",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q16"
+    ],
+    "basis": "Product of two exact values; multi-step with close distractors."
+   }
+  },
+  {
+   "id": "methods12a2-uc-24",
+   "a": {
+    "id": "methods12a2-uc-24",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Rearranging s = rθ to θ = s/r gives 2 radians."
+   },
+   "b": {
+    "id": "methods12a2-uc-24",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Angle equals arc length over radius; a formula step with distractors."
+   }
+  }
+ ]
+}

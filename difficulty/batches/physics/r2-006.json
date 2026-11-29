@@ -1,0 +1,793 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-4-2-23",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "written",
+   "prompt": "At what speed, in m/s, would a moving clock be measured to run at half the rate of an identical stationary clock?",
+   "model_answer": "γ = 2, so 1 − v²/c² = 0.25 and v = √0.75 c = 0.866c = 2.6 × 10⁸ m/s.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-24",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "written",
+   "prompt": "Explain why time dilation is not noticed in everyday life, using a car travelling at 30 m/s on the Monash Freeway as an example.",
+   "model_answer": "For v = 30 m/s, v/c = 1 × 10⁻⁷, so v²/c² = 1 × 10⁻¹⁴ and γ ≈ 1 + 5 × 10⁻¹⁵. The difference from 1 is far too small to notice; time dilation only becomes significant at speeds close to c.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-25",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "written",
+   "prompt": "An astronaut on a spacecraft travelling at 0.80c relative to Earth takes 30 minutes to eat a meal, measured on her own clock. How long does the meal take according to observers on Earth?",
+   "model_answer": "γ = 1.67, so Δt = γΔt₀ = 1.67 × 30 = 50 minutes.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-c1",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "A spaceship travels at 0.80c. Clocks on board record a 6.0-year journey. How long does the journey take according to Earth observers?",
+   "options": [
+    "3.6 years",
+    "10 years",
+    "6.0 years",
+    "7.5 years"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-1",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "Which equation gives the length L of a moving object measured by an observer, where L₀ is its proper length?",
+   "options": [
+    "L = L₀/γ",
+    "L = γL₀",
+    "L = L₀ − γ",
+    "L = γ²L₀"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-2",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "Length contraction of a moving object occurs:",
+   "options": [
+    "only perpendicular to the direction of motion",
+    "only in the direction of motion",
+    "equally in all directions",
+    "only when the object is accelerating"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-3",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "A spacecraft has a proper length of 100 m. What length does an observer on Earth measure as it flies past at 0.60c?",
+   "options": [
+    "125 m",
+    "100 m",
+    "80 m",
+    "64 m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-4",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "A rod has a proper length of 2.0 m and moves lengthwise at 0.80c past an observer. What length does the observer measure?",
+   "options": [
+    "3.3 m",
+    "0.72 m",
+    "1.6 m",
+    "1.2 m"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-5",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "A spacecraft with a proper length of 50 m and a proper width of 10 m flies lengthwise past Earth at 0.80c. What width do Earth observers measure?",
+   "options": [
+    "10 m",
+    "6.0 m",
+    "16.7 m",
+    "3.6 m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-6",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "A star is 4.0 light-years from Earth, measured in Earth's frame. An astronaut travels to it at 0.60c. What distance to the star does the astronaut measure?",
+   "options": [
+    "5.0 light-years",
+    "3.2 light-years",
+    "4.0 light-years",
+    "2.4 light-years"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-7",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "A star is 4.0 light-years from Earth in Earth's frame. An astronaut travels there at 0.60c. How long does the trip take according to the astronaut's clock?",
+   "options": [
+    "6.7 years",
+    "4.0 years",
+    "5.3 years",
+    "8.3 years"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-8",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "Which observer measures the proper length of a spacecraft?",
+   "options": [
+    "An observer on Earth as the spacecraft flies past",
+    "An observer moving at 0.99c relative to the spacecraft",
+    "Any observer, because all measure the same length",
+    "An observer at rest relative to the spacecraft"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-9",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "Where are most of the muons detected at Earth's surface produced?",
+   "options": [
+    "High in the atmosphere, when cosmic rays collide with nuclei of atmospheric gases",
+    "In the Sun's core, by nuclear fusion",
+    "Inside Earth's crust, by radioactive decay",
+    "In thunderclouds, by lightning"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-10",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "A muon has a mean lifetime of 2.2 μs at rest and travels at 0.99c. Ignoring relativity, what mean distance would it travel before decaying?",
+   "options": [
+    "4.6 km",
+    "650 m",
+    "92 m",
+    "2.2 km"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-11",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "A muon with a rest-frame mean lifetime of 2.2 μs travels at 0.99c (γ = 7.09). Taking time dilation into account, what mean distance does it travel in Earth's frame before decaying?",
+   "options": [
+    "650 m",
+    "92 m",
+    "4.6 km",
+    "46 km"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-12",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "In the muon's own frame of reference, the muon lives for only about 2.2 μs. How does an observer in the muon's frame explain the muon reaching Earth's surface?",
+   "options": [
+    "The muon's clock runs fast in its own frame.",
+    "The muon travels faster than light in its own frame.",
+    "The muon's lifetime is time dilated in its own frame.",
+    "The atmosphere is moving relative to the muon, so its thickness is length contracted."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-13",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "Muons travel at 0.995c (γ = 10.0). In the muon's frame, how thick is a 10 km layer of atmosphere?",
+   "options": [
+    "1.0 km",
+    "100 km",
+    "10 km",
+    "0.10 km"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-14",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "Why does the detection of muons at sea level provide evidence for special relativity?",
+   "options": [
+    "Muons travel faster than light in the atmosphere.",
+    "Far more muons reach sea level than classical physics predicts from their short lifetime.",
+    "Muons are detected at the same rate at all altitudes.",
+    "Muons have no mass, so they do not decay."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-15",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "An observer on Earth and an observer travelling with a muon analyse its journey through the atmosphere. On which quantity do they agree?",
+   "options": [
+    "The muon's lifetime",
+    "The thickness of the atmosphere",
+    "The speed of the muon relative to Earth",
+    "The time taken for the muon to reach the ground"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-16",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "At what speed would a metre ruler moving lengthwise be measured to be 60 cm long?",
+   "options": [
+    "0.60c",
+    "0.40c",
+    "0.36c",
+    "0.80c"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-17",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "A train with a proper length of 200 m travels at 0.60c through a tunnel with a proper length of 160 m. What is the train's length in the tunnel's frame?",
+   "options": [
+    "160 m, the same as the tunnel's length",
+    "250 m",
+    "200 m",
+    "128 m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-18",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "mcq",
+   "prompt": "A train with a proper length of 200 m travels at 0.60c through a tunnel with a proper length of 160 m. What is the tunnel's length in the train's frame?",
+   "options": [
+    "200 m",
+    "128 m",
+    "160 m",
+    "250 m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-19",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "written",
+   "prompt": "A spacecraft has a proper length of 120 m. Calculate its length as measured by an observer it passes at 0.90c.",
+   "model_answer": "γ = 1/√0.19 = 2.29. L = L₀/γ = 120/2.29 = 52 m.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-20",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "written",
+   "prompt": "An astronaut travelling at 0.95c measures the length of her own spacecraft. Explain whether she observes it to be contracted.",
+   "model_answer": "No. She is at rest relative to her spacecraft, so she measures its proper length. Length contraction is only observed for objects moving relative to the observer.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-21",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "written",
+   "prompt": "Muons produced 12 km above the ground travel at 0.98c and have a mean lifetime of 2.2 μs in their rest frame. Calculate the mean distance they travel in Earth's frame before decaying.",
+   "model_answer": "γ = 1/√(1 − 0.9604) = 1/√0.0396 = 5.03. Dilated lifetime = 5.03 × 2.2 μs = 11.1 μs. d = 0.98 × 3.0 × 10⁸ × 11.1 × 10⁻⁶ = 3.3 × 10³ m (3.3 km).",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-22",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "written",
+   "prompt": "A muon travels at 0.98c (γ = 5.03) relative to Earth. In the muon's frame, how thick is a 12 km layer of atmosphere?",
+   "model_answer": "L = L₀/γ = 12/5.03 = 2.4 km.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-23",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "written",
+   "prompt": "Explain how the detection of large numbers of muons at sea level is evidence for both time dilation and length contraction.",
+   "model_answer": "In Earth's frame, the muons' lifetimes are time dilated, so they live long enough to travel through the atmosphere. In the muons' frame, their lifetime is normal but the atmosphere is length contracted, so the distance is short enough to cover. Both frames predict the same observed result: many muons reach the ground.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-24",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "written",
+   "prompt": "A star is 8.0 light-years from Earth in Earth's frame. At what speed must an astronaut travel for her to measure the distance as 4.8 light-years?",
+   "model_answer": "L/L₀ = 4.8/8.0 = 0.60 = 1/γ, so 1 − v²/c² = 0.36 and v = 0.80c (2.4 × 10⁸ m/s).",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-25",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "written",
+   "prompt": "A spacecraft flies from Earth to the Moon. Identify which observer measures the proper length of the spacecraft and which measures the proper length of the Earth–Moon distance, explaining why.",
+   "model_answer": "The astronaut on the spacecraft measures the spacecraft's proper length, because the spacecraft is at rest in her frame. An observer on Earth measures the proper Earth–Moon distance, because Earth and the Moon are (approximately) at rest in that frame.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-3-c1",
+   "topic": "Special relativity",
+   "subtopic": "Length contraction and muon evidence",
+   "type": "written",
+   "prompt": "A muon has a mean lifetime of 2.2 µs in its own frame and travels at 0.995c. How far does it travel in one mean lifetime, as measured from Earth?",
+   "model_answer": "About 6.6 km",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-1",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "In the equation E = mc², where m is the rest mass of a body, the equation states that:",
+   "options": [
+    "a body at rest has energy in proportion to its mass",
+    "mass can only be converted to light",
+    "a body's energy depends only on its speed",
+    "energy can be created from nothing"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-2",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "What is the rest energy of an electron (mass 9.1 × 10⁻³¹ kg)?",
+   "options": [
+    "2.7 × 10⁻²² J",
+    "8.2 × 10⁻¹⁴ J",
+    "4.1 × 10⁻¹⁴ J",
+    "8.2 × 10⁻¹⁷ J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-3",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "An electron (rest energy 8.19 × 10⁻¹⁴ J) travels at 0.60c. What is its kinetic energy?",
+   "options": [
+    "1.5 × 10⁻¹⁴ J",
+    "1.0 × 10⁻¹³ J",
+    "2.0 × 10⁻¹⁴ J",
+    "8.2 × 10⁻¹⁴ J"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-4",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "Which expression gives the total energy of a particle of rest mass m moving with Lorentz factor γ?",
+   "options": [
+    "mc²",
+    "(γ − 1)mc²",
+    "½mv²",
+    "γmc²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-5",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "Which expression gives the relativistic kinetic energy of a particle of rest mass m?",
+   "options": [
+    "(γ − 1)mc²",
+    "γmc²",
+    "½γmv",
+    "mc²/γ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-6",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "The Sun radiates energy at a rate of about 3.8 × 10²⁶ W. At what rate does the Sun's mass decrease as a result?",
+   "options": [
+    "1.3 × 10¹⁸ kg/s",
+    "4.2 × 10⁹ kg/s",
+    "3.4 × 10⁴³ kg/s",
+    "4.2 × 10⁶ kg/s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-7",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "In a nuclear fission reaction, the total mass of the products compared with the total mass of the reactants is:",
+   "options": [
+    "larger, because energy is absorbed",
+    "exactly the same, because mass is always conserved",
+    "smaller, with the mass difference released as energy",
+    "smaller, with the lost mass converted into extra neutrons"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-8",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "How much work must be done to accelerate a proton (mass 1.67 × 10⁻²⁷ kg) from rest to 0.80c?",
+   "options": [
+    "4.8 × 10⁻¹¹ J",
+    "2.5 × 10⁻¹⁰ J",
+    "1.5 × 10⁻¹⁰ J",
+    "1.0 × 10⁻¹⁰ J"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-9",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "Why does the classical formula Ek = ½mv² fail for particles moving close to the speed of light?",
+   "options": [
+    "It underestimates the energy, because the true energy required approaches infinity as v approaches c.",
+    "It overestimates the energy, because mass decreases at high speeds.",
+    "It gives the correct energy but the wrong direction.",
+    "It only fails for particles with no charge."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-10",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "A proton has a rest energy of 938 MeV. What is its total energy when it travels at 0.60c?",
+   "options": [
+    "235 MeV",
+    "1.17 GeV",
+    "750 MeV",
+    "938 MeV"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-11",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "An electron and a positron, each with mass 9.1 × 10⁻³¹ kg, annihilate while at rest. How much energy is released?",
+   "options": [
+    "8.2 × 10⁻¹⁴ J",
+    "4.1 × 10⁻¹⁴ J",
+    "1.6 × 10⁻¹³ J",
+    "3.3 × 10⁻¹³ J"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-12",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "A cup of hot coffee cools down on a bench. According to mass–energy equivalence, which statement is correct?",
+   "options": [
+    "Its mass stays exactly the same, because only nuclear reactions change mass.",
+    "Its mass increases as it cools.",
+    "Its mass decreases by about 1%.",
+    "Its mass decreases very slightly, by an amount too small to measure."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-13",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "In the Sun, about 0.7% of the mass of hydrogen is converted to energy when it fuses to form helium. How much energy is released when 1.0 kg of hydrogen fuses?",
+   "options": [
+    "6.3 × 10¹⁴ J",
+    "9.0 × 10¹⁶ J",
+    "6.3 × 10¹¹ J",
+    "2.1 × 10⁶ J"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-14",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "An electron gains kinetic energy equal to its rest energy. What is its Lorentz factor?",
+   "options": [
+    "1",
+    "2",
+    "1.41",
+    "4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-15",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "An electron (rest energy 0.511 MeV) is accelerated until γ = 3.0. What is its kinetic energy?",
+   "options": [
+    "1.53 MeV",
+    "0.511 MeV",
+    "1.02 MeV",
+    "0.170 MeV"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-16",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "If 1.0 g of mass were converted completely into energy, how much energy would be released?",
+   "options": [
+    "9.0 × 10¹⁶ J",
+    "3.0 × 10⁵ J",
+    "9.0 × 10¹⁰ J",
+    "9.0 × 10¹³ J"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-17",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "Protons in a particle accelerator are already travelling at 0.999c. More energy is supplied to them. Which statement is correct?",
+   "options": [
+    "Their total energy increases greatly while their speed increases only slightly.",
+    "Their speed increases in proportion to the energy supplied, exceeding c.",
+    "Their energy stays the same, because they cannot go faster.",
+    "Their rest mass increases while their kinetic energy stays the same."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-18",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "The fission of one uranium-235 nucleus releases about 3.2 × 10⁻¹¹ J (200 MeV). What mass is converted into energy in one fission?",
+   "options": [
+    "1.1 × 10⁻¹⁹ kg",
+    "3.6 × 10⁻²⁸ kg",
+    "2.9 × 10⁶ kg",
+    "3.6 × 10⁻²⁵ kg"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-19",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "written",
+   "prompt": "The Loy Yang power stations in the Latrobe Valley produce about 2.2 GW of electrical power. If this energy came entirely from converting mass, how much mass would be converted each day?",
+   "model_answer": "E = Pt = 2.2 × 10⁹ × 86 400 = 1.9 × 10¹⁴ J. m = E/c² = 1.9 × 10¹⁴/9.0 × 10¹⁶ = 2.1 × 10⁻³ kg (about 2.1 g).",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-20",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "written",
+   "prompt": "An electron (mass 9.1 × 10⁻³¹ kg) travels at 0.80c. Calculate its total energy and its kinetic energy.",
+   "model_answer": "mc² = 8.19 × 10⁻¹⁴ J and γ = 1.67. Total energy E = γmc² = 1.67 × 8.19 × 10⁻¹⁴ = 1.37 × 10⁻¹³ J. Ek = E − mc² = 5.5 × 10⁻¹⁴ J.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-21",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "written",
+   "prompt": "Using the relativistic kinetic energy equation, explain why an object with mass can never reach the speed of light.",
+   "model_answer": "Ek = (γ − 1)mc², and γ = 1/√(1 − v²/c²) approaches infinity as v approaches c. So an infinite amount of energy would be needed to reach c, which is impossible.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-22",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "written",
+   "prompt": "Explain why, at everyday speeds, the classical kinetic energy ½mv² gives practically the same result as the relativistic kinetic energy (γ − 1)mc².",
+   "model_answer": "When v is much less than c, γ ≈ 1 + ½v²/c². Then (γ − 1)mc² ≈ ½(v²/c²)mc² = ½mv². So the two formulas agree at low speeds, and differ only near c.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-23",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "written",
+   "prompt": "A proton (rest energy 938 MeV) is given 938 MeV of kinetic energy. Find its Lorentz factor and its speed.",
+   "model_answer": "Ek = (γ − 1)mc² = mc², so γ = 2. 1 − v²/c² = 0.25, so v = √0.75 c = 0.866c (2.6 × 10⁸ m/s).",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-24",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "written",
+   "prompt": "Explain, using mass–energy equivalence, where the energy released by nuclear fusion in the Sun comes from.",
+   "model_answer": "The total mass of the helium nucleus (and other products) is less than the total mass of the hydrogen nuclei that fused. This mass difference Δm is converted into energy according to E = Δmc², released mainly as kinetic energy of particles and as radiation.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-25",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "written",
+   "prompt": "An electron's total energy is three times its rest energy. Calculate its speed.",
+   "model_answer": "γ = 3, so 1 − v²/c² = 1/9 and v = √(8/9) c = 0.943c = 2.83 × 10⁸ m/s.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-4-c1",
+   "topic": "Special relativity",
+   "subtopic": "Mass–energy equivalence",
+   "type": "mcq",
+   "prompt": "The Sun radiates about 3.8 × 10²⁶ J every second. How much mass does it lose each second?",
+   "options": [
+    "About 4.2 × 10⁹ kg",
+    "About 1.3 × 10¹⁸ kg",
+    "About 3.8 × 10²⁶ kg",
+    "About 1.3 × 10⁹ kg"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-1",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "What is the SI unit of magnetic flux?",
+   "options": [
+    "weber (Wb)",
+    "tesla (T)",
+    "tesla per square metre (T m⁻²)",
+    "henry (H)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-2",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "A flat loop of area 0.020 m² sits perpendicular to a uniform magnetic field of 0.50 T. What is the magnetic flux through the loop?",
+   "options": [
+    "0.025 Wb",
+    "0.0010 Wb",
+    "0.010 Wb",
+    "25 Wb"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-3",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "A loop is oriented so that its plane is parallel to a uniform magnetic field of strength B. If the loop has area A, the flux through it is",
+   "options": [
+    "BA",
+    "BA/2",
+    "zero",
+    "BA/√2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-4",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "written",
+   "prompt": "Define magnetic flux and state the equation used to calculate it for a flat loop in a uniform field.",
+   "model_answer": "Magnetic flux is a measure of the total magnetic field passing through an area. Φ = B⊥A, where B⊥ is the component of the magnetic field perpendicular to the area A; it is measured in webers (Wb).",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "patches": {
+    "specialist-2022-mc-4": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local copy of the 2022 Specialist Maths Exam 2 report (VCAA docx) shows Section A Q4 as redacted (\"This question has been redacted following the findings of the Independent Review\"). No correct answer or % choosing is printed, so pct_correct 61.0 cannot be confirmed.",
+      "key_unconfirmed": true,
+      "key_note": "Correct answer is blank in the report (Q4 redacted), so the key cannot be confirmed from the text."
+    },
+    "specialist-2022-mc-19": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local copy of the 2022 Specialist Maths Exam 2 report (VCAA docx) shows Section A Q19 as redacted (\"This question has been redacted following the findings of the Independent Review\"). No correct answer or % choosing is printed, so pct_correct 53.0 cannot be confirmed.",
+      "key_unconfirmed": true,
+      "key_note": "Correct answer is blank in the report (Q19 redacted), so the key cannot be confirmed from the text."
+    }
+  }
+}

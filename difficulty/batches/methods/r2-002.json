@@ -1,0 +1,805 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-2-3-24",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "For the Ferris wheel with height h(t) = 20 − 18cos(πt/10) metres after t minutes, how long does one full rotation take?",
+   "options": [
+    "40 minutes",
+    "20 minutes",
+    "10 minutes",
+    "π/10 minutes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-25",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "written",
+   "prompt": "A Ferris wheel's height is h(t) = 20 − 18cos(πt/10) metres after t minutes. Find the first time the height is 29 m.",
+   "model_answer": "t = 20/3 ≈ 6.67 minutes",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-c1",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "For \\(f(x) = 3\\sin\\left(2x - \\frac{\\pi}{3}\\right) + 1\\), the period and range are:",
+   "options": [
+    "Period \\(2\\pi\\), range \\([-2, 4]\\)",
+    "Period \\(\\pi\\), range \\([-2, 4]\\)",
+    "Period \\(\\pi\\), range \\([-3, 3]\\)",
+    "Period \\(\\frac{\\pi}{2}\\), range \\([-2, 4]\\)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-1",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "What is the exact value of sin(π/3)?",
+   "options": [
+    "1/√2",
+    "√3/2",
+    "1/2",
+    "√3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-2",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "What is the exact value of cos(5π/6)?",
+   "options": [
+    "−√3/2",
+    "√3/2",
+    "1/2",
+    "−1/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-3",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "What is the exact value of tan(3π/4)?",
+   "options": [
+    "−√3",
+    "√3",
+    "−1",
+    "1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-4",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "written",
+   "prompt": "Solve 2sin(2x) = 1 for x ∈ [0, 2π].",
+   "model_answer": "x = π/12, 5π/12, 13π/12, 17π/12",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-5",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "What is the exact value of sin(7π/6)?",
+   "options": [
+    "1/2",
+    "−1/2",
+    "−√3/2",
+    "√3/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-6",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "What is the exact value of cos(−π/4)?",
+   "options": [
+    "√2/2",
+    "−√2/2",
+    "−1/2",
+    "1/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-7",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "written",
+   "prompt": "Find the general solution of cos(3x) = −½.",
+   "model_answer": "x = 2kπ/3 ± 2π/9, k ∈ Z",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-8",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "What is the exact value of tan(−π/3)?",
+   "options": [
+    "−√3",
+    "√3",
+    "1/√3",
+    "−1/√3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-9",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "If sin(θ) = 0.6, then sin(π + θ) equals",
+   "options": [
+    "0.8",
+    "−0.8",
+    "−0.6",
+    "0.6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-10",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "If cos(θ) = 0.3, then cos(2π − θ) equals",
+   "options": [
+    "0.3",
+    "0.7",
+    "−0.7",
+    "−0.3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-11",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "written",
+   "prompt": "Solve sin²(x) = ¾ for x ∈ [0, 2π].",
+   "model_answer": "x = π/3, 2π/3, 4π/3, 5π/3",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-12",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "If sin(x) = 4/5 and x ∈ (π/2, π), then cos(x) equals",
+   "options": [
+    "5/4",
+    "3/5",
+    "−4/5",
+    "−3/5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-13",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "Solve sin(x) = ½ for x ∈ [0, 2π].",
+   "options": [
+    "x = π/3, 2π/3",
+    "x = π/6, 7π/6",
+    "x = π/6, 5π/6",
+    "x = π/6, 11π/6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-14",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "written",
+   "prompt": "Find the exact value of sin(5π/4) + cos(5π/3).",
+   "model_answer": "(1 − √2)/2",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-15",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "Solve cos(x) = −½ for x ∈ [0, 2π].",
+   "options": [
+    "x = 2π/3, 5π/3",
+    "x = 2π/3, 4π/3",
+    "x = π/3, 5π/3",
+    "x = 4π/3, 5π/3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-16",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "Solve tan(x) = √3 for x ∈ [0, 2π].",
+   "options": [
+    "x = π/6, 7π/6",
+    "x = π/3, 5π/3",
+    "x = π/3, 2π/3",
+    "x = π/3, 4π/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-17",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "The general solution of sin(x) = 0 is",
+   "options": [
+    "x = π/2 + kπ, k ∈ Z",
+    "x = 2kπ, k ∈ Z",
+    "x = kπ, k ∈ Z",
+    "x = π/2 + 2kπ, k ∈ Z"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-18",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "written",
+   "prompt": "Solve tan(2x) = −1 for x ∈ [0, π].",
+   "model_answer": "x = 3π/8, 7π/8",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-19",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "The general solution of cos(x) = √3/2 is",
+   "options": [
+    "x = 2kπ ± π/6, k ∈ Z",
+    "x = kπ ± π/6, k ∈ Z",
+    "x = kπ + π/6, k ∈ Z",
+    "x = 2kπ ± π/3, k ∈ Z"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-20",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "The general solution of tan(x) = 1 is",
+   "options": [
+    "x = π/4 + kπ/2, k ∈ Z",
+    "x = π/4 + kπ, k ∈ Z",
+    "x = ±π/4 + 2kπ, k ∈ Z",
+    "x = π/4 + 2kπ, k ∈ Z"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-21",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "written",
+   "prompt": "Given cos(θ) = −5/13 and θ ∈ (π, 3π/2), find the exact values of sin(θ) and tan(θ).",
+   "model_answer": "sin(θ) = −12/13, tan(θ) = 12/5",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-22",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "The general solution of sin(2x) = √3/2 is",
+   "options": [
+    "x = π/6 + 2kπ or x = π/3 + 2kπ, k ∈ Z",
+    "x = π/6 + kπ or x = π/3 + kπ, k ∈ Z",
+    "x = π/6 + kπ/2, k ∈ Z",
+    "x = π/3 + 2kπ or x = 2π/3 + 2kπ, k ∈ Z"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-23",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "Solve 2cos(x) + √2 = 0 for x ∈ [0, 2π].",
+   "options": [
+    "x = π/4, 7π/4",
+    "x = π/4, 3π/4",
+    "x = 3π/4, 7π/4",
+    "x = 3π/4, 5π/4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-24",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "mcq",
+   "prompt": "Solve sin(x) = cos(x) for x ∈ [0, 2π].",
+   "options": [
+    "x = π/4, 7π/4",
+    "x = π/4 only",
+    "x = π/4, 3π/4",
+    "x = π/4, 5π/4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-25",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "written",
+   "prompt": "Find the general solution of √3 sin(x) = cos(x).",
+   "model_answer": "x = π/6 + kπ, k ∈ Z",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-4-c1",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exact values and general solutions",
+   "type": "written",
+   "prompt": "Find the general solution of \\(2\\cos(2x) = \\sqrt{3}\\).",
+   "model_answer": "\\(x = k\\pi \\pm \\dfrac{\\pi}{12}\\), \\(k \\in \\mathbb{Z}\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-1",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "What is the maximal (implied) domain of f(x) = √(4 − 2x)?",
+   "options": [
+    "x ≤ 2",
+    "x ≥ 2",
+    "x ≤ 4",
+    "x < 2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-2",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "What is the maximal domain of f(x) = log_{e}(x − 3)?",
+   "options": [
+    "[3, ∞)",
+    "(3, ∞)",
+    "(−3, ∞)",
+    "(0, ∞)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-3",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "What is the range of f: R → R, f(x) = x² − 6x + 11?",
+   "options": [
+    "[11, ∞)",
+    "[3, ∞)",
+    "[2, ∞)",
+    "(2, ∞)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-4",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "written",
+   "prompt": "State the maximal domain and the range of f(x) = √(9 − x²).",
+   "model_answer": "Domain [−3, 3]; range [0, 3].",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-5",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "What is the range of f: R → R, f(x) = 2e^(−x) + 1?",
+   "options": [
+    "[1, ∞)",
+    "(2, ∞)",
+    "R",
+    "(1, ∞)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-6",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "What is the maximal domain of f(x) = 1/(x² − 9)?",
+   "options": [
+    "R \\ {−3, 3}",
+    "R \\ {3}",
+    "R \\ {9}",
+    "(−3, 3)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-7",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "What is the range of f: [−1, 2] → R, f(x) = x²?",
+   "options": [
+    "[1, 4]",
+    "[0, 4]",
+    "[−1, 4]",
+    "[0, 2]"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-8",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "written",
+   "prompt": "Let f(x) = x − 1 and g(x) = x². Find f(g(x)) and g(f(x)) and state whether they are equal.",
+   "model_answer": "f(g(x)) = x² − 1 and g(f(x)) = (x − 1)² = x² − 2x + 1. They are not equal (e.g. at x = 1 they give 0 and 0, but at x = 2 they give 3 and 1).",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-9",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "If f(x) = x² + 1 and g(x) = 2x − 3, then f(g(x)) is equal to",
+   "options": [
+    "2x² − 1",
+    "4x² + 10",
+    "4x² − 12x + 10",
+    "4x² − 12x + 8"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-10",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "If f(x) = x² + 1 and g(x) = 2x − 3, the value of g(f(2)) is",
+   "options": [
+    "2",
+    "5",
+    "10",
+    "7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-11",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = √x and g(x) = x − 4. The maximal domain of h(x) = f(g(x)) is",
+   "options": [
+    "[4, ∞)",
+    "[0, ∞)",
+    "[−4, ∞)",
+    "R"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-12",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "written",
+   "prompt": "Let f: [0, ∞) → R, f(x) = √x and g: R → R, g(x) = x + 2. Explain why g(f(x)) is defined, and state its rule, domain and range.",
+   "model_answer": "ran f = [0, ∞) ⊆ R = dom g, so g∘f is defined. g(f(x)) = √x + 2, domain [0, ∞), range [2, ∞).",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-13",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "Let g: (0, ∞) → R, g(x) = log_{e}(x) and f: D → R, f(x) = x². For g(f(x)) to be defined, which of the following could be D?",
+   "options": [
+    "R",
+    "R \\ {0}",
+    "[0, ∞)",
+    "(−1, 1)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-14",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "If f(x) = e^x and g(x) = x², then g(f(x)) is equal to",
+   "options": [
+    "e^(x²)",
+    "2e^x",
+    "e^(2x)",
+    "e^(x + 2)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-15",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "If f(x) = e^x and g(x) = x², both with domain R, what is the range of f(g(x))?",
+   "options": [
+    "(0, ∞)",
+    "[0, ∞)",
+    "(1, ∞)",
+    "[1, ∞)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-16",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "written",
+   "prompt": "Find the maximal domain of f(x) = log_{e}(5 − x) + √(x + 2).",
+   "model_answer": "[−2, 5)",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-17",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "What is the maximal domain of f(x) = log_{e}(x² − 4x)?",
+   "options": [
+    "(−∞, 0) ∪ (4, ∞)",
+    "(0, 4)",
+    "(4, ∞)",
+    "[0, 4]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-18",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "What is the range of f(x) = 3 − √(x + 1) over its maximal domain?",
+   "options": [
+    "[3, ∞)",
+    "(−∞, 3]",
+    "(−∞, 1]",
+    "R"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-19",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "What is the range of f(x) = 1/(x − 2) + 3 over its maximal domain?",
+   "options": [
+    "R \\ {2}",
+    "R \\ {−3}",
+    "R \\ {3}",
+    "(3, ∞)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-20",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "written",
+   "prompt": "Express h(x) = (2x + 1)³ as a composite h(x) = f(g(x)), stating the rules for f and g.",
+   "model_answer": "g(x) = 2x + 1 and f(x) = x³, so h(x) = f(g(x)).",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-21",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "If f(x) = 3x − 2, then f(f(x)) is equal to",
+   "options": [
+    "9x − 4",
+    "9x² − 12x + 4",
+    "6x − 4",
+    "9x − 8"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-22",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "What is the range of f: (1, e³] → R, f(x) = log_{e}(x)?",
+   "options": [
+    "(0, 3]",
+    "[0, 3]",
+    "(1, 3]",
+    "(0, e³]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-23",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "Which one of the following functions is one-to-one?",
+   "options": [
+    "f: R → R, f(x) = x²",
+    "f: R → R, f(x) = x³",
+    "f: [0, 2π] → R, f(x) = cos(x)",
+    "f: R → R, f(x) = |x|"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-24",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "written",
+   "prompt": "Let f(x) = e^(2x) and g: (0, ∞) → R, g(x) = log_{e}(x). Find the rule, domain and range of f(g(x)).",
+   "model_answer": "f(g(x)) = e^(2 log_{e}(x)) = e^(log_{e}(x²)) = x², with domain (0, ∞) and range (0, ∞).",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-25",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "written",
+   "prompt": "Find the range of f: [−3, 1] → R, f(x) = −2(x + 1)² + 5.",
+   "model_answer": "[−3, 5]",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-1-c1",
+   "topic": "Algebra of functions",
+   "subtopic": "Domain, range and composite functions",
+   "type": "mcq",
+   "prompt": "Let \\(f(x) = \\sqrt{x - 1}\\) and \\(g(x) = 3 - x^2\\). The maximal domain of \\(f \\circ g\\) is:",
+   "options": [
+    "\\([1, \\infty)\\)",
+    "\\((-\\infty, \\sqrt{3}]\\)",
+    "\\([-\\sqrt{2}, \\sqrt{2}]\\)",
+    "\\([-\\sqrt{3}, \\sqrt{3}]\\)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-2-1",
+   "topic": "Algebra of functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "If f(x) = 3x − 6, then f⁻¹(x) is",
+   "options": [
+    "x/3 − 6",
+    "3x + 6",
+    "(x + 6)/3",
+    "(x − 6)/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-2-2",
+   "topic": "Algebra of functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f: R → R, f(x) = e^x + 2. The rule of the inverse function is",
+   "options": [
+    "f⁻¹(x) = log_{e}(x) − 2",
+    "f⁻¹(x) = log_{e}(x + 2)",
+    "f⁻¹(x) = e^(x − 2)",
+    "f⁻¹(x) = log_{e}(x − 2)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-2-3",
+   "topic": "Algebra of functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f: (0, ∞) → R, f(x) = log_{e}(2x). The rule of f⁻¹ is",
+   "options": [
+    "f⁻¹(x) = e^x/2",
+    "f⁻¹(x) = 2e^x",
+    "f⁻¹(x) = e^(x/2)",
+    "f⁻¹(x) = e^(2x)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-2-4",
+   "topic": "Algebra of functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Find the rule and domain of the inverse of f: (−∞, 2] → R, f(x) = (x − 2)².",
+   "model_answer": "f⁻¹: [0, ∞) → R, f⁻¹(x) = 2 − √x.",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-2-5",
+   "topic": "Algebra of functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f: [1, ∞) → R, f(x) = (x − 1)². The inverse function is",
+   "options": [
+    "f⁻¹: [0, ∞) → R, f⁻¹(x) = 1 − √x",
+    "f⁻¹: [0, ∞) → R, f⁻¹(x) = 1 + √x",
+    "f⁻¹: [0, ∞) → R, f⁻¹(x) = √x − 1",
+    "f⁻¹: [−1, ∞) → R, f⁻¹(x) = √(x + 1)"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

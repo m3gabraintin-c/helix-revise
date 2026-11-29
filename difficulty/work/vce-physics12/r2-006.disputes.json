@@ -1,0 +1,77 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-006.json",
+ "disputes": [
+  {
+   "id": "physics12a2-abg-26",
+   "a": {
+    "id": "physics12a2-abg-26",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q2"
+    ],
+    "basis": "Positive alpha deflects toward the negative plate; field-direction analogue scored 92%."
+   },
+   "b": {
+    "id": "physics12a2-abg-26",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q1"
+    ],
+    "basis": "Alpha is positive so deflects toward the negative plate; the toward-positive distractor is a common sign error, and no radiation-specific stat exists."
+   }
+  },
+  {
+   "id": "physics12a2-nff-5",
+   "a": {
+    "id": "physics12a2-nff-5",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Steady-state neutron count; two-to-three distractor is tempting; no pack match."
+   },
+   "b": {
+    "id": "physics12a2-nff-5",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Exactly one neutron per fission for steady power; 'two to three' is a common distractor."
+   }
+  },
+  {
+   "id": "physics12a2-cpd-3",
+   "a": {
+    "id": "physics12a2-cpd-3",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conventional current direction recall; electron-flow distractor is common; no pack match."
+   },
+   "b": {
+    "id": "physics12a2-cpd-3",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conventional current direction outside the cell is a known misconception, and two options are close."
+   }
+  },
+  {
+   "id": "vce-physics12-cp-c1",
+   "a": {
+    "id": "vce-physics12-cp-c1",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two-part charge and electron count needing elementary charge; no pack match."
+   },
+   "b": {
+    "id": "vce-physics12-cp-c1",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Q = It then divide by e; one conversion step from minutes to seconds."
+   }
+  }
+ ]
+}

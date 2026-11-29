@@ -1,0 +1,532 @@
+{
+ "items": [
+  {
+   "id": "chem12a3-cd-9",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit conversion from ug/L to ppb with a 1000-fold distractor; no close verified analogue."
+  },
+  {
+   "id": "chem12a3-cd-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Two-step mass-to-concentration calculation with a mL-to-L conversion; analogues on mass-to-moles (70%) and titration concentration (45%)."
+  },
+  {
+   "id": "chem12a3-cd-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Single-step dilution C1V1=C2V2 in MCQ form; the verified dilution-type item scored 37% but tests a harder reading task."
+  },
+  {
+   "id": "chem12a3-cd-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Ion concentration from a formula unit (CaCl2 gives two Cl-); the ion-ratio analogue scored 30%."
+  },
+  {
+   "id": "chem12a3-cd-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Two-step dilution solving for final volume then subtracting the stock volume; the 80 mL distractor catches incomplete working."
+  },
+  {
+   "id": "chem12a3-cd-14",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of volumetric flask for a standard solution; the answer is clear to a Year 11 student."
+  },
+  {
+   "id": "chem12a3-cd-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mass from concentration and volume needs n=cV, m=nM and a mL conversion; mass-to-moles analogue scored 70%."
+  },
+  {
+   "id": "chem12a3-cd-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Volume percent from a volume ratio with a mL conversion; the percentage-composition analogue scored 27%."
+  },
+  {
+   "id": "chem12a3-cd-17",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dilution factor as a ratio of volumes; a simple definition with no verified analogue."
+  },
+  {
+   "id": "chem12a3-cd-18",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multi-step ppm calculation with L-to-kg conversion and mass unit changes; no verified analogue."
+  },
+  {
+   "id": "chem12a3-cd-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "One-step mol-to-g conversion with molar mass; the mass-moles analogue scored 70%, discounted for the reverse direction."
+  },
+  {
+   "id": "chem12a3-cd-20",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual point that the amount of solute is conserved on dilution; distractors are easy to reject."
+  },
+  {
+   "id": "chem12a3-cd-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Mixing solutions needs total moles over total volume; the 0.500 mol/L sum distractor catches the common error."
+  },
+  {
+   "id": "chem12a3-cd-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Converting g/L to mol/L with molar mass; the mass-moles analogue scored 70%, lowered for the unit change."
+  },
+  {
+   "id": "chem12a3-cd-23",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Solving C1V1=C2V2 for the stock volume; the dilution-type analogue scored 37%, while this is a direct one-step rearrangement."
+  },
+  {
+   "id": "chem12a3-cd-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Two-step n=cV then m=nM over 2 marks; analogues scored 60% (moles from concentration) and 75% (mass to moles)."
+  },
+  {
+   "id": "chem12a3-cd-25",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Mol/L to mg/L to ppm conversion over 2 marks; the moles-from-concentration analogue scored 60%, but unit conversion is harder."
+  },
+  {
+   "id": "chem12a3-cd-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Dissociation equation plus two ion concentrations over 3 marks; the ion-ratio analogue scored 30%."
+  },
+  {
+   "id": "chem12a3-cd-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Three steps (moles, total volume, concentration) over 3 marks; the moles-from-concentration analogue scored 60%."
+  },
+  {
+   "id": "chem12a3-cd-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8b"
+   ],
+   "basis": "Two explanatory points on volumetric flask use and two-stage dissolution; the two-point analogue scored 50%."
+  },
+  {
+   "id": "chem12a3-cd-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q9bii"
+   ],
+   "basis": "Dilution volume plus a described procedure over 3 marks; the procedure-writing analogue scored 17%, though the calculation is simple."
+  },
+  {
+   "id": "chem12a3-cd-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Dilution then two ion concentrations for MgCl2 over 3 marks; the ion-ratio analogue scored 30%."
+  },
+  {
+   "id": "chem12a3-cd-31",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mass-to-ppm for a 1.5 L sample; the trap is unit handling, with no verified analogue."
+  },
+  {
+   "id": "vce-chem12-cd-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Two separate calculations (dilution and ppm) packed into one mark; the dilution analogue scored 37%."
+  },
+  {
+   "id": "chem12a3-sl-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mass to moles, mole ratio, then moles to mass in MCQ form; the CO2-from-combustion analogue scored 55%."
+  },
+  {
+   "id": "chem12a3-sl-2",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Limiting reactant from masses needs two conversions and a ratio check; the stoichiometric-ratio analogue scored 55%."
+  },
+  {
+   "id": "chem12a3-sl-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Limiting reactant with a 2:1 ratio before finding H2 moles; the ratio analogue scored 55%, but the extra limiting step lowers it."
+  },
+  {
+   "id": "chem12a3-sl-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Percentage yield from two given masses; the percentage calculation analogue scored 67%."
+  },
+  {
+   "id": "chem12a3-sl-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Mole ratio of CO to Fe (3:2) from a balanced equation; the ratio analogue scored 55%."
+  },
+  {
+   "id": "chem12a3-sl-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q5bii"
+   ],
+   "basis": "Four marks across limiting reactant, precipitate mass and excess ion; the multi-step analogue scored 60%."
+  },
+  {
+   "id": "chem12a3-sl-7",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q5bii"
+   ],
+   "basis": "Four marks: limiting reactant from a 1:2 ratio, then CO2 mass; the multi-step analogue scored 60%."
+  },
+  {
+   "id": "chem12a3-sl-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8b"
+   ],
+   "basis": "Two recall reasons for a lower-than-theoretical yield; the two-point recall analogue scored 50%, but the content is familiar."
+  },
+  {
+   "id": "chem12a3-sl-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Mole ratio of H2 to NH3 (3:2) then the amount formed; the ratio analogue scored 55%."
+  },
+  {
+   "id": "chem12a3-sl-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Mass to moles, mole ratio, then moles to mass for MgO in MCQ; three steps."
+  },
+  {
+   "id": "chem12a3-sl-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2c"
+   ],
+   "basis": "Ratio plus molar volume to get litres of O2; the gas-amount-from-volume analogue scored 40%."
+  },
+  {
+   "id": "chem12a3-sl-12",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual definition of a limiting reactant; the correct option is clear."
+  },
+  {
+   "id": "chem12a3-sl-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Single percentage-yield calculation to find actual mass; the percentage analogue scored 67%."
+  },
+  {
+   "id": "chem12a3-sl-14",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Limiting reactant with a 2:3 ratio, where the excess Al is easy to misjudge; ratio analogue scored 55%."
+  },
+  {
+   "id": "chem12a3-sl-15",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Identifying the limiting reactant then the excess left over; the ratio analogue scored 55%, but there are two steps."
+  },
+  {
+   "id": "chem12a3-sl-16",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Titration with a 1:2 acid-base ratio in MCQ form; the titration analogue scored 45%."
+  },
+  {
+   "id": "chem12a3-sl-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "1:1 precipitation then mass from moles with molar mass; the mass-moles analogue scored 70%."
+  },
+  {
+   "id": "chem12a3-sl-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gas volume ratio from a balanced equation at constant conditions; no verified analogue."
+  },
+  {
+   "id": "chem12a3-sl-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Diagnosing a yield above 100% needs reasoning about experimental error; the error-reasoning analogue scored 62%."
+  },
+  {
+   "id": "chem12a3-sl-20",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that coefficients give mole ratios; the distractors are easy to reject."
+  },
+  {
+   "id": "chem12a3-sl-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2018-wr-Q2c"
+   ],
+   "basis": "Mass to moles then a 1:1 molar volume conversion; analogues scored 70% and 40%."
+  },
+  {
+   "id": "chem12a3-sl-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8b"
+   ],
+   "basis": "Two-point explanation of why the limiting reactant caps product; the two-point analogue scored 50%."
+  },
+  {
+   "id": "chem12a3-sl-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Three steps (mass to moles, 2:1 ratio, mass) over 3 marks; the mass-to-moles analogue scored 75%."
+  },
+  {
+   "id": "chem12a3-sl-24",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Four marks: limiting reactant check with ratio then H2 volume; the moles-from-concentration analogue scored 60%."
+  },
+  {
+   "id": "chem12a3-sl-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Theoretical mass from moles then percentage yield over 3 marks; the percentage analogue scored 67%."
+  },
+  {
+   "id": "chem12a3-sl-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8b"
+   ],
+   "basis": "Explaining why mass-based reasoning fails needs two linked points; the two-point analogue scored 50%."
+  },
+  {
+   "id": "chem12a3-sl-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Three steps (mass to moles of ethanol, 1:3 ratio, molar volume) over 3 marks; the mass-to-moles analogue scored 77%."
+  },
+  {
+   "id": "chem12a3-sl-28",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q5bii"
+   ],
+   "basis": "Four marks: limiting reactant, precipitate mass and remaining Pb2+ in total volume; the multi-step analogue scored 60%."
+  },
+  {
+   "id": "chem12a3-sl-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8ci"
+   ],
+   "basis": "Back-calculation through percentage yield, a 1:1 ratio and molar mass over 3 marks; the mass-from-energy analogue scored 45%."
+  },
+  {
+   "id": "chem12a3-sl-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Limiting reactant identification with a 2:1 ratio, then NaCl mass over 3 marks; the ratio analogue scored 55%."
+  },
+  {
+   "id": "chem12a3-sl-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Equation, moles and percentage yield over 3 marks; the stoichiometry analogue scored 55%."
+  },
+  {
+   "id": "vce-chem12-sl-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "One mark combining limiting reactant and water mass; the ratio analogue scored 55%, with the extra step lowering it."
+  },
+  {
+   "id": "chem12a3-gl-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Volume from amount needs recall of SLC molar volume (24.8 L/mol); the ideal-gas amount analogue scored 67%."
+  },
+  {
+   "id": "chem12a3-gl-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii"
+   ],
+   "basis": "Boyle's law pressure calculation with an inverse ratio; the gas-pressure analogue scored 60%."
+  },
+  {
+   "id": "chem12a3-gl-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q17",
+    "chem-2018-wr-Q8bii"
+   ],
+   "basis": "Ideal gas law with kPa-to-Pa and L-to-m3 conversions; analogues scored 67% and 60%, lowered for unit demands."
+  },
+  {
+   "id": "chem12a3-gl-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Charles's law requiring Kelvin conversion; the analogue flagged temperature-to-kelvin slips and scored 75%."
+  }
+ ]
+}

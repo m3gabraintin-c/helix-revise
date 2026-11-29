@@ -1,0 +1,600 @@
+{
+ "batch": "difficulty/batches/vce-english34/r3-002.json",
+ "items": [
+  {
+   "id": "vce-english34-educated-c2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-option MCQ with a clearly signposted answer and implausible distractors; no relevant verified statistic for Educated MCQs.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-c3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-option MCQ where the transformation answer is clearly the only thematic choice; no relevant verified statistic.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-c4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark open explanation of how a landscape is used, needing symbolic reading; verified EAL one-mark explain-the-language items average about 30 to 45 per cent.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-c5",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark explanation of narrative tone and its effect, which is abstract; verified EAL explain-the-effect items sit around 25 to 30 per cent.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-cc1",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: 4-option MCQ with three distractors that are clearly off (proving family lying, humour, fiction). Correct option is the longest and carries two effects, which gives some test-wise cue but needs a close reading of credibility. Judge B (80) overrates the distractor closeness; Judge A (60) underweights how clear the distractors are. No verified MCQ statistic in the pack.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-educated-e1",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Expected mean across a 3-mark plan and a 10-mark analytical essay; the essay matches the verified 10-mark analytical essay mean of 56 per cent, while the plan part has no close match.",
+   "judges": {
+    "a": [
+     53,
+     "medium"
+    ],
+    "b": [
+     56,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-e2",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "3-mark contention and topic sentence plan with a nuanced model answer; the verified 10-mark analytical essay mean of 56 per cent is the nearest same-area evidence.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-ec1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "A one-mark contention with three topic sentences on a harder arguable topic; the nearest same-area evidence is the verified analytical essay mean of 56 per cent, adjusted down for difficulty.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-arg-t1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1bi",
+    "english-2020-eal-C1a",
+    "english-2020-eal-C1f"
+   ],
+   "basis": "Four-option technique identification with an obvious inclusive pronoun; same Section C area as verified EAL persuasive-language items.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-arg-t2",
+   "p": 89,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1bi",
+    "english-2020-eal-C1a",
+    "english-2020-eal-C1f"
+   ],
+   "basis": "Four-option identification of a rhetorical question, which is very recognisable; same Section C area as verified EAL items.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-arg-t3",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1bi",
+    "english-2020-eal-C1a",
+    "english-2020-eal-C1f"
+   ],
+   "basis": "Identifying an anecdote and its purpose, with clearly wrong distractors; same Section C area as verified EAL items.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-arg-t4",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1bi",
+    "english-2020-eal-C1a",
+    "english-2020-eal-C1f"
+   ],
+   "basis": "Recognising a statistic from an authoritative source with only one stats-based option; same Section C area as verified EAL items.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-arg-t5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1bi",
+    "english-2020-eal-C1f"
+   ],
+   "basis": "Concession and rebuttal is a standard, recognisable structure with clearly wrong distractors; same Section C area as verified EAL items.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-arg-t6",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1a",
+    "english-2020-eal-C1f",
+    "english-2021-eal-C1a"
+   ],
+   "basis": "Two techniques (appeal to fear and emotive metaphor) must both be recognised; verified EAL metaphor-explanation mean is about 60 per cent.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-arg-t7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1a",
+    "english-2021-eal-C1a"
+   ],
+   "basis": "One-mark conceptual explanation of why naming a technique is insufficient; verified EAL explain-the-difference item averages 60 per cent.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-arg-t8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2021-english-C",
+    "english-2022-english-C"
+   ],
+   "basis": "One-mark recall of Section C introduction components; the verified Section C analysis mean is 56 per cent and this is a recall item in the same area.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-arg-tc1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "english-2021-eal-C1a"
+   ],
+   "basis": "Tie-break: recognition-level MCQ. The simile (\"Like a tap\") is easy to spot and is the only option containing one, and the purpose option is the only sensible one. Judge B cites a verified same-area entry (EAL metaphor explanation, mean 1.2/2 = 60 per cent) and correctly adjusts up for MCQ format. Judge A (55) is right that \"statistics\" is a shaky label for a dollar figure but overweights that, given the rest of the item.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-arg-p1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1b",
+    "english-2020-eal-C2",
+    "english-2021-eal-C1a",
+    "english-2021-english-C",
+    "english-2022-english-C"
+   ],
+   "basis": "Expected mean across a 1, 2, 2 and 10-mark sequence; the 10-mark analysis matches the verified Section C mean of 56 per cent and the short parts are moderately accessible.",
+   "judges": {
+    "a": [
+     59,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-arg-p2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "english-2021-eal-C1a",
+    "english-2022-english-C"
+   ],
+   "basis": "Expected mean across 1, 2 and 3-mark parts including a plan; verified Section C analysis mean of 56 per cent is the nearest same-area evidence.",
+   "judges": {
+    "a": [
+     57,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-arg-pc1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "english-2021-eal-C1a",
+    "english-2021-english-C"
+   ],
+   "basis": "One-mark explanation of identifying versus analysing plus an example sentence; same Section C area as the verified 56 per cent mean.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-challenge-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-option conceptual MCQ where the correct definition is clearly distinct from distractors; no relevant verified statistic.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     84,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-challenge-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-option MCQ on evidence use with a clearly strongest option; no relevant verified statistic.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-challenge-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark rewrite of a weak topic sentence into an arguable claim; nearest same-area evidence is the verified analytical essay mean of 56 per cent.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-challenge-4",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-option MCQ on the purpose of concession with an obvious correct option; no relevant verified statistic.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-challenge-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-option MCQ on tone shift; the correct option is clear but requires understanding how tone moves readers; no relevant verified statistic.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-challenge-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C2",
+    "english-2022-eal-C2"
+   ],
+   "basis": "One-mark example of how an image supports an argument; verified EAL visual-analysis items average about 49 per cent, adjusted up for the short one-mark demand.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-challenge-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark explanation of a character as a vehicle for ideas; nearest same-area evidence is the verified prescribed-text essay mean of 56 per cent.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-challenge-8",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: the correct option (unpack key terms and test the absolute word) is the standard first step, and two distractors are clearly poor (agree fully and list; explain Shakespeare biography). Option D (set aside love for disguise) is a real trap for weaker students, which keeps this below Judge B (86). Judge A (60) underrates the clear distractors. No verified statistic exists for this skill.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     86,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-challenge-9",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark explanation of how a subplot comments on the main plot, requiring comparative insight; nearest same-area evidence is the verified 56 per cent essay mean.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-challenge-10",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "english-2021-english-C",
+    "english-2022-english-C"
+   ],
+   "basis": "One-mark explanation of positioning two audiences within one piece; same Section C area as the verified 56 per cent mean.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

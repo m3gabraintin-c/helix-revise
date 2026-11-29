@@ -1,0 +1,64 @@
+{
+ "batch": "difficulty/batches/methods/r2-011.json",
+ "disputes": [
+  {
+   "id": "methods-8-1-5",
+   "a": {
+    "id": "methods-8-1-5",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q19"
+    ],
+    "basis": "The option that fails is the one that integrates to 1, so students must check non-negativity; the pack's density-validity item scored 59%."
+   },
+   "b": {
+    "id": "methods-8-1-5",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q10"
+    ],
+    "basis": "Checking pdf conditions requires testing non-negativity and total area for each option."
+   }
+  },
+  {
+   "id": "methods-8-1-23",
+   "a": {
+    "id": "methods-8-1-23",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of two defining conditions (non-negative, total area 1); students often give only the second."
+   },
+   "b": {
+    "id": "methods-8-1-23",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the two pdf conditions (non-negative and total area 1); no matching statistic in the pack."
+   }
+  },
+  {
+   "id": "methods-8-2-18",
+   "a": {
+    "id": "methods-8-2-18",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-4c"
+    ],
+    "basis": "Lower-tail normal probability at z = -1.25 by calculator; routine."
+   },
+   "b": {
+    "id": "methods-8-2-18",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q14"
+    ],
+    "basis": "Lower tail below 450 with a negative z; sign handling and table lookup."
+   }
+  }
+ ]
+}

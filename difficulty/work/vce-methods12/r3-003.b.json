@@ -1,0 +1,547 @@
+{
+ "items": [
+  {
+   "id": "methods12a3-cp-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Independence property tested with four plausible options; similar independence-condition item scored 30 percent."
+  },
+  {
+   "id": "methods12a3-cp-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Two-step product of a probability and a conditional probability; only simple multiplication needed."
+  },
+  {
+   "id": "methods12a3-cp-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Conditional probability from a Venn-style count; a common error is dividing by the wrong total."
+  },
+  {
+   "id": "methods12a3-cp-19",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q17",
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Two draws without replacement with a single-colour target; the dependence is often missed."
+  },
+  {
+   "id": "methods12a3-cp-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Recognising the independence definition from Pr(A given B) = Pr(A) is a short, direct step."
+  },
+  {
+   "id": "methods12a3-cp-21",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Several chained steps (intersections, total probability, then a reverse conditional) with close distractors."
+  },
+  {
+   "id": "methods12a3-cp-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Complement and independence used together for a joint probability; two short steps."
+  },
+  {
+   "id": "methods12a3-cp-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Must compute a conditional probability and then compare it to the marginal to test independence."
+  },
+  {
+   "id": "methods12a3-cp-24",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q8"
+   ],
+   "basis": "Two independent draws with replacement and a product; routine."
+  },
+  {
+   "id": "methods12a3-cp-25",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Complement rule applied to a conditional probability; one step."
+  },
+  {
+   "id": "methods12a3-cp-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Two-branch total probability (law of total probability) with a 0.045 distractor for a common error."
+  },
+  {
+   "id": "methods12a3-cp-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Independence lets the conditional equal the marginal; recognising this is the key step."
+  },
+  {
+   "id": "methods12a3-cp-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q12"
+   ],
+   "basis": "Two-part written tree without replacement; part (b) needs the complementary case handled correctly."
+  },
+  {
+   "id": "methods12a3-cp-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Multiplication rule then Bayes-style division; three marks across two standard steps."
+  },
+  {
+   "id": "methods12a3-cp-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Total probability then reverse conditional with rounding to three decimals; a multi-step problem."
+  },
+  {
+   "id": "methods12a3-cp-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Working backwards from an independence condition with a complement; needs an algebraic step."
+  },
+  {
+   "id": "methods12a3-cp-32",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "A general proof of independence for complements; few Year 11 students write proofs fluently."
+  },
+  {
+   "id": "methods12a3-cp-33",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Three parts with a justification; part (c) needs the independence test once Pr(Physics) is found."
+  },
+  {
+   "id": "methods12a3-cp-34",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Union rule then conditional and an independence check; three short linked parts."
+  },
+  {
+   "id": "methods12a3-cp-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q7"
+   ],
+   "basis": "Conditional probability from a dice sample space; outcomes must be listed carefully."
+  },
+  {
+   "id": "methods12a3-cp-36",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Exactly-one probability with independence; students often miss one of the two cases."
+  },
+  {
+   "id": "methods12a3-cp-37",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Several linked parts using total probability, then Bayes and an independence justification."
+  },
+  {
+   "id": "methods12a3-cp-38",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Conditional probability with a complement in the conditioning event; two direct steps."
+  },
+  {
+   "id": "vce-methods12-ci-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Must compute a conditional probability and compare it to the marginal to decide independence."
+  },
+  {
+   "id": "methods12a3-pc-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-11",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-16",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-19",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-24",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-27",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-32",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-33",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-34",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-35",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  },
+  {
+   "id": "methods12a3-pc-36",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+  }
+ ]
+}

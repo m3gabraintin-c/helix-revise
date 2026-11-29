@@ -1,0 +1,42 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-sp-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q37",
+    "psychology-2024-mc-q37"
+   ],
+   "basis": "Scenario linking two rare behaviours to a group, requiring recognition of illusory correlation. Neither judge's evidence matched: 2022-mc-q3 and 2022-mc-q17 test other skills, and 2023-mc-q35 is a protective-factor item. The closest verified items are 2021-mc-q37 (spotting an uncontrolled between-group variable, 13%) and 2024-mc-q37 (recognising a correlational study, 61%). Judge a's 63 is too high for a four-option item where fundamental attribution error and self-fulfilling prophecy are plausible traps. Judge b's 50 is too low for a recall-level term. Settled at 60."
+  },
+  {
+   "id": "psych12a2-sp-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall of implicit prejudice. No verified entry tests this skill, and the entries both judges cited (2021-mc-q14, 2021-mc-q21, 2022-mc-q13, 2023-mc-q35, 2024-mc-q11) cover other content, so they were dropped. The correct option is the only one describing automatic, non-endorsed associations, and the other distractors are clearly different. Judge a's 58 is too low for that. Judge b's 72 is close but its medium confidence was not supported by its evidence, so the rating is set at 70 with low confidence."
+  },
+  {
+   "id": "psych12a2-sp-26",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Term recall (individuation) in a four-option MCQ. No verified entry matches. Two of the three distractors (social facilitation, reactance) are unrelated, but deindividuation is a close confusable and the stem gives no scenario. Judge a's 52 and judge b's 65 both cited unrelated entries, so neither evidence chain counts. The midpoint of 62 reflects the one close distractor."
+  },
+  {
+   "id": "psych12a2-hc-10",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Representativeness heuristic applied to a coin-sequence example, which is a standard textbook case. No verified entry tests heuristics, and the cited entries were unrelated. The other three options are different heuristics that a student who has learned the term can rule out. Judge b's 45 underrates a directly taught example. Judge a's 58 is close, so the rating is set at 66 with low confidence."
+  },
+  {
+   "id": "psych12a2-hc-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying base-rate neglect from a screening-test scenario. The stem says Maya ignores how rare the condition is, which points straight to the answer, and the calculation is not required. No verified entry tests base-rate reasoning, and the cited entries were unrelated. Judge b's 40 relies on a calculation the question does not ask for, so it is rejected. Judge a's 65 is close but also too low for a near-direct hint. Settled at 75."
+  }
+ ]
+}

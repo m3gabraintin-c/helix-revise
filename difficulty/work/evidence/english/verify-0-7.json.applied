@@ -1,0 +1,19 @@
+{
+  "patches": {
+    "english-2023-english-A": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report 2023english-report.txt prints Section A average 5.6, matching mean_mark 5.6. Source url returned HTTP 404 on vcaa.vic.edu.au, so the report is not on vcaa.vic.edu.au."
+    },
+    "english-2023-english-B": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report 2023english-report.txt prints Section B average 5.5, matching mean_mark 5.5. Source url returned HTTP 404 on vcaa.vic.edu.au, so the report is not on vcaa.vic.edu.au."
+    },
+    "english-2023-english-C": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report 2023english-report.txt prints Section C average 5.6, matching mean_mark 5.6. Source url returned HTTP 404 on vcaa.vic.edu.au, so the report is not on vcaa.vic.edu.au."
+    }
+  }
+}

@@ -1,0 +1,549 @@
+{
+ "items": [
+  {
+   "id": "chem-5-3-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1a"
+   ],
+   "basis": "Alkene reaction-type question, moderate score; explanation of unsaturation is a conceptual step."
+  },
+  {
+   "id": "chem-5-3-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8e"
+   ],
+   "basis": "Oxidation product of an alcohol scored very low; distillation vs reflux reasoning adds demand."
+  },
+  {
+   "id": "chem-5-3-23",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q4d"
+   ],
+   "basis": "Atom economy of an addition reaction is 100%; reasoning is short, though atom-economy items score modestly."
+  },
+  {
+   "id": "chem-5-3-24",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy calculation from three molar masses, a multi-step by-hand calculation."
+  },
+  {
+   "id": "chem-5-3-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1a"
+   ],
+   "basis": "Bromine water test is a standard lab identification; needs both observation and reason."
+  },
+  {
+   "id": "chem34a2-rxn-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1a"
+   ],
+   "basis": "Hydration of ethene by steam; common reaction type, distractors include ethanoic acid."
+  },
+  {
+   "id": "chem34a2-rxn-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1a"
+   ],
+   "basis": "Identify the substitution equation among addition, hydrogenation and combustion; clear distractors."
+  },
+  {
+   "id": "chem34a2-rxn-3",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q8e"
+   ],
+   "basis": "Dichromate oxidation of a primary alcohol needs colour change and product both correct; oxidation product items score low."
+  },
+  {
+   "id": "chem34a2-rxn-4",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q1di"
+   ],
+   "basis": "Esterification condensation with H2SO4 catalyst; correct option is clear but other options are plausible."
+  },
+  {
+   "id": "chem34a2-rxn-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "First product of free-radical chlorination of ethane; the dichloro distractor is plausible."
+  },
+  {
+   "id": "chem34a2-rxn-6",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q1dii",
+    "chem-2022-wr-Q1diii"
+   ],
+   "basis": "Ester equation, naming and conditions for a 3-mark item; ester writing and naming items score about 50-60%."
+  },
+  {
+   "id": "chem34a2-rxn-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1a"
+   ],
+   "basis": "Ammonia substitution to an amine is less familiar than the ester items; 3 marks across equation, name and type."
+  },
+  {
+   "id": "chem34a2-rxn-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1a",
+    "chem-2022-wr-Q1b"
+   ],
+   "basis": "Bromine water test for propene vs propane with equation; alkene addition reasoning is moderately demanding."
+  },
+  {
+   "id": "chem-5-3-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Single-product alkene + HCl; key may be ambiguous (but-2-ene and 2-methylpropene also give one product), flag for review."
+  },
+  {
+   "id": "chem-5-4-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1a"
+   ],
+   "basis": "Two-step ethene to ethanoic acid pathway; reagents must be recalled for both steps."
+  },
+  {
+   "id": "chem-5-4-2",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q1dii"
+   ],
+   "basis": "Matching an ester to its alcohol and acid reactants; ester formation items score about 50%."
+  },
+  {
+   "id": "chem-5-4-3",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Naming an ester from its acid and alcohol parts; ester naming items score about 43%."
+  },
+  {
+   "id": "chem-5-4-4",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Reactants from a given ester name; requires chain-length and acid/alcohol mapping."
+  },
+  {
+   "id": "chem-5-4-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Molecular formula of a simple ester by counting atoms; moderate demand, MCQ distractors help."
+  },
+  {
+   "id": "chem-5-4-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8e"
+   ],
+   "basis": "Two-step chloroethane to ethanoic acid; requires substitution then strong oxidation, and the oxidation step scores low."
+  },
+  {
+   "id": "chem-5-4-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1a"
+   ],
+   "basis": "Two-step ethene to ethanamine; uncommon pathway with the amine step less practised."
+  },
+  {
+   "id": "chem-5-4-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Hydrogen bonding in acids vs esters; the isomer and molar mass distractors are easy to reject."
+  },
+  {
+   "id": "chem-5-4-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Percentage yield needs mole conversion, stoichiometry and yield ratio; multi-step calculation."
+  },
+  {
+   "id": "chem-5-4-10",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Overall yield of two steps is 80% x 75%; simple multiplication but no close evidence in the pack."
+  },
+  {
+   "id": "chem-5-4-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q10",
+    "chem-2021-mc-Q8"
+   ],
+   "basis": "Products of a triglyceride reaction with alcohol; similar to hydrolysis items scoring 46-71%."
+  },
+  {
+   "id": "chem-5-4-12",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q1di"
+   ],
+   "basis": "Direct one-step ethanol to ethyl ethanoate needs an acid; the dichromate distractor is a common trap."
+  },
+  {
+   "id": "chem-5-4-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ai"
+   ],
+   "basis": "Ester hydrolysis in dilute acid gives alcohol and acid; standard but needs both products."
+  },
+  {
+   "id": "chem-5-4-14",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Recognising the ester linkage as the characteristic group; recall of a basic feature."
+  },
+  {
+   "id": "chem-5-4-15",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "IUPAC name of an ester from its condensed formula; ester naming items score about 43%."
+  },
+  {
+   "id": "chem-5-4-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q4aii",
+    "chem-2022-wr-Q8e"
+   ],
+   "basis": "Two-step: substitution to a secondary alcohol, then oxidation to a ketone; the oxidation step items score low."
+  },
+  {
+   "id": "chem-5-4-17",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy of an esterification from three molar masses; atom economy items score about 46%."
+  },
+  {
+   "id": "chem-5-4-18",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Reactants for a named ester from its odour; requires mapping ester name to alcohol and acid."
+  },
+  {
+   "id": "chem-5-4-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1di",
+    "chem-2022-wr-Q8e"
+   ],
+   "basis": "Multi-step pathway from ethene to an ester with reagents for each step, 1 mark, low pathway performance."
+  },
+  {
+   "id": "chem-5-4-20",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q1dii"
+   ],
+   "basis": "Balanced equation for methyl ethanoate with an equilibrium sign and catalyst; ester writing scores about 50%."
+  },
+  {
+   "id": "chem-5-4-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Mass to moles, stoichiometry and 65% yield in sequence; multi-step calculation."
+  },
+  {
+   "id": "chem-5-4-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ai"
+   ],
+   "basis": "Naming an ester and listing hydrolysis products; hydrolysis classification scores about 70%."
+  },
+  {
+   "id": "chem-5-4-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8e"
+   ],
+   "basis": "Two-step chloroethane to ethanoic acid with reagents; oxidation product items score low."
+  },
+  {
+   "id": "chem-5-4-24",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q1dii"
+   ],
+   "basis": "Naming and writing a formate ester from ethanol; closely matches the ester writing item."
+  },
+  {
+   "id": "chem-5-4-25",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-step overall yield, 0.90 x 0.80 x 0.75; no close evidence in the pack."
+  },
+  {
+   "id": "chem34a2-syn-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8e"
+   ],
+   "basis": "Two-step ethene to ethanoic acid reagent choice; oxidation step is the hard part."
+  },
+  {
+   "id": "chem34a2-syn-2",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy of an addition reaction is 100%; the yield distractor could mislead some students."
+  },
+  {
+   "id": "chem34a2-syn-3",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy of a substitution from molar masses; by-hand calculation with NaCl by-product."
+  },
+  {
+   "id": "chem34a2-syn-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Overall yield of three steps, 0.80 x 0.70 x 0.90 = 50.4%; no close evidence, option 50% is near the answer."
+  },
+  {
+   "id": "chem34a2-syn-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Distinguishing yield from atom economy in a statement; conceptual, atom economy items score about 46%."
+  },
+  {
+   "id": "chem34a2-syn-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Percentage yield for a 3-mark calculation with mole conversion; about 62.5%."
+  },
+  {
+   "id": "chem34a2-syn-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1di",
+    "chem-2022-wr-Q8e"
+   ],
+   "basis": "Three-part ethene to ethyl ethanoate pathway with reagents and conditions; low performance expected."
+  },
+  {
+   "id": "chem34a2-syn-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy calculation plus a suggestion to increase yield in an equilibrium; atom economy items score about 46%."
+  },
+  {
+   "id": "chem-5-4-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Mass from ethanol amount, molar mass and 65% yield; multi-step calculation."
+  },
+  {
+   "id": "chem34a2-phys-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6d"
+   ],
+   "basis": "Highest boiling point from four compounds; carboxylic acid dimer reasoning is needed."
+  },
+  {
+   "id": "chem34a2-phys-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Dispersion forces increase with chain length; a standard idea with a clear correct option."
+  },
+  {
+   "id": "chem34a2-phys-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Branching lowers boiling point via less surface contact; requires a shape-based explanation."
+  },
+  {
+   "id": "chem34a2-phys-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Solubility decrease in alcohols from hydrogen bonding; the correct option is wordy."
+  },
+  {
+   "id": "chem34a2-phys-5",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q3bii"
+   ],
+   "basis": "Trends for two properties must both be correct; flashpoint comparison items score about 57%."
+  },
+  {
+   "id": "chem34a2-phys-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Explain a boiling point difference with intermolecular forces in 3 marks; IMF explanation items score about 35%."
+  },
+  {
+   "id": "chem34a2-phys-7",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Hydrogen bonding in acid dimers vs ester; explanation items score about 35%."
+  },
+  {
+   "id": "chem34a2-phys-8",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Amine vs alcohol hydrogen bonding comparison, a 3-mark explanation that is harder than basic IMF items."
+  },
+  {
+   "id": "chem-5-5-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6d"
+   ],
+   "basis": "Boiling point order of three compounds; hydrogen bonding in the alcohol and dispersion in the alkane."
+  },
+  {
+   "id": "chem-6-1-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7aii",
+    "chem-2021-mc-Q11"
+   ],
+   "basis": "Definition of the molecular ion peak; basic mass spectrometry recall, MCQ."
+  },
+  {
+   "id": "chem-6-1-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7aii",
+    "chem-2021-mc-Q11"
+   ],
+   "basis": "Base peak definition as the 100% relative intensity peak; basic recall."
+  },
+  {
+   "id": "chem-6-1-3",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q5ci",
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Chlorine isotope pattern at m/z 50 and 52; isotope written items score 3-10%, MCQ is easier."
+  }
+ ]
+}

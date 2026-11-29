@@ -1,0 +1,1230 @@
+{
+ "batch": "difficulty/batches/physics/r2-005.json",
+ "items": [
+  {
+   "id": "physics-3-4-15",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7bi",
+    "physics-2022-mc-Q7",
+    "physics-2022-mc-Q9"
+   ],
+   "basis": "Action-reaction momentum pairs; nearest verified Newton's third law MCQs were 47% and 52%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-16",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q7"
+   ],
+   "basis": "Conservation of momentum holds when net external force is zero; a core, recognisable condition. Judge A's 78 is too high because the 'elastic' and 'stick together' distractors are common misconceptions. Judge B's 60 is too low: the 47% entry is a third-law item with a different skill (unequal force magnitudes), so it is only a same-area anchor. Set between the two, in the 3-star band.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-3-4-17",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Doubling speed squares the distance, a common trap; nearest squared-velocity item was 45%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Two-step momentum to kinetic energy with squaring; nearest KE item was 45%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-19",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q10a",
+    "physics-2020-e1-Q10b",
+    "physics-2022-e1-Q7bi",
+    "physics-2022-e1-Q7bii"
+   ],
+   "basis": "Same momentum-then-inelastic check as verified written items at 63% to 82%.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8c"
+   ],
+   "basis": "Explaining momentum and force transfer in context; nearest explanation item was 25%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a",
+    "physics-2021-mc-Q12",
+    "physics-2023-mc-Q11"
+   ],
+   "basis": "Spring energy then kinetic energy with unit conversion; verified spring-energy MCQs ranged 31% to 68%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-22",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b",
+    "physics-2021-e1-Q8c",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Energy method to a braking force; nearest KE and work-from-graph items were 45% and 23%.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-23",
+   "p": 64,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q10ci",
+    "physics-2023-mc-Q4"
+   ],
+   "basis": "Average force from momentum change matches the verified written item at 57%, with an easier impulse step.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10ci",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Rebound needs signed momentum change plus energy speeds, harder than the verified single-step items.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-25",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Energy conservation to a speed matches the verified item at 65%, with a larger height drop.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10b",
+    "physics-2022-e1-Q7bii"
+   ],
+   "basis": "Kinetic energy lost in a sticking collision in MCQ form; the written version averaged 63%.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-1",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Recall of the first postulate; nearest verified SR MCQ was 82%.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20",
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Recall of the second postulate with a plausible source-motion distractor; nearest SR MCQs were 49% and 82%.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-3",
+   "p": 84,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Identify an inertial frame: same skill and format as the verified MCQ at 82%.",
+   "judges": {
+    "a": [
+     84,
+     "high"
+    ],
+    "b": [
+     84,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-4",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Negative wording on the same inertial-frame skill; the verified version was 82%.",
+   "judges": {
+    "a": [
+     74,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-5",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20",
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Constant c for a moving source is postulate recall; no close verified match.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-6",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20",
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Same postulate for a receding craft; distractors invite velocity addition.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-7",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Michelson-Morley null result; no verified statistic covers it.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-8",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Same skill as the verified item on what inertial observers can detect, which was 49%.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a",
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Proper time definition; verified proper-time items were 45% and 30%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-10",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10a",
+    "physics-2021-e1-Q10b"
+   ],
+   "basis": "Proper length definition; verified relativity items were 60% and 65%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-11",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Relativity of simultaneity; nearest frame-reasoning item was 40%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-12",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Historical motivation recall; no verified statistic covers it.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-13",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that c is invariant; no verified statistic on this exact point.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-14",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Galilean addition is classical recall; nearest SR MCQ was 49%.",
+   "judges": {
+    "a": [
+     62,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Scope of inertial frames; nearest verified frame item was 82%.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a",
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Energy needed near c relies on relativistic energy; verified relativistic KE item was 5%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Frame-dependent order of events; nearest frame-reasoning item was 40%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-18",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b",
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Reciprocity between two inertial observers; nearest SR MCQ was 49%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-19",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10a",
+    "physics-2021-mc-Q20",
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Stating both postulates precisely; limited written SR recall evidence.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-20",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Written explanation of frame equivalence; nearest explanation item was 45%.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b",
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Written significance explanation; nearest explanation item was 50% with wrong reasoning common.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-22",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b",
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Extended explanation of simultaneity; nearest frame explanations were 40% and 45%.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Distinguish and exemplify frames; the MCQ form of the skill was 82%.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-24",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20",
+    "physics-2022-mc-Q18"
+   ],
+   "basis": "Constant c for a backward pulse with justification; nearest SR MCQ was 49%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-25",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Explaining frame-dependent time intervals; nearest explanation item was 45%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-1-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Constant c for a moving source; same recall as the other headlight items.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b",
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Lorentz factor calculation; verified gamma-based items were 60% and 65%.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-2",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b",
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Lorentz factor calculation; nearest gamma items were 60% and 65%.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-3",
+   "p": 53,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Three-figure Lorentz factor at 0.99c needs squaring, subtraction, a root and a reciprocal on a calculator. Two distractors (50.3 and 0.141) are the exact reciprocal and squaring errors, so the MCQ does not reduce difficulty much. The closest verified item (2023 Q10a, written speed-from-gamma, 60% of marks with transposition errors) is a same-skill anchor. Judge A's 60 ignores the calculation steps; Judge B's 45 is a little low for a 4-option MCQ. Placed at 53.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-4-2-4",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Reverse gamma to speed; nearest item was 60% with transposition errors.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-5",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a",
+    "physics-2021-e1-Q10b"
+   ],
+   "basis": "Recall of the dilation equation; distractor is an inverted gamma.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a",
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Dilation direction for heartbeats; nearest dilation items were 30% and 45%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Earth time from ship time; nearest dilation item was 30% with direction errors.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Proper time from dilated time; nearest item was 30%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Magnitude estimate of gamma at low speed; the tempting distractor is exactly 1.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-10",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b",
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Identifying the proper-time observer is an MCQ recognition task. Judge A's 72 cites the 45% item as an MCQ version, but that item is a 2-mark written explanation, so the format gap should push the MCQ higher than 45%. Judge B's 55 is slightly low for an option (the astronaut with the clock) that most students can pick once they know the term. Placed at 66, in the 3-star band, because the examiner note shows weak reasoning about the rest frame.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-4-2-11",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Recall that gamma is always at least 1, a one-step conceptual property. Judge A's 78 is close, and Judge B's 65 is too low for a recall item. The distractors ('0 to 1', 'γ=1 only at c') are real confusions, so the answer is not fully automatic. The nearest gamma item (60%) is a multi-step calculation, a weaker anchor for pure recall. Placed at 76 (2-star).",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-4-2-12",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Direct gamma at 0.50c; nearest gamma item was 60% with reciprocal errors.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-13",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Reverse gamma of 5.0 to speed; reverse items averaged 60% with harder values.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-14",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Dilated lifetime in the lab; nearest dilation item was 30%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-15",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a",
+    "physics-2021-e1-Q10a"
+   ],
+   "basis": "Clock comparison for GPS under special relativity; nearest relativity item was 60%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Change of gamma across two speeds; requires two gamma calculations.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Ship time from Earth time; nearest dilation item was 30% with direction errors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-18",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Twin-paradox asymmetry from acceleration is a standard explanation with two absurd distractors (cold heart, light speed), so it is recognisable. Judge A's 78 is slightly high because 'gains mass' and the frame-change idea still draw some students. Judge B's 65 relies on the 45% written explanation item, which is a harder format than choosing from four options. Placed at 74 (2-star).",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-4-2-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b",
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Single gamma calculation at 0.90c; nearest gamma item was 60%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-20",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q11a",
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Astronaut ageing from Earth time: same written dilation calculation as the verified item at 30%.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-21",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Gamma from lifetimes then speed; nearest gamma-to-speed item was 60%.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-22",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b",
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Light-clock explanation of time dilation; nearest explanations were 40% and 45%.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-002.json",
+ "disputes": [
+  {
+   "id": "chem12a1-ib-1",
+   "a": {
+    "id": "chem12a1-ib-1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q4"
+    ],
+    "basis": "Formula from polyatomic ion charges; nomenclature skill with a crossing-charges step."
+   },
+   "b": {
+    "id": "chem12a1-ib-1",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Formula of aluminium sulfate requires charge balancing; no matching statistic."
+   }
+  },
+  {
+   "id": "chem12a1-ib-29",
+   "a": {
+    "id": "chem12a1-ib-29",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identify soluble ionic substances that conduct in water; distractors include covalent compounds."
+   },
+   "b": {
+    "id": "chem12a1-ib-29",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identifying a soluble ionic compound; no matching statistic."
+   }
+  },
+  {
+   "id": "chem12a1-nr-5",
+   "a": {
+    "id": "chem12a1-nr-5",
+    "p": 30,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Colour of nanoparticles depends on size; a conceptual item with plausible distractors."
+   },
+   "b": {
+    "id": "chem12a1-nr-5",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Nanoscale colour explanation; no matching statistic."
+   }
+  }
+ ]
+}

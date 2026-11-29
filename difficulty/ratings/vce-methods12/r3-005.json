@@ -1,0 +1,1241 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-005.json",
+ "items": [
+  {
+   "id": "methods12a3-fp-20",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2022-e2-4bi",
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Limit needs (2+h)^3 expanded and h cancelled; plausible 8 and 6 distractors.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-21",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Power-rule result from first principles; the 2ax+h distractor catches setup errors.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-22",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Expand (1+h)^2 and cancel h; the 2+h distractor is a trap.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Three-mark first-principles derivative of a quadratic with a constant; expansion and cancellation are short but several steps. Judge a's 70 is high for three steps, judge b's 55 overweights the algebra. Analogous derivative skill only (4bi tests evaluating a derivative), so medium.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-fp-24",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "1/x quotient needs a common denominator and sign handling; multi-step.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Derive f(x+h) for x^2-5x then evaluate at x=-2; negative substitution and sign errors are the main risk. 1c is a point-evaluation skill with a noted substitution error, not first principles, so medium. Judge b's sign-error concern is upheld over judge a's 65.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-fp-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Cube binomial expansion with a coefficient 2 is more steps than the quadratic items (fp-23 at 65). Judge a's 65 ignores the cube expansion; judge b's cited 5e is a trig-composite solve with little skill overlap, so the 4bi analogue is kept at medium.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-fp-27",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "One-sided limits and reasoning about non-differentiability are conceptually demanding.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-28",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Gradient from first principles then tangent equation; tangent errors are common.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2023-e2-3ci"
+   ],
+   "basis": "Solve 2x=6 then find y; two steps with point coordinates.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-30",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Must explain why the h term vanishes; wording-heavy, 2 marks.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Expansion of the x^2+x difference quotient; 2x+h+1 distractor tests understanding.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5"
+   ],
+   "basis": "One-mark MCQ, limit of (-1+h)^3+1 over h needs cube expansion with negative base and a sign-error trap at -3. Judge b's cited 11 (product-rule gradient from point data, 22%) is a much harder skill and not a close match; q5 (62%) is the nearer gradient-concept item. Set between the two judges, medium.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-fp-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q14",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Quotient simplifies to -1/(x(x+h)); algebraic with plausible distractors.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-34",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Constant-multiple power rule from first principles; direct.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-35",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Three-term polynomial from first principles; cross-term algebra.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-36",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Four-mark first-principles derivative of x^4 requires the full five-term binomial expansion, then a limit. Judge a's 45 underweights the expansion load; judge b's 30 is close. The 5e item (3 marks, mean 0.9) shows multi-step partial-credit weakness in calculus, so medium.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-fp-37",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Gradient at -1 is 0 and tangent y=-1; first principles then equation.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-dp-c1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Single mark for first principles of x^2+3x; quick but needs full limit working.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Power rule on a three-term polynomial; direct.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Product of linear factors; expand or use product rule before evaluating at 2.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Solve 3x^2-3=0; standard, with two roots to notice.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Routine linear equation 2x-4=6.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-5",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Chain rule or expansion of (x^2+1)^2; partial-expansion distractors.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Derive 6x^2-18x+12, factor to x=1 and x=2; exact answers required.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Two equations from a point and a gradient; short linear system.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Part (a) routine; part (b) solve 20-10t=0 and substitute for height.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Differentiate a cubic and substitute x=3; routine.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Tangent equation needs y and gradient at x=4; wrong point is a common error.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Solve 3x^2-12=0 and find both y-coordinates; exact answers required.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Four-mark first principles of 3x^2-x: the linear term adds a cancellation step beyond fp-23 (65), so a step lower. Judge a cited 4bi, judge b cited 5e; 5e carries the multi-step partial-credit evidence most relevant to a 4-mark derivation, so it is cited and the rating sits at the judge a value.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-dp-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f",
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Average rate from f(1) and f(3), then instantaneous rate at x=2; mixing rates is a known error.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5c",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Two conditions (zero gradient, point) give b and c.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7",
+    "methods-2022-e2-1c",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Quadratic from parallel gradient, then two points with coordinates; multi-step.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Velocity, rest times t=2 and t=4, then positions; substitution errors likely.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Decreasing where 2x-6<0 gives x<3; interval notation needed.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Two equations from a point and a gradient for ax^3+bx.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-19",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Polynomial derivative evaluated at 1; routine arithmetic.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-20",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "f'(x)=6x-6 at -1 gives -12; sign errors on negative x are common.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Expand x(x^2-4) before differentiating; partial-work distractors.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-22",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Differentiate then solve 3x^2-x-4=0 by factoring; two roots.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q19",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Cancel to x+3 before differentiating; the cancellation step is the trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-24",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Increasing where 4-3x^2>0 gives surd bounds; many distractors.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Single-step MCQ simplifying the difference quotient of x^2 to 2x+h. The 2x distractor traps students who recall the derivative rule, and 2xh+h^2 traps those who skip dividing by h. 2024-mc-q2 (81%) tests a different skill, so the MCQ analogue 2022-mc-q3 (73%) is cited; the rating sits between judges at 65.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-dp-26",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Substitute x=2 into 12+k=14.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-27",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Differentiate position for velocity, evaluate at t=2 (value 9).",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Expand x^2(3-x) first; sign error in the cubic term is common.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-29",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Power rule with coefficients 1/2 and 2; routine.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-30",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Solve 2x-6=-2 then find the y-coordinate.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Derivative of a quartic then factorising 4x(x^2-2) to get three exact roots. Same stationary-point skill as 2023 e2-1b (stationary points of a cubic, 80% of marks), but a quartic with surd roots and a different demand, so medium not high. Judge a's high confidence is downgraded under the Units 1&2 rule.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-dp-32",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Substitute x=2 into 4a-3=9; short linear equation.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi",
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Expand, differentiate, then evaluate; sign risk across three steps.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-34",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c"
+   ],
+   "basis": "V'=12-2t, zero at t=6; interpreting 'stops increasing' is needed.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-35",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Factor 3(x-3)(x+1), sign analysis gives two intervals.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-dp-36",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Expand or product rule for x^2(x-3), find intercepts 0 and 3, then two gradient evaluations: several steps. The 4bi note on forgetting to substitute x=0 into the derivative is the direct pitfall here. Judge a's 55 and judge b's 40 averaged towards the cubic stationary-point analogue.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-dp-37",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Average rate 1 then 2x-4=1; mixing average and instantaneous rates is a known error.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-dv-c1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Expand (2x-1)(x^2+3) then differentiate; partial-expansion distractors.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ts-1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Gradient 1 and point (2,-2) give y=x-4; partial-work distractors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ts-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Stationary points at x=±2; sign test needed to choose the minimum.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ts-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2"
+   ],
+   "basis": "One-mark conceptual MCQ: a gradient changing from negative to positive gives a local minimum. The closest verified analogue reads derivative sign for a cubic (80%). Judge b's 65 is too low for a definitional item; judge a's 85 is slightly high given the local-maximum sign-direction distractor.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "vce-methods12-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "The tangent to y = x² − 4x + 5 at point P is parallel to y = 2x − 1. Find P.",
+   "model_answer": "P(3, 2)",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "x² − 1 is a factor of x³ + ax² + bx − 2. Find a and b.",
+   "model_answer": "a = 2, b = −1",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "If logₐ2 = p and logₐ3 = q, then logₐ12 equals:",
+   "options": [
+    "p² + q",
+    "4p + q",
+    "2p + q",
+    "2pq"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A particle's position is x(t) = t³ − 6t² + 9t metres at time t seconds. When is it at rest, and where is it then?",
+   "model_answer": "t = 1 s at x = 4 m; t = 3 s at x = 0 m",
+   "marks": 1
+  }
+ ]
+}

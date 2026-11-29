@@ -1,0 +1,1099 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-010.json",
+ "items": [
+  {
+   "id": "bio12a2-mei-11",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7a",
+    "biology-2020-e1-q7bii"
+   ],
+   "basis": "Mutation as the allele source is recall; the nearest verified mutation item (point mutation naming, 70%) is the same area but a different skill.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-12",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Anaphase I versus anaphase II confusion is common; the keyed stage sits beside a close distractor.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-13",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Homologous pair definition with clearly weaker distractors; mostly recall.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students often mix up the timing of DNA replication relative to meiosis; plausible distractors.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-15",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that meiosis occurs in gonads; distractors are plainly non-reproductive tissues.",
+   "judges": {
+    "a": [
+     92,
+     "medium"
+    ],
+    "b": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step independent assortment probability (AB = 1/4); 50% and 12.5% are common slips.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-17",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part count at metaphase I (n bivalents, 4n chromatids) needs both numbers right.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q20"
+   ],
+   "basis": "Naming a chromosome-number change is the same skill type as the verified chromosome-change item (77%), though the content differs.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-19",
+   "p": 46,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ploidy and chromatid state at the end of meiosis I is a frequent error point; the key is the less intuitive option.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-20",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core recall that meiosis halves chromosome number; the other options are clearly wrong.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of reduction division; partial answers (only 'halves chromosomes') are likely.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-22",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a",
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "3-mark compare of two variation mechanisms. Judge A used the same-area explain item (genetic drift, 43%) plus a compare-format item (63%); Judge B used only the 43% item. The compare format is the closer match, but the 3-mark demand with a synthesis point pulls it down, so 52 sits between the two.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a2-mei-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation needs both the identical-copy and different-allele reasons; students often give only one.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge A cited a table-completion item and a gel-interpretation item, neither tests chromosome or chromatid counting, so medium is not justified. Judge B is right that the pack has no matching statistic. Each part is simple (46, 92, 23), but chromatid counting is a common trap, so the expected mean is about 60%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a2-mei-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bii",
+    "biology-2021-e1-q4c",
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Three-mark contrast of mutation and crossing over; the verified mutation-in-population item (2 marks, 45%) is the same area, a different skill.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-26",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark mechanism of centromere and spindle fibre action; students tend to name without explaining.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-27",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark sequence from prophase I to anaphase I needs synapsis, bivalents and homologue movement.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-28",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark error identification; students must say why mitosis lacks crossing over and independent assortment.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mei-29",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark calculation (2^6 gametes, 2^12 zygotes) with a likely halving or squaring error.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-me-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Calculation MCQ on 2^23 combinations; the magnitude distractors make the formula knowledge decisive.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Phenotype definition is a direct recall item with clearly weaker options.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same genotype giving different phenotypes via environment is a standard Year 11 concept.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Temperature-dependent pigment reasoning with a shaving twist; the 'different genotype' distractor is plausible.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Height as a polygenic continuous trait is a standard example; other options are discrete single-gene traits.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Concordance comparison supports the both-factors conclusion; the distractors are absolute claims.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark distinction between continuous and discontinuous variation with examples; most students can give both.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-7",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark PKU explanation linking genotype, diet and phenotype; students often omit the diet as an environmental factor.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-8",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark epigenetic explanation of diverging gene expression; a conceptually demanding mechanism.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-9",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Norm of reaction is a defined term; the distractors are unrelated genetic terms.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-10",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Genotype versus phenotype; the correct option is the only allele description.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-11",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Environmental versus genetic influence; the diet option is contrasted with three inherited traits.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-12",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Least environmentally affected trait; adult body mass is a tempting but wrong choice.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-13",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Continuous variation implies many genes plus environment; distractors are discrete or single-gene.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Day-length reasoning from the hare experiment; the temperature-only distractor is plausible.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-15",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reading a narrow norm of reaction; the 'no environmental effect' option is a common misreading.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-16",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Controlled experiment design; the genetically identical seedlings option is clearly best.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-17",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Several genes produce a wider range via small additive effects; the correct option needs that idea.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-18",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Most accurate statement about gene-environment interaction; the other options are absolute and easy to reject.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-19",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Only germ-line mutations are heritable; the other options are somatic changes.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-20",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Goitre as an environmental phenotype on a normal genotype; the mutation distractor is plausible.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-21",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Soil nitrogen is the only environmental option among genetic distractors.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-22",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark genotype-environment explanation; students usually cite environment but need the constant-genotype point.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "2-mark explain of variable severity from one genotype. Judge A cited the verified explain-environment item (33%), which is a close skill type even though the content differs. Full marks need the interaction idea plus the phenotype link, so the expected mean is about 50%. This is lower than Judge A for that reason.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a2-gpe-24",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One mark for a named environmental factor and its effect; sun exposure causing tanning is standard.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-25",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark reason a phenotype departs from genotype prediction; needs gene-environment interaction.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-26",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark evaluation of the twin claim; students must also raise environmental and epigenetic influence.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gpe-27",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark evaluation; mutagens make the 'never' claim contestable, a nuance many students miss.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-ge-c1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Twins raised apart; the environment-only explanation is the clear key among mutation and genotype distractors.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-mono-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A 3:1 ratio from Pp x Pp is a standard monohybrid result.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-mono-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Test cross choice; the brown partner is the only one that reveals genotype, but students may pick a homozygous black.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-mono-3",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A roughly 1:1 test-cross result implies Tt; students may default to TT for a dominant phenotype.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-mono-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step Punnett square for incomplete dominance, taught explicitly in Unit 2. Judge A relied on quantitative MCQ items from a different area (77% and 33%), which do not test genetic crosses, so medium is not justified. Judge B reasoned correctly that the main trap is the 25% dominance-ratio distractor. Estimate 72%, between the two judges, rated low confidence.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-mono-5",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Working back from an O child to derive both parents' genotypes is multi-step.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-mono-6",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark Labrador cross with genotypes, gametes and ratios; standard but multi-part.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-mono-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark deviation from expected ratio; students often say 'error' without naming chance and sample size.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-mono-8",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark definitions plus one example; the definitions are recall, the example must be correct.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-mono-9",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of alleles; a direct recall item.",
+   "judges": {
+    "a": [
+     92,
+     "medium"
+    ],
+    "b": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-mono-10",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hh x hh gives 50% polled; the 0% and 100% distractors are plausible dominance errors.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-mono-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rr x Rr genotype count is 3; the 4 and 9 distractors are common errors.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-mono-12",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "All-long offspring from a test cross implies LL; many students pick Ll or 'cannot be determined'.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

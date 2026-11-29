@@ -1,0 +1,739 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a1-trf-29",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "The point (4, −6) lies on y = f(x). Find the corresponding point on y = 3f(x/2) + 1. (2 marks)",
+   "model_answer": "x/2 = 4 gives x = 8 [1]. y = 3(−6) + 1 = −17, so the image point is (8, −17) [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-trf-30",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "The graph of y = x² is translated 2 units left, dilated by factor 3 from the x-axis, then reflected in the x-axis. Find the equation of the image, its vertex and its y-intercept. (3 marks)",
+   "model_answer": "Translation: y = (x + 2)²; dilation: y = 3(x + 2)²; reflection: y = −3(x + 2)² [1]. Vertex (−2, 0) [1]. y-intercept: −3(2)² = −12, so (0, −12) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-trf-31",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "The graph of f(x) = √x is dilated by factor 4 from the y-axis, reflected in the x-axis, then translated 3 units up to give g. Find the equation of g, its domain and range, and its x-intercept. (4 marks)",
+   "model_answer": "g(x) = −√(x/4) + 3 [1]. Domain [0, ∞) [1]. Range (−∞, 3] [1]. x-intercept: √(x/4) = 3, x/4 = 9, so x = 36 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-trf-32",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "The graph of y = −(x + 3)² + 6 is obtained from y = x². Describe the transformations, state the vertex, and find the x-intercepts. (3 marks)",
+   "model_answer": "Reflection in the x-axis, translation 3 units left and 6 units up [1]. Vertex (−3, 6) [1]. (x + 3)² = 6 gives x = −3 ± √6 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-trf-33",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "The line y = 3x − 2 is translated 4 units right and 1 unit down. Find the equation of the image. (2 marks)",
+   "model_answer": "Replace x with x − 4 and subtract 1: y = 3(x − 4) − 2 − 1 [1]. y = 3x − 15 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-trf-34",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "A parabola has vertex (−1, 3) and passes through (1, −5). Find its equation and describe how it is obtained from y = x². (3 marks)",
+   "model_answer": "y = a(x + 1)² + 3 [1]. At x = 1: 4a + 3 = −5, so a = −2 and y = −2(x + 1)² + 3 [1]. Dilation by factor 2 from the x-axis, reflection in the x-axis, translation 1 unit left and 3 units up [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-trf-35",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "(a) Write y = 4x² + 8x + 3 in the form y = a(x − h)² + k. (b) Describe the transformations from y = x². (c) Find the x-intercepts. (4 marks)",
+   "model_answer": "(a) y = 4(x + 1)² − 1 [1]. (b) Dilation by factor 4 from the x-axis, translation 1 unit left and 1 unit down [1]. (c) 4(x + 1)² = 1 gives (x + 1)² = 1/4 [1], so x = −1/2 and x = −3/2 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-trf-36",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "The graph of y = f(x) has x-intercepts at −1 and 5 and a maximum turning point at (2, 9). For y = 2f(x + 1), find the x-intercepts and the turning point, and state its nature. (3 marks)",
+   "model_answer": "Each point (x, y) maps to (x − 1, 2y). x-intercepts (−2, 0) and (4, 0) [1]. Turning point (1, 18) [1]. It is still a maximum since the dilation factor is positive [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-trf-37",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The point (4, −1) is a turning point of y = f(x). What is the corresponding turning point of y = f(2x − 6)?",
+   "options": [
+    "(−1, −1)",
+    "(5, −1)",
+    "(14, −1)",
+    "(2, −1)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-38",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The point (1, 3) lies on y = f(x). What is the corresponding point on y = −f(x + 2) − 1?",
+   "options": [
+    "(3, −4)",
+    "(−1, 2)",
+    "(−1, −4)",
+    "(3, 2)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-39",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "The graph of y = 1/x² is dilated by a factor of 2 from the y-axis, reflected in the x-axis, then translated 1 unit right and 4 units up. Find the equation of the final image, and state its asymptotes and range. (4 marks)",
+   "model_answer": "Dilation from the y-axis replaces x with x/2, giving y = 4/x² [1]. Reflection and translation give y = −4/(x − 1)² + 4 [1]. Asymptotes x = 1 and y = 4 [1]. Range (−∞, 4) [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-methods12-tg-c1",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = x² is dilated by a factor of 2 from the y-axis, then translated 3 units to the left. Its new equation is:",
+   "options": [
+    "y = 2(x + 3)²",
+    "y = (x/2 + 3)²",
+    "y = ((x − 3)/2)²",
+    "y = ((x + 3)/2)²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-1",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "What is the inverse of the function f(x) = 3x − 6?",
+   "options": [
+    "(x − 6)/3",
+    "3x + 6",
+    "x/3 − 6",
+    "(x + 6)/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-2",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = (x − 2)² + 1, with domain [2, ∞). What is the range of f⁻¹?",
+   "options": [
+    "[2, ∞)",
+    "[0, ∞)",
+    "[1, ∞)",
+    "(−∞, 2]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-3",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Which function has an inverse function over its maximal domain R?",
+   "options": [
+    "y = x³ + 1",
+    "y = x²",
+    "y = |x|",
+    "y = x⁴ − 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-4",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "The graphs of f(x) = 2x − 3 and f⁻¹ intersect at which point?",
+   "options": [
+    "(1.5, 0)",
+    "(0, −3)",
+    "(3, 3)",
+    "(−3, −3)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-5",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = 1/(x − 2) + 3. What is the equation of the vertical asymptote of f⁻¹?",
+   "options": [
+    "y = 2",
+    "x = 3",
+    "y = 3",
+    "x = 2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-6",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = √(x + 3) − 1. Find the domain and range of f, the rule for f⁻¹, and the domain of f⁻¹. (4 marks)",
+   "model_answer": "Domain of f: x + 3 ≥ 0, so [−3, ∞); range [−1, ∞) [1]. Swap: x = √(y + 3) − 1, so √(y + 3) = x + 1 and y = (x + 1)² − 3 [1]. f⁻¹(x) = (x + 1)² − 3 [1], with domain equal to the range of f, [−1, ∞) [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-inv-7",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = x² − 4x + 1. (a) Find the largest domain of the form [a, ∞) for which f has an inverse. (b) Find f⁻¹ for that domain and state its domain. (4 marks)",
+   "model_answer": "(a) f(x) = (x − 2)² − 3 has its turning point at x = 2, so the largest such domain is [2, ∞) [1]. (b) x = (y − 2)² − 3, so y − 2 = √(x + 3) (positive root since y ≥ 2) [1]; f⁻¹(x) = 2 + √(x + 3) [1]; domain [−3, ∞) [1]. Check: f(5) = 6 and f⁻¹(6) = 2 + 3 = 5.",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-inv-8",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = (x + 3)/(x − 1), x ≠ 1. Show that f is its own inverse. (3 marks)",
+   "model_answer": "f(f(x)) = ((x + 3)/(x − 1) + 3) / ((x + 3)/(x − 1) − 1) [1]. Numerator: (x + 3 + 3x − 3)/(x − 1) = 4x/(x − 1); denominator: (x + 3 − x + 1)/(x − 1) = 4/(x − 1) [1]. So f(f(x)) = 4x/4 = x, hence f = f⁻¹ [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-inv-9",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "A function f is one-to-one and f(4) = 9. What is f⁻¹(9)?",
+   "options": [
+    "1/4",
+    "4",
+    "9",
+    "1/9"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-10",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "A function has an inverse function if and only if it is",
+   "options": [
+    "continuous",
+    "an odd function",
+    "one-to-one",
+    "defined for all real x"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-11",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "What is the inverse of f(x) = x³ − 8?",
+   "options": [
+    "(x + 8)³",
+    "∛x − 2",
+    "∛(x − 8)",
+    "∛(x + 8)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-12",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "The graph of y = f(x) passes through (2, 5). Which point must lie on the graph of y = f⁻¹(x)?",
+   "options": [
+    "(2, −5)",
+    "(5, 2)",
+    "(−2, −5)",
+    "(1/2, 1/5)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-13",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = x², with domain (−∞, 0]. What is the rule for f⁻¹?",
+   "options": [
+    "f⁻¹(x) = √x",
+    "f⁻¹(x) = ±√x",
+    "f⁻¹(x) = −√x",
+    "f⁻¹(x) = x²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-14",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "What is the largest domain of the form (−∞, a] on which f(x) = (x + 1)² − 4 has an inverse?",
+   "options": [
+    "(−∞, 1]",
+    "(−∞, −4]",
+    "(−∞, 0]",
+    "(−∞, −1]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-15",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = √(x − 1) + 2. What is the domain of f⁻¹?",
+   "options": [
+    "[2, ∞)",
+    "[1, ∞)",
+    "[0, ∞)",
+    "R"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-16",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let g(x) = 3ˣ. What is the rule for g⁻¹?",
+   "options": [
+    "x³",
+    "log₃(x)",
+    "1/3ˣ",
+    "logₓ(3)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-17",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = 4 − x. Which statement is true?",
+   "options": [
+    "f⁻¹(x) = x − 4",
+    "f⁻¹(x) = 1/(4 − x)",
+    "f⁻¹(x) = x + 4",
+    "f⁻¹(x) = 4 − x"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-18",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = (x − 1)/(x + 2), x ≠ −2. What is the equation of the horizontal asymptote of f⁻¹?",
+   "options": [
+    "y = −2",
+    "y = 1",
+    "y = 2",
+    "x = 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-19",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = x² + 6x with domain [−3, ∞). What is the rule for f⁻¹?",
+   "options": [
+    "f⁻¹(x) = 3 + √(x + 9)",
+    "f⁻¹(x) = −3 + √(x + 9)",
+    "f⁻¹(x) = −3 − √(x + 9)",
+    "f⁻¹(x) = −3 + √(x − 9)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-20",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = 3x + 1. What is the value of f⁻¹(10)?",
+   "options": [
+    "31",
+    "1/31",
+    "3",
+    "29"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-21",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Which pair of functions are inverses of each other?",
+   "options": [
+    "f(x) = 3x and g(x) = −3x",
+    "f(x) = 2x and g(x) = x + 2",
+    "f(x) = 1/x and g(x) = −1/x",
+    "f(x) = x + 4 and g(x) = x − 4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-22",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "A one-to-one function f has domain [−2, 5] and range [1, 9]. What is the domain of f⁻¹?",
+   "options": [
+    "[1, 9]",
+    "[−2, 5]",
+    "[−5, 2]",
+    "[1/9, 1]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-23",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "How many points of intersection do the graphs of y = x³ and its inverse have?",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-24",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = √x, x ≥ 0. Which description of f⁻¹ is correct?",
+   "options": [
+    "f⁻¹(x) = x² for x ∈ R",
+    "f⁻¹(x) = −√x for x ≥ 0",
+    "f⁻¹(x) = x², x ≥ 0",
+    "f⁻¹(x) = 1/√x, x > 0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-25",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = 5 − 2x. Find the rule for f⁻¹ and state its domain and range. (3 marks)",
+   "model_answer": "Swap and solve: x = 5 − 2y, so y = (5 − x)/2, giving f⁻¹(x) = (5 − x)/2 [1]. Domain of f⁻¹ is R [1]. Range of f⁻¹ is R [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-inv-26",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = 2/(x + 1) − 3, x ≠ −1. Find the rule for f⁻¹ and state its domain and range. (4 marks)",
+   "model_answer": "Swap: x = 2/(y + 1) − 3, so x + 3 = 2/(y + 1) [1]. Then y + 1 = 2/(x + 3), so f⁻¹(x) = 2/(x + 3) − 1 [1]. Domain of f⁻¹ = range of f = R \\ {−3} [1]. Range of f⁻¹ = domain of f = R \\ {−1} [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-inv-27",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let g(x) = 3x − 7 and h(x) = (x + 7)/3. Show that h is the inverse of g. (2 marks)",
+   "model_answer": "g(h(x)) = 3 × (x + 7)/3 − 7 = x + 7 − 7 = x [1]. h(g(x)) = (3x − 7 + 7)/3 = x, so h = g⁻¹ [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-inv-28",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = (x + 1)² − 5, x ≤ −1. Find f⁻¹, stating its domain and range. (4 marks)",
+   "model_answer": "Swap: x = (y + 1)² − 5, so (y + 1)² = x + 5 [1]. Since y ≤ −1, y + 1 = −√(x + 5), so f⁻¹(x) = −1 − √(x + 5) [1]. Domain of f⁻¹ = range of f = [−5, ∞) [1]. Range of f⁻¹ = domain of f = (−∞, −1] [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-inv-29",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = √(2x + 3), x ≥ −3/2. Find f⁻¹ and its domain, then find the coordinates of the point where the graphs of f and f⁻¹ intersect. (4 marks)",
+   "model_answer": "Swap: x = √(2y + 3), so x² = 2y + 3 and f⁻¹(x) = (x² − 3)/2 [1]. Domain of f⁻¹ = range of f = [0, ∞) [1]. Intersection lies on y = x: √(2x + 3) = x, so 2x + 3 = x², i.e. (x − 3)(x + 1) = 0 [1]. x = −1 is rejected since √1 ≠ −1, so the point is (3, 3) [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-inv-30",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = (3x + 1)/(x − 2), x ≠ 2. Find the rule for f⁻¹, and state the domain and range of f⁻¹. (4 marks)",
+   "model_answer": "Swap: x = (3y + 1)/(y − 2), so xy − 2x = 3y + 1 [1]. Then y(x − 3) = 2x + 1, so f⁻¹(x) = (2x + 1)/(x − 3) [1]. Domain of f⁻¹ = range of f = R \\ {3} [1]. Range of f⁻¹ = domain of f = R \\ {2} [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-inv-31",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Explain, using the horizontal line test, why f(x) = x² − 4 with domain R has no inverse function. State a restricted domain on which an inverse does exist. (3 marks)",
+   "model_answer": "A horizontal line such as y = 0 cuts the graph at two points [1], so f is not one-to-one, e.g. f(−2) = f(2) = 0 [1]. Restricting the domain to x ≥ 0 (or x ≤ 0) makes f one-to-one, so an inverse exists [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-inv-32",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = 2ˣ + 1. Find the rule for f⁻¹ and state its domain and range. (3 marks)",
+   "model_answer": "Swap: x = 2ʸ + 1, so 2ʸ = x − 1 and f⁻¹(x) = log₂(x − 1) [1]. Domain of f⁻¹ = range of f = (1, ∞) [1]. Range of f⁻¹ = domain of f = R [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-inv-33",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = (x − 1)³ + 2. Find f⁻¹(x), and hence evaluate f⁻¹(10). (3 marks)",
+   "model_answer": "Swap: x = (y − 1)³ + 2, so (y − 1)³ = x − 2 [1]. f⁻¹(x) = 1 + ∛(x − 2) [1]. f⁻¹(10) = 1 + ∛8 = 3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-inv-34",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = |x − 3| + 1, x ≤ 3. Find the rule for f⁻¹, and state its domain and range. (4 marks)",
+   "model_answer": "For x ≤ 3, |x − 3| = 3 − x, so f(x) = 4 − x [1]. Swap: x = 4 − y, so f⁻¹(x) = 4 − x [1]. Domain of f⁻¹ = range of f = [1, ∞) [1]. Range of f⁻¹ = domain of f = (−∞, 3] [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-inv-35",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "The temperature in degrees Fahrenheit is given by F = 1.8C + 32, where C is the temperature in °C. Find the inverse rule giving C in terms of F, and use it to convert 86°F to °C. (3 marks)",
+   "model_answer": "Make C the subject: F − 32 = 1.8C [1], so C = (F − 32)/1.8 [1]. When F = 86, C = 54/1.8 = 30°C [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-inv-36",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = −√(4 − x), x ≤ 4. Find f⁻¹, stating its domain and range. (4 marks)",
+   "model_answer": "Swap: x = −√(4 − y), so x² = 4 − y [1]. f⁻¹(x) = 4 − x² [1]. Domain of f⁻¹ = range of f = (−∞, 0] [1]. Range of f⁻¹ = domain of f = (−∞, 4] [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-inv-37",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = (2x + 1)/3. What is the rule for f⁻¹?",
+   "options": [
+    "f⁻¹(x) = (3x + 1)/2",
+    "f⁻¹(x) = 3/(2x + 1)",
+    "f⁻¹(x) = (2x − 1)/3",
+    "f⁻¹(x) = (3x − 1)/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-38",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "Let f(x) = x² + 2 with domain [0, ∞). What is the value of f⁻¹(11)?",
+   "options": [
+    "3",
+    "−3",
+    "9",
+    "123"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-inv-39",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "written",
+   "prompt": "Let f(x) = x² + 4x, x ≥ −2. Find f⁻¹, stating its domain, and find the coordinates of the point where f and f⁻¹ intersect. (4 marks)",
+   "model_answer": "f(x) = (x + 2)² − 4 so f⁻¹(x) = √(x + 4) − 2 [1]. Domain of f⁻¹ is [−4, ∞) (the range of f) [1]. Solve f(x) = x: x² + 3x = 0 so x = 0 or x = −3 [1]. x = −3 is outside the domain, so the intersection is (0, 0) [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-methods12-if-c1",
+   "topic": "Transformations and other functions",
+   "subtopic": "Inverse functions",
+   "type": "mcq",
+   "prompt": "f(x) = (x − 1)² + 2 with domain x ≥ 1. Its inverse is:",
+   "options": [
+    "f⁻¹(x) = 1 + √(x − 2), for x ≥ 2",
+    "f⁻¹(x) = 1 − √(x − 2), for x ≥ 2",
+    "f⁻¹(x) = √(x − 1) + 2, for x ≥ 1",
+    "f⁻¹(x) = 1 + √(x + 2), for x ≥ −2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-1",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "Simplify (2x³y⁻²)³ ÷ (4x⁴y⁻³), writing the answer with positive indices.",
+   "options": [
+    "2x⁷/y⁵",
+    "2x⁵y³",
+    "2x⁵/y⁹",
+    "2x⁵/y³"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-2",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "The exact value of 27^(−2/3) is",
+   "options": [
+    "1/9",
+    "−1/9",
+    "9",
+    "−9"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-3",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "8^(x+1) can be written as a power of 2 as",
+   "options": [
+    "2^(3x+3)",
+    "2^(3x+1)",
+    "2^(x+3)",
+    "2^(8x+8)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-4",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "√48 − √12 simplifies to",
+   "options": [
+    "2√3",
+    "3√2",
+    "√36",
+    "4√3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-5",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "6/(√5 − 1), with a rational denominator, equals",
+   "options": [
+    "3(√5 + 1)/2",
+    "3(√5 − 1)/2",
+    "6(√5 + 1)",
+    "(3√5 + 3)/4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-6",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Solve 9^x = 27^(x − 1). (3 marks)",
+   "model_answer": "Write both sides with base 3: 3^(2x) = 3^(3(x − 1)) = 3^(3x − 3); equate indices: 2x = 3x − 3; x = 3 (check: 9³ = 729 = 27²).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-idx-7",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Simplify (a^(1/2) b⁻¹)⁴ × (a^(3/2) b²)⁻², giving your answer with positive indices. (3 marks)",
+   "model_answer": "(a^(1/2) b⁻¹)⁴ = a²b⁻⁴; (a^(3/2) b²)⁻² = a⁻³b⁻⁴; product = a^(2 − 3) b^(−4 − 4) = a⁻¹b⁻⁸ = 1/(a b⁸).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-idx-8",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Show that 1/(2 + √3) + 1/(2 − √3) = 4. (3 marks)",
+   "model_answer": "Common denominator: [(2 − √3) + (2 + √3)] / [(2 + √3)(2 − √3)]; numerator = 4; denominator = 4 − 3 = 1; so the sum = 4/1 = 4.",
+   "marks": 3
+  }
+ ]
+}

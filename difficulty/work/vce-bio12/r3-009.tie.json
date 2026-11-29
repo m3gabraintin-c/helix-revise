@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-gen-15",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10b"
+   ],
+   "basis": "Tie-break: the 4-option MCQ has two absurd distractors (chromosome number change, locus move), so the real test is whether the student knows that a base change can leave the amino acid unchanged. The cited written item on the same degeneracy idea scored 15% of marks (mean 0.3 of 2), but recognition in an MCQ is far easier than producing the explanation, so the rating sits between judge a (45) and judge b (58). Not a close format match, hence medium."
+  },
+  {
+   "id": "bio12a2-gen-27",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: one-mark definition of homozygous. Most Year 11 students know it, but the model answer needs two identical alleles at a locus, so loose wording such as same genes loses the mark. No pack statistic. Between judge a (85) and judge b (72), nearer the middle."
+  },
+  {
+   "id": "bio12a2-gen-29",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: one-mark definition of haploid. Recall is familiar from meiosis, but students often write half the chromosomes or half the DNA, which the one-mark marking may not accept. No pack statistic. Set slightly below gen-27 because the wording trap is common. Between judge a (85) and judge b (72)."
+  },
+  {
+   "id": "bio12a2-chr-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q20"
+   ],
+   "basis": "Tie-break: karyotype with trisomy 21 and XY needs two decisions (Down syndrome, male), and the Klinefelter option is a real trap for students who confuse which chromosome is extra. The verified chromosome-change MCQ (identify polyploidy) scored 77%, the same area and skill type. Adjusted down from that for the two-step decode, so judge b (68) holds up better than judge a (55), which discounted the evidence too far. Medium confidence because the match is area-level, not a karyotype item."
+  },
+  {
+   "id": "bio12a2-chr-27",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: 3-mark conceptual explanation linking gene dosage, monosomy lethality, and the small size of chromosome 21. Students must produce three linked points, and this specialised reasoning is rarely practised at Units 1&2 level. No matching evidence. Pack written 3-mark mean is about 52% but that covers recall-heavy items. Set near judge a (40) and judge b (25), with a bit more weight on the lower view."
+  },
+  {
+   "id": "vce-bio12-ck-c1",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q20"
+   ],
+   "basis": "Tie-break: direct recall that non-disjunction causes trisomy. The distractors are weak except crossing over, which students know as a meiotic event and may pick. The verified chromosome-change MCQ at 77% is a close area and skill match. Nearer judge b (78) than judge a (60), because the crossing-over distractor is the only real trap. Medium confidence on area-level evidence."
+  },
+  {
+   "id": "bio12a2-mei-5",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: nondisjunction in meiosis I with a normal meiosis II needs tracing both divisions to get all four gametes abnormal. The phrasing about meiosis II strongly cues the answer, and the all-normal distractor is easy to reject. The half-normal distractor is the common confusion, so a student who reasons through it gets the answer. No pack statistic on meiosis. Midway between judge a (40) and judge b (55)."
+  }
+ ]
+}

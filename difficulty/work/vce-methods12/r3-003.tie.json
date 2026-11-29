@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "methods12a3-cp-19",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q17"
+   ],
+   "basis": "Same skill (two draws without replacement, matching colour) and same format as the 43% item; the 1/16 with-replacement distractor catches students who ignore the reduced pack. Judge B's 2017-q3 (83%) tests a different skill (two different colours), so it does not support the high-confidence anchor or the 60 rating."
+  },
+  {
+   "id": "methods12a3-cp-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Needs independence of A and B' before using the product or ratio; the closest verified item (complement plus independence, 39%) supports the lower side. Judge B's 60 is anchored on 2019-q11 (30%), a harder independence-condition item, which does not support 60. Direct use of independence is a single key step, so the rating sits between the two judges."
+  },
+  {
+   "id": "methods12a3-pc-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Solving nC2 = 45 is a one-step quadratic or trial check, so the item is easier than the cited selection item (40%, multi-step probability of an exact composition). That 40% is a lower-demand reference, not a close match. Judge A's 70 has no statistic (low confidence); the nC2 notation and close distractors (9, 11, 12) pull the rating below 70."
+  }
+ ]
+}

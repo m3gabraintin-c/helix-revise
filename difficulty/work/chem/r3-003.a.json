@@ -1,0 +1,562 @@
+{
+ "items": [
+  {
+   "id": "chem-3-1-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9b"
+   ],
+   "basis": "Core collision theory recall; the distractors are clearly wrong."
+  },
+  {
+   "id": "chem-3-1-2",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8fi",
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Concentration-rate reasoning; the energy-distribution distractor is plausible and concentration explanations score low in the pack."
+  },
+  {
+   "id": "chem-3-1-3",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9b"
+   ],
+   "basis": "Surface area as a rate variable is standard content with weak distractors."
+  },
+  {
+   "id": "chem-3-1-4",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8fi",
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "One-mark written link from concentration to collision frequency; similar concentration explanations score low in the pack."
+  },
+  {
+   "id": "chem-3-1-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8fi"
+   ],
+   "basis": "Volume halving raises collision frequency; the kinetic-energy distractor is a common misconception."
+  },
+  {
+   "id": "chem-3-1-6",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-wr-Q9di"
+   ],
+   "basis": "Temperature rate effect; the frequency-doubles and Ea-halves distractors are common misconceptions."
+  },
+  {
+   "id": "chem-3-1-7",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9b"
+   ],
+   "basis": "Identifying the change that does not affect rate; mostly surface area and concentration recall."
+  },
+  {
+   "id": "chem-3-1-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-wr-Q9di"
+   ],
+   "basis": "Written explanation beyond collision frequency; the pack's temperature-rate explanations score 50-57%."
+  },
+  {
+   "id": "chem-3-1-9",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9dii",
+    "chem-2020-wr-Q9c"
+   ],
+   "basis": "Choosing the measurable quantity in a rate experiment with gas loss; the pack's measured-quantity item scored 20%."
+  },
+  {
+   "id": "chem-3-1-10",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Recall of the activation energy definition with clearly distinct distractors."
+  },
+  {
+   "id": "chem-3-1-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11",
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Two-step energy reasoning (reverse Ea = forward Ea + |dH|); the sign of dH is the main trap."
+  },
+  {
+   "id": "chem-3-1-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11",
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Written reverse activation energy calculation; the sign of dH is the main trap."
+  },
+  {
+   "id": "chem-3-1-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11",
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Endothermic reverse-Ea calculation; the same sign trap applied in the other direction."
+  },
+  {
+   "id": "chem-3-1-14",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8fi",
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Explaining a slowing rate from falling concentration and surface area; applied reasoning rather than recall."
+  },
+  {
+   "id": "chem-3-1-15",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q28",
+    "chem-2020-mc-Q14"
+   ],
+   "basis": "Inert gas at constant volume; the total-pressure distractor is a strong misconception and equilibrium-factor items score 22-45%."
+  },
+  {
+   "id": "chem-3-1-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Mass to moles then a rate; the mole step scores 65-75% in the pack, the rate step adds demand."
+  },
+  {
+   "id": "chem-3-1-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2c",
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Gas-volume stoichiometry with molar volume; distractors at half and double catch ratio errors and gas-volume items score about 40%."
+  },
+  {
+   "id": "chem-3-1-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q25",
+    "chem-2020-mc-Q9"
+   ],
+   "basis": "Average rate from cumulative gas volume; graph-reading MCQs in the pack score 28-34%."
+  },
+  {
+   "id": "chem-3-1-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q19",
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Why cooling slows a reaction; the higher-Ea distractor is a common misconception and the temperature MCQ in the pack scored 22%."
+  },
+  {
+   "id": "chem-3-1-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2d",
+    "chem-2020-wr-Q9f"
+   ],
+   "basis": "Naming two practical methods is accessible, but method-design items in the pack score 30-33%."
+  },
+  {
+   "id": "chem-3-1-21",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9b"
+   ],
+   "basis": "Surface area transferred to a dust-explosion context; the same concept as the surface-area item."
+  },
+  {
+   "id": "chem-3-1-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8fi",
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Needs an option that raises both frequency and energetic proportion; the BOTH wording separates temperature from the single-effect distractors."
+  },
+  {
+   "id": "chem-3-1-23",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Orientation explains failed energetic collisions; pack rate items show students often reason only from collision counts."
+  },
+  {
+   "id": "chem-3-1-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q25",
+    "chem-2021-mc-Q27"
+   ],
+   "basis": "Explaining a volume-time curve shape as reactant is used up; concentration-time graph items score 13-34%."
+  },
+  {
+   "id": "chem-3-1-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Correcting a misconception that heating lowers Ea; written correction needs precise terminology, and the pack's temperature-rate item scored 57%."
+  },
+  {
+   "id": "chem34a1-ctr-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9b"
+   ],
+   "basis": "Recall of the collision theory conditions, the same content as chem-3-1-1."
+  },
+  {
+   "id": "chem34a1-ctr-2",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9b",
+    "chem-2020-wr-Q9f"
+   ],
+   "basis": "Identifying the change that does not raise initial rate; the larger-volume distractor is the trap."
+  },
+  {
+   "id": "chem34a1-ctr-3",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-wr-Q9di"
+   ],
+   "basis": "Ten-degree doubling of rate; the same concept and misconceptions as chem-3-1-6."
+  },
+  {
+   "id": "chem34a1-ctr-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q25"
+   ],
+   "basis": "Reading the gradient of a mass-loss curve as rate; the concentration-time graph MCQ in the pack scored 34%."
+  },
+  {
+   "id": "chem34a1-ctr-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8fi"
+   ],
+   "basis": "Pressure increase raises collision frequency via concentration; the orientation and energy distractors are common misconceptions."
+  },
+  {
+   "id": "chem34a1-ctr-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2022-wr-Q8fi"
+   ],
+   "basis": "Two-mark explanation of coal dust explosion via surface area and collision frequency; similar collision explanations score 20-57%."
+  },
+  {
+   "id": "chem34a1-ctr-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-wr-Q1a"
+   ],
+   "basis": "Three-mark graph comparison plus explanation; the pack's rate-explanation item scored 57% and graph drawing 90%."
+  },
+  {
+   "id": "chem34a1-ctr-8",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Two-mark explanation of slower spoilage when cold; the same temperature-rate concept."
+  },
+  {
+   "id": "chem-3-1-c1",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q19",
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Temperature doubling rate with collision-frequency and Ea distractors; the same concept as chem-3-1-6."
+  },
+  {
+   "id": "chem-3-2-1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Total area under an MB curve equals particle number; no matching evidence in the pack."
+  },
+  {
+   "id": "chem-3-2-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "MB curve shape on heating needs curve-shape reasoning; the related rate item scored 57%."
+  },
+  {
+   "id": "chem-3-2-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area beyond the activation energy line; no matching evidence in the pack."
+  },
+  {
+   "id": "chem-3-2-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-wr-Q9di"
+   ],
+   "basis": "Written MB change with temperature and its rate effect; temperature rate explanations score 50-57%."
+  },
+  {
+   "id": "chem-3-2-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Catalyst shifts the energy threshold, not the curve; the catalyst energy-profile item scored 38%."
+  },
+  {
+   "id": "chem-3-2-6",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Basic catalyst mechanism recall; the catalyst-role item scored 90%."
+  },
+  {
+   "id": "chem-3-2-7",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Catalyst leaves dH unchanged; a common misconception, but catalyst-role knowledge is strong in the pack."
+  },
+  {
+   "id": "chem-3-2-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "One-mark written MB explanation of catalysis; the simple catalyst role scores 90%, but the energy-profile item scored 38%."
+  },
+  {
+   "id": "chem-3-2-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q28",
+    "chem-2022-wr-Q3bii"
+   ],
+   "basis": "Catalyst at equilibrium: equal rate increases, no shift; factor-of-K items score 22% and forward/reverse rate reasoning 57%."
+  },
+  {
+   "id": "chem-3-2-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Classifying catalysts as heterogeneous or homogeneous by phase; the related catalysis MCQ scored 66%."
+  },
+  {
+   "id": "chem-3-2-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6e",
+    "chem-2022-mc-Q12"
+   ],
+   "basis": "Enzyme denaturation at high temperature; the written structural explanation scored 35%, but this MCQ asks only the main cause."
+  },
+  {
+   "id": "chem-3-2-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Defining two catalyst types with examples; the related catalysis MCQ scored 66%."
+  },
+  {
+   "id": "chem-3-2-13",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MB total area stays constant on heating; no matching evidence in the pack."
+  },
+  {
+   "id": "chem-3-2-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lower-temperature MB curve is taller and narrower at lower energy; no matching evidence in the pack."
+  },
+  {
+   "id": "chem-3-2-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q24",
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Catalyst lowers Ea for the reverse reaction too; the unchanged-rate distractor is a common misconception."
+  },
+  {
+   "id": "chem-3-2-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q28",
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Written explanation that a catalyst does not change equilibrium yield; the factor-of-K item scored 22%."
+  },
+  {
+   "id": "chem-3-2-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1di"
+   ],
+   "basis": "Identifying a homogeneous catalyst in the esterification context; the related acid-catalyst item scored 40%."
+  },
+  {
+   "id": "chem-3-2-18",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Adsorption mechanism at a heterogeneous catalyst surface; the wrong options are clearly distinct."
+  },
+  {
+   "id": "chem-3-2-19",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Surface area gives more active sites; a standard reason with clearly wrong distractors."
+  },
+  {
+   "id": "chem-3-2-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Written explanation of catalyst poisoning needs a mechanism; the basic catalyst-role item scored 90%."
+  },
+  {
+   "id": "chem-3-2-21",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Same skill and format as the pack's catalyst energy-profile MCQ, which scored 38%; distractors are similar."
+  },
+  {
+   "id": "chem-3-2-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11",
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Reverse Ea of a catalysed exothermic reaction; more steps than the uncatalysed case plus a sign trap."
+  },
+  {
+   "id": "chem-3-2-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Explaining a large rate rise from a small temperature rise via the high-energy tail; the rate-temperature item scored 57% and this needs the distribution argument."
+  },
+  {
+   "id": "chem-3-2-24",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q29",
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Multi-step reverse Ea with the catalysed value and dH sign; calculation items in the pack score 55-60%."
+  },
+  {
+   "id": "chem-3-2-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining why the MB curve never touches the energy axis is conceptual; no matching evidence in the pack."
+  },
+  {
+   "id": "chem34a1-mbc-1",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area beyond the activation energy line; no matching evidence in the pack."
+  }
+ ]
+}

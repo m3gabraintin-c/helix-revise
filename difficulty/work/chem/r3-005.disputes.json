@@ -1,0 +1,91 @@
+{
+ "batch": "difficulty/batches/chem/r3-005.json",
+ "disputes": [
+  {
+   "id": "chem34a2-ind-1",
+   "a": {
+    "id": "chem34a2-ind-1",
+    "p": 58,
+    "confidence": "high",
+    "evidence": [
+     "chem-2020-mc-Q19"
+    ],
+    "basis": "Same temperature effect on rate versus equilibrium as a verified 22% item, but this is a standard textbook compromise."
+   },
+   "b": {
+    "id": "chem34a2-ind-1",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q1bi"
+    ],
+    "basis": "Standard compromise argument (yield versus rate); the 'yield would decrease' distractor is the main trap."
+   }
+  },
+  {
+   "id": "chem-4-1-6",
+   "a": {
+    "id": "chem-4-1-6",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-mc-Q13"
+    ],
+    "basis": "Brine cathode product is standard, but the verified electrode-product item scored 29% because students pick sodium."
+   },
+   "b": {
+    "id": "chem-4-1-6",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q13",
+     "chem-2022-mc-Q20"
+    ],
+    "basis": "Aqueous NaCl gives H2 and OH- at the cathode, not sodium; the sodium distractor is a very common error and electrochemical-series product items score low."
+   }
+  },
+  {
+   "id": "chem-4-2-1",
+   "a": {
+    "id": "chem-4-2-1",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "chem-2023-wr-Q9b"
+    ],
+    "basis": "Charge from current and time with a minutes-to-seconds conversion; the verified current-time item scored 40%, but this MCQ is a single step."
+   },
+   "b": {
+    "id": "chem-4-2-1",
+    "p": 80,
+    "confidence": "high",
+    "evidence": [
+     "chem-2018-wr-Q8bi",
+     "chem-2023-wr-Q9b"
+    ],
+    "basis": "Same skill (charge from current and time) in MCQ form; a two-step conversion of minutes to seconds with an easy distractor at 20 C."
+   }
+  },
+  {
+   "id": "chem-4-2-2",
+   "a": {
+    "id": "chem-4-2-2",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "chem-2021-mc-Q9"
+    ],
+    "basis": "Moles of electrons from charge via F; the verified charge-from-moles item scored 62%."
+   },
+   "b": {
+    "id": "chem-4-2-2",
+    "p": 78,
+    "confidence": "high",
+    "evidence": [
+     "chem-2021-mc-Q9"
+    ],
+    "basis": "Same skill (charge to moles of electrons, the inverse of the charge calculation) with one division step."
+   }
+  }
+ ]
+}

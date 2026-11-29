@@ -1,0 +1,799 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-7-3-24",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "written",
+   "prompt": "Explain, in terms of intermolecular forces, why vitamin D is stored in the body's adipose (fat) tissue.",
+   "model_answer": "Vitamin D is mostly non-polar, so it forms dispersion forces with the non-polar hydrocarbon chains of triglycerides in fat tissue. It cannot form enough hydrogen bonds with water to dissolve in blood plasma, so it dissolves in and is stored in fat.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-25",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "written",
+   "prompt": "Fresh pineapple contains bromelain, a protease. Explain why fresh pineapple stops gelatine (a protein) from setting, but canned pineapple, which has been heated, does not.",
+   "model_answer": "Bromelain in fresh pineapple catalyses hydrolysis of peptide bonds in gelatine, breaking it into smaller peptides that cannot form a gel. Heating during canning denatures bromelain, so its active site is lost and it can no longer hydrolyse the gelatine.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-c1",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Vitamin C is water-soluble but vitamin D is fat-soluble because:",
+   "options": [
+    "Vitamin D is an ionic compound that dissolves in fats; vitamin C is a covalent molecule that dissolves in water",
+    "Vitamin C has a much higher molar mass than vitamin D, so it dissolves more easily in water",
+    "Vitamin D forms hydrogen bonds with fats, while vitamin C forms only dispersion forces with water",
+    "Vitamin D is mostly non-polar hydrocarbon with one OH group; vitamin C has several OH groups that bond with water"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-1",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "Using standard food energy values, approximately how much energy is released per gram of fat in the body?",
+   "options": [
+    "16 kJ",
+    "17 kJ",
+    "37 kJ",
+    "4 kJ"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-2",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "A muesli bar contains 20.0 g carbohydrate, 5.0 g fat and 3.0 g protein. Using 16 kJ g⁻¹, 37 kJ g⁻¹ and 17 kJ g⁻¹ respectively, what is its total energy content?",
+   "options": [
+    "504 kJ",
+    "470 kJ",
+    "1112 kJ",
+    "556 kJ"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-3",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "A 150 g sample of water is heated by burning a food and its temperature rises by 12.0 °C. How much energy did the water absorb? (c = 4.18 J g⁻¹ °C⁻¹)",
+   "options": [
+    "7.52 kJ",
+    "0.627 kJ",
+    "1.80 kJ",
+    "75.2 kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-4",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "A calorimeter is calibrated by passing a current of 2.50 A at 6.00 V for 90.0 s, which raises the temperature by 1.35 °C. What is the calibration factor?",
+   "options": [
+    "1.35 kJ °C⁻¹",
+    "1.00 kJ °C⁻¹",
+    "1.82 kJ °C⁻¹",
+    "0.741 kJ °C⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-5",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "A bomb calorimeter has a calibration factor of 850 J °C⁻¹. Burning 0.400 g of peanut raises its temperature by 4.80 °C. What is the energy content of the peanut?",
+   "options": [
+    "4.08 kJ g⁻¹",
+    "1.63 kJ g⁻¹",
+    "10.2 kJ g⁻¹",
+    "177 kJ g⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-6",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "Fats release more energy per gram than carbohydrates when metabolised because fat molecules:",
+   "options": [
+    "have a higher molar mass",
+    "contain nitrogen atoms",
+    "are digested more quickly",
+    "are less oxidised, containing proportionally more C–H bonds and fewer oxygen atoms"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-7",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "The heat of combustion of glucose (M = 180.0 g mol⁻¹) is 2805 kJ mol⁻¹. How much energy is released per gram of glucose?",
+   "options": [
+    "15.6 kJ g⁻¹",
+    "2805 kJ g⁻¹",
+    "5.05 × 10⁵ kJ g⁻¹",
+    "0.0642 kJ g⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-8",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "In a simple 'can' calorimeter experiment, the measured energy content of a food is usually lower than the accepted value. The main reason is:",
+   "options": [
+    "the water absorbs more energy than the food releases",
+    "heat is lost to the surrounding air and the food may not combust completely",
+    "the food is weighed before burning",
+    "the thermometer reads to 0.1 °C"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-9",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "The purpose of electrically calibrating a calorimeter before a food is burned in it is to:",
+   "options": [
+    "measure the mass of the food sample",
+    "ensure the food combusts completely",
+    "determine the energy needed to raise the temperature of the whole calorimeter by 1 °C",
+    "cool the water to a known starting temperature"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-10",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "Chemical digestion of starch begins in the:",
+   "options": [
+    "stomach, catalysed by pepsin",
+    "small intestine, catalysed by lipase",
+    "large intestine, catalysed by bacteria",
+    "mouth, catalysed by salivary amylase"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-11",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "Chemical digestion of protein begins in the:",
+   "options": [
+    "stomach, catalysed by pepsin",
+    "mouth, catalysed by amylase",
+    "large intestine",
+    "oesophagus"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-12",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "The role of bile in the digestion of fats is to:",
+   "options": [
+    "hydrolyse the ester bonds in triglycerides",
+    "emulsify fats into small droplets, increasing the surface area for lipase to act on",
+    "convert fats into glucose",
+    "act as an enzyme that breaks peptide bonds"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-13",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "The products of fat digestion that are absorbed from the small intestine are mainly:",
+   "options": [
+    "amino acids",
+    "glucose and fructose",
+    "fatty acids and glycerol (including monoglycerides)",
+    "disaccharides"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-14",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "Chemical digestion of carbohydrates, proteins and fats in the body involves which type of reaction?",
+   "options": [
+    "Condensation",
+    "Combustion",
+    "Addition polymerisation",
+    "Hydrolysis"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-15",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "In aerobic cellular respiration, glucose reacts with oxygen. The products are:",
+   "options": [
+    "carbon dioxide and water",
+    "glucose and oxygen",
+    "ethanol and carbon dioxide only",
+    "urea and water"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-16",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "A serve of a breakfast cereal provides 1500 kJ. An adult's average daily energy requirement is 8700 kJ. What percentage of daily energy needs does one serve provide?",
+   "options": [
+    "5.80%",
+    "17.2%",
+    "58.0%",
+    "1.72%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-17",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "A serve of peanut butter provides 370 kJ of energy from fat. What mass of fat is in the serve? (fat: 37 kJ g⁻¹)",
+   "options": [
+    "23.1 g",
+    "21.8 g",
+    "10.0 g",
+    "0.100 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-18",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "A spirit burner burns 0.50 g of ethanol (M = 46.0 g mol⁻¹, heat of combustion 1360 kJ mol⁻¹), heating 100 g of water by 25.0 °C. What is the approximate efficiency of the energy transfer to the water? (c = 4.18 J g⁻¹ °C⁻¹)",
+   "options": [
+    "29%",
+    "141%",
+    "59%",
+    "71%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-19",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "written",
+   "prompt": "A 2.00 g cracker is burned under a can containing 250 g of water, and the water temperature rises by 18.0 °C. Assuming all the heat is absorbed by the water, calculate the energy content of the cracker in kJ g⁻¹. (c = 4.18 J g⁻¹ °C⁻¹)",
+   "model_answer": "9.41 kJ g⁻¹",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-20",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "written",
+   "prompt": "A calorimeter is calibrated using 5.00 V and 3.00 A for 180 s, giving a temperature rise of 2.25 °C. A 1.20 g food sample is then burned and the temperature rises by 3.60 °C. Calculate the energy content of the food in kJ g⁻¹.",
+   "model_answer": "3.60 kJ g⁻¹",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-21",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "written",
+   "prompt": "Explain why the energy content of a food measured using a simple can-and-burner apparatus is usually lower than the value on the food label, and suggest one improvement.",
+   "model_answer": "Heat is lost to the surroundings (air, the can and the clamp), and the food may burn incompletely, leaving soot or unburnt residue, so the water absorbs less energy than the food contains. Improvements include using a bomb calorimeter or insulating/shielding the apparatus and calibrating it electrically.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-22",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "written",
+   "prompt": "Describe the chemical digestion of a triglyceride, naming the main enzyme, where it occurs and the products formed.",
+   "model_answer": "In the small intestine, bile emulsifies the fat and the enzyme lipase (from the pancreas) catalyses hydrolysis of the three ester bonds. The products are glycerol and fatty acids (often absorbed as monoglycerides and fatty acids).",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-23",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "written",
+   "prompt": "Explain why the body stores excess energy mainly as fat rather than as glycogen.",
+   "model_answer": "Fat releases about 37 kJ g⁻¹ compared with about 16 kJ g⁻¹ for carbohydrate, because it is less oxidised. Fat is also stored without water (it is non-polar), whereas glycogen is stored hydrated, so fat stores far more energy per unit mass.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-24",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "written",
+   "prompt": "A 30 g slice of toast contains 14.4 g carbohydrate, 1.2 g fat and 3.0 g protein. Using 16, 37 and 17 kJ g⁻¹ respectively, calculate the energy content of the slice.",
+   "model_answer": "326 kJ",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-4-25",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "written",
+   "prompt": "Explain why dietary fibre such as cellulose provides humans with very little energy even though it is a polymer of glucose.",
+   "model_answer": "Humans lack the enzyme cellulase needed to hydrolyse the β-glycosidic links in cellulose, so it cannot be broken down into glucose and absorbed. It passes through the digestive tract largely unchanged, though it aids digestive health.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-en-1",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "A serving of breakfast cereal contains 6.0 g of protein, 15.0 g of carbohydrate and 5.0 g of fat. Using energy values of 17 kJ g⁻¹ (protein), 16 kJ g⁻¹ (carbohydrate) and 37 kJ g⁻¹ (fat), the energy content of the serving is approximately",
+   "options": [
+    "340 kJ",
+    "527 kJ",
+    "623 kJ",
+    "1.6 × 10³ kJ"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-en-2",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "A bomb calorimeter is calibrated by passing a current of 2.00 A at 5.00 V for 120 s, causing a temperature rise of 0.480 °C. The calibration factor is",
+   "options": [
+    "0.480 kJ °C⁻¹",
+    "1.20 kJ °C⁻¹",
+    "2.50 kJ °C⁻¹",
+    "576 J °C⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-en-3",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "In a spirit burner experiment, 200 g of water is heated from 20.0 °C to 35.0 °C by burning ethanol. Assuming all the heat is absorbed by the water (c = 4.18 J g⁻¹ °C⁻¹), the energy absorbed is",
+   "options": [
+    "12.5 kJ",
+    "3.14 kJ",
+    "836 J",
+    "29.3 kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-en-4",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "The experimentally determined enthalpy of combustion of ethanol from a spirit burner is usually much less negative than the data book value. Which of the following is the most significant reason?",
+   "options": [
+    "The thermometer reads too high",
+    "Heat is lost to the surroundings and combustion may be incomplete",
+    "The water absorbs more heat than calculated",
+    "Ethanol has a higher molar mass than assumed"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-en-5",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "mcq",
+   "prompt": "Glucose has a molar enthalpy of combustion of −2803 kJ mol⁻¹ (M = 180.0 g mol⁻¹). The energy released per gram of glucose is closest to",
+   "options": [
+    "2.80 kJ g⁻¹",
+    "15.6 kJ g⁻¹",
+    "37.0 kJ g⁻¹",
+    "504 kJ g⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-en-6",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "written",
+   "prompt": "A bomb calorimeter has a calibration factor of 2.50 kJ °C⁻¹. When 1.20 g of a dried food sample is combusted completely, the temperature rises by 6.40 °C. Calculate the energy content of the food in kJ g⁻¹. (2 marks)",
+   "model_answer": "Energy released = 2.50 × 6.40 = 16.0 kJ; energy content = 16.0 ÷ 1.20 = 13.3 kJ g⁻¹.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a3-en-7",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "written",
+   "prompt": "0.850 g of ethanol (M = 46.0 g mol⁻¹) is burnt in a spirit burner, raising the temperature of 200 g of water by 15.0 °C (c = 4.18 J g⁻¹ °C⁻¹). Calculate the experimental molar enthalpy of combustion of ethanol and state why it differs from the accepted value of −1364 kJ mol⁻¹. (3 marks)",
+   "model_answer": "q = 200 × 4.18 × 15.0 = 12 540 J = 12.54 kJ; n(ethanol) = 0.850 ÷ 46.0 = 1.848 × 10⁻² mol; ΔH = −12.54 ÷ 1.848 × 10⁻² = −679 kJ mol⁻¹; much less negative than −1364 kJ mol⁻¹ because heat is lost to the surroundings/container (and combustion may be incomplete), so not all the energy released is absorbed by the water.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a3-en-8",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "written",
+   "prompt": "Explain, in terms of the composition of the molecules, why fats release more than twice as much energy per gram as carbohydrates when fully oxidised. (2 marks)",
+   "model_answer": "Fats consist mostly of long hydrocarbon chains with many C–H bonds and very little oxygen, so they are in a much less oxidised (more reduced) state than carbohydrates, which already contain many C–O/O–H groups; oxidising fats to CO₂ and H₂O therefore forms many more strong C=O and O–H bonds per gram, releasing more energy (about 37 kJ g⁻¹ versus 16 kJ g⁻¹).",
+   "marks": 2
+  },
+  {
+   "id": "chem-7-4-c1",
+   "topic": "Food chemistry",
+   "subtopic": "Food energy and digestion",
+   "type": "written",
+   "prompt": "A snack contains 10.0 g of carbohydrate, 5.0 g of fat and 3.0 g of protein. Using 16, 37 and 17 kJ/g respectively, find its energy content.",
+   "model_answer": "396 kJ",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-1",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Which statement best describes the green chemistry principle of 'prevention'?",
+   "options": [
+    "It is better to prevent waste from forming than to treat or clean it up after it has formed.",
+    "Hazardous waste should be stored securely on site until it can be incinerated.",
+    "All waste products should be diluted before release to the environment.",
+    "Pollution controls should be added at the end of a production line."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-2",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "A manufacturer replaces dichloromethane with supercritical carbon dioxide as the extraction solvent for decaffeinating coffee. Which green chemistry principle is mainly being applied?",
+   "options": [
+    "Design for degradation",
+    "Use of safer solvents and auxiliaries",
+    "Use of renewable feedstocks",
+    "Real-time analysis for pollution prevention"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-3",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Why are catalysts considered consistent with green chemistry?",
+   "options": [
+    "They shift the equilibrium position towards products, increasing the equilibrium yield.",
+    "They are consumed in the reaction, so no excess reagent is needed.",
+    "They lower activation energy, allowing reactions at lower temperatures and are not consumed, reducing energy use and waste.",
+    "They increase the enthalpy change of the reaction, releasing more useful heat."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-4",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "written",
+   "prompt": "Explain why green chemistry focuses on preventing waste rather than treating waste.",
+   "model_answer": "Preventing waste avoids the need for extra treatment processes, which themselves use energy, materials and money and can still produce hazardous residues. It also removes the risk of waste escaping into the environment.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-5",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Producing ethanol by fermenting sugar cane rather than by hydrating ethene from crude oil best illustrates which principle?",
+   "options": [
+    "Design for energy efficiency",
+    "Catalysis",
+    "Safer chemical design",
+    "Use of renewable feedstocks"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-6",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Which practice best illustrates the principle of 'design for energy efficiency'?",
+   "options": [
+    "Choosing a catalyst that allows a process to run at ambient temperature and pressure",
+    "Increasing reactor pressure to increase reaction rate",
+    "Distilling products several times to improve purity",
+    "Using a fossil-fuel feedstock that is cheaper to purchase"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-7",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "A detergent company redesigns a surfactant so that it is broken down by microorganisms in waterways within days. Which principle does this demonstrate?",
+   "options": [
+    "Prevention of waste",
+    "Design for degradation",
+    "Atom economy",
+    "Less hazardous chemical syntheses"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-8",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "written",
+   "prompt": "State two green chemistry principles that are applied when an enzyme is used as a catalyst in a fermentation process at 35 °C, and explain each briefly.",
+   "model_answer": "Catalysis: the enzyme speeds up the reaction without being consumed, reducing waste. Design for energy efficiency: the reaction proceeds at low temperature and atmospheric pressure, so less energy is needed. (Use of renewable feedstocks also accepted if a plant sugar is the substrate.)",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-9",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Real-time analysis for pollution prevention refers to:",
+   "options": [
+    "testing waste water once a year to meet EPA Victoria requirements.",
+    "analysing finished products in a laboratory before sale.",
+    "monitoring a process continuously during production so that formation of hazardous substances can be detected and controlled immediately.",
+    "calculating atom economy before a process is built."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-10",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Which of the following is the best example of 'inherently safer chemistry for accident prevention'?",
+   "options": [
+    "Storing large stockpiles of chlorine gas to avoid supply interruptions",
+    "Running exothermic reactions at higher temperatures to finish faster",
+    "Using a volatile, flammable solvent because it evaporates easily",
+    "Generating a toxic reactant in small amounts as needed rather than storing large quantities of it"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-11",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Reducing derivatives in a synthesis means:",
+   "options": [
+    "avoiding unnecessary protecting groups or temporary modifications, as these steps require extra reagents and generate waste.",
+    "using derivatives of petroleum as feedstocks.",
+    "making as many different products as possible from one reactant.",
+    "converting all products into salts for easier storage."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-12",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "written",
+   "prompt": "Supercritical CO₂ is used as a solvent in some industrial processes. Give one advantage and one disadvantage of its use in terms of green chemistry.",
+   "model_answer": "Advantage: it is non-toxic and non-flammable and can be removed simply by releasing pressure, leaving no solvent residue. Disadvantage: high pressures are needed, requiring energy and specialised equipment (and CO₂ is a greenhouse gas if released).",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-13",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Which change to an industrial process is LEAST consistent with green chemistry principles?",
+   "options": [
+    "Switching from a stoichiometric oxidising agent to a catalytic process",
+    "Replacing a catalysed route at 40 °C with an uncatalysed route at 400 °C",
+    "Recycling unreacted gases back into the reactor",
+    "Replacing an organic solvent with water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-14",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "A Victorian company converts waste cooking oil from restaurants into biodiesel. Which green chemistry principle is most directly applied?",
+   "options": [
+    "Real-time analysis for pollution prevention",
+    "Design for degradation",
+    "Use of renewable feedstocks",
+    "Reduce derivatives"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-15",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Why is water often considered a 'green' solvent?",
+   "options": [
+    "It dissolves all organic compounds well.",
+    "It has a low specific heat capacity, so it is cheap to heat.",
+    "It evaporates readily, so it needs no energy to remove.",
+    "It is non-toxic, non-flammable, cheap and abundant."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-16",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "written",
+   "prompt": "Explain the difference between a renewable and a non-renewable feedstock, giving a chemical example of each.",
+   "model_answer": "A renewable feedstock can be replaced by natural processes within a human timescale, e.g. sugar cane or vegetable oils. A non-renewable feedstock is used faster than it forms, e.g. crude oil or natural gas.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-17",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Which statement about green chemistry principles is correct?",
+   "options": [
+    "Green chemistry aims to reduce or eliminate the use and generation of hazardous substances across the whole life cycle of a product.",
+    "Green chemistry only applies to the disposal stage of a product.",
+    "Green chemistry requires that all reactions have 100% percentage yield.",
+    "Green chemistry means only using naturally occurring chemicals."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-18",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "The principle 'designing safer chemicals' is best demonstrated by:",
+   "options": [
+    "increasing the concentration of a pesticide so less volume is transported.",
+    "developing a pesticide that is effective against the target insect but has low toxicity to bees and mammals.",
+    "storing pesticides in sealed containers.",
+    "manufacturing a pesticide at a lower temperature."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-19",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Hydrogen produced by electrolysis of water using electricity from a Victorian wind farm is described as 'green hydrogen' mainly because:",
+   "options": [
+    "it has a higher energy content per gram than hydrogen from natural gas.",
+    "the electrolysis reaction has 100% atom economy for hydrogen.",
+    "the energy input comes from a renewable source and no carbon dioxide is produced in the process.",
+    "the hydrogen produced is purer than any other source."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-20",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "written",
+   "prompt": "Explain how real-time analysis can reduce pollution in a chemical plant.",
+   "model_answer": "Continuous monitoring during a reaction detects changes such as rising temperature or formation of unwanted by-products as they occur, so operators can adjust conditions immediately. This prevents large amounts of hazardous waste forming or being released.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-21",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Catalytic reagents are preferred over stoichiometric reagents because:",
+   "options": [
+    "stoichiometric reagents always give lower equilibrium yields.",
+    "catalysts increase the atom economy shown by the balanced equation to 100%.",
+    "catalysts are always cheaper than stoichiometric reagents.",
+    "catalysts are used in small amounts and regenerated, whereas stoichiometric reagents are consumed and become waste."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-22",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Which feature of the Haber process is most consistent with green chemistry principles?",
+   "options": [
+    "The reaction N₂ + 3H₂ → 2NH₃ has 100% atom economy and unreacted gases are recycled.",
+    "The process uses hydrogen obtained from natural gas.",
+    "The process operates at high pressure, around 200 atm.",
+    "The iron catalyst is replaced after each batch."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-23",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Which of the following best describes 'design for degradation' as applied to plastics?",
+   "options": [
+    "Producing polymers with very strong cross-links so they last longer",
+    "Producing polymers such as PLA that can be broken down by microorganisms under composting conditions",
+    "Adding stabilisers to stop plastics breaking down in sunlight",
+    "Burning plastic waste to generate electricity"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

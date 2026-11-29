@@ -1,0 +1,793 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a1-bf-3",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "A bacterium divides every 20 minutes under ideal conditions. Starting with one cell, how many cells would be present after 2 hours?",
+   "options": [
+    "12",
+    "32",
+    "64",
+    "128"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-4",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "Why are the two cells produced by binary fission genetically identical (barring mutation)?",
+   "options": [
+    "Because crossing over occurs.",
+    "Because the nucleus divides by meiosis.",
+    "Because they fuse with another bacterium.",
+    "Because each receives a copy of the replicated circular chromosome."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-5",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "Which feature of mitosis is absent from binary fission?",
+   "options": [
+    "DNA replication",
+    "Division of cytoplasm",
+    "Formation of a mitotic spindle",
+    "Production of genetically identical cells"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-6",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "written",
+   "prompt": "Describe the process of binary fission. (3 marks)",
+   "model_answer": "The circular chromosome (and any plasmids) is replicated; the cell elongates and the two chromosome copies move to opposite ends; the plasma membrane pinches inward and a new cell wall (septum) forms, splitting the cell into two genetically identical daughter cells.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-bf-7",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "written",
+   "prompt": "Escherichia coli has a generation time of 30 minutes. Calculate the number of cells present after 4 hours starting from 10 cells, and suggest one reason why real populations do not continue to grow at this rate. (3 marks)",
+   "model_answer": "4 h = 8 generations; 10 × 2⁸ = 10 × 256 = 2560 cells; growth slows because nutrients run out / wastes accumulate / space becomes limited.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-bf-8",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "written",
+   "prompt": "Explain why bacterial infections can become serious within hours. (2 marks)",
+   "model_answer": "Binary fission is a simple, rapid process with short generation times (e.g. ~20 min); the number of cells doubles each generation, so the population grows exponentially and can reach very large numbers quickly.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-bf-9",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "Plasmids are:",
+   "options": [
+    "linear chromosomes that carry the cell's essential genes",
+    "small, circular DNA molecules separate from the main chromosome that can replicate independently",
+    "protein filaments that form the septum",
+    "ribosomes that synthesise the cell wall"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-10",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "How many generations of binary fission are needed for one bacterial cell to produce 4096 cells?",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "4096"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-11",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "Before dividing by binary fission, a bacterial cell typically grows to:",
+   "options": [
+    "about half its original size",
+    "the same size as before, since it does not need to grow",
+    "about ten times its original size",
+    "about twice its original size"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-12",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "How many chromosomes does a typical Escherichia coli cell contain?",
+   "options": [
+    "1 circular chromosome",
+    "2 circular chromosomes",
+    "23 pairs of linear chromosomes",
+    "46 linear chromosomes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-13",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "Which processes can introduce genetic variation into a bacterial population?",
+   "options": [
+    "crossing over during meiosis",
+    "mutation and transfer of DNA between cells, such as plasmid exchange",
+    "independent assortment of chromosomes in meiosis I",
+    "fertilisation between two gametes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-14",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "Mitochondria reproduce by a process most similar to:",
+   "options": [
+    "mitosis",
+    "meiosis",
+    "binary fission",
+    "budding"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-15",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "A bacterial culture doubles every 15 minutes. How many minutes does it take for one cell to produce 256 cells?",
+   "options": [
+    "60",
+    "90",
+    "240",
+    "120"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-16",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "Generation time for a bacterial population is best defined as:",
+   "options": [
+    "the time taken for the population to double in number",
+    "the time taken for the chromosome to be copied",
+    "the time between formation of the septum and cell separation",
+    "the time a population spends in the lag phase"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-17",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "A bacterial population has unlimited nutrients and space. On a graph of cell number against time, with an arithmetic scale, its growth is best shown as:",
+   "options": [
+    "a flat horizontal line",
+    "a J-shaped curve that becomes steeper over time",
+    "a straight line with a constant gradient",
+    "an S-shaped curve that falls after a peak"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-18",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "A bacterial culture is kept at 10 °C instead of its optimum of 37 °C. The rate of binary fission falls mainly because:",
+   "options": [
+    "the circular chromosome becomes linear at low temperature",
+    "plasmids are lost from the cell",
+    "enzymes involved in DNA replication and cell division work more slowly",
+    "the cell switches to meiosis to conserve energy"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-19",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "Where does the septum form during binary fission?",
+   "options": [
+    "in the middle of the cell, between the two chromosome copies",
+    "at both ends of the cell, close to each chromosome",
+    "at the outer surface of the cell wall",
+    "only after the daughter cells have separated"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-20",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "A single bacterium at 37 °C has a generation time of 20 minutes, and at 25 °C it has a generation time of 60 minutes. Both populations start from one cell. After 2 hours, the population at 25 °C compared with the population at 37 °C is:",
+   "options": [
+    "four times larger",
+    "one-sixteenth the size",
+    "the same size",
+    "16 times larger"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-21",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "A bacterial cell contains one circular chromosome and two plasmids. How many separate circular DNA molecules does it contain?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-22",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "written",
+   "prompt": "A student states that after binary fission each daughter cell contains only half the DNA of the parent cell. Explain why this is incorrect. (2 marks)",
+   "model_answer": "The chromosome is replicated before division, so the parent has two copies of its DNA [1]; each daughter receives one complete copy, the same amount of DNA as the original parent cell [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-bf-23",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "written",
+   "prompt": "A bacterial culture grows from 250 to 8000 cells in 3 hours. Calculate the generation time, in minutes. (3 marks)",
+   "model_answer": "8000 ÷ 250 = 32 = 2⁵, so 5 generations occurred [1]; 3 hours = 180 minutes [1]; generation time = 180 ÷ 5 = 36 minutes [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-bf-24",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "written",
+   "prompt": "Explain how plasmids can allow a bacterial population to become resistant to an antibiotic within a few generations. (3 marks)",
+   "model_answer": "Some bacteria carry plasmids with genes for antibiotic resistance [1]; the plasmid can be transferred to other bacteria, spreading the resistance genes [1]; the surviving resistant cells divide by binary fission, so the resistant population grows rapidly [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-bf-25",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "written",
+   "prompt": "Compare binary fission in prokaryotes with mitosis in eukaryotes. Identify two similarities and two differences. (4 marks)",
+   "model_answer": "Similarity: the DNA is replicated before the cell divides [1]; similarity: both produce two genetically identical daughter cells [1]; difference: binary fission does not use a spindle of microtubules, whereas mitosis does [1]; difference: a prokaryote has one circular chromosome not enclosed in a nucleus, whereas a eukaryote has multiple linear chromosomes enclosed in a nucleus [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a1-bf-26",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "written",
+   "prompt": "Explain why the chromosome must be fully replicated before the two copies separate during binary fission. (2 marks)",
+   "model_answer": "Each daughter cell must receive one complete copy of the chromosome [1]; separating before replication is complete would leave a cell with incomplete genetic information [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-bf-c1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "A bacterium divides by binary fission every 20 minutes in ideal conditions. Starting from one cell, about how many cells are there after 3 hours?",
+   "options": [
+    "9",
+    "512",
+    "18",
+    "180"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "During which phase of the cell cycle is DNA replicated?",
+   "options": [
+    "G1",
+    "M",
+    "G2",
+    "S"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-2",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "In which stage of mitosis do sister chromatids separate and move to opposite poles?",
+   "options": [
+    "Prophase",
+    "Metaphase",
+    "Anaphase",
+    "Telophase"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-3",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "A human somatic cell has 46 chromosomes. How many chromosomes will each daughter cell have after mitosis?",
+   "options": [
+    "23",
+    "46",
+    "92",
+    "69"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-4",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "In a root tip squash, 200 cells were counted: 180 in interphase, 10 in prophase, 4 in metaphase, 3 in anaphase and 3 in telophase. If the cell cycle takes 20 hours, approximately how long is spent in prophase?",
+   "options": [
+    "0.4 hours",
+    "1 hour",
+    "2 hours",
+    "10 hours"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-5",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "Cytokinesis in plant cells differs from that in animal cells because in plant cells",
+   "options": [
+    "a cell plate forms between the two nuclei.",
+    "a cleavage furrow forms.",
+    "no new membrane is produced.",
+    "the nucleus divides after the cytoplasm."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-6",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "written",
+   "prompt": "Describe the events of prophase and metaphase of mitosis. (3 marks)",
+   "model_answer": "Prophase: chromosomes condense and become visible as two sister chromatids joined at a centromere; the nuclear envelope breaks down and spindle fibres begin to form from the centrosomes; metaphase: chromosomes line up along the equator (metaphase plate) with spindle fibres attached to each centromere.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-cc-7",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "written",
+   "prompt": "Explain the role of the G1 and G2 checkpoints in the cell cycle. (2 marks)",
+   "model_answer": "Checkpoints are control points where the cell checks conditions before proceeding; G1 checks cell size, nutrients and DNA damage before replication, and G2 checks that DNA has been replicated completely and correctly before mitosis; if problems are detected the cycle is halted for repair or apoptosis.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-cc-8",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "written",
+   "prompt": "Explain why mitosis is important for multicellular organisms. (2 marks)",
+   "model_answer": "Mitosis produces genetically identical daughter cells; this allows growth, repair/replacement of damaged or worn-out cells, and asexual reproduction, while keeping the chromosome number constant.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-cc-9",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "Which of the following gives the correct order of the stages of the cell cycle?",
+   "options": [
+    "G1, S, G2, M",
+    "S, G1, M, G2",
+    "M, G1, S, G2",
+    "G1, M, S, G2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-10",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "A cell at the start of metaphase has 8 chromosomes, each made of two sister chromatids. How many chromatids are present in the cell?",
+   "options": [
+    "8",
+    "16",
+    "4",
+    "32"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-11",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "Which statement about the centromere is correct?",
+   "options": [
+    "It is the region of the chromosome that codes for spindle proteins.",
+    "It is a membrane-bound organelle that organises microtubules.",
+    "It is the region where sister chromatids are joined and where spindle fibres attach.",
+    "It is the site where the nuclear envelope reforms in telophase."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-12",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "Which event occurs during telophase?",
+   "options": [
+    "Chromosomes line up along the metaphase plate.",
+    "Sister chromatids separate at their centromeres.",
+    "Chromosomes condense and become visible under the microscope.",
+    "Nuclear envelopes reform around each set of chromosomes at the poles."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-13",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "What is the role of the centrosomes in an animal cell during mitosis?",
+   "options": [
+    "They organise the spindle microtubules that pull sister chromatids apart.",
+    "They produce the ATP needed to replicate DNA.",
+    "They attach sister chromatids to each other before replication.",
+    "They form the cell plate that divides the cytoplasm."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-14",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "What type of protein do spindle fibres consist of?",
+   "options": [
+    "Actin",
+    "Tubulin",
+    "Collagen",
+    "Keratin"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-15",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "What is the function of cyclins in the cell cycle?",
+   "options": [
+    "They are structural proteins that form the spindle fibres.",
+    "They are enzymes that cut DNA at the centromere.",
+    "They bind cyclin-dependent kinases (CDKs) and regulate progression through the cell cycle.",
+    "They attach sister chromatids to the nuclear envelope."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-16",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "The mitotic index of a tissue sample is calculated as:",
+   "options": [
+    "the number of cells in mitosis divided by the total number of cells observed",
+    "the total number of cells observed divided by the number in mitosis",
+    "the number of cells in interphase divided by the number in mitosis",
+    "the number of chromosomes divided by the number of cells observed"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-17",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "Which statement correctly distinguishes mitosis from cytokinesis?",
+   "options": [
+    "Mitosis divides the cytoplasm, while cytokinesis divides the nucleus.",
+    "Mitosis divides the nucleus, while cytokinesis divides the cytoplasm to form two cells.",
+    "Mitosis produces four haploid cells, while cytokinesis produces two diploid cells.",
+    "Mitosis occurs in G1, while cytokinesis occurs during S phase."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-18",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "Which statement best describes the time a typical dividing cell spends in interphase compared with mitosis?",
+   "options": [
+    "Mitosis occupies most of the cell cycle because cells divide continuously.",
+    "Interphase and mitosis last the same length of time in most cells.",
+    "Interphase lasts only a few minutes, as the cell spends most of its time dividing.",
+    "Interphase occupies most of the cell cycle, while mitosis is comparatively brief."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-19",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "Why are the two sister chromatids of a replicated chromosome genetically identical?",
+   "options": [
+    "They are copies made by DNA replication of the same chromosome.",
+    "They are the products of crossing over during prophase.",
+    "They were inherited from two different parents.",
+    "They are the same as the homologous chromosome of the pair."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-20",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "A cell in metaphase has one chromosome that is not yet attached to a spindle fibre. What happens at the spindle checkpoint?",
+   "options": [
+    "The cell skips metaphase and moves straight into telophase.",
+    "Anaphase is delayed until all chromosomes are correctly attached to spindle fibres.",
+    "The cell proceeds to cytokinesis, producing a daughter cell with an extra chromosome.",
+    "The chromosomes replicate again during G2."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-21",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "A single cell undergoes three consecutive rounds of mitosis with no cell death. How many daughter cells are produced?",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "9"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-22",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "written",
+   "prompt": "Name the structure that forms in an animal cell during cytokinesis to pinch the cytoplasm into two cells. (1 mark)",
+   "model_answer": "Cleavage furrow (formed by a contractile ring of actin filaments) [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-23",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "written",
+   "prompt": "Define interphase. (1 mark)",
+   "model_answer": "The period of the cell cycle between divisions in which the cell grows, replicates its DNA and prepares for mitosis [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-cc-24",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "written",
+   "prompt": "Distinguish between a chromosome and a chromatid in a cell after S phase. (2 marks)",
+   "model_answer": "A chromosome consists of two sister chromatids joined at the centromere after S phase [1]; a chromatid is one of the two identical copies of DNA that make up a replicated chromosome [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-cc-25",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "written",
+   "prompt": "Describe the events of telophase and cytokinesis in an animal cell. (3 marks)",
+   "model_answer": "Telophase: the chromosomes reach the poles and decondense [1]; a nuclear envelope reforms around each set of chromosomes [1]; cytokinesis: a cleavage furrow forms and pinches the cytoplasm into two separate daughter cells [1]",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-cc-26",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "written",
+   "prompt": "Describe the key events of G1, S and G2 of interphase. (3 marks)",
+   "model_answer": "G1: the cell grows and makes proteins and organelles [1]; S: DNA is replicated so that each chromosome has two sister chromatids [1]; G2: the cell continues to grow, checks the replicated DNA and makes proteins needed for division, such as tubulin for spindle fibres [1]",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-cc-27",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "written",
+   "prompt": "A student writes: 'Mitosis produces four daughter cells, each with half the chromosome number of the parent cell.' Identify the two errors in this statement and correct them. (2 marks)",
+   "model_answer": "Mitosis produces two daughter cells, not four [1]; each daughter cell has the same (diploid) chromosome number as the parent, not half [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-cc-28",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "written",
+   "prompt": "Explain why a sample of rapidly growing embryonic tissue would have a higher mitotic index than a sample of mature liver tissue. (4 marks)",
+   "model_answer": "Embryonic cells divide rapidly to produce the cells needed for growth [1]; so a greater proportion of cells are in mitosis at any one time [1]; cells in mature liver tissue divide only rarely, so few are in mitosis [1]; the mitotic index is the proportion of cells in mitosis, so it is higher in the embryo [1]",
+   "marks": 4
+  },
+  {
+   "id": "bio12a1-cc-29",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "written",
+   "prompt": "A cell cycle lasts 18 hours. G1 lasts 8 hours, S phase lasts 7 hours and G2 lasts 2 hours. Calculate the time spent in mitosis, and the percentage of the cycle spent in interphase. (3 marks)",
+   "model_answer": "Time in mitosis = 18 − (8 + 7 + 2) = 1 hour [1]; time in interphase = 8 + 7 + 2 = 17 hours [1]; 17 ÷ 18 × 100 = 94.4% (about 94%) of the cycle [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-mi-c1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "The eukaryotic cell cycle and mitosis",
+   "type": "mcq",
+   "prompt": "A human body cell has 46 chromosomes. At metaphase of mitosis, how many chromatids does it contain?",
+   "options": [
+    "46",
+    "92",
+    "23",
+    "184"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Apoptosis is best described as",
+   "options": [
+    "uncontrolled cell death caused by injury.",
+    "programmed cell death that occurs in a controlled sequence.",
+    "division of a cell into two.",
+    "the spread of cancer cells to other tissues."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-2",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Which event is characteristic of apoptosis?",
+   "options": [
+    "Cell swelling and bursting, causing inflammation",
+    "Increased production of ATP by mitochondria",
+    "Rapid uncontrolled division",
+    "Formation of membrane-bound apoptotic bodies that are engulfed by phagocytes"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-3",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Caspases are enzymes that",
+   "options": [
+    "break down cell components during apoptosis.",
+    "replicate DNA during S phase.",
+    "form spindle fibres.",
+    "promote cell division."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-4",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "A mutation that inactivates the tumour suppressor gene p53 increases cancer risk because",
+   "options": [
+    "cells with damaged DNA are no longer halted at checkpoints or sent into apoptosis.",
+    "the cell can no longer replicate its DNA.",
+    "apoptosis occurs too often.",
+    "the cell becomes a stem cell."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-5",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "During development of the human hand, the cells between the fingers are removed. This is an example of",
+   "options": [
+    "necrosis.",
+    "mitosis.",
+    "apoptosis.",
+    "metastasis."
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

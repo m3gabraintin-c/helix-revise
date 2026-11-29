@@ -1,0 +1,1240 @@
+{
+ "batch": "difficulty/batches/vce-psych34/r2-003.json",
+ "items": [
+  {
+   "id": "psych34a2-cur-1",
+   "p": 89,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q26",
+    "psychology-2024-mc-q18"
+   ],
+   "basis": "Basic definition of a 24-hour cycle, very accessible; only a 4-option recall item.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-cur-2",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q26",
+    "psychology-2021-mc-q28",
+    "psychology-2024-mc-q29"
+   ],
+   "basis": "SCN as master clock is core recall; light-cue distractors are plausible but manageable.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-cur-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q33",
+    "psychology-2024-mc-q18",
+    "psychology-2024-mc-q31"
+   ],
+   "basis": "Melatonin role recall with hormone-versus-neurotransmitter style distractors.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-cur-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q26",
+    "psychology-2023-mc-q22"
+   ],
+   "basis": "Single-concept MCQ with a circadian distractor (one-day sleep-wake cycle) and clearly wrong others. Same-area key-knowledge items were 90% and 60%, neither a close skill match. Judge A's 78 is slightly high given the circadian trap; judge B's 65 is slightly low.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-cur-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q17"
+   ],
+   "basis": "Scenario application with three obviously wrong distractors. The 2024 shift-work item at 19% is a multi-statement item, so it is only a loose match and the 19% signals a known confusion point. Judge B's 50 underweights the easy elimination; judge A's 70 ignores the 19% signal.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-cur-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5a",
+    "psychology-2020-e2-5e"
+   ],
+   "basis": "Four-mark distinction with two examples; students often give one-sided or thin contrasts.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-cur-7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5b",
+    "psychology-2024-e2-3"
+   ],
+   "basis": "Same SCN and melatonin mechanism tested in a 3-mark written item that scored 47 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     47,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-cur-8",
+   "p": 57,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5e"
+   ],
+   "basis": "Jet lag versus shiftwork explanation; close match to a 2-mark item averaging 65 percent, extended to 3 marks.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-cr-c1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q24",
+    "psychology-2023-mc-q26"
+   ],
+   "basis": "Requires knowing ultradian cycles recur during sleep; moderate recall with timing-based distractors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-sal-1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q23",
+    "psychology-2023-mc-q26",
+    "psychology-2024-e2-7a"
+   ],
+   "basis": "Infant sleep pattern comparison; a related REM item had a common misattribution error.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-sal-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q26",
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Age-related change in sleep stage proportions; graph-based reasoning raises demand slightly.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-sal-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q23"
+   ],
+   "basis": "Same-concept item (DSPS as a shift in sleep-wake timing) scored 57%. Distractors on melatonin timing and sleep need are plausible, so 60 sits between the two judges.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-sal-4",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q28",
+    "psychology-2021-mc-q36"
+   ],
+   "basis": "Direct recall of the adult 7 to 9 hour norm. Options are far apart numerically (4-5, 10-12, 14-17), so judge B's note about close numeric options does not hold. Same-area key-knowledge items scored 91% and 92%.",
+   "judges": {
+    "a": [
+     92,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-sal-5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q26",
+    "psychology-2023-mc-q24"
+   ],
+   "basis": "Same lifespan-proportion skill as the 2023 Q26 item (62%), which is the closer match. The 2023 Q24 graph-reading item (36%) is a different format and too harsh a comparison. Midpoint of 60 and 40, weighted to Q26.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-sal-6",
+   "p": 59,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-e2-4d",
+    "psychology-2024-e2-7a"
+   ],
+   "basis": "Two newborn-versus-adult differences; matches a 4-mark comparison item averaging about 52 percent, scaled to 2 marks.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-sal-7",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6a"
+   ],
+   "basis": "Applied school-start explanation linking adolescent sleep-wake timing; multi-step reasoning.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-sal-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-7a",
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Two older-adult sleep changes linked to daytime function; a related 4-mark item averaged 43 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-sl-c1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q23"
+   ],
+   "basis": "Same concept as psych34a2-sal-3 with a more direct stem, so rated slightly higher. Scored against the 57% item and the plausible 'need less sleep' distractor.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-sd-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q22"
+   ],
+   "basis": "Microsleep definition is a recall item; close distractors on sleep stages add some demand.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-sd-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q26"
+   ],
+   "basis": "Direction of reaction-time effect after 24 hours awake; linked BAC-equivalence item averaged 72 percent.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-sd-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q25"
+   ],
+   "basis": "Identifying an affective effect of sleep loss. The related 2024 item is a matching task at 51% with a logged mispairing error, so it is harder than this single-stem MCQ. Distractors are clearly cognitive or behavioural.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-sd-4",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q22",
+    "psychology-2024-mc-q25"
+   ],
+   "basis": "Total versus partial deprivation definition statement; conceptual distinction is easily confused.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-sd-5",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q25",
+    "psychology-2024-mc-q26"
+   ],
+   "basis": "Five-hour nights producing concentration and error effects; recognisable cognitive symptoms.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-sd-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7ei"
+   ],
+   "basis": "Define total deprivation and contrast with partial using examples; definition plus two distinct examples.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-sd-7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-4b",
+    "psychology-2024-mc-q26"
+   ],
+   "basis": "Four-mark application to a truck driver linking wakefulness to BAC and cognition; multi-step with context.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-sd-8",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7ei",
+    "psychology-2023-e2-7eii"
+   ],
+   "basis": "Evaluate a claim using two effects; requires judgement that sleep debt cannot be fully repaid.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-sd-c1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q26"
+   ],
+   "basis": "Same 17-hours-awake versus blood alcohol equivalence skill; numeric distractors are close.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-crsd-1",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q23"
+   ],
+   "basis": "Characterising a delayed sleep phase disorder; same disorder family as a 57 percent item.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-crsd-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-3",
+    "psychology-2020-e2-5d"
+   ],
+   "basis": "Options are obviously unrelated except bright light therapy. The written bright-light items (54% and 40%) test recall, not recognition. Confidence is medium, not high as judge B claimed, because the format differs (written vs MCQ).",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-crsd-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q17"
+   ],
+   "basis": "The conflict-with-circadian-rhythm answer is the standard one and the distractors are different categories. The 2024 shift-work item at 19% is a warning sign, so the rating is pulled below the easy-elimination level. Judge B's 'high' is not justified: the 2024 item is a multi-statement item, not the same skill and format.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-crsd-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5b",
+    "psychology-2023-mc-q21"
+   ],
+   "basis": "Closest evidence is the written melatonin-role item (47%), same skill but harder format. The 2023 zeitgeber item (38%) is a looser match. The correct option is long, but the GABA distractor is plausible for students who conflate sleep drugs with melatonin.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-crsd-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5e"
+   ],
+   "basis": "Jet lag as a body-clock mismatch with local cues. The related written jet-lag item averaged 65%. The 'permanent disorder' distractor is plausible, but REM and flooding distractors are clearly wrong.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-crsd-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c",
+    "psychology-2024-e2-3"
+   ],
+   "basis": "Describe DSPD and one functional effect for a teenager; the related DSPS item averaged 54 percent of 5 marks.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-crsd-7",
+   "p": 49,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-3"
+   ],
+   "basis": "Outline two treatments for DSPD, each with mechanism; same skill as a 5-mark item averaging 54 percent.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     48,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-crsd-8",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5e",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Zeitgeber-based explanation of day-to-night shift sleep difficulty; matches a 3-mark zeitgeber item at 57 percent.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-cd-c1",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5d"
+   ],
+   "basis": "Timing of bright light therapy for delayed sleep; a related bright light item averaged 40 percent.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-shz-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q21",
+    "psychology-2024-mc-q17"
+   ],
+   "basis": "Definition recall, which is easier than applying the term. The SCN-like internal-structure distractor is a genuine trap, and the zeitgeber items in the pack scored 38% and 19%. Midpoint of the two judges with weight toward the difficulty signal.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-shz-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q17"
+   ],
+   "basis": "Identifying good sleep hygiene with three clearly poor distractors (caffeine, napping, tablet use). The 19% item is a loose match and its examiner note shows misreading of hygiene terms, so the rating is not higher than 80.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-shz-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q21"
+   ],
+   "basis": "Light as the strongest zeitgeber is core recall. Exercise timing is a real secondary zeitgeber and a fair distractor, which keeps this below 85. The 2023 zeitgeber item was 38%, but it tested eating patterns, not light.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-shz-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Same blue-light zeitgeber skill as the 2023 written item (57% on 3 marks). Format is MCQ, so the item is easier, but it is not a high-confidence match. Judge B's 'high' is not justified because the format differs.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-shz-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q32",
+    "psychology-2023-e2-6b"
+   ],
+   "basis": "Only one measure is given and the direction is obvious, so it is easier than the 31% data-reading item. The written evidence is a conclusion-from-data skill at 50%. Judge A's 72 is kept; judge B's 50 is too harsh for a single-measure MCQ.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-shz-6",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q21"
+   ],
+   "basis": "Define sleep hygiene and give two practices; recall with two specific examples.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-shz-7",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Light as zeitgeber regulating circadian rhythm; same skill as a 3-mark item averaging 57 percent.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     57,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-shz-8",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6b",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Weekend circadian drift and Monday effects, using zeitgeber concepts across 4 marks; multi-step application.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-sh-c1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6b",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Blue-light screen mechanism for delayed sleep; a related blue-light item averaged 50 percent.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-mw-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Definition of mental wellbeing from a key-knowledge item averaging 88 percent.",
+   "judges": {
+    "a": [
+     84,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-mw-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42",
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Placing a well-functioning person on the continuum is direct, but the middle-of-continuum distractor is the same misconception that scored 45% in 2021 Q42. Mental wellbeing key knowledge was 74%.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-mw-3",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q41",
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Distinguishing a mental health problem from a disorder; a related item averaged 50 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-mw-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42",
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Classifying a temporary sad response; a related adaptive-versus-maladaptive item averaged 28 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-mw-5",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Same skill (mental health as a continuum, not all-or-nothing), same MCQ format and similar demand, so high confidence is justified. The matched item scored 45%, and this item's distractors are plausible, so 55 sits between the judges' 65 and 52.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-mw-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Describe the continuum and why position changes; a related 3-mark item averaged 73 percent.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-mw-7",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Contrast wellbeing and illness with examples; a related 3-mark healthy-person item averaged 73 percent.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-mw-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6b"
+   ],
+   "basis": "Apply continuum to a scenario of job loss and isolation; context-specific application with 3 marks.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-mw-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42",
+    "psychology-2022-mc-q42"
+   ],
+   "basis": "Continuum statement with a common all-or-nothing misconception; related items ranged from 45 to 71 percent.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-sew-1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q11"
+   ],
+   "basis": "Holistic definition of SEWB; a related First Nations concept item averaged 77 percent.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a3-sew-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q11"
+   ],
+   "basis": "Connection to Country as cultural ceremony and land care, with clearly wrong distractors. Same-area MCQ scored 77%. The item is easier than that one, so 85 is reasonable.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-sew-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q11"
+   ],
+   "basis": "Requires contrasting two frameworks. The correct option is wordy, but the other three are plainly wrong. Judge A's 68 and judge B's 50 bracket this; the 77% same-area item supports a rating near 72.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-sew-4",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q11",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Identifying a negative social determinant against three clearly positive options. The stem's 'negatively' is the only trap. The family-ties written item (45%) tests a different skill, so it is a weak supporting match.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-sew-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8c",
+    "psychology-2024-e2-8a"
+   ],
+   "basis": "Family and kinship example with clearly wrong distractors. Both kinship and family-ties written items scored low (25% and 45%), but they demand explanation, not recognition, so the rating stays high.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a3-sew-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8b",
+    "psychology-2024-e2-8a"
+   ],
+   "basis": "Three-mark definition plus two domains. Naming domains is easy, but the holistic definition is where marks are lost. Written SEWB items in the pack scored 25 to 43%. Judge B's 'high' is not justified because none of the cited items asks for a SEWB definition.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

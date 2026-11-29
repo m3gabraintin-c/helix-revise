@@ -1,0 +1,152 @@
+{
+ "batch": "difficulty/batches/general/r3-005.json",
+ "disputes": [
+  {
+   "id": "general-4-1-6",
+   "a": {
+    "id": "general-4-1-6",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-17"
+    ],
+    "basis": "Nth-term rule for a geometric recurrence; distractors are mostly implausible."
+   },
+   "b": {
+    "id": "general-4-1-6",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-17"
+    ],
+    "basis": "Convert a geometric recurrence into a closed-form rule; the recognition item scored 36%."
+   }
+  },
+  {
+   "id": "general-4-2-3",
+   "a": {
+    "id": "general-4-2-3",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-24"
+    ],
+    "basis": "Compound growth over 5 years with a calculator; simpler than the pack's compound-with-payments item at 46%."
+   },
+   "b": {
+    "id": "general-4-2-3",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-24"
+    ],
+    "basis": "Compound growth over five years with a calculator; the simple-interest distractor 13000 is a trap."
+   }
+  },
+  {
+   "id": "general-4-2-4",
+   "a": {
+    "id": "general-4-2-4",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-18"
+    ],
+    "basis": "Monthly compounding factor 1.005 from 6% per annum; reverse of the pack's monthly-to-annual item at 74%."
+   },
+   "b": {
+    "id": "general-4-2-4",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-18"
+    ],
+    "basis": "Monthly compounding needs the monthly rate; the annual-rate distractor is common."
+   }
+  },
+  {
+   "id": "general-4-2-7",
+   "a": {
+    "id": "general-4-2-7",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-6b"
+    ],
+    "basis": "Compare compounding frequencies; needs the effective-rate idea, weekly is highest."
+   },
+   "b": {
+    "id": "general-4-2-7",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-18"
+    ],
+    "basis": "Compare four compounding options; the frequency reasoning is needed and simple interest is clearly lowest."
+   }
+  },
+  {
+   "id": "general-4-2-14",
+   "a": {
+    "id": "general-4-2-14",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-6b"
+    ],
+    "basis": "Two compounding steps to the cent; rounding within the calculation is the main trap."
+   },
+   "b": {
+    "id": "general-4-2-14",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "general-2023-e2-6b"
+    ],
+    "basis": "Apply a recurrence twice with rounding to the cent; the rounding-across-steps item scored 40%."
+   }
+  },
+  {
+   "id": "general-4-2-17",
+   "a": {
+    "id": "general-4-2-17",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-20"
+    ],
+    "basis": "Rate from compound growth over 3 years; same skill and MCQ format as the pack's rate item at 48%."
+   },
+   "b": {
+    "id": "general-4-2-17",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-20"
+    ],
+    "basis": "Find a compound rate by taking a cube root; the simple-rate distractor 5.33 is strong."
+   }
+  },
+  {
+   "id": "general-4-2-18",
+   "a": {
+    "id": "general-4-2-18",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-6b"
+    ],
+    "basis": "Compare effective rates of two banks; requires computing the effective rate for monthly compounding."
+   },
+   "b": {
+    "id": "general-4-2-18",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-18"
+    ],
+    "basis": "Compare effective rates of two banks; needs the monthly-compounded effective rate."
+   }
+  }
+ ]
+}

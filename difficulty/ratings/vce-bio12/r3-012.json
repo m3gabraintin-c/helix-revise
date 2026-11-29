@@ -1,0 +1,1107 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-012.json",
+ "items": [
+  {
+   "id": "bio12a3-ped-11",
+   "p": 67,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single Aa x aa cross gives 1/2; 1/4 is a common Aa x Aa slip, and the pack has no inheritance statistic.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-12",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Heterozygous X-linked dominant mother; sons inherit the dominant allele half the time, a common error source.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-13",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising the Y-linked pedigree pattern is a recall-and-match item; the distractors are clearly different patterns.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Deducing both parents heterozygous from affected parents with an unaffected child; the DD option is a tempting error.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-15",
+   "p": 87,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the consanguinity symbol, taught early and widely known.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     86,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-16",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Father's X goes to every daughter, so 0 is correct; students often apply a 1/2 or 1/4 Punnett ratio instead.",
+   "judges": {
+    "a": [
+     58,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two of the four options fall away at once (XaY is male, XaXa is affected), so the choice is between XAXa and XAXA. Students must reason that an affected son received Xa from his mother, which makes her a carrier. Two-step reasoning, but a core Unit 2 idea. No pack statistic covers pedigree deduction. Judge a (75) is slightly high for a two-step item and judge b (57) is slightly low for a standard carrier deduction.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     57,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ped-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pattern identification from an affected father with unaffected sons and carrier daughters; several modes look similar.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-19",
+   "p": 44,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Product of two independent 1/4 probabilities gives 1/16; the product rule and the 1/8 slip are common weak points.",
+   "judges": {
+    "a": [
+     42,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-20",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "All daughters of an affected father and unaffected mother are carriers, giving 1; 1/2 is a common error.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-21",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "An unaffected parent of an affected child implies heterozygous; the 'cannot be determined' distractor is tempting.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark recall definition. Full marks need heterozygous, unaffected and able to pass on the allele. biology-2021-e1-q5a (define cell signalling, 2 marks, 40%) is the same define-a-term skill but in a different area, so medium. The one-mark format and a common inheritance term support a 2-star rating, which sits between the two judges.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ped-23",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark multi-step explanation of skipping a generation; the verified explain-mechanism item averages 43% of marks.",
+   "judges": {
+    "a": [
+     48,
+     "low"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-24",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part probability plus explanation, similar mark load and reasoning demand to the 43% explain-mechanism benchmark.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-25",
+   "p": 36,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark pedigree deduction plus Aa x Aa probability combines the two hardest steps, so below the explain benchmark.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-26",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Two-mark explanation that needs two linked steps: an affected female has two Xa copies, and a father supplies one X, so he must also be affected. Students often miss the second step. biology-2023-e1-q7a (explain how genetic drift reduces diversity, 3 marks, 43%) is a multi-step written explanation in a different area, so medium. The estimate sits near judge b (45) and below judge a (62).",
+   "judges": {
+    "a": [
+     62,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ped-27",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Two-mark explanation of consanguinity raising recessive risk; related to the verified founder-effect item on shared alleles.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ped-28",
+   "p": 49,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark logic that all daughters of an affected father would be affected under XLD; no verified pedigree-logic item in the pack.",
+   "judges": {
+    "a": [
+     48,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-pd-c1",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must recognise that an affected mother with an unaffected son rules out XLR; option B is a tempting non-diagnostic trap.",
+   "judges": {
+    "a": [
+     52,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of runners as vegetative propagation; the other options are clearly seed, spore or pollen processes.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-2",
+   "p": 83,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of budding as the yeast process; distractors are clearly different named processes, though binary fission may confuse.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     84,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parthenogenesis as development from an unfertilised egg; the sperm-storage option is a common confusion.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-4",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Monoculture disease risk from low genetic variation; the verified low-diversity vulnerability item is 90%, discounted for a simpler stem.",
+   "judges": {
+    "a": [
+     88,
+     "high"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-5",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three distractors are clearly wrong for anyone who knows asexual reproduction uses one parent, mitosis and identical offspring. The correct option is wordy, which is a mild test-wise cue. Judge a (78) is a little high because of the 'stable environment' nuance. Judge b (55) is too low given the weak distractors.",
+   "judges": {
+    "a": [
+     78,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-asex-6",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark process recall and explanation of binary fission; no verified same-skill item in the pack.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q7b"
+   ],
+   "basis": "Four marks for two advantages and two disadvantages. Advantages are well known (no mate, fast). Disadvantages (low variation, harmful mutations) are harder and often thin in answers, so the expected score is about the middle. biology-2021-e1-q7b (give advantages of mtDNA, 2 marks, 45%) matches the 'give advantages' format more closely than the drift item, so it is the cited evidence. Judge a (55) is supported, and judge b's 68 is too high for the disadvantage half.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-asex-8",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4b",
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Two-mark explanation of seasonal switching; the verified explain-advantage item averages 65%, lowered for multi-idea reasoning.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-9",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stem-cell mitosis in regeneration is recognisable by elimination; the binary fission option is a plausible trap.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-10",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rhizome recall; tuber and stolon are plausible confusions.",
+   "judges": {
+    "a": [
+     78,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The stem says the spores are asexual, which removes the fertilisation and binary fission options. The remaining trap is meiosis, because students link fungal spores to meiosis. Still a single-concept recall. Between judge a (72) and judge b (45), a middle-high estimate fits.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-asex-12",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "NOT-question where sunflower seeds come from sexual reproduction; the negative wording and asexual-looking distractors add error.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-13",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sugarcane stem propagation is a common-knowledge crop example; the cereal options are distractors.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-14",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires converting 2 hours at 20 minutes per division into 6 doublings, then computing 2^6. Distractors 12, 32 and 6 catch the common mistakes (multiplying, missing one division, adding). By-hand calculation with a trap in each step. No pack statistic on exponential growth. Lands between the two judges.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-asex-15",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitotic lineage explanation of a somatic mutation; the meiosis option is a trap, but the reasoning is not hard.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-16",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Haploid drones from unfertilised eggs; the diploid distractor is plausible for Year 11.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-17",
+   "p": 67,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Enucleation of the egg is the key step; mitochondria and cytoplasm are plausible but wrong.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-18",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The correct option is the longest, which is a mild cue. The seed-identity distractor is a real misconception trap. The other distractors (hybrid, sexual reproduction) are weak. Students must hold that the scion is a clone of the donor through mitosis. No pack statistic. Judge a (58) and judge b (45) are close, so the midpoint is used.",
+   "judges": {
+    "a": [
+     58,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-asex-19",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Budding by mitosis gives an identical bud; the meiosis and half-genes options are clear distractors.",
+   "judges": {
+    "a": [
+     86,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-20",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the fragmentation example. E. coli (binary fission) and yeast (budding) are well known as other asexual modes, and the wheat distractor is weak, so elimination does much of the work. Spirogyra is less familiar, which holds the estimate down. Judge a (82) is somewhat high and judge b (60) somewhat low.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-asex-21",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitosis preserves chromosome number, so 14; the common error is halving to 7.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-22",
+   "p": 46,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark multi-step procedure; the verified 5-mark production procedure averages 48% of marks.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-23",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark definition of a clone: genetically identical, from one parent, by mitosis. Shorter and more familiar than carrier. biology-2021-e1-q5a (define, 40%) is the same define format in a different area, so medium. Set slightly above the carrier definition for its shorter, more familiar wording.",
+   "judges": {
+    "a": [
+     78,
+     "low"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-asex-24",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of genetic identity from tuber eyes; no verified same-skill item in the pack.",
+   "judges": {
+    "a": [
+     58,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-25",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11b",
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Four-mark explanation of mutation as sole variation source and selection spread; complex reasoning, below the 43% benchmark.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-26",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of Kalanchoe plantlet formation and identity; no verified same-skill item.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-27",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation that gemmae are asexual; the mitosis point is standard recall.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-28",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark advantage and disadvantage of tissue culture; the advantage and low-diversity vulnerability items are the closest matches.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-29",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition of vegetative propagation; same skill type as the verified define item.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-asex-30",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation that sponge fragments develop by mitosis; no verified same-skill item.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-as-c1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reasoning about combined reproduction advantages; the two-clause wording makes the distractors plausible.",
+   "judges": {
+    "a": [
+     58,
+     "low"
+    ],
+    "b": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-sex-1",
+   "p": 77,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of prophase I crossing over; metaphase I is a close distractor that Year 11 students confuse.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-sex-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Independent assortment gives 2^n = 2^4 = 16; students may confuse n with 2n.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-sex-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Anaphase I homologue separation is standard; anaphase II is a clear distractor.",
+   "judges": {
+    "a": [
+     86,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-sex-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nondisjunction in meiosis I giving 47 chromosomes after fertilisation; the reasoning needs two steps.",
+   "judges": {
+    "a": [
+     62,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-sex-5",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Each distractor contains an item that is clearly not a sexual-reproduction source of variation (binary fission, mitosis, cytokinesis, DNA replication). A student who knows crossing over, independent assortment and random fertilisation can select the answer. Judge a (78) and judge b (65) bracket the estimate, so a point in between that favours the first is used.",
+   "judges": {
+    "a": [
+     78,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-sex-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Four-mark explanation of two variation mechanisms; close to the 43% explain benchmark with more content.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-sex-7",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Three-mark explanation with a Tasmanian devil example; the low-diversity vulnerability item is a close conceptual match.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-sex-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark comparison of meiosis I and II on separation and ploidy; the ploidy point is commonly muddled, no verified same-skill item.",
+   "judges": {
+    "a": [
+     48,
+     "low"
+    ],
+    "b": [
+     42,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-sex-9",
+   "p": 83,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Human gamete and somatic chromosome numbers are standard recall; the reversed option is the main trap.",
+   "judges": {
+    "a": [
+     86,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-sex-10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic fact that mitosis preserves chromosome number (2n = 6 gives 6). The main distractor, 3, is the common halving error, which some students make by confusing mitosis with meiosis. Judge a (82) is closer than judge b (65), which underrates a basic concept.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

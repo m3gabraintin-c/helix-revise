@@ -1,0 +1,787 @@
+{
+ "course": "vce-bio34",
+ "course_name": "Biology (VCE · Units 3 & 4)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio34a2-ap-1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Antigen presentation and the lymphatic system",
+   "type": "mcq",
+   "prompt": "MHC class I markers are found on",
+   "options": [
+    "only antigen-presenting cells such as dendritic cells",
+    "red blood cells only",
+    "all nucleated body cells",
+    "bacterial cells only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-ap-2",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Antigen presentation and the lymphatic system",
+   "type": "mcq",
+   "prompt": "After engulfing a pathogen in the skin, a dendritic cell travels to the nearest lymph node. The main purpose of this migration is to",
+   "options": [
+    "present antigen fragments on MHC II to T helper cells with complementary receptors",
+    "produce antibodies in the lymph node",
+    "destroy the lymph node's B cells",
+    "release histamine into the lymph"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-ap-3",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Antigen presentation and the lymphatic system",
+   "type": "mcq",
+   "prompt": "Which of the following is a function of the lymphatic system?",
+   "options": [
+    "Pumping blood around the body",
+    "Filtering urea from the blood",
+    "Producing red blood cells in the lymph nodes",
+    "Returning excess tissue fluid to the blood and providing sites where lymphocytes encounter antigens"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-ap-4",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Antigen presentation and the lymphatic system",
+   "type": "mcq",
+   "prompt": "During an infection, a patient's lymph nodes in the neck become swollen and tender. This is most likely because",
+   "options": [
+    "the lymph nodes are being destroyed by the pathogen",
+    "the lymphatic vessels have become blocked by mucus",
+    "red blood cells are accumulating in the nodes",
+    "lymphocytes in the nodes are undergoing clonal expansion after encountering antigen"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-ap-5",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Antigen presentation and the lymphatic system",
+   "type": "mcq",
+   "prompt": "Where do B lymphocytes and T lymphocytes respectively mature?",
+   "options": [
+    "B cells in the bone marrow; T cells in the thymus",
+    "Both mature in the thymus",
+    "B cells in the thymus; T cells in the bone marrow",
+    "Both mature in the lymph nodes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-ap-6",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Antigen presentation and the lymphatic system",
+   "type": "written",
+   "prompt": "Compare MHC class I and MHC class II markers in terms of the cells that carry them and the source of the antigens they present. (3 marks)",
+   "model_answer": "MHC I is found on all nucleated cells, whereas MHC II is found only on antigen-presenting cells (dendritic cells, macrophages, B cells); MHC I presents peptides from proteins made inside the cell (endogenous, e.g. viral proteins in an infected cell), which are recognised by cytotoxic T cells; MHC II presents peptides from material engulfed from outside the cell (exogenous, e.g. phagocytosed bacteria), which are recognised by T helper cells.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-ap-7",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Antigen presentation and the lymphatic system",
+   "type": "written",
+   "prompt": "Explain why tissues from an unrelated donor are often rejected after an organ transplant. (2 marks)",
+   "model_answer": "Cells of the donor organ carry MHC markers (self-markers) that differ from those of the recipient; the recipient's immune system recognises the donor MHC as non-self/foreign (antigens), activating T cells (and antibodies) that attack and destroy the transplanted tissue.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a2-ap-8",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Antigen presentation and the lymphatic system",
+   "type": "written",
+   "prompt": "Describe the role of the lymphatic system in the initiation of an adaptive immune response to bacteria entering a cut in the hand. (3 marks)",
+   "model_answer": "Bacteria and/or antigen-presenting cells such as dendritic cells that have engulfed the bacteria travel in lymph through lymphatic vessels; they reach a nearby lymph node, where the dendritic cell presents antigen on MHC II to T helper cells, and B cells encounter antigen; lymphocytes with complementary receptors are selected and undergo clonal expansion in the node, after which effector cells and antibodies leave via lymph and blood to the site of infection.",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio34-ap-c1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Antigen presentation and the lymphatic system",
+   "type": "mcq",
+   "prompt": "Malaria parasites inside mature red blood cells cannot be detected by cytotoxic T cells mainly because:",
+   "options": [
+    "Red blood cells display only MHC class II, which cytotoxic T cells ignore",
+    "Cytotoxic T cells cannot enter blood vessels, so they never meet red blood cells",
+    "Mature red blood cells have no nucleus and do not display MHC class I",
+    "Antibodies coat the parasite inside the cell, hiding it from T cells"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-hum-1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Humoral immunity",
+   "type": "mcq",
+   "prompt": "Humoral immunity is primarily directed against",
+   "options": [
+    "viruses replicating inside host cells",
+    "cancerous cells displaying abnormal MHC I",
+    "pathogens and antigens in extracellular fluids such as blood and lymph",
+    "transplanted tissue only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-hum-2",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Humoral immunity",
+   "type": "mcq",
+   "prompt": "During the humoral response, a B cell that has bound its specific antigen is fully activated when",
+   "options": [
+    "it is engulfed by a macrophage",
+    "a T helper cell recognises the antigen presented on the B cell's MHC II and releases cytokines",
+    "it binds to an MHC I marker on an infected cell",
+    "a mast cell releases histamine"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-hum-3",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Humoral immunity",
+   "type": "mcq",
+   "prompt": "The part of an antibody that binds to a specific antigen is the",
+   "options": [
+    "constant region of the heavy chain",
+    "hinge region",
+    "disulfide bridge between the heavy chains",
+    "variable region at the tips of the heavy and light chains"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-hum-4",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Humoral immunity",
+   "type": "mcq",
+   "prompt": "Antibodies bind to the spike proteins of a virus, preventing the virus from attaching to receptors on host cells. This mode of action is called",
+   "options": [
+    "agglutination",
+    "opsonisation",
+    "neutralisation",
+    "lysis"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-hum-5",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Humoral immunity",
+   "type": "mcq",
+   "prompt": "A graph shows antibody concentration after a first and second exposure to the same antigen. Compared with the primary response, the secondary response is faster and produces a much higher antibody concentration. This is mainly due to",
+   "options": [
+    "memory B cells produced during the first exposure rapidly differentiating into plasma cells",
+    "more mast cells being present after the first exposure",
+    "the antigen becoming weaker over time",
+    "antibodies from the first response remaining at high levels indefinitely"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-hum-6",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Humoral immunity",
+   "type": "written",
+   "prompt": "Outline the sequence of events in the humoral immune response, from a naive B cell encountering an antigen to the production of antibodies. (4 marks)",
+   "model_answer": "A naive B cell with B cell receptors (membrane-bound antibodies) complementary to the antigen binds it (clonal selection) and presents antigen fragments on MHC II; a T helper cell that has been activated against the same antigen binds the B cell and releases cytokines; the B cell is stimulated to undergo clonal expansion (rapid mitosis), producing many identical cells; these differentiate into plasma cells, which secrete large quantities of specific antibodies, and memory B cells, which persist and provide a faster secondary response.",
+   "marks": 4
+  },
+  {
+   "id": "bio34a2-hum-7",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Humoral immunity",
+   "type": "written",
+   "prompt": "Describe how antibodies can promote the destruction of bacteria by agglutination and opsonisation. (2 marks)",
+   "model_answer": "Agglutination: each antibody has (at least) two binding sites, so antibodies bind several bacteria at once, clumping them together so they cannot spread and are more easily engulfed by phagocytes; opsonisation: antibodies coat the bacteria and phagocytes recognise the constant region of bound antibodies, which increases the rate of phagocytosis.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a2-hum-8",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Humoral immunity",
+   "type": "written",
+   "prompt": "Explain why the antibodies produced against the measles virus do not protect against the chickenpox virus. (2 marks)",
+   "model_answer": "Antibodies are specific: the variable region of each antibody has a shape complementary to one specific antigen (epitope); antigens on the chickenpox virus have a different shape from measles antigens, so measles antibodies cannot bind to them, and no memory cells specific for chickenpox exist.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-hi-c1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Humoral immunity",
+   "type": "mcq",
+   "prompt": "A person has very few helper T cells (for example in advanced HIV infection). The most likely effect is:",
+   "options": [
+    "Only innate immunity is affected, because helper T cells activate phagocytes",
+    "Antibody production increases to make up for the loss of helper T cells",
+    "Only cell-mediated immunity is affected, while B cells work as normal",
+    "Both antibody production and cytotoxic T cell responses are greatly weakened"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-cmi-1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Cell-mediated immunity",
+   "type": "mcq",
+   "prompt": "Which cell directly destroys a virus-infected body cell during cell-mediated immunity?",
+   "options": [
+    "Plasma cell",
+    "Cytotoxic T cell",
+    "Helper T cell",
+    "Mast cell"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-cmi-2",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Cell-mediated immunity",
+   "type": "mcq",
+   "prompt": "A cytotoxic T cell recognises an infected cell because the infected cell displays",
+   "options": [
+    "viral antigen fragments on MHC class II markers.",
+    "antibodies bound to its plasma membrane.",
+    "viral antigen fragments on MHC class I markers.",
+    "complement proteins in its cytosol."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-cmi-3",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Cell-mediated immunity",
+   "type": "mcq",
+   "prompt": "Perforin and granzymes released by a cytotoxic T cell cause the target cell to",
+   "options": [
+    "undergo apoptosis.",
+    "be engulfed by a neutrophil immediately.",
+    "secrete interferon.",
+    "differentiate into a memory cell."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-cmi-4",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Cell-mediated immunity",
+   "type": "mcq",
+   "prompt": "A patient has a condition in which very few helper T cells are produced. Which outcome is most likely?",
+   "options": [
+    "Only cell-mediated immunity is impaired; antibody production is normal.",
+    "Neither clonal expansion of B cells nor activation of cytotoxic T cells occurs effectively.",
+    "Innate barriers such as skin and mucus stop functioning.",
+    "The patient's cells stop expressing MHC I markers."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-cmi-5",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Cell-mediated immunity",
+   "type": "mcq",
+   "prompt": "Following an infection, a small number of cytotoxic T cells persist for years and produce a faster response if the same antigen is encountered again. These cells are",
+   "options": [
+    "regulatory T cells.",
+    "naive T cells.",
+    "plasma cells.",
+    "memory T cells."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-cmi-6",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Cell-mediated immunity",
+   "type": "written",
+   "prompt": "Outline the sequence of events from the presentation of a viral antigen by a dendritic cell in a lymph node to the destruction of infected body cells by cytotoxic T cells. (4 marks)",
+   "model_answer": "Dendritic cell presents viral antigen on MHC II to a helper T cell with a complementary T cell receptor (and antigen on MHC I to a naive cytotoxic T cell with a complementary receptor); the activated helper T cell releases cytokines/interleukins; cytokines stimulate clonal selection and clonal expansion of the specific cytotoxic T cells (and production of memory T cells); cytotoxic T cells leave the lymph node, travel to the infection site, bind infected cells displaying the antigen on MHC I and release perforin and granzymes, causing apoptosis.",
+   "marks": 4
+  },
+  {
+   "id": "bio34a3-cmi-7",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Cell-mediated immunity",
+   "type": "written",
+   "prompt": "Explain why cell-mediated immunity, rather than humoral immunity, is required to eliminate a virus once it is inside host cells. (2 marks)",
+   "model_answer": "Antibodies are found in body fluids (plasma, lymph) and can only bind antigens/pathogens outside cells, so they cannot reach viruses replicating inside cells; cytotoxic T cells recognise viral antigen displayed on MHC I of infected cells and destroy the whole infected cell, removing the site of viral replication.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a3-cmi-8",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Cell-mediated immunity",
+   "type": "written",
+   "prompt": "Organ transplant recipients are given drugs that suppress T cell activity. Explain why these drugs are needed and identify one risk of taking them. (3 marks)",
+   "model_answer": "Donor cells display MHC markers that differ from the recipient's (non-self); recipient cytotoxic T cells (activated with help from helper T cells) would recognise these as foreign and destroy the transplanted tissue, causing rejection; suppressing T cells reduces rejection but increases the risk of infections (or certain cancers) because the recipient's adaptive immune response is weakened.",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio34-cm-c1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Cell-mediated immunity",
+   "type": "written",
+   "prompt": "Explain how a cytotoxic T cell destroys a virus-infected cell, and why antibodies alone cannot clear an established viral infection.",
+   "model_answer": "The infected cell presents viral antigen on MHC I. A cytotoxic T cell with a complementary receptor binds it and releases perforin and granzymes, triggering apoptosis. Antibodies act only outside cells, and viruses replicating inside cells are hidden from them.",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-tiv-1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Types of immunity and vaccination",
+   "type": "mcq",
+   "prompt": "A newborn receives antibodies from its mother through breast milk. This is an example of",
+   "options": [
+    "natural active immunity.",
+    "natural passive immunity.",
+    "artificial passive immunity.",
+    "artificial active immunity."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-tiv-2",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Types of immunity and vaccination",
+   "type": "mcq",
+   "prompt": "A bushwalker bitten by an eastern brown snake is given antivenom. Which statement about this treatment is correct?",
+   "options": [
+    "It provides long-lasting protection because memory B cells are produced.",
+    "It stimulates the bushwalker's plasma cells to make antivenom antibodies.",
+    "It provides immediate but short-term protection.",
+    "It is an example of artificial active immunity."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-tiv-3",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Types of immunity and vaccination",
+   "type": "mcq",
+   "prompt": "Which of the following best explains why a second dose (booster) of a vaccine is often given?",
+   "options": [
+    "To trigger a secondary response that produces more memory cells and a higher antibody level.",
+    "To replace the antibodies passively transferred by the first dose.",
+    "To activate the innate immune system for the first time.",
+    "To reduce the number of memory cells so that autoimmunity is avoided."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-tiv-4",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Types of immunity and vaccination",
+   "type": "mcq",
+   "prompt": "An mRNA vaccine against a virus works by",
+   "options": [
+    "inserting viral genes into the recipient's chromosomes.",
+    "delivering live but weakened virus particles to body cells.",
+    "supplying ready-made antibodies against the viral spike protein.",
+    "causing the recipient's cells to translate a viral antigen, which then stimulates an adaptive immune response."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-tiv-5",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Types of immunity and vaccination",
+   "type": "mcq",
+   "prompt": "In a town, 95% of people are vaccinated against measles. An unvaccinated infant in the town is unlikely to catch measles mainly because",
+   "options": [
+    "the infant has natural active immunity from birth.",
+    "the chain of transmission is broken, as most contacts cannot become infected.",
+    "the measles virus cannot infect infants.",
+    "vaccinated people pass antibodies to unvaccinated people by contact."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-tiv-6",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Types of immunity and vaccination",
+   "type": "written",
+   "prompt": "Distinguish between active and passive immunity, referring to the duration of protection in each. (3 marks)",
+   "model_answer": "Active immunity: the individual's own immune system is exposed to an antigen and produces antibodies (via plasma cells) and memory cells; protection is long-lasting because of memory cells (but takes time to develop); passive immunity: antibodies made by another organism are received, giving immediate protection; it is short-lived because no memory cells are made and the antibodies are degraded.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a3-tiv-7",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Types of immunity and vaccination",
+   "type": "written",
+   "prompt": "A graph shows antibody concentration in a person's blood over 60 days. A vaccine was given on day 0 and a booster on day 30. Antibody levels peaked at a low level around day 12 and then declined; after day 30 they rose more quickly to a peak about ten times higher. Explain the difference between the two responses. (3 marks)",
+   "model_answer": "The first dose triggered a primary response: naive B cells had to undergo clonal selection and expansion, so there was a lag and a small peak; memory B cells (and memory helper T cells) were produced during the primary response; at the booster, these memory cells recognised the antigen and rapidly differentiated into many plasma cells, producing a faster and much larger secondary response.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a3-tiv-8",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Types of immunity and vaccination",
+   "type": "written",
+   "prompt": "Explain why vaccination rates below the herd immunity threshold can lead to an outbreak, even though most people are vaccinated. (2 marks)",
+   "model_answer": "If fewer people are immune than the threshold, an infected person is likely to contact enough susceptible people that each case leads to more than one new case; the pathogen can then spread through clusters of susceptible (unvaccinated or non-responding) individuals, causing an outbreak.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-tv-c1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Types of immunity and vaccination",
+   "type": "mcq",
+   "prompt": "The herd immunity threshold is about 1 − 1/R₀. For measles, R₀ ≈ 15. Roughly what proportion of a population must be immune?",
+   "options": [
+    "About 93%",
+    "About 15%",
+    "About 50%",
+    "About 67%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-edi-1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Emerging diseases and immunotherapy",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of a re-emerging disease?",
+   "options": [
+    "A disease caused by a newly identified coronavirus that jumped from bats to humans",
+    "Measles returning to a region after vaccination rates fall",
+    "A genetic disorder caused by a new point mutation",
+    "Type 2 diabetes increasing with age"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-edi-2",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Emerging diseases and immunotherapy",
+   "type": "mcq",
+   "prompt": "Which factor most directly increases the speed at which a new infectious disease spreads between countries?",
+   "options": [
+    "International air travel",
+    "Improved sanitation",
+    "Higher vaccination coverage",
+    "Antibiotic stewardship programs"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-edi-3",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Emerging diseases and immunotherapy",
+   "type": "mcq",
+   "prompt": "Monoclonal antibodies are produced by",
+   "options": [
+    "injecting a patient with weakened pathogens.",
+    "isolating antibodies from the blood of many different donors.",
+    "fusing a specific plasma (B) cell with a myeloma (cancer) cell to form a hybridoma that is cloned.",
+    "inserting antibody genes into memory T cells."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-edi-4",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Emerging diseases and immunotherapy",
+   "type": "mcq",
+   "prompt": "Some cancer cells display the protein PD-L1, which binds to PD-1 on cytotoxic T cells and switches them off. A monoclonal antibody that binds PD-1 is used as a treatment. This works because the antibody",
+   "options": [
+    "kills the cancer cells directly by causing apoptosis.",
+    "prevents PD-L1 from binding, so cytotoxic T cells remain active against the cancer cells.",
+    "binds PD-L1 and marks cancer cells for destruction by complement.",
+    "stimulates B cells to produce antibodies against PD-1."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-edi-5",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Emerging diseases and immunotherapy",
+   "type": "mcq",
+   "prompt": "Aboriginal and Torres Strait Islander peoples have long used plants such as the gumby gumby (Pittosporum angustifolium) for medicinal purposes. The most appropriate way for researchers to investigate such plants for new drugs is to",
+   "options": [
+    "collect plants from Country without consultation, as plants are a public resource.",
+    "patent traditional knowledge so that communities cannot use it commercially.",
+    "partner with Traditional Owners, gain free, prior and informed consent and share benefits.",
+    "rely solely on written colonial records of plant use."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-edi-6",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Emerging diseases and immunotherapy",
+   "type": "written",
+   "prompt": "Identify two factors that contributed to the rapid global spread of COVID-19 and explain how each increased transmission. (4 marks)",
+   "model_answer": "Factor 1: international travel/globalisation; infected people (including asymptomatic carriers) moved between countries before detection, seeding new outbreaks; factor 2: high population density/urbanisation or a lack of prior immunity in the population; crowded conditions increase contact rates for airborne/droplet spread, and with no existing immunity (novel virus) almost everyone was susceptible. (Accept also asymptomatic transmission, long incubation period.)",
+   "marks": 4
+  },
+  {
+   "id": "bio34a3-edi-7",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Emerging diseases and immunotherapy",
+   "type": "written",
+   "prompt": "Explain how a monoclonal antibody that binds a protein found only on the surface of breast cancer cells can be used to treat the cancer. (3 marks)",
+   "model_answer": "The monoclonal antibody is specific/complementary to the antigen (e.g. HER2) on the cancer cell, so it binds only cancer cells and not healthy cells; binding may block the receptor and stop signals that stimulate uncontrolled division; it can also tag the cell for destruction by immune cells (e.g. NK cells/phagocytes), or carry an attached drug/radioactive substance directly to the cancer cell.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a3-edi-8",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Emerging diseases and immunotherapy",
+   "type": "written",
+   "prompt": "Explain how a zoonotic pathogen can become an emerging human disease. (2 marks)",
+   "model_answer": "A pathogen that normally infects animals (reservoir host) is transmitted to humans through close contact, e.g. habitat destruction, wildlife trade or farming; mutation(s) may allow the pathogen to bind human cells and spread from human to human, and because humans have no prior immunity it can spread rapidly.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-ed-c1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Emerging diseases and immunotherapy",
+   "type": "mcq",
+   "prompt": "Some cancer cells display PD-L1, which binds PD-1 on T cells and switches them off. A monoclonal antibody against PD-1 helps treat cancer by:",
+   "options": [
+    "Blocking PD-1 so T cells stay active and attack the cancer cells",
+    "Binding to the T cells and destroying them, so they stop attacking",
+    "Entering the cancer cells and directly digesting their DNA",
+    "Giving the patient memory B cells against the cancer antigen"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-mgd-1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Mutations, gene flow and genetic drift",
+   "type": "mcq",
+   "prompt": "Which of the following is the only source of entirely new alleles in a population?",
+   "options": [
+    "Mutation",
+    "Gene flow",
+    "Genetic drift",
+    "Natural selection"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-mgd-2",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Mutations, gene flow and genetic drift",
+   "type": "mcq",
+   "prompt": "A deletion of a single nucleotide near the start of a gene is likely to have a greater effect than a substitution because it",
+   "options": [
+    "changes only one amino acid.",
+    "always produces a silent mutation.",
+    "causes a frameshift that alters every codon downstream.",
+    "removes the promoter from the gene."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-mgd-3",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Mutations, gene flow and genetic drift",
+   "type": "mcq",
+   "prompt": "Tasmanian devil populations have extremely low genetic diversity, which is thought to have resulted from population crashes thousands of years ago. This is best described as",
+   "options": [
+    "the founder effect.",
+    "gene flow.",
+    "a bottleneck effect.",
+    "artificial selection."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-mgd-4",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Mutations, gene flow and genetic drift",
+   "type": "mcq",
+   "prompt": "Which population is most likely to experience large changes in allele frequency due to genetic drift?",
+   "options": [
+    "A population of 10 000 frogs with frequent migration",
+    "A population of 25 rock-wallabies isolated on an island",
+    "A population of 50 000 mosquitoes",
+    "A population of 5000 grasses with wind-borne pollen from other populations"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-mgd-5",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Mutations, gene flow and genetic drift",
+   "type": "mcq",
+   "prompt": "Pollen from genetically modified canola is carried by wind into a neighbouring population of wild canola, where it fertilises some plants. The effect on the wild population is",
+   "options": [
+    "genetic drift, which increases genetic differences between the populations.",
+    "a bottleneck, which reduces diversity.",
+    "mutation, which creates new alleles in the GM crop.",
+    "gene flow, which makes the gene pools of the two populations more similar."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-mgd-6",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Mutations, gene flow and genetic drift",
+   "type": "written",
+   "prompt": "Distinguish between the founder effect and the bottleneck effect, and state one similarity. (3 marks)",
+   "model_answer": "Founder effect: a small group of individuals leaves a population to colonise a new area, so the new population's gene pool reflects only the founders' alleles; bottleneck effect: a large population is drastically reduced in size by a chance event (e.g. bushfire, disease), and survivors carry only a subset of alleles; similarity: both are forms of genetic drift that reduce genetic diversity and can change allele frequencies by chance.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a3-mgd-7",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Mutations, gene flow and genetic drift",
+   "type": "written",
+   "prompt": "A population of 200 skinks has an allele frequency of 0.4 for allele B. After a flood kills 180 skinks at random, the frequency of B in the survivors is 0.15. Identify the mechanism responsible and explain why the change occurred. (2 marks)",
+   "model_answer": "Genetic drift (a bottleneck effect); because the deaths were random rather than related to phenotype, the 20 survivors happened by chance to carry fewer B alleles, so the allele frequency changed without selection.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a3-mgd-8",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Mutations, gene flow and genetic drift",
+   "type": "written",
+   "prompt": "Explain how a mutation in a somatic cell differs from a mutation in a germline cell in its significance for the evolution of a population. (2 marks)",
+   "model_answer": "A somatic mutation occurs in a body cell and is not passed to offspring, so it cannot change the population's gene pool; a germline mutation occurs in cells that produce gametes and can be inherited, introducing a new allele into the gene pool on which evolutionary mechanisms can act.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-mg-c1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Mutations, gene flow and genetic drift",
+   "type": "mcq",
+   "prompt": "Twenty birds colonise an island. One allele has a frequency of 0.6 on the island but 0.3 on the mainland. This is best explained by:",
+   "options": [
+    "Gene flow between the island and the mainland",
+    "The founder effect, a form of genetic drift",
+    "Natural selection for the allele",
+    "A new mutation on the island"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-nss-1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Natural selection and selective breeding",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT a requirement for evolution by natural selection?",
+   "options": [
+    "Heritable variation in a trait within the population",
+    "A selection pressure in the environment",
+    "Individuals deliberately changing their traits to suit the environment",
+    "Differential survival and reproduction"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-nss-2",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Natural selection and selective breeding",
+   "type": "mcq",
+   "prompt": "Cane toads at the invasion front in northern Australia have longer legs than toads in long-established populations. The most likely explanation is that",
+   "options": [
+    "toads stretch their legs while travelling, and this is passed to offspring.",
+    "longer-legged toads disperse faster, reach new areas first and breed with other fast toads.",
+    "longer legs arose by mutation because toads needed to move faster.",
+    "genetic drift always increases leg length in amphibians."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-nss-3",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Natural selection and selective breeding",
+   "type": "mcq",
+   "prompt": "Compared with natural selection, selective breeding of dairy cattle",
+   "options": [
+    "involves humans choosing which individuals reproduce, often reducing genetic diversity.",
+    "increases genetic diversity because only the best animals breed.",
+    "does not change allele frequencies in the population.",
+    "relies on random mutations being caused by the farmer."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-nss-4",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Natural selection and selective breeding",
+   "type": "mcq",
+   "prompt": "A population of moths contains dark and light forms. After a fire blackens tree bark, the frequency of the dark allele increases over several generations. The selection pressure is",
+   "options": [
+    "the mutation producing dark colour.",
+    "the dark colour of the moths.",
+    "the reduced genetic diversity.",
+    "predation by birds that see contrasting moths more easily."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-nss-5",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Natural selection and selective breeding",
+   "type": "mcq",
+   "prompt": "Which is a likely disadvantage of a crop variety produced by many generations of selective breeding?",
+   "options": [
+    "It always produces a lower yield.",
+    "It cannot be grown in Australia.",
+    "Plants are genetically very similar, so the whole crop may be vulnerable to a single new disease.",
+    "It contains more alleles than the wild type."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-nss-6",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Natural selection and selective breeding",
+   "type": "written",
+   "prompt": "Using the example of a population of algae-eating snails in which some individuals have thicker shells, explain how natural selection could increase the frequency of thick shells after crabs are introduced as predators. (4 marks)",
+   "model_answer": "Variation: snails in the population vary in shell thickness due to different alleles (arising from mutation); selection pressure: crabs crush and eat thin-shelled snails more easily; selective advantage: thick-shelled snails are more likely to survive and reproduce; inheritance: they pass the thick-shell alleles to offspring, so over many generations the frequency of the thick-shell allele/phenotype increases in the population.",
+   "marks": 4
+  }
+ ]
+}

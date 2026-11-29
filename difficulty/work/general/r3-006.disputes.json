@@ -1,0 +1,137 @@
+{
+ "batch": "difficulty/batches/general/r3-006.json",
+ "disputes": [
+  {
+   "id": "general-4-3-3",
+   "a": {
+    "id": "general-4-3-3",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-21"
+    ],
+    "basis": "Solve a linear value model for a target value; a non-integer option is easy to rule out."
+   },
+   "b": {
+    "id": "general-4-3-3",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-17",
+     "general-2024-e1-19"
+    ],
+    "basis": "Solves a linear rule for n in one step with a clear answer set."
+   }
+  },
+  {
+   "id": "general-4-3-7",
+   "a": {
+    "id": "general-4-3-7",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-21",
+     "general-2024-e1-19"
+    ],
+    "basis": "Convert a per-hour unit cost to an annual recurrence step, with several competing recurrence forms."
+   },
+   "b": {
+    "id": "general-4-3-7",
+    "p": 42,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-19",
+     "general-2023-e1-21"
+    ],
+    "basis": "Converts an hourly unit cost into an annual recurrence (0.75 x 2000); three of four options are plausible misreads."
+   }
+  },
+  {
+   "id": "general-4-3-8",
+   "a": {
+    "id": "general-4-3-8",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-17"
+    ],
+    "basis": "Conceptual graph shape for flat-rate depreciation; the curved-decrease distractor is a common confusion."
+   },
+   "b": {
+    "id": "general-4-3-8",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-18",
+     "general-2023-e1-20"
+    ],
+    "basis": "Recognising a linear decreasing graph for flat-rate depreciation is a basic shape identification."
+   }
+  },
+  {
+   "id": "general-4-3-23",
+   "a": {
+    "id": "general-4-3-23",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-5b"
+    ],
+    "basis": "Unit-cost value over three years with annual scaling; the scaling step scored 0.7 in the cited item."
+   },
+   "b": {
+    "id": "general-4-3-23",
+    "p": 42,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-5b",
+     "general-2023-e2-5b"
+    ],
+    "basis": "Unit-cost total over three years (40 000 cups x 1.2c x 3); needs annual scaling and careful unit handling."
+   }
+  },
+  {
+   "id": "general-4-3-25",
+   "a": {
+    "id": "general-4-3-25",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-7c"
+    ],
+    "basis": "Two methods over two years with a comparison; several steps, the cited multi-step model scored 0.3."
+   },
+   "b": {
+    "id": "general-4-3-25",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-7c",
+     "general-2023-e2-7d"
+    ],
+    "basis": "Compares two depreciation methods over two years in one answer; many steps and a comparison statement."
+   }
+  },
+  {
+   "id": "general-5-1-3",
+   "a": {
+    "id": "general-5-1-3",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-23"
+    ],
+    "basis": "Nominal annual rate from a monthly multiplier; the 3.04% effective-rate distractor is a trap."
+   },
+   "b": {
+    "id": "general-5-1-3",
+    "p": 60,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-18"
+    ],
+    "basis": "Monthly growth factor to nominal annual rate (12 x 0.25%); the same conversion as the verified item (74), with the 3.04% effective distractor as the trap."
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "items": [
+  {
+   "id": "vce-psych34-challenge-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q16",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Two-region dissociation MCQ with swapped-role distractors (A and C) that catch students who reverse amygdala and hippocampus roles; similar brain-region MCQs score 28 to 47 percent."
+  },
+  {
+   "id": "vce-psych34-challenge-5",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-5c"
+   ],
+   "basis": "One-mark recall comparison of affective and cognitive effects of sleep loss, a simpler form of the 2020 affective-effects item which averaged 1.7 of 4 marks."
+  },
+  {
+   "id": "vce-psych34-challenge-6",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Single-concept MCQ on neuromodulator characteristics where three of four options are clearly false; the related written item averaged 0.9 of 2 marks."
+  },
+  {
+   "id": "vce-psych34-challenge-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e"
+   ],
+   "basis": "Standard convenience-sample limitation that most students recognise, with only the distractors needing elimination; the related population item averaged 1.0 of 2."
+  },
+  {
+   "id": "vce-psych34-challenge-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3d",
+    "psychology-2020-e2-2c"
+   ],
+   "basis": "One-mark written item needing a stressor versus stress distinction plus transactional appraisal; related appraisal items averaged 42 to 56 percent of marks."
+  },
+  {
+   "id": "vce-psych34-challenge-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Direct definition-matching MCQ for beneficence; the nearest ethics MCQ scored 75 percent, and only respect is a moderately plausible distractor."
+  },
+  {
+   "id": "vce-psych34-challenge-10",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q17",
+    "psychology-2020-e2-5d"
+   ],
+   "basis": "Zeitgeber MCQ for shift workers where option A (daytime bright light before sleep) is a strong misconception trap; the closely matched shift-work zeitgeber MCQ scored 19 percent."
+  }
+ ]
+}

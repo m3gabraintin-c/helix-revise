@@ -1,0 +1,542 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-mw-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Direct definition of flourishing on the continuum; the pack continuum item was harder because of an all-or-nothing trap."
+  },
+  {
+   "id": "psych12a2-mw-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Recognising the categorical approach from a diagnostic-manual scenario; definitional with one clear distractor."
+  },
+  {
+   "id": "psych12a2-mw-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Criticism of categorical thresholds needs reasoning about sub-threshold cases, close to the pack all-or-nothing trap."
+  },
+  {
+   "id": "psych12a2-mw-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Feature recall of dimensional rating; the distractors are simple to reject."
+  },
+  {
+   "id": "psych12a2-mw-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Three-mark contrast of two approaches with examples; students often give only one approach fully."
+  },
+  {
+   "id": "psych12a2-mw-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Three-mark continuum placement of two people, requiring a justification for each."
+  },
+  {
+   "id": "psych12a2-mw-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Two-mark explanation of why disorder and wellbeing can coexist; counter-intuitive and needs reasoning."
+  },
+  {
+   "id": "psych12a2-mw-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Locating the intermediate category on Keyes' continuum; the in-remission and dimensional distractors add confusion."
+  },
+  {
+   "id": "psych12a2-mw-10",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Comorbidity is a standard term and the stem supplies the definition in plain words."
+  },
+  {
+   "id": "psych12a2-mw-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Provisional diagnosis is a less common term; the stem cues point toward the answer."
+  },
+  {
+   "id": "psych12a2-mw-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Recall of the functional-impairment requirement; the other options are clearly unlikely."
+  },
+  {
+   "id": "psych12a2-mw-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18",
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Reliability definition; the pack shows students confuse repeatability with reproducibility, so a modest discount."
+  },
+  {
+   "id": "psych12a2-mw-14",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Validity definition; the reliability and cost distractors are easy to reject, but measure-versus-investigation confusion is common."
+  },
+  {
+   "id": "psych12a2-mw-15",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Named DSM-5-TR tool (Cultural Formulation Interview); no verified pack analogue for this specific content."
+  },
+  {
+   "id": "psych12a2-mw-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Separating psychological from emotional and social wellbeing in Keyes' model needs component knowledge."
+  },
+  {
+   "id": "psych12a2-mw-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Specific DSM-5-TR symptom threshold, a number recall with a plausible distractor (three)."
+  },
+  {
+   "id": "psych12a2-mw-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Describing the DSM-5-TR as a criteria-based manual; the distractors are clearly wrong."
+  },
+  {
+   "id": "psych12a2-mw-19",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Stigma and self-fulfilling expectations as a negative label consequence; the other options are clearly unrealistic."
+  },
+  {
+   "id": "psych12a2-mw-20",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Biopsychosocial view of wellbeing; the single-cause distractors are easy to reject."
+  },
+  {
+   "id": "psych12a2-mw-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Keyes' two-continuum model is counter-intuitive; the opposite-ends distractor is a common misconception (pack 45 percent)."
+  },
+  {
+   "id": "psych12a2-mw-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Specifier function requires understanding diagnostic label structure; the replace-threshold distractor is plausible."
+  },
+  {
+   "id": "psych12a2-mw-23",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Purpose of classification is a broad concept and the correct option is the only sensible one."
+  },
+  {
+   "id": "psych12a2-mw-24",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Recognising a dimensional measure; the rating-scale option is the only continuum option."
+  },
+  {
+   "id": "psych12a2-mw-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Social wellbeing component recall; life satisfaction is a close emotional-wellbeing distractor."
+  },
+  {
+   "id": "psych12a2-mw-26",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "WHO classification recall; ICD versus DSM is a familiar pair."
+  },
+  {
+   "id": "psych12a2-mw-27",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Reason diagnostic criteria change is research evidence; the other options are clearly irrelevant."
+  },
+  {
+   "id": "psych12a2-mw-28",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "One-mark definition of comorbidity; direct recall."
+  },
+  {
+   "id": "psych12a2-mw-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Two-mark definition plus an example of a provisional diagnosis; both parts are needed."
+  },
+  {
+   "id": "psych12a2-mw-30",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Two examples of Keyes components; recall-level two-mark response."
+  },
+  {
+   "id": "psych12a2-mw-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q22",
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Three-mark explanation linking reliability, validity and consequences; the pack shows these terms are confused."
+  },
+  {
+   "id": "psych12a2-mw-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-7"
+   ],
+   "basis": "Four-mark advantages and limitations; the same-area extended-response evaluation averaged 46 percent."
+  },
+  {
+   "id": "psych12a2-mw-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Two-mark explanation of what dimensional ratings capture, linking severity and change over time."
+  },
+  {
+   "id": "psych12a2-mw-34",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Three-mark case application of both approaches to a sub-threshold presentation."
+  },
+  {
+   "id": "psych12a2-mw-35",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark reasons for cultural consideration; no same-area verified statistic in the pack."
+  },
+  {
+   "id": "psych12a2-mw-36",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "One-mark identification of emotional wellbeing; direct recall."
+  },
+  {
+   "id": "psych12a2-mw-37",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Three-mark identification of social wellbeing plus two scenario examples."
+  },
+  {
+   "id": "psych12a2-mw-38",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-7"
+   ],
+   "basis": "Four-mark explanation and benefit of combining approaches; extended-response reasoning, pack 46 percent."
+  },
+  {
+   "id": "psych12a2-mw-39",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Prevalence definition; the new-cases distractor is incidence and a common confusion."
+  },
+  {
+   "id": "vce-psych12-mc-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Common criticism of categorical systems; the stigma and boundary option is the only one matching the criticism."
+  },
+  {
+   "id": "psych12a2-pp-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Definition of person perception; the correct option is the only description of forming impressions."
+  },
+  {
+   "id": "psych12a2-pp-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q37",
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Halo effect identified from a classroom scenario; scenario-to-term matching."
+  },
+  {
+   "id": "psych12a2-pp-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q37"
+   ],
+   "basis": "Fundamental attribution error from a scenario; students may choose situational attribution, the opposite of the error."
+  },
+  {
+   "id": "psych12a2-pp-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q37",
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Self-serving bias identified from a sport scenario with a clear pattern."
+  },
+  {
+   "id": "psych12a2-pp-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q37"
+   ],
+   "basis": "Identify an external attribution among four statements; the situational one is clearly marked."
+  },
+  {
+   "id": "psych12a2-pp-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5a"
+   ],
+   "basis": "Three-mark distinction with examples; the analogous internal-versus-external distinction averaged 0.9 of 1 mark."
+  },
+  {
+   "id": "psych12a2-pp-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Three-mark identification and explanation of actor-observer bias, a less familiar term needing two-part reasoning."
+  },
+  {
+   "id": "psych12a2-pp-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Two-mark explanation of a halo effect consequence in an interview; requires applying the concept to a context."
+  },
+  {
+   "id": "psych12a2-pp-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Primacy effect definition; the correct option is distinct from the recency distractor."
+  },
+  {
+   "id": "psych12a2-pp-10",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Schema definition; the correct option is the only organised-knowledge framework."
+  },
+  {
+   "id": "psych12a2-pp-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q10"
+   ],
+   "basis": "Kelley covariation combinations need reasoning over three dimensions; the answer is not the most obvious option."
+  },
+  {
+   "id": "psych12a2-pp-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Self-fulfilling prophecy definition; direct recall."
+  },
+  {
+   "id": "psych12a2-pp-13",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cross-cultural strength of the fundamental attribution error; no verified pack analogue."
+  },
+  {
+   "id": "psych12a2-pp-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Horns effect definition; the negative and positive distractors are close and need careful reading."
+  },
+  {
+   "id": "psych12a2-pp-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q37"
+   ],
+   "basis": "Just world hypothesis identified from a scenario; the correct option is long and needs reading."
+  },
+  {
+   "id": "psych12a2-pp-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Stereotype threat definition; plausible distractors on prejudice and conformity."
+  },
+  {
+   "id": "psych12a2-pp-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Confirmation bias identified from a scenario; the four options are similar concepts with distinct definitions."
+  },
+  {
+   "id": "psych12a2-pp-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Ultimate attribution error definition; a long option with a double attribution to parse."
+  },
+  {
+   "id": "psych12a2-pp-19",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Non-verbal cue identified from four options; the correct option is the only non-verbal one."
+  },
+  {
+   "id": "psych12a2-pp-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q37"
+   ],
+   "basis": "Availability heuristic identified from a scenario; representativeness is a plausible but distinct distractor."
+  },
+  {
+   "id": "psych12a2-pp-21",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "First-impression statement; the correct option is the only one matching the speed and persistence of first impressions."
+  }
+ ]
+}

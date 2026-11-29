@@ -1,0 +1,131 @@
+{
+ "batch": "difficulty/batches/physics/r2-009.json",
+ "disputes": [
+  {
+   "id": "physics-6-2-10",
+   "a": {
+    "id": "physics-6-2-10",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q12b"
+    ],
+    "basis": "Purpose of Young's single slit (coherence) is specific; coherent option is recognisable."
+   },
+   "b": {
+    "id": "physics-6-2-10",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q13b"
+    ],
+    "basis": "Recall of why the single slit makes sources coherent; a conceptual item on the same double-slit model."
+   }
+  },
+  {
+   "id": "physics-6-2-24",
+   "a": {
+    "id": "physics-6-2-24",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q15"
+    ],
+    "basis": "Describing white-light fringe colour order and the explanation; more demanding than colour-order MCQ."
+   },
+   "b": {
+    "id": "physics-6-2-24",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q15"
+    ],
+    "basis": "Requires describing the white central fringe and the violet-to-red order; colour order is tested in a verified MCQ but not the same demand."
+   }
+  },
+  {
+   "id": "physics-6-3-7",
+   "a": {
+    "id": "physics-6-3-7",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q14"
+    ],
+    "basis": "Applies the lambda/w idea to a real radio context; the 'AM faster' distractor is tempting."
+   },
+   "b": {
+    "id": "physics-6-3-7",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q14"
+    ],
+    "basis": "Context of AM and FM reception around hills; applies λ/w reasoning, with plausible distractors about speed or frequency."
+   }
+  },
+  {
+   "id": "physics-6-3-9",
+   "a": {
+    "id": "physics-6-3-9",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q16b"
+    ],
+    "basis": "Unit conversion from mm and nm to a tiny ratio; 'light cannot diffract' distractor."
+   },
+   "b": {
+    "id": "physics-6-3-9",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q14"
+    ],
+    "basis": "Compute λ/w (about 2.5 × 10⁻⁴) and interpret as negligible; interpretation step needs care with mm and nm."
+   }
+  },
+  {
+   "id": "physics-6-3-10",
+   "a": {
+    "id": "physics-6-3-10",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q14"
+    ],
+    "basis": "Telescope aperture argument needs the diffraction-limit idea, a step beyond the ratio."
+   },
+   "b": {
+    "id": "physics-6-3-10",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q14"
+    ],
+    "basis": "Telescope aperture and reduced diffraction for resolution; a context item in the diffraction area with a clear correct option."
+   }
+  },
+  {
+   "id": "physics-6-3-c1",
+   "a": {
+    "id": "physics-6-3-c1",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "physics-2020-mc-Q14"
+    ],
+    "basis": "Compare lambda/w across four combinations with unit conversions; the answer is the largest ratio."
+   },
+   "b": {
+    "id": "physics-6-3-c1",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q14"
+    ],
+    "basis": "Find the combination with the largest λ/w (0.5) by ratio comparison; other options are clearly much smaller."
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "items": [
+  {
+   "id": "chem34a2-ind-1",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q19",
+    "chem-2020-wr-Q1bi"
+   ],
+   "basis": "Same skill and format as verified chem-2020-mc-Q19 (temperature effect on rate versus equilibrium, 22%), which is the closer match; the wr-Q1bi Le Chatelier temperature item (1.3/2) supports the stem. Judge A's 58 is closer to the 22% evidence than B's 72, and the compromise answer is textbook-known, so I land between them."
+  },
+  {
+   "id": "chem-4-1-6",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q13",
+    "chem-2022-mc-Q20"
+   ],
+   "basis": "Same skill and format as verified chem-2022-mc-Q13 (electrode product from strongest oxidant, 29%); chem-2022-mc-Q20 (electrochemical series products, 34%) corroborates. Judge B's 40 holds up: the sodium distractor is a strong common error. Judge A's 55 cites the same item but underweights it."
+  },
+  {
+   "id": "chem-4-2-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi",
+    "chem-2023-wr-Q9b"
+   ],
+   "basis": "Exact skill (charge from current and time) is evidenced only in written format (2023 Q9b 1.2/3; 2018 Q8bi 1.6/3, examiner note on not converting minutes to seconds), so no same-format match: medium. The item is a single step plus the minutes-to-seconds trap, so it sits above the written means: Judge A's 65 is slightly low and B's 80 is high, given the documented conversion error."
+  },
+  {
+   "id": "chem-4-2-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Same format (MCQ) and the inverse relation (moles of electrons from charge via F) to verified chem-2021-mc-Q9 (charge from moles, 62%). The skill is inverse, not identical, so medium. One division with F given and a clear inversion trap (10.0 mol): between Judge A's 62 and Judge B's 78."
+  }
+ ]
+}

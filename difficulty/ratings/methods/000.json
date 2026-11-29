@@ -1,0 +1,1145 @@
+{
+ "batch": "difficulty/batches/methods/000.json",
+ "items": [
+  {
+   "id": "methods-1-1-1",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5",
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Double root touch vs cross is a core recognition skill; area MCQ averages are high for graph reading.",
+   "judges": {
+    "haiku": [
+     78,
+     "medium"
+    ],
+    "sonnet": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-1-4",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Axial intercepts of a cubic scored 0.9/1; factorising x(x-3)(x+2) is routine.",
+   "judges": {
+    "haiku": [
+     82,
+     "high"
+    ],
+    "sonnet": [
+     88,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-1-8",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Stationary points of a cubic scored 1.6/2 (80%); here nature is also required.",
+   "judges": {
+    "haiku": [
+     60,
+     "high"
+    ],
+    "sonnet": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-1-13",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Double root at 0 means x=0 included as an isolated solution; many will pick [4,inf) or the wrong interval.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-1-22",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sign diagram of three distinct roots; negative leading-cube pattern commonly known but sign errors occur.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-1-23",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Degree minus one rule; distractor of 5 attracts some.",
+   "judges": {
+    "haiku": [
+     78,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-1-25",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Open box volume setup scored 63% in MCQ; here both rule and domain must be correct for full marks.",
+   "judges": {
+    "haiku": [
+     50,
+     "medium"
+    ],
+    "sonnet": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-2-14",
+   "p": 87,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct statement of factor theorem; sign distractor is the only trap.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-2-16",
+   "p": 73,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Evaluate quartic at -2; sign arithmetic slips are the main risk.",
+   "judges": {
+    "haiku": [
+     70,
+     "medium"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-2-19",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct statement of remainder theorem.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-1",
+   "p": 87,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct translation of a parabola; routine.",
+   "judges": {
+    "haiku": [
+     85,
+     "medium"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-4",
+   "p": 53,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written sequence with reflection then translation; order and wording errors are common.",
+   "judges": {
+    "haiku": [
+     55,
+     "high"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-1-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-step read of (h,k) from a translated cubic; the (1,-8) sign slip is the only real distractor; 2023 stationary-points item is a different, harder written skill.",
+   "judges": {
+    "haiku": [
+     70,
+     "medium"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Substitute x=0 and multiply (-1)(2)(-3); only sign arithmetic can go wrong.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-5",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs degree 4 with negative leading term, giving y to -inf both ends; sign and degree slips make the distractors plausible.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-6",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct read of vertex form; negative coefficient gives a maximum, (-3,2) sign slip is the trap.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-7",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Factorise x(x-2)(x+2) to count three intercepts; routine, small risk of missing x=0.",
+   "judges": {
+    "haiku": [
+     72,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-9",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Polynomial rule from features scored 72% and 59%; this is easier (factors given, y-intercept check distinguishes C from D).",
+   "judges": {
+    "haiku": [
+     45,
+     "medium"
+    ],
+    "sonnet": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Derivative zeros at x=±1 then evaluate; max/min swap to (1,-2) is the main trap; related stationary-point MCQ scored 72%.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-11",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Range of an upright quadratic from its vertex; the cited reciprocal and composite range items are harder, so a closed-vs-open bracket slip is the only risk.",
+   "judges": {
+    "haiku": [
+     62,
+     "medium"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-12",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Written cubic rule from intercepts needs one substitution for a=2; forgetting a is a common error; 2023 repeated-root item is much harder and not comparable.",
+   "judges": {
+    "haiku": [
+     45,
+     "medium"
+    ],
+    "sonnet": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Single unknown a from one point with h,k given; options separate clearly; easier than the 72% and 59% coefficient items.",
+   "judges": {
+    "haiku": [
+     58,
+     "medium"
+    ],
+    "sonnet": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-15",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Biquadratic (x^2-1)(x^2-4) gives four real roots; CAS-checkable, some answer 2 by solving only for x^2.",
+   "judges": {
+    "haiku": [
+     55,
+     "medium"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-16",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard biquadratic; written answer needs all four roots and missing the negatives is the main loss.",
+   "judges": {
+    "haiku": [
+     50,
+     "medium"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-17",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2017-mc-q9"
+   ],
+   "basis": "Same skill (average rate of change) scored 80% and 78%; this cubic is a simple evaluation.",
+   "judges": {
+    "haiku": [
+     75,
+     "high"
+    ],
+    "sonnet": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7",
+    "methods-2019-mc-q2"
+   ],
+   "basis": "Discriminant items scored 32% and 59% but used inequalities with parameters in harder places; equality k=9 here is much simpler.",
+   "judges": {
+    "haiku": [
+     60,
+     "high"
+    ],
+    "sonnet": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-19",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Turning point by completing the square; the 2022 axis-of-symmetry written item scored 70% with format errors that do not apply to an MCQ.",
+   "judges": {
+    "haiku": [
+     72,
+     "medium"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-20",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q19",
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Abstract parameter range from stationary values; parameter-range and repeated-root items scored 32% and 25%; this classic cubic is slightly more familiar.",
+   "judges": {
+    "haiku": [
+     25,
+     "medium"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four statements needing sign analysis of a negative cubic with a double root; longer than a typical item.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-1-24",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written description must state both the inflection crossing and the touch; partial answers are common.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Direct P(2) evaluation, simpler than the 56% remainder-parameter item.",
+   "judges": {
+    "haiku": [
+     62,
+     "medium"
+    ],
+    "sonnet": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Test candidate factors; sign confusion between x+3 and x-3 is the trap; CAS settles it quickly.",
+   "judges": {
+    "haiku": [
+     55,
+     "medium"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-3",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Same skill as the 2020 MCQ (56%); this one is a single linear equation in k, so somewhat higher.",
+   "judges": {
+    "haiku": [
+     60,
+     "high"
+    ],
+    "sonnet": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-4",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Show P(2)=0, divide, and solve a quadratic with surd roots; multi-part single mark is easy to lose on one step.",
+   "judges": {
+    "haiku": [
+     45,
+     "medium"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Divisor 2x-1 needs evaluation at 1/2; using x=1 lands on the 7 distractor; near the 56% remainder-theorem item.",
+   "judges": {
+    "haiku": [
+     45,
+     "medium"
+    ],
+    "sonnet": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-6",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Full factorisation of a monic cubic; options can be checked by expanding or CAS.",
+   "judges": {
+    "haiku": [
+     50,
+     "medium"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Two simultaneous conditions on a and b; heavier than the 56% item but options can be back-substituted.",
+   "judges": {
+    "haiku": [
+     42,
+     "medium"
+    ],
+    "sonnet": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-8",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cubic with a fractional root; CAS solve makes it accessible, by-hand rational root search is error-prone.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-9",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Difference-of-cubes quotient is a well-known result; sign choice is the only trap.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Options differ only in quotient and remainder sign; requires division or evaluating P(-1)=7 carefully.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Group to (x-1)(x^2+1) and recognise x^2+1 has no real roots; answering 3 is a common slip.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Written two-condition version of the 56% remainder-parameter skill; routine but multi-step with no options to check.",
+   "judges": {
+    "haiku": [
+     35,
+     "medium"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-13",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rational root theorem is not always taught explicitly; students testing options numerically may be confused since none of them are actual roots.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-15",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Same skill as the 56% 2020 MCQ; a=3 from a single simple substitution, so higher.",
+   "judges": {
+    "haiku": [
+     65,
+     "high"
+    ],
+    "sonnet": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Divide out x-3 and solve the quadratic, or test options; root sign slips are the risk.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-18",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs P(-1) with an even power; quick but mis-evaluating (-1)^100 or using x=1 traps some.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-20",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Routine division with quotient and remainder both required; arithmetic or omitted remainder costs the mark.",
+   "judges": {
+    "haiku": [
+     60,
+     "medium"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-21",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sum of cubes; the sign in the quadratic factor is a well-known trap with a close distractor.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-22",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Factor by grouping or expand options; near-miss distractors but checkable.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Abstract: must see P(-1)=0 for all k; testing a specific k value also works, which helps some students.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-24",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must recognise x^2-1 gives P(1)=P(-1)=0 and solve simultaneously; written with no options.",
+   "judges": {
+    "haiku": [
+     30,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-2-25",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written justification needs the rational root theorem plus checking ±1; theorem rarely emphasised, so explanations are often incomplete.",
+   "judges": {
+    "haiku": [
+     25,
+     "low"
+    ],
+    "sonnet": [
+     48,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-3-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2017-mc-q10",
+    "methods-2024-mc-q12"
+   ],
+   "basis": "Dilation items scored 47-48%; this is the bare single-step rule, but f(2x) vs f(x/2) confusion is common.",
+   "judges": {
+    "haiku": [
+     50,
+     "medium"
+    ],
+    "sonnet": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-3-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dilation from the x-axis multiplies y; the familiar direction with few traps.",
+   "judges": {
+    "haiku": [
+     70,
+     "medium"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-3-5",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reflection in the y-axis replaces x with -x; confusion with x-axis reflection is the only trap.",
+   "judges": {
+    "haiku": [
+     70,
+     "medium"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-3-6",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Two-step transformation; translation direction is the trap; related transformed-graph item scored 65%.",
+   "judges": {
+    "haiku": [
+     50,
+     "medium"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-3-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2017-mc-q10"
+   ],
+   "basis": "Dilation by 1/2 from the y-axis needs inverting the factor and cubing (8x^3); dilation items scored 47-48%.",
+   "judges": {
+    "haiku": [
+     40,
+     "medium"
+    ],
+    "sonnet": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-3-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Written dilation then translation with order sensitivity; related items scored 48% and 60%, and this needs a fully correct rule.",
+   "judges": {
+    "haiku": [
+     35,
+     "medium"
+    ],
+    "sonnet": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-3-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Order of translate-then-dilate changes the constant to 2; 2018 dilation-plus-translation item scored 48%, this is a familiar parabola.",
+   "judges": {
+    "haiku": [
+     50,
+     "medium"
+    ],
+    "sonnet": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "methods-1-3-10",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a",
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Choosing a full transformation sequence; options differ in one step; related items 60% and 48%.",
+   "judges": {
+    "haiku": [
+     40,
+     "medium"
+    ],
+    "sonnet": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "opus"
+  }
+ ]
+}

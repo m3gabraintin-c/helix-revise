@@ -1,0 +1,829 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-1-3-9",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "A satellite is boosted from a low circular orbit to a higher circular orbit. In the higher orbit its orbital speed is:",
+   "options": [
+    "higher",
+    "the same",
+    "lower",
+    "zero"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-10",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "Which set of conditions is required for a geostationary orbit?",
+   "options": [
+    "Above the poles, period of 24 hours",
+    "Any inclination, period of 12 hours",
+    "Above the equator, period of 90 minutes, any direction",
+    "Above the equator, period of 24 hours, orbiting in the same direction as Earth's rotation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-11",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "The centripetal acceleration of a satellite in circular orbit is equal to:",
+   "options": [
+    "the gravitational field strength at its orbital radius",
+    "zero",
+    "9.8 m s⁻² at all altitudes",
+    "its orbital speed divided by its period"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-12",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "written",
+   "prompt": "Explain why geostationary satellites, such as the NBN Sky Muster satellites serving rural Australia, are well suited to communications.",
+   "model_answer": "A geostationary satellite stays above the same point on the equator because its 24-hour period matches Earth's rotation. Ground dishes can stay pointed at one fixed spot without tracking, giving continuous coverage of a large region.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-13",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "The Moon orbits Earth at a radius of 3.84 × 10⁸ m. Using Kepler's third law, its period is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)",
+   "options": [
+    "1.0 day",
+    "27.4 days",
+    "365 days",
+    "4.4 days"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-14",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "Mars' moon Phobos orbits at a radius of 9.38 × 10⁶ m with a period of 2.76 × 10⁴ s. The mass of Mars is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "options": [
+    "1.6 × 10²² kg",
+    "4.3 × 10¹⁹ kg",
+    "6.4 × 10²³ kg",
+    "2.5 × 10²⁵ kg"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-15",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "If a satellite's orbital radius is doubled, its orbital speed changes by a factor of:",
+   "options": [
+    "1/2",
+    "√2",
+    "1/4",
+    "1/√2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-16",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "written",
+   "prompt": "Mars orbits the Sun at a mean radius of 2.28 × 10¹¹ m and Earth at 1.50 × 10¹¹ m. Use Kepler's third law to find the orbital period of Mars in Earth years.",
+   "model_answer": "T_{M}/T_{E} = (r_{M}/r_{E})^(3/2) = (2.28/1.50)^(3/2) = 1.52^1.5 ≈ 1.87, so T_{Mars} ≈ 1.87 years.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-17",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "The work done by Earth's gravitational force on a satellite during one complete uniform circular orbit is:",
+   "options": [
+    "zero, because the force is always perpendicular to the velocity",
+    "positive, because gravity keeps it moving",
+    "negative, because gravity slows it down",
+    "equal to its kinetic energy"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-18",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "The kinetic energy of a satellite of mass m in a circular orbit of radius r around a planet of mass M is:",
+   "options": [
+    "GMm/r",
+    "GMm/(2r)",
+    "GMm/r²",
+    "2GMm/r"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-19",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "Satellite A orbits Earth at radius r and satellite B at radius 4r. The ratio of their speeds v_{A} : v_{B} is:",
+   "options": [
+    "1 : 2",
+    "4 : 1",
+    "2 : 1",
+    "16 : 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-20",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "written",
+   "prompt": "The Moon orbits Earth at radius 3.84 × 10⁸ m with a period of 27.3 days. Calculate its orbital speed.",
+   "model_answer": "T = 27.3 × 86400 = 2.36×10⁶ s. v = 2πr/T = 2π × 3.84×10⁸ / 2.36×10⁶ ≈ 1.02×10³ m s⁻¹.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-21",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "Two moons orbit the same planet. Moon Q's orbital radius is 9 times Moon P's. The ratio of their periods T_{Q} : T_{P} is:",
+   "options": [
+    "9 : 1",
+    "81 : 1",
+    "3 : 1",
+    "27 : 1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-22",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "GPS satellites have an orbital period of 12 hours. Given that the geostationary orbital radius (24-hour period) is 4.22 × 10⁷ m, the radius of a GPS orbit is closest to:",
+   "options": [
+    "2.66 × 10⁷ m",
+    "2.11 × 10⁷ m",
+    "1.06 × 10⁷ m",
+    "2.98 × 10⁷ m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-23",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "An astronaut on a bathroom scale inside an orbiting spacecraft reads zero. This is because:",
+   "options": [
+    "gravity does not act in space",
+    "the astronaut and the scale are falling together, so there is no normal force between them",
+    "the astronaut's mass becomes zero in orbit",
+    "the spacecraft's engines cancel gravity"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-24",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "written",
+   "prompt": "Earth orbits the Sun at a radius of 1.50 × 10¹¹ m with a period of 3.16 × 10⁷ s. Calculate the mass of the Sun. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "model_answer": "M = 4π²r³/(GT²) = 4π² × (1.50×10¹¹)³ / (6.67×10⁻¹¹ × (3.16×10⁷)²) ≈ 2.0×10³⁰ kg.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-25",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "written",
+   "prompt": "A satellite in a low orbit experiences slight atmospheric drag. Explain what happens to its orbital radius and its speed over time.",
+   "model_answer": "Drag removes mechanical energy, so the satellite drops to a smaller orbital radius. Because v = √(GM/r), its speed actually increases as it spirals inwards: gravity does positive work as it falls, adding more kinetic energy than drag removes.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-c1",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "written",
+   "prompt": "A satellite orbits Earth at a radius of 7.0 × 10⁶ m. Calculate its orbital speed and its period in minutes.",
+   "model_answer": "v ≈ 7.5 × 10³ m/s; T ≈ 97 minutes",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-1",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "The area under a gravitational force versus distance graph between two radii represents:",
+   "options": [
+    "the gravitational field strength",
+    "the momentum of the object",
+    "the change in gravitational potential energy of the object between those radii",
+    "the power required to move the object"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-2",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "The area under a gravitational field strength versus distance graph between two radii represents:",
+   "options": [
+    "the total change in gravitational potential energy",
+    "the orbital speed at that radius",
+    "the gravitational force per metre",
+    "the change in gravitational potential energy per kilogram"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-3",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "The units of the area under a gravitational field strength (N kg⁻¹) versus distance (m) graph are:",
+   "options": [
+    "J kg⁻¹",
+    "N m⁻¹",
+    "J",
+    "N kg⁻¹ m⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-4",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "written",
+   "prompt": "Describe how a gravitational force–distance graph can be used to find the energy needed to move a satellite from one orbital radius to a higher one.",
+   "model_answer": "Find the area under the F–r graph between the two radii, for example by counting squares or using trapezia, and multiply by the scale of one square. This area is the work done against gravity, which equals the increase in the satellite's gravitational potential energy.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-5",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "A 2.0 kg bag is lifted 5.0 m onto a mezzanine floor. Taking g = 9.8 N kg⁻¹, its gravitational potential energy increases by:",
+   "options": [
+    "10 J",
+    "98 J",
+    "49 J",
+    "196 J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-6",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "On a g–r graph, g is 9.8 N kg⁻¹ at r = 6.4 × 10⁶ m and 8.2 N kg⁻¹ at r = 7.0 × 10⁶ m. Treating the graph as a straight line between these points, the energy needed to raise a 1000 kg satellite between these radii is about:",
+   "options": [
+    "5.4 × 10⁶ J",
+    "4.9 × 10⁹ J",
+    "5.4 × 10⁹ J",
+    "9.0 × 10³ J"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-7",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "Why is ΔU = mgΔh unsuitable for calculating the energy needed to lift a satellite to an altitude of 20 000 km?",
+   "options": [
+    "mgh applies only to objects at rest",
+    "the satellite's mass changes with altitude",
+    "mgh ignores Newton's third law",
+    "g decreases significantly over that distance, so it cannot be treated as constant"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-8",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "written",
+   "prompt": "The gravitational field strength is 8.13 N kg⁻¹ at r = 7.0 × 10⁶ m and 6.22 N kg⁻¹ at r = 8.0 × 10⁶ m from Earth's centre. Using a single trapezium, estimate the energy required to raise a 250 kg satellite between these radii.",
+   "model_answer": "Area ≈ ½(8.13 + 6.22) × 1.0×10⁶ = 7.18×10⁶ J kg⁻¹. Energy ≈ 250 × 7.18×10⁶ ≈ 1.8×10⁹ J.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-9",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "A probe moves from radius r₁ to a larger radius r₂ from Earth's centre. Ignoring changes in kinetic energy, the minimum energy needed equals:",
+   "options": [
+    "the probe's mass multiplied by the area under the g–r graph from r₁ to r₂",
+    "the probe's mass multiplied by g at r₂ only",
+    "the area under the g–r graph from 0 to r₁",
+    "the gradient of the F–r graph at r₂"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-10",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "A model rocket at Woomera rises vertically after its engine has stopped. As it rises, ignoring air resistance:",
+   "options": [
+    "both its gravitational potential energy and its kinetic energy increase",
+    "its gravitational potential energy increases and its kinetic energy decreases",
+    "its gravitational potential energy decreases and its kinetic energy increases",
+    "its total mechanical energy decreases"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-11",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "On a g–r graph, each grid square represents 0.5 N kg⁻¹ by 1.0 × 10⁶ m. The region under the curve between two radii covers about 12 squares. The change in gravitational potential energy of a 200 kg satellite between those radii is:",
+   "options": [
+    "6.0 × 10⁶ J",
+    "1.2 × 10⁶ J",
+    "1.2 × 10⁹ J",
+    "2.4 × 10⁹ J"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-12",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "written",
+   "prompt": "A student uses ΔU = mgΔh with g = 9.8 N kg⁻¹ to find the GPE gain of a payload lifted to 400 km altitude. Is the answer too high or too low? Explain.",
+   "model_answer": "Too high. g decreases with altitude (to about 8.7 N kg⁻¹ at 400 km), so the true average g over the climb is less than 9.8 N kg⁻¹. Using 9.8 N kg⁻¹ throughout overestimates the area under the g–r graph.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-13",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "A meteoroid starts from rest far from Earth. The area under the g–r graph from its starting point to the top of the atmosphere is 3.2 × 10⁶ J kg⁻¹. Ignoring other forces, its speed on reaching the atmosphere is about:",
+   "options": [
+    "1.8 × 10³ m s⁻¹",
+    "3.2 × 10⁶ m s⁻¹",
+    "6.4 × 10⁶ m s⁻¹",
+    "2.5 × 10³ m s⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-14",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "Above Earth's surface, a graph of gravitational field strength g against distance r from Earth's centre is best described as:",
+   "options": [
+    "a curve decreasing in proportion to 1/r², approaching zero but never reaching it",
+    "a straight line decreasing to zero",
+    "a horizontal line at 9.8 N kg⁻¹",
+    "a straight line increasing with r"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-15",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "For a 500 kg satellite, the area under its gravitational force–distance graph between two radii, compared with the area under the g–r graph between the same radii, is:",
+   "options": [
+    "the same",
+    "500 times larger",
+    "500 times smaller",
+    "larger by a factor of 500²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-16",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "written",
+   "prompt": "A 450 kg module is lifted from Earth's surface (g = 9.8 N kg⁻¹) to the ISS altitude of 400 km (g = 8.69 N kg⁻¹). Using the average field strength, estimate its increase in gravitational potential energy.",
+   "model_answer": "Average g ≈ (9.8 + 8.69)/2 = 9.245 N kg⁻¹. ΔU ≈ m × g_{avg} × Δh = 450 × 9.245 × 4.0×10⁵ ≈ 1.7×10⁹ J.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-17",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "A meteorite falls towards Earth from rest at a great distance. Ignoring air resistance, the kinetic energy it gains equals:",
+   "options": [
+    "the gradient of the force–distance graph",
+    "the gravitational force at the surface multiplied by its mass",
+    "the area under the force–distance graph over the distance it falls",
+    "zero, because gravity is a conservative force"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-18",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "A student estimates the area under a curved g–r graph (decreasing and concave up) by joining the end points with a straight line and finding the trapezium area. This estimate will be:",
+   "options": [
+    "an underestimate, because the straight line lies below the curve",
+    "exact, because the area under any graph is a trapezium",
+    "an overestimate, because g increases with r",
+    "an overestimate, because the straight line lies above the curve"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-19",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "The area under Earth's g–r graph from the surface (R = 6.37 × 10⁶ m) to infinity equals GM/R = 6.25 × 10⁷ J kg⁻¹. The minimum launch speed needed to escape Earth's gravity (ignoring air resistance) is closest to:",
+   "options": [
+    "1.12 × 10⁴ m s⁻¹",
+    "7.91 × 10³ m s⁻¹",
+    "6.25 × 10⁷ m s⁻¹",
+    "3.13 × 10⁷ m s⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-20",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "written",
+   "prompt": "On a force–distance graph for a 1200 kg satellite, each grid square represents 100 N by 1.0 × 10⁵ m. The area under the curve between two orbital radii is 35 squares. Calculate the change in gravitational potential energy.",
+   "model_answer": "One square = 100 × 1.0×10⁵ = 1.0×10⁷ J. ΔU = 35 × 1.0×10⁷ = 3.5×10⁸ J.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-21",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "A cricket ball is thrown vertically upwards at 20 m s⁻¹. Using conservation of energy (g = 9.8 m s⁻²) and ignoring air resistance, its maximum height is closest to:",
+   "options": [
+    "2.0 m",
+    "20 m",
+    "41 m",
+    "10 m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-22",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "A 60 kg hiker walks from Thredbo village (1365 m above sea level) to the summit of Mt Kosciuszko (2228 m). Taking g = 9.8 N kg⁻¹, her gain in gravitational potential energy is closest to:",
+   "options": [
+    "1.3 × 10⁶ J",
+    "8.6 × 10⁴ J",
+    "5.1 × 10⁵ J",
+    "5.1 × 10⁴ J"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-23",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "A small mass moves from the surface of a planet out to 2R from its centre. Which graph's area gives the work done per kilogram against gravity?",
+   "options": [
+    "The area under the gravitational force–distance graph from 0 to R",
+    "The gradient of the field strength–distance graph at R",
+    "The area under the field strength–distance graph from 0 to 2R",
+    "The area under the gravitational field strength–distance graph from R to 2R"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-24",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "written",
+   "prompt": "A coin is dropped from the Eureka Skydeck in Melbourne, 285 m above the ground. Ignoring air resistance and taking g = 9.8 m s⁻², use energy conservation to find its speed just before hitting the ground.",
+   "model_answer": "mgh = ½mv², so v = √(2gh) = √(2 × 9.8 × 285) ≈ 75 m s⁻¹.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-25",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "written",
+   "prompt": "Explain why the gravitational potential energy of a satellite increases as it moves to a larger orbital radius, with reference to work done.",
+   "model_answer": "Gravity pulls the satellite towards Earth, so moving it outwards means work must be done against the gravitational force (the force and the displacement are opposite). This work is stored as an increase in gravitational potential energy, equal to the area under the F–r graph.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-4-c1",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational potential energy from graphs",
+   "type": "mcq",
+   "prompt": "On a graph of gravitational field strength against distance from a planet's centre, the area under the graph between r₁ and r₂ is 2.0 × 10⁶ J/kg. The minimum energy needed to move a 500 kg probe from r₁ to r₂ is:",
+   "options": [
+    "2.0 × 10⁶ J",
+    "1.0 × 10⁹ J",
+    "4.0 × 10³ J",
+    "1.0 × 10⁶ J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-1",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "Two small spheres carrying charges of +2.0 μC and +3.0 μC are 0.30 m apart. What is the magnitude and nature of the electrostatic force between them? (k = 8.99 × 10⁹ N m² C⁻²)",
+   "options": [
+    "0.60 N, repulsive",
+    "0.60 N, attractive",
+    "0.18 N, repulsive",
+    "1.8 N, repulsive"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-2",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "The distance between two point charges is tripled. The electrostatic force between them becomes:",
+   "options": [
+    "one-third of its original value",
+    "one-ninth of its original value",
+    "three times its original value",
+    "nine times its original value"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-3",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "Both point charges are doubled in magnitude and the distance between them is also doubled. The force between them:",
+   "options": [
+    "doubles",
+    "quadruples",
+    "is unchanged",
+    "halves"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-4",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "What is the electric field at a point 0.50 m from a point charge of +4.0 nC? (k = 8.99 × 10⁹ N m² C⁻²)",
+   "options": [
+    "1.4 × 10² N C⁻¹ directed towards the charge",
+    "72 N C⁻¹ directed away from the charge",
+    "2.9 × 10² N C⁻¹ directed away from the charge",
+    "1.4 × 10² N C⁻¹ directed away from the charge"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-5",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "Two parallel plates 2.0 cm apart have a potential difference of 500 V across them. What is the electric field strength between the plates?",
+   "options": [
+    "2.5 × 10⁴ V m⁻¹",
+    "2.5 × 10² V m⁻¹",
+    "1.0 × 10¹ V m⁻¹",
+    "1.0 × 10³ V m⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-6",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "An electron is placed between two parallel plates where the uniform field strength is 2.5 × 10⁴ V m⁻¹. What is the magnitude of the force on the electron?",
+   "options": [
+    "4.0 × 10⁻¹⁷ N",
+    "4.0 × 10⁻¹⁵ N",
+    "8.0 × 10⁻¹⁷ N",
+    "1.6 × 10⁻¹⁸ N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-7",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "An electron is released from rest midway between two charged parallel plates. In which direction does it accelerate?",
+   "options": [
+    "Towards the negative plate",
+    "Parallel to the plates",
+    "Towards the positive plate",
+    "It does not accelerate because the field is uniform"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-8",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "Which statement about electric field lines is correct?",
+   "options": [
+    "They can cross at points where the field is very strong.",
+    "They are drawn further apart where the field is stronger.",
+    "They always show the actual path taken by a charged particle.",
+    "They begin on positive charges and end on negative charges."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-9",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "Which statement best describes the electric field between two large, oppositely charged parallel plates, away from the edges?",
+   "options": [
+    "It is uniform in both magnitude and direction.",
+    "It is strongest close to the positive plate.",
+    "It decreases with the inverse square of distance from each plate.",
+    "It is zero at the midpoint between the plates."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-10",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "How much work is done by the electric field on an electron accelerated from rest through a potential difference of 2000 V?",
+   "options": [
+    "8.0 × 10⁻²³ J",
+    "3.2 × 10⁻¹⁶ J",
+    "1.6 × 10⁻¹⁶ J",
+    "6.4 × 10⁻¹⁶ J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-11",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "Charges +Q and −Q of equal magnitude are fixed a distance apart. At the midpoint between them, the electric field is:",
+   "options": [
+    "zero",
+    "non-zero and directed towards +Q",
+    "non-zero and directed towards −Q",
+    "non-zero and perpendicular to the line joining the charges"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-12",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "A charge of +4q and a charge of +q are separated by a distance d. At what point on the line between them is the electric field zero?",
+   "options": [
+    "d/3 from the +4q charge",
+    "d/5 from the +q charge",
+    "d/2 from either charge",
+    "d/3 from the +q charge"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-13",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "At a distance r from a point charge the electric field strength is E. What is the field strength at a distance 2r?",
+   "options": [
+    "E/4",
+    "E/2",
+    "2E",
+    "4E"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-14",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "A proton is placed in a uniform electric field of 3.0 × 10³ N C⁻¹. What is the magnitude of its acceleration? (mₚ = 1.67 × 10⁻²⁷ kg)",
+   "options": [
+    "5.3 × 10¹⁴ m s⁻²",
+    "2.9 × 10¹¹ m s⁻²",
+    "4.8 × 10⁻¹⁶ m s⁻²",
+    "2.9 × 10⁸ m s⁻²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-15",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "Which statement correctly compares electric and gravitational fields?",
+   "options": [
+    "Gravitational fields of point masses follow an inverse square law but electric fields of point charges do not.",
+    "Electric fields only exert forces on moving charges.",
+    "Electric forces can be attractive or repulsive, whereas gravitational forces are only attractive.",
+    "The gravitational force between two protons is greater than the electric force between them."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-16",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "Two identical small conducting spheres carry charges of +6 μC and −2 μC. They are touched together and then returned to their original separation. Compared with the original force, the new force is:",
+   "options": [
+    "one-third of the original magnitude, and attractive",
+    "the same magnitude, and repulsive",
+    "two-thirds of the original magnitude, and repulsive",
+    "one-third of the original magnitude, and repulsive"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

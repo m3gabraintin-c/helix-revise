@@ -1,0 +1,89 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-008.json",
+ "items": [
+  {
+   "id": "vce-methods12-challenge-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2023-e2-3ci"
+   ],
+   "basis": "Differentiate, set gradient to 2, solve for x and substitute; a multi-step tangent task with no close verified match, typical Year 11 demand.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-challenge-8",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Factor theorem gives two simultaneous equations in a and b; the remainder-theorem entry is the closest skill but is by MCQ, so it is a medium match.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-challenge-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Log laws with 12 = 4 x 3 in a 4-option MCQ; common errors are the 4p and p squared distractors, and the verified log entries are a close but reversed skill.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-challenge-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2g",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Set velocity (a derivative of a cubic) to zero, solve a quadratic, then find both positions; the stationary-point entry is the closest skill and the motion context adds difficulty.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

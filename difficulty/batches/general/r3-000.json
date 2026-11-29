@@ -1,0 +1,823 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-1-1-1",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "A survey records the postcode of each Year 12 student at a Geelong school. Postcode is best classified as:",
+   "options": [
+    "categorical nominal",
+    "numerical discrete",
+    "numerical continuous",
+    "categorical ordinal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-2",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "The time taken (in seconds) by students to run 100 m at an athletics carnival is:",
+   "options": [
+    "numerical discrete",
+    "numerical continuous",
+    "categorical ordinal",
+    "categorical nominal"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-3",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "The number of goals kicked by an AFL team in a match is:",
+   "options": [
+    "numerical continuous",
+    "categorical ordinal",
+    "numerical discrete",
+    "categorical nominal"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-4",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "Customers rated a Melbourne café as poor, average, good or excellent. This variable is:",
+   "options": [
+    "categorical nominal",
+    "numerical discrete",
+    "numerical continuous",
+    "categorical ordinal"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-5",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "Which display is most appropriate for showing the favourite AFL club of 120 students?",
+   "options": [
+    "Bar chart",
+    "Histogram",
+    "Boxplot",
+    "Stem plot"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-6",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "A histogram of the number of hours worked per week by casual employees has a long tail extending to the right. The distribution is:",
+   "options": [
+    "negatively skewed",
+    "positively skewed",
+    "symmetric",
+    "bimodal"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-7",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "In a stem plot with leaf unit 0.1, the entry 3 | 7 represents:",
+   "options": [
+    "37",
+    "0.37",
+    "3.7",
+    "370"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-8",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "A histogram uses a log₁₀ scale on the horizontal axis. A value of 3 on this axis represents an actual value of:",
+   "options": [
+    "3",
+    "30",
+    "300",
+    "1000"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-9",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "A data value plotted at 2.5 on a log₁₀ scale is closest to:",
+   "options": [
+    "316",
+    "250",
+    "25",
+    "125"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-10",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "A log₁₀ scale is most useful for displaying data that:",
+   "options": [
+    "are categorical ordinal",
+    "span several orders of magnitude and are strongly positively skewed",
+    "are approximately symmetric with no outliers",
+    "contain only negative values"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-11",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "A histogram that shows two distinct peaks is best described as:",
+   "options": [
+    "symmetric",
+    "positively skewed",
+    "bimodal",
+    "negatively skewed"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-12",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "A survey groups respondents' ages into 0–17, 18–34, 35–54 and 55+. Age recorded this way is:",
+   "options": [
+    "numerical continuous",
+    "categorical nominal",
+    "numerical discrete",
+    "categorical ordinal"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-13",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "The number of siblings each student in a class has is:",
+   "options": [
+    "numerical discrete",
+    "numerical continuous",
+    "categorical nominal",
+    "categorical ordinal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-14",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "In a survey of 240 Year 11 students, 15% chose netball as their favourite sport. The number of students who chose netball is:",
+   "options": [
+    "15",
+    "36",
+    "24",
+    "40"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-15",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "A dot plot is most suitable for displaying:",
+   "options": [
+    "a large set of categorical nominal data",
+    "two related categorical variables",
+    "a small set of numerical data",
+    "data recorded on a log scale only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-16",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "A histogram of household incomes in a Melbourne suburb is strongly positively skewed. The most appropriate measure of centre is the:",
+   "options": [
+    "mean",
+    "range",
+    "standard deviation",
+    "median"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-17",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "Which of the following variables is numerical?",
+   "options": [
+    "Mass of a newborn baby in kilograms",
+    "Blood type",
+    "Postcode",
+    "T-shirt size (S, M, L)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-18",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "A histogram of exam scores has most values at the high end and a tail stretching to the lower scores. The distribution is:",
+   "options": [
+    "positively skewed",
+    "negatively skewed",
+    "symmetric",
+    "bimodal"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-19",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "written",
+   "prompt": "Classify the variable 'mobile phone number' and justify your answer.",
+   "model_answer": "Categorical nominal. Although it is written with digits, a phone number is an identifying label; it has no order and arithmetic on it is meaningless.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-20",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "written",
+   "prompt": "Explain the difference between numerical discrete and numerical continuous data, giving one example of each.",
+   "model_answer": "Discrete data are counts that take separate (usually whole-number) values, e.g. number of cars in a household. Continuous data are measurements that can take any value in a range, e.g. a person's height in cm.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-21",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "written",
+   "prompt": "Find log₁₀(50 000), correct to two decimal places.",
+   "model_answer": "log₁₀(50 000) ≈ 4.70",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-22",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "written",
+   "prompt": "Of 200 students surveyed at a Ballarat school, 56 cycle to school. What percentage cycle?",
+   "model_answer": "28%",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-23",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "written",
+   "prompt": "Explain why a histogram, rather than a bar chart, is appropriate for displaying the heights of 500 students.",
+   "model_answer": "Height is a numerical continuous variable, so it is grouped into class intervals and displayed with adjoining columns in a histogram; bar charts are used for categorical data.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-24",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "written",
+   "prompt": "On a log₁₀ scale, a value moves from 2 to 4. By what factor has the actual value increased?",
+   "model_answer": "By a factor of 100.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-25",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "written",
+   "prompt": "Describe the shape of a distribution in which the mean is much greater than the median.",
+   "model_answer": "It is likely positively skewed (a tail to the right, possibly with high outliers), because large values pull the mean above the median.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-1-c1",
+   "topic": "Univariate data",
+   "subtopic": "Types of data and displays",
+   "type": "mcq",
+   "prompt": "A survey records each person's postcode (for example 3000 or 3121). Postcode is:",
+   "options": [
+    "A numerical discrete variable",
+    "A numerical continuous variable",
+    "A categorical ordinal variable",
+    "A categorical (nominal) variable"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-1",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "Find the median of: 3, 5, 7, 8, 10, 12, 15",
+   "options": [
+    "7",
+    "8.57",
+    "8",
+    "10"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-2",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "Find the interquartile range of: 3, 5, 7, 8, 10, 12, 15",
+   "options": [
+    "12",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-3",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "Find Q1 for the data: 12, 15, 18, 20, 22, 25, 30, 41",
+   "options": [
+    "16.5",
+    "15",
+    "18",
+    "17"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-4",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "For the data 12, 15, 18, 20, 22, 25, 30, 41, the upper fence for outliers is:",
+   "options": [
+    "38.5",
+    "44",
+    "55",
+    "41"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-5",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "A data set has Q1 = 20 and Q3 = 32. Which of the following values would be classified as an outlier?",
+   "options": [
+    "49",
+    "3",
+    "51",
+    "45"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-6",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "A data set has Q1 = 14 and Q3 = 26. The lower fence is:",
+   "options": [
+    "2",
+    "8",
+    "14",
+    "−4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-7",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "Approximately what percentage of a data set lies between Q1 and Q3?",
+   "options": [
+    "50%",
+    "25%",
+    "75%",
+    "68%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-8",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "Approximately what percentage of a data set lies above the first quartile?",
+   "options": [
+    "25%",
+    "75%",
+    "50%",
+    "95%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-9",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "In a boxplot where there is a high outlier, the upper whisker extends to:",
+   "options": [
+    "the upper fence",
+    "the outlier",
+    "the largest data value that is not an outlier",
+    "Q3 + IQR"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-10",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "In a boxplot, the median is very close to Q1 and the upper whisker is much longer than the lower whisker. The distribution is:",
+   "options": [
+    "negatively skewed",
+    "symmetric",
+    "bimodal",
+    "positively skewed"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-11",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "A five-number summary is: minimum 10, Q1 15, median 20, Q3 25, maximum 30. The distribution is best described as:",
+   "options": [
+    "symmetric",
+    "positively skewed",
+    "negatively skewed",
+    "bimodal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-12",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "The minimum daily rainfall recorded is 4.2 mm and the maximum is 19.8 mm. The range is:",
+   "options": [
+    "24.0 mm",
+    "15.6 mm",
+    "12.0 mm",
+    "4.7 mm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-13",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "When comparing the spread of two distributions that both contain outliers, the most appropriate statistic is the:",
+   "options": [
+    "range",
+    "standard deviation",
+    "interquartile range",
+    "mean"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-14",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "Find Q3 for the data: 2, 4, 4, 5, 7, 9, 10, 12, 13, 20",
+   "options": [
+    "10",
+    "13",
+    "11",
+    "12"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-15",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "For the data 2, 4, 4, 5, 7, 9, 10, 12, 13, 20, which statement is correct?",
+   "options": [
+    "20 is not an outlier because the upper fence is 24",
+    "20 is an outlier because the upper fence is 18",
+    "20 is an outlier because it is more than twice the median",
+    "20 is not an outlier because the upper fence is 20"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-16",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "For an ordered data set of 15 values, the median is the:",
+   "options": [
+    "7th value",
+    "8th value",
+    "7.5th value",
+    "average of the 7th and 8th values"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-17",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "In a data set, the largest value is changed from 40 to 60 and all other values stay the same. Which statistic is certain to change?",
+   "options": [
+    "Median",
+    "Interquartile range",
+    "Range",
+    "First quartile"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-18",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "A boxplot has Q1 = 40, median = 50 and Q3 = 52, with whiskers of equal length. The box suggests the distribution is:",
+   "options": [
+    "positively skewed",
+    "symmetric",
+    "bimodal",
+    "negatively skewed"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-19",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "written",
+   "prompt": "Find the five-number summary of: 6, 9, 11, 14, 15, 18, 21, 25, 30",
+   "model_answer": "Min = 6, Q1 = 10, median = 15, Q3 = 23, max = 30",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-20",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "written",
+   "prompt": "For the data 6, 9, 11, 14, 15, 18, 21, 25, 30 (Q1 = 10, Q3 = 23), show whether 30 is an outlier.",
+   "model_answer": "IQR = 13; upper fence = 23 + 1.5 × 13 = 42.5. Since 30 < 42.5, it is not an outlier.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-21",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "written",
+   "prompt": "Exam scores at a Bendigo school have Q1 = 62 and Q3 = 78. Calculate the lower and upper fences and state what they mean.",
+   "model_answer": "IQR = 16; lower fence = 62 − 24 = 38; upper fence = 78 + 24 = 102. Any score below 38 (or above 102) would be an outlier.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-22",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "written",
+   "prompt": "Explain why the median is often preferred to the mean as a measure of centre when a data set contains outliers.",
+   "model_answer": "The median depends only on the middle value(s), so it is resistant to extreme values, whereas the mean uses every value and is pulled towards outliers.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-23",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "written",
+   "prompt": "A data set has five-number summary 2, 8, 10, 11, 25. Identify any outliers, showing working.",
+   "model_answer": "IQR = 11 − 8 = 3; 1.5 × IQR = 4.5. Lower fence = 3.5, upper fence = 15.5. Both 2 and 25 are outliers.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-24",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "written",
+   "prompt": "What percentage of values in a data set lie between the minimum and Q3?",
+   "model_answer": "Approximately 75%",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-25",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "written",
+   "prompt": "Class A has median score 72 and IQR 10; Class B has median 65 and IQR 18. Compare the two distributions.",
+   "model_answer": "Class A's median is 7 marks higher, so its scores are typically higher. Class A's IQR is 8 marks smaller, so its scores are less variable than Class B's.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-2-c1",
+   "topic": "Univariate data",
+   "subtopic": "Five-number summary and boxplots",
+   "type": "mcq",
+   "prompt": "A data set has Q1 = 20 and Q3 = 32. Which value is the smallest that would be classified as an outlier above the upper fence?",
+   "options": [
+    "Any value greater than 44",
+    "Any value greater than 50",
+    "Any value greater than 38",
+    "Any value greater than 62"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-1",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "Find the mean of: 4, 7, 9, 12, 18",
+   "options": [
+    "10",
+    "9",
+    "12.5",
+    "8"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-2",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "The sample standard deviation of 2, 4, 4, 4, 5, 5, 7, 9 is closest to:",
+   "options": [
+    "2.00",
+    "2.14",
+    "4.57",
+    "1.85"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-3",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "If 5 is added to every value in a data set, then:",
+   "options": [
+    "the mean and standard deviation both increase by 5",
+    "the mean is unchanged and the standard deviation increases by 5",
+    "the mean increases by 5 and the standard deviation is unchanged",
+    "neither the mean nor the standard deviation changes"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-4",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "If every value in a data set is multiplied by 2, then:",
+   "options": [
+    "only the mean is doubled",
+    "only the standard deviation is doubled",
+    "the standard deviation is multiplied by 4",
+    "the mean and the standard deviation are both doubled"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-5",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "The most appropriate pair of statistics to summarise a symmetric distribution with no outliers is:",
+   "options": [
+    "mean and standard deviation",
+    "median and IQR",
+    "mode and range",
+    "median and range"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-6",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "Five values have a mean of 12. A sixth value of 18 is added. The new mean is:",
+   "options": [
+    "15",
+    "13",
+    "12",
+    "14"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-7",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "Eight students have a mean test score of 65. A ninth student scores 92. The new mean is:",
+   "options": [
+    "78.5",
+    "65",
+    "68",
+    "70"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-8",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "Data set A has standard deviation 2.1 and data set B has standard deviation 8.4, both measured in the same units. Which statement is correct?",
+   "options": [
+    "B has a larger mean than A",
+    "A has more values than B",
+    "The values in A are more spread out than those in B",
+    "The values in B are more spread out about their mean than those in A"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,805 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-7-4-19",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "Using the wave model of light, which result would be predicted for the photoelectric effect?",
+   "options": [
+    "Light of any frequency should eventually eject electrons if it is intense enough.",
+    "There should be a sharp threshold frequency.",
+    "Electrons should be emitted instantly even in dim light.",
+    "Maximum kinetic energy should depend only on frequency."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-20",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "written",
+   "prompt": "Using the photon model, explain why a more intense beam of light of the same colour delivers more energy each second.",
+   "model_answer": "Each photon of a given frequency carries the same energy, E = hf. A more intense beam contains more photons arriving each second, so the total energy delivered per second (the power) is greater, while the energy of each photon is unchanged.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-21",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "What is the momentum of a photon with energy 2.0 eV? (e = 1.60 × 10^-19 C, c = 3.00 × 10^8 m s^-1)",
+   "options": [
+    "6.7 × 10^-9 kg m s^-1",
+    "1.1 × 10^-27 kg m s^-1",
+    "3.2 × 10^-19 kg m s^-1",
+    "9.6 × 10^-11 kg m s^-1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-22",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "A double-slit pattern has a fringe spacing of 3.0 mm with slits 0.40 mm apart and a screen 2.0 m away. What is the wavelength of the light?",
+   "options": [
+    "150 nm",
+    "2400 nm",
+    "600 nm",
+    "267 nm"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-23",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "Electrons fired one at a time through a double slit produce an interference pattern on a detector. This shows that:",
+   "options": [
+    "electrons are actually photons",
+    "electrons split in half at the slits",
+    "the slits emit their own light",
+    "matter, as well as light, displays wave-particle duality"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-24",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "written",
+   "prompt": "At a point P on a screen, the path difference from two slits is 1.2 μm. The light has a wavelength of 480 nm. Is P on a bright or dark band? Justify your answer.",
+   "model_answer": "Path difference/λ = 1.2 × 10^-6/4.8 × 10^-7 = 2.5, which is a half-integer number of wavelengths. The waves arrive out of phase and interfere destructively, so P is on a dark band (the third dark band).",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-25",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "written",
+   "prompt": "Explain how electron diffraction and the photoelectric effect together show that wave-particle duality applies to both light and matter.",
+   "model_answer": "The photoelectric effect shows that light, usually treated as a wave, also behaves as particles (photons). Electron diffraction shows that electrons, usually treated as particles, also behave as waves with λ = h/p. Together they show both light and matter have dual natures.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-c1",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "Which observation supports a particle model of light and cannot be explained by a wave model?",
+   "options": [
+    "Light produces a pattern of bright and dark fringes when it passes through two slits",
+    "Below the threshold frequency, no photoelectrons are emitted however intense the light",
+    "Light spreads out (diffracts) when it passes through a gap similar to its wavelength",
+    "Light can be polarised by a filter so that it vibrates in only one plane"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-1",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "A student investigates how the length of a pendulum affects its period. What is the independent variable?",
+   "options": [
+    "The length of the pendulum",
+    "The period of the pendulum",
+    "The mass of the pendulum bob",
+    "The amplitude of the swing"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-2",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "In an investigation of how the length of a pendulum affects its period, what is the dependent variable?",
+   "options": [
+    "The length of the string",
+    "The period of oscillation",
+    "The number of swings timed",
+    "The gravitational field strength"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-3",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "A student investigates how the voltage across a resistor affects the current through it. Which is a controlled variable?",
+   "options": [
+    "The current through the resistor",
+    "The voltage across the resistor",
+    "The temperature of the resistor",
+    "The ammeter reading"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-4",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "Why must controlled variables be kept constant during an experiment?",
+   "options": [
+    "To increase the resolution of the measuring instruments",
+    "To eliminate all random errors from the results",
+    "To guarantee that the hypothesis is supported",
+    "So that any change in the dependent variable can be attributed to the independent variable"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-5",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "Which is the best hypothesis for an investigation of how drop height affects the bounce height of a tennis ball?",
+   "options": [
+    "If the drop height increases, then the bounce height will increase proportionally, because a constant fraction of the ball's energy is lost in each bounce",
+    "The tennis ball will bounce when it is dropped",
+    "Bounce height depends on many different factors",
+    "Drop height is the independent variable and bounce height is the dependent variable"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-6",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "In VCE Physics, what does the term 'validity' of an investigation refer to?",
+   "options": [
+    "The closeness of agreement between repeated measurements",
+    "The extent to which the experiment actually investigates what it claims to investigate",
+    "The closeness of a measurement to the true value",
+    "The smallest change in a quantity that an instrument can detect"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-7",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "Which statement best describes 'repeatability'?",
+   "options": [
+    "The closeness of agreement between results obtained by different people using different equipment",
+    "The closeness of a mean value to the accepted value",
+    "The closeness of agreement between successive measurements made by the same person, with the same method and equipment, under the same conditions",
+    "The number of significant figures given by an instrument"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-8",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "A Year 12 class in Ballarat obtains a value for g that closely agrees with a value obtained by a class in Geelong using different equipment. This agreement demonstrates good:",
+   "options": [
+    "repeatability",
+    "resolution",
+    "validity of the controlled variables",
+    "reproducibility"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-9",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "A student investigates how the mass of a stack of paper coffee filters affects their terminal velocity. Which action best improves the validity of the investigation?",
+   "options": [
+    "Dropping every stack from the same height in the same draught-free room",
+    "Using only the heaviest stacks to make timing easier",
+    "Recording times to more decimal places than the stopwatch displays",
+    "Changing both the number of filters and their shape between trials"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-10",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "Between trials, a student changes both the length of a pendulum and the mass of its bob. What is the main problem with this design?",
+   "options": [
+    "The period cannot be measured if the mass changes",
+    "Two variables have been changed, so a change in period cannot be attributed to either one",
+    "Changing the mass always introduces a systematic error",
+    "The experiment will become more precise but less accurate"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-11",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "Which is the most appropriate risk control when using a laser to investigate double-slit interference?",
+   "options": [
+    "Wear ordinary sunglasses so the beam can be viewed directly",
+    "Aim the beam at shiny surfaces to make the pattern brighter",
+    "Use a low-power (Class 2) laser and never look directly into the beam or its reflections",
+    "Use the most powerful laser available to make the fringes clearer"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-12",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "Which of the following is a qualitative observation?",
+   "options": [
+    "The current was 2.4 A",
+    "The temperature rose by 3.2 °C",
+    "The wire was 45.0 cm long",
+    "The wire became noticeably warm to the touch"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-13",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "A student measures the period of a pendulum for lengths of 0.40 m, 0.42 m and 0.44 m only. Which change would best improve the design?",
+   "options": [
+    "Use at least five lengths spread over a wider range, such as 0.20 m to 1.20 m",
+    "Repeat each of the three lengths fifty times",
+    "Use a heavier bob for each length",
+    "Measure the lengths to the nearest centimetre instead of the nearest millimetre"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-14",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "Why do students usually time 10 complete oscillations of a pendulum rather than a single oscillation?",
+   "options": [
+    "It removes any systematic error caused by a faulty stopwatch",
+    "It reduces the percentage uncertainty in the period caused by reaction time",
+    "It improves the accuracy of the length measurement",
+    "It increases the period of the pendulum"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-15",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "Which of the following is secondary data?",
+   "options": [
+    "Times recorded by the student using a stopwatch",
+    "Voltages displayed on the student's multimeter",
+    "Values of g at different latitudes taken from a published scientific database",
+    "Distances measured by the student with a metre rule"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-16",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "A student investigates whether the strength of a magnet depends on its temperature, using a magnetic field sensor. Which variable is most important to control?",
+   "options": [
+    "The temperature of the magnet",
+    "The reading on the magnetic field sensor",
+    "The colour of the magnet",
+    "The distance between the magnet and the sensor"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-17",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "The aim of an experiment is 'to determine how the angle of an incline affects the acceleration of a trolley'. What is the dependent variable?",
+   "options": [
+    "The acceleration of the trolley",
+    "The angle of the incline",
+    "The mass of the trolley",
+    "The length of the incline"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-18",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "A student wants to test whether the resistance of a nichrome wire is proportional to its length. Which design is most appropriate?",
+   "options": [
+    "Measure the resistance of five wires made of different metals",
+    "Measure the resistance of at least five different lengths of the same wire at constant temperature and plot R against L",
+    "Measure the resistance of one length of wire many times",
+    "Vary the current through one fixed length of wire"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-19",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "written",
+   "prompt": "A student drops a bar magnet through coils with different numbers of turns and records the peak induced EMF. Identify the independent variable, the dependent variable and two controlled variables.",
+   "model_answer": "Independent: number of turns in the coil. Dependent: peak induced EMF. Controlled (any two): strength of the magnet, drop height, coil diameter/area, orientation of the magnet, type of wire.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-20",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "written",
+   "prompt": "Write a suitable hypothesis for an investigation into how the angle of an incline affects the acceleration of a trolley rolling down it.",
+   "model_answer": "If the angle of the incline increases, then the acceleration of the trolley will increase, because the component of the gravitational force down the slope (mg sin θ) increases.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-21",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "written",
+   "prompt": "Explain why a student should take repeated measurements in an investigation, and state one limitation of doing so.",
+   "model_answer": "Repeated measurements allow the effect of random errors to be reduced by averaging, help identify outliers and indicate the precision/repeatability of the data. However, repeating does not reduce systematic errors.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-22",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "written",
+   "prompt": "Explain the difference between repeatability and reproducibility.",
+   "model_answer": "Repeatability is the closeness of agreement of results when the same person repeats a measurement with the same method, equipment and conditions. Reproducibility is the closeness of agreement when the measurement is repeated by different people, with different equipment or in different locations.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-23",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "written",
+   "prompt": "A student estimates the speed of sound by clapping once in front of a wall 20 m away and timing the echo with a stopwatch. Suggest two improvements to the method.",
+   "model_answer": "Any two: increase the distance to the wall so the time is longer; clap in rhythm with the echoes and time many (e.g. 20) intervals, then divide; use microphones and a data logger instead of a hand-held stopwatch; repeat and average.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-24",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "written",
+   "prompt": "Why should an investigation use at least five well-spread values of the independent variable?",
+   "model_answer": "A wide range with enough values allows the trend or relationship to be identified reliably, reveals any non-linearity, reduces the influence of any single uncertain point on the line of best fit and allows a meaningful gradient to be found.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-25",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "written",
+   "prompt": "Define a controlled variable and explain what happens to the conclusion if an important controlled variable is not kept constant.",
+   "model_answer": "A controlled variable is a variable that could affect the dependent variable and so is kept constant throughout the experiment. If it is not controlled, changes in the dependent variable may be caused by it rather than the independent variable, so the conclusion is not valid.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-1-c1",
+   "topic": "Practical investigations",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "Students measure the period of a pendulum by timing 10 oscillations and dividing by 10, rather than timing one. The main benefit is that:",
+   "options": [
+    "It removes all systematic error",
+    "It makes the pendulum swing more regularly",
+    "It makes the result more accurate even if the stopwatch is wrong",
+    "The effect of reaction-time uncertainty on each period is reduced by a factor of 10"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-1",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "In VCE Physics, what does 'accuracy' describe?",
+   "options": [
+    "How close a measurement is to the true value",
+    "How close repeated measurements are to each other",
+    "The smallest division on the measuring scale",
+    "The number of significant figures recorded"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-2",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "In VCE Physics, what does 'precision' describe?",
+   "options": [
+    "How close a measurement is to the true value",
+    "How closely a set of repeated measurements agree with each other",
+    "The size of the systematic error",
+    "The range of the independent variable"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-3",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "A student obtains values for g of 9.52, 9.53, 9.51 and 9.52 m/s². The accepted value is 9.80 m/s². The results are best described as:",
+   "options": [
+    "accurate but not precise",
+    "both accurate and precise",
+    "precise but not accurate",
+    "neither accurate nor precise"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-4",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "A student obtains values for g of 9.2, 10.4, 9.6 and 10.0 m/s². The accepted value is 9.80 m/s². The results are best described as:",
+   "options": [
+    "precise but not accurate",
+    "both accurate and precise",
+    "neither accurate nor precise",
+    "accurate but not precise"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-5",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "What is the resolution of a metre rule marked in millimetres?",
+   "options": [
+    "1 mm",
+    "0.5 mm",
+    "0.1 mm",
+    "1 cm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-6",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "Using the convention of half the smallest scale division, what is the uncertainty in a single reading from an analogue ruler graduated in millimetres?",
+   "options": [
+    "±1 mm",
+    "±0.5 mm",
+    "±0.1 mm",
+    "±0.05 mm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-7",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "A digital voltmeter reads 3.47 V. Using the convention that the uncertainty of a digital meter equals its resolution, the reading should be recorded as:",
+   "options": [
+    "3.47 ± 0.1 V",
+    "3.47 ± 0.5 V",
+    "3.47 ± 0.01 V",
+    "3.47 ± 0.001 V"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-8",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "A length is measured as 2.50 ± 0.05 m. What is the percentage uncertainty?",
+   "options": [
+    "5%",
+    "0.05%",
+    "20%",
+    "2%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-9",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "A rectangle is measured as 4.0 ± 0.1 cm long and 2.0 ± 0.1 cm wide. What is its area with absolute uncertainty?",
+   "options": [
+    "8.0 ± 0.6 cm²",
+    "8.0 ± 0.2 cm²",
+    "8.0 ± 0.3 cm²",
+    "8.0 ± 0.01 cm²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-10",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "Two lengths, 12.0 ± 0.2 cm and 8.0 ± 0.1 cm, are added. What is the total length?",
+   "options": [
+    "20.0 ± 0.1 cm",
+    "20.0 ± 0.3 cm",
+    "20.0 ± 0.2 cm",
+    "20.0 ± 0.02 cm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-11",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "Water starts at 20.0 ± 0.5 °C and is heated to 35.0 ± 0.5 °C. What is the temperature change?",
+   "options": [
+    "15.0 ± 0.5 °C",
+    "15.0 ± 0.0 °C",
+    "15.0 ± 1.0 °C",
+    "15.0 ± 0.25 °C"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-12",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "A speed is measured as 3.0 ± 0.1 m/s. What is the percentage uncertainty in v²?",
+   "options": [
+    "3.3%",
+    "11%",
+    "0.67%",
+    "6.7%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-13",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "A 2.00 ± 0.02 kg cart moves at 4.0 ± 0.2 m/s. What is its kinetic energy with percentage uncertainty?",
+   "options": [
+    "16 J ± 11%",
+    "16 J ± 6%",
+    "16 J ± 10%",
+    "32 J ± 11%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-14",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "The time for 10 oscillations of a pendulum is 15.6 ± 0.2 s. What is the period?",
+   "options": [
+    "1.56 ± 0.2 s",
+    "1.56 ± 0.02 s",
+    "1.56 ± 0.002 s",
+    "15.6 ± 0.02 s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-15",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "A voltmeter reads 12.0 V and an ammeter reads 0.35 A. The resistance should be reported as:",
+   "options": [
+    "34.3 Ω",
+    "34.29 Ω",
+    "34 Ω",
+    "30 Ω"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-16",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "Which instrument choice would most reduce the uncertainty when measuring the diameter of a thin copper wire?",
+   "options": [
+    "A metre rule",
+    "A 30 cm plastic ruler",
+    "A tape measure",
+    "A micrometer screw gauge"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-17",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "A runner covers 100.0 ± 0.5 m in 12.5 ± 0.1 s. What is the average speed with absolute uncertainty?",
+   "options": [
+    "8.0 ± 0.1 m/s",
+    "8.0 ± 0.6 m/s",
+    "8.0 ± 0.5 m/s",
+    "8.0 ± 0.01 m/s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-18",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "Which statement best describes the 'true value' of a quantity?",
+   "options": [
+    "The mean of the student's measurements",
+    "The value that would be obtained by an ideal measurement with no errors",
+    "The largest value recorded in a set of trials",
+    "The value displayed on the most expensive instrument"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-19",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "written",
+   "prompt": "Explain the difference between accuracy and precision, using an example.",
+   "model_answer": "Accuracy is how close a measurement is to the true value; precision is how closely repeated measurements agree with each other. For example, readings of g of 9.51, 9.52 and 9.53 m/s² are precise but not accurate, because they are clustered but well below 9.80 m/s².",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-20",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "written",
+   "prompt": "A spring's extension is measured five times: 4.2, 4.5, 4.3, 4.4 and 4.6 cm. Find the mean extension and estimate its uncertainty using half the range.",
+   "model_answer": "Mean = 22.0 ÷ 5 = 4.4 cm. Half range = (4.6 − 4.2) ÷ 2 = 0.2 cm. Extension = 4.4 ± 0.2 cm.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-21",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "written",
+   "prompt": "A pendulum of length 0.800 ± 0.005 m has a period of 1.80 ± 0.02 s. Using g = 4π²L/T², find g and its absolute uncertainty.",
+   "model_answer": "g = 4π² × 0.800 ÷ 1.80² = 9.75 m/s². Percentage uncertainty = 0.625% + 2 × 1.11% ≈ 2.8%, so the uncertainty is about ±0.3 m/s². g = 9.7 ± 0.3 m/s².",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-22",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "written",
+   "prompt": "A resistor has 6.0 ± 0.1 V across it and 0.50 ± 0.02 A through it. Find its resistance with absolute uncertainty.",
+   "model_answer": "R = 6.0 ÷ 0.50 = 12 Ω. Percentage uncertainty = 1.7% + 4.0% = 5.7%, so ΔR ≈ 0.7 Ω. R = 12.0 ± 0.7 Ω.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-23",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "written",
+   "prompt": "A metal cube has sides of 2.00 ± 0.02 cm and a mass of 21.6 ± 0.1 g. Find its density with absolute uncertainty.",
+   "model_answer": "Volume = 2.00³ = 8.00 cm³ with 3 × 1% = 3% uncertainty. Mass uncertainty = 0.46%. Density = 21.6 ÷ 8.00 = 2.70 g/cm³ with about 3.5% uncertainty, so ρ = 2.70 ± 0.09 g/cm³.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-24",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "written",
+   "prompt": "Explain why recording a calculated result with too many significant figures is misleading.",
+   "model_answer": "Extra significant figures imply a higher precision than the measurements can support. The result should be given to the same number of significant figures as the least precise data used.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-25",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "written",
+   "prompt": "A student's reaction time introduces an uncertainty of ±0.2 s in any stopwatch timing. Compare the percentage uncertainty in the period when timing one 1.5 s oscillation with timing 20 oscillations.",
+   "model_answer": "One oscillation: 0.2 ÷ 1.5 × 100 ≈ 13%. Twenty oscillations take 30 s: 0.2 ÷ 30 × 100 ≈ 0.67%. Timing 20 oscillations reduces the percentage uncertainty by a factor of 20.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-2-c1",
+   "topic": "Practical investigations",
+   "subtopic": "Accuracy, precision and uncertainty",
+   "type": "mcq",
+   "prompt": "Four measurements of g are 9.62, 9.64, 9.63 and 9.62 m/s². The accepted value is 9.80 m/s². The results are:",
+   "options": [
+    "Precise but not accurate",
+    "Accurate but not precise",
+    "Both accurate and precise",
+    "Neither accurate nor precise"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

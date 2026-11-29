@@ -1,0 +1,1239 @@
+{
+ "batch": "difficulty/batches/physics/r2-010.json",
+ "items": [
+  {
+   "id": "physics-6-4-3",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Crossed polarisers pass zero light; the quarter-intensity distractor catches naive reasoning.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-4",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Sound is longitudinal, the same transverse-versus-longitudinal distinction tested in the evidence item.",
+   "judges": {
+    "a": [
+     85,
+     "high"
+    ],
+    "b": [
+     85,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-5",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2022-mc-Q16",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Glare reduction needs the horizontal reflection and axis reasoning in an applied context.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-6",
+   "p": 87,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Recall of the definition of plane-polarised light, a basic one-step recognition item.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Two zeros per full rotation is a common miscount; once or four are plausible wrong answers.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Unpolarised light gives constant half intensity on rotation; varying-to-zero is a common error.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-9",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Third-filter paradox is counterintuitive and the no-light distractor is strong.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-10",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q16",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Same which-waves-can-be-polarised item; microwaves are transverse EM and easy to recognise.",
+   "judges": {
+    "a": [
+     83,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-11",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Convention that polarisation refers to the electric field; magnetic field is a tempting distractor.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Applies polarisation to antenna orientation, requiring transfer of the polarisation idea to a new context.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-13",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Head tilt dimming a screen is a familiar application of polarised light from a screen.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-14",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Two-step calculation (half, then full transmission) to 40 W per square metre; 80 and 20 are distractors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Polarisation is inconsistent with a longitudinal wave, a standard conceptual link.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Requires knowing skylight is partly polarised by scattering, an applied conceptual item.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q14",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Three-dimensional orientation of the magnetic field for a wave along x is a common y/z confusion.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Definition of unpolarised light; the all-directions option is clear but the field-absent distractor is tempting.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-19",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2021-e1-Q16"
+   ],
+   "basis": "Needs a full transverse-versus-longitudinal argument in one mark; weak written reasoning is common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-20",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Written reasoning linking horizontal reflection to vertical transmission axes, a multi-idea explanation.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Two stated intensities from half then crossed filters; the 60 W per square metre step is standard.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-22",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Must describe a rotation test with the correct angle and interpretation, which students often state loosely.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-23",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Short definitional contrast; students often omit the plane or the all-directions idea.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Requires explaining why a longitudinal wave has no second oscillation direction to restrict.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-25",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q16",
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Recall-heavy link from Maxwell's transverse prediction to polarisation evidence; weak reasons common.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-4-c1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Third-filter-at-45-degrees paradox, the same concept as 6-4-9 in a different wording.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-1",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17b",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "One-step E = hc/lambda with given constant; the inverted-wavelength distractor is the main trap.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q16"
+   ],
+   "basis": "Threshold frequency f = W/h needs one rearrangement and a unit handling step (2.30 eV / 4.14e-15 eV s). Evidence is a conceptual work-function proportionality MCQ at 78%, so it covers the area but not the calculation. Distractors are plausible (power-of-ten slips, inverted division), which pulls down from the 78% anchor. Both judges agree on medium. Judge A (68) overstates the calculation step; judge B (55) understates the evidence. Midpoint 65.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-7-1-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q16",
+    "physics-2021-mc-Q17"
+   ],
+   "basis": "Two-step photon energy minus work function; forgetting the subtraction gives 3.10 eV.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q16"
+   ],
+   "basis": "One-mark explanation that each photon's energy, not intensity, governs emission; vague answers common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-5",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q16"
+   ],
+   "basis": "Stopping voltage from energy difference in eV; the 1.5 V answer is simple but needs a subtraction step.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-6",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q16",
+    "physics-2022-e1-Q14b"
+   ],
+   "basis": "Intensity raises photocurrent but not maximum kinetic energy; the doubling-Ek distractor is tempting.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-7",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "Below-threshold light yields no emission at any intensity, a direct particle-model point.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-8",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2023-e1-Q15b",
+    "physics-2023-e1-Q15c"
+   ],
+   "basis": "Written photon energy then subtraction of work function; unit handling and working lower marks.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-9",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14e"
+   ],
+   "basis": "Gradient of Ek against frequency equals Planck's constant; recall is well known but the written version scored 55 percent.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-10",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14d",
+    "physics-2023-e1-Q15a"
+   ],
+   "basis": "Energy-axis intercept equals minus the work function; the sign is the common error.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14d"
+   ],
+   "basis": "Parallel lines with different intercepts requires comparing two graphs conceptually.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q15a",
+    "physics-2022-e1-Q14b"
+   ],
+   "basis": "Written saturation explanation needs all photoelectrons collected and emission rate fixed by photon arrival rate.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-13",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "Same evidence-for-particle-model MCQ type; the below-threshold observation is the clear wave-model failure.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-14",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q17a"
+   ],
+   "basis": "Photon momentum from h over wavelength; the momentum formula is not given so recall matters.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-15",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Photon count per second from power and wavelength is a multi-step calculation; the same skill scored 36 percent.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     35,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-16",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q15"
+   ],
+   "basis": "Planck's constant and work function from stopping voltage data, a multi-step graph-free calculation; same skill scored 67 percent of marks.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-17",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q16"
+   ],
+   "basis": "Shorter wavelength means higher photon energy and so higher maximum kinetic energy; direct recall.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-18",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17b",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Wavelength from energy with a unit conversion; the 4.14 micrometre and 41.4 nm distractors catch unit slips.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-19",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q16"
+   ],
+   "basis": "Stopping voltage depends on frequency and work function; a recognition item on the photoelectric equation.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-20",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q14f"
+   ],
+   "basis": "Judge B is right on confidence: the 2022 item tests the same skill (photoelectric evidence for the particle model), same written format, 1 mark, at 70%. The question asks for an explanation, not just evidence, and the 2021 2-mark item (45%, weak reasons) suggests explanation is harder, so adjust down from 70 to 60. Judge A (48) leaned on the 2021 item alone, which is a 2-mark question and a weaker match.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-7-1-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q15c",
+    "physics-2020-mc-Q16"
+   ],
+   "basis": "Range of kinetic energies from electrons losing energy before escape; a subtle conceptual point.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-22",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q15b"
+   ],
+   "basis": "Threshold wavelength to work function in eV is a one-step conversion; the 4.60 eV doubling distractor is plausible.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-23",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Photon energy is inversely proportional to wavelength; halving doubles energy, a common recall item.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q15c",
+    "physics-2022-e1-Q14a"
+   ],
+   "basis": "Written method for measuring the stopping voltage needs the reverse-bias and zero-current idea.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-25",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q17a",
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Photons per second from power and wavelength; the same calculation scored 36 percent as MCQ.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-1-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q15c"
+   ],
+   "basis": "Two linked outputs (Ek = hc/lambda - W = 0.80 eV, then stopping voltage = 0.80 V) in a multi-step calculation. The batch records 1 mark for two answers, so full marks need both. Q15c is a 2-mark photoelectric calculation at 75%, the closest skill match. Q15d (decision about emission, 57%) is a different skill, so it is dropped. Judge A (42) under-weights Q15c; judge B (55) is the better-supported value.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-7-2-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14a",
+    "physics-2023-mc-Q17"
+   ],
+   "basis": "Electron de Broglie wavelength from speed; the same electron-wave-to-velocity skill, with a factor-of-two distractor.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-2-2",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Electron wavelength from accelerating voltage needs two steps (energy then momentum); multi-step calculations scored 42 percent.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-2-3",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14c"
+   ],
+   "basis": "Proton at equal speed has a much shorter wavelength since mass is larger; a comparative conceptual item.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-2-4",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Davisson-Germer wavelength from accelerating voltage is a multi-step electron calculation, the same skill that scored 42 percent.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-2-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14c"
+   ],
+   "basis": "Equal kinetic energy needs p = sqrt(2mE), so lambda ratio = sqrt(m_p/m_e), about 43, with the electron longer. The 2023 Q14c item compares two particles with equal wavelength (mass-velocity relation, 65%, 2 marks). The constraint differs and the square-root step is extra, so it is a same-area match, not a close one. Distractors A (reversed ratio) and C (1836, missing square root) are strong traps. Judge A (50) gives too little weight to the sqrt step; judge B (35) is slightly low. Take 40.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-7-2-6",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q17b",
+    "physics-2023-mc-Q17"
+   ],
+   "basis": "Wavelength inversely proportional to speed; doubling speed halves wavelength, a direct link item.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-2-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17b",
+    "physics-2023-mc-Q17"
+   ],
+   "basis": "Requires lambda proportional to 1/sqrt(V), so quadrupling V halves lambda. The 2022 Q17b item tests the same concept (de Broglie wavelength vs speed) at 63% for 3 marks, and its examiner note records the rises-with-speed misconception. The 2023 MCQ (78%) is the same format but tests velocity, not voltage. Judge A (65) reads the 2022 item as the close match; judge B (50) overweights the quarters trap. Both are plausible, so take the middle. Medium, no close match.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-7-2-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q16a",
+    "physics-2022-mc-Q14"
+   ],
+   "basis": "Written explanation that diffraction rings show wave behaviour; the electron-wave evidence idea is standard.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-2-9",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q14"
+   ],
+   "basis": "Identical patterns imply equal wavelength, a conceptual inference with energy and speed distractors.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-7-2-10",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q14",
+    "physics-2023-e1-Q14b"
+   ],
+   "basis": "Electron wavelength far shorter than light gives better resolution; standard application of the de Broglie idea.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

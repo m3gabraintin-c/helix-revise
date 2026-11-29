@@ -1,0 +1,62 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-002.json",
+ "disputes": [
+  {
+   "id": "physics12a1-ccr-25",
+   "a": {
+    "id": "physics12a1-ccr-25",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q15"
+    ],
+    "basis": "Conceptual MCQ on reflection of IR; the 'absorbs' distractor is attractive, analogous conceptual MCQ 62%."
+   },
+   "b": {
+    "id": "physics12a1-ccr-25",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Single-step recall that reflective surfaces reduce radiative loss; the absorb distractor is the main trap."
+   }
+  },
+  {
+   "id": "physics12a1-wien-14",
+   "a": {
+    "id": "physics12a1-wien-14",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q15"
+    ],
+    "basis": "Common misconception that only hot objects emit; the correct option is clear once the idea is known; conceptual MCQ analog 62%."
+   },
+   "b": {
+    "id": "physics12a1-wien-14",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that all objects above absolute zero emit thermal radiation; the other options are clearly wrong."
+   }
+  },
+  {
+   "id": "physics12a1-wien-16",
+   "a": {
+    "id": "physics12a1-wien-16",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q15"
+    ],
+    "basis": "Definition of an ideal blackbody with a long correct option; definitional MCQ analog 62%."
+   },
+   "b": {
+    "id": "physics12a1-wien-16",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Definition of a blackbody; the correct option is wordy but the others are clearly wrong."
+   }
+  }
+ ]
+}

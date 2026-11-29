@@ -1,0 +1,805 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a1-pwr-9",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What is the domain of the function y = 1/(x + 4) − 5?",
+   "options": [
+    "R \\ {−4}",
+    "R \\ {4}",
+    "R \\ {−5}",
+    "R \\ {5}"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-10",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What is the range of the function y = 3/x − 2?",
+   "options": [
+    "R \\ {2}",
+    "R \\ {−2}",
+    "R \\ {3}",
+    "R \\ {−3}"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-11",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "In which quadrants does the graph of y = a/x lie when a < 0?",
+   "options": [
+    "First and third",
+    "First and second",
+    "Third and fourth",
+    "Second and fourth"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-12",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "Which of the following power functions has domain R and is an even function?",
+   "options": [
+    "y = x^(1/2)",
+    "y = x⁻²",
+    "y = x^(1/3)",
+    "y = x^(2/3)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-13",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What is the domain of the function y = x^(1/2)?",
+   "options": [
+    "R",
+    "(0, ∞)",
+    "[0, ∞)",
+    "R \\ {0}"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-14",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "A hyperbola has asymptotes x = 2 and y = −1 and passes through (0, 1). Which is its equation?",
+   "options": [
+    "y = 4/(x − 2) − 1",
+    "y = −4/(x − 2) − 1",
+    "y = −2/(x − 2) − 1",
+    "y = −4/(x + 2) − 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-15",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "How many points of intersection do the graphs of y = 1/x and y = −x have?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-16",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "The graph of y = 1/x is dilated by a factor of 3 from the y-axis. What is the equation of the image?",
+   "options": [
+    "y = 1/(3x)",
+    "y = 1/x + 3",
+    "y = 3/x",
+    "y = 1/(x + 3)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-17",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "For the graph of y = 1/x, what happens to y as x approaches 0 from the left (x → 0⁻)?",
+   "options": [
+    "y → ∞",
+    "y → −∞",
+    "y → 0",
+    "y → 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-18",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What is the value of 8^(−2/3)?",
+   "options": [
+    "−4",
+    "1/16",
+    "1/4",
+    "−16/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-19",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What are all the real solutions of x^(2/3) = 4?",
+   "options": [
+    "8",
+    "16/3",
+    "−8",
+    "x = 8 or x = −8"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-20",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "At which points do the graphs of y = x^(1/2) and y = x^(1/3) intersect?",
+   "options": [
+    "(0, 0) and (1, 1)",
+    "(1, 1) only",
+    "(0, 0) only",
+    "(1, 1) and (−1, −1)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-21",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "Which statement about the function f(x) = 1/x is correct?",
+   "options": [
+    "Its inverse is f⁻¹(x) = −1/x",
+    "It is its own inverse",
+    "Its inverse is f⁻¹(x) = x",
+    "It has no inverse function"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-22",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "Which of the following is equal to y = (3x − 5)/(x − 1)?",
+   "options": [
+    "y = −2/(x − 1) + 3",
+    "y = 3/(x − 1) − 5",
+    "y = 2/(x − 1) + 3",
+    "y = −5/(x − 1) + 3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-23",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What is the y-coordinate of the point on y = −8/x where x = −2?",
+   "options": [
+    "4",
+    "−4",
+    "16",
+    "−16"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-24",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What is the range of y = 1/(x − 2)² + 3?",
+   "options": [
+    "R \\ {3}",
+    "[3, ∞)",
+    "(2, ∞)",
+    "(3, ∞)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-25",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "A hyperbola with rule y = a/x passes through (−3, 4). Which is its rule?",
+   "options": [
+    "y = 12/x",
+    "y = −12/x",
+    "y = −3/(4x)",
+    "y = −4/(3x)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-26",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "State the equations of the asymptotes, the domain and the range of y = −2/(x + 1) + 4. (3 marks)",
+   "model_answer": "Asymptotes: x = −1 and y = 4 [1]. Domain: R \\ {−1} [1]. Range: R \\ {4} [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-pwr-27",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "A hyperbola has asymptotes x = 1 and y = 3 and passes through the point (3, 5). Find its equation. (3 marks)",
+   "model_answer": "Form: y = a/(x − 1) + 3 [1]. Substitute (3, 5): 5 = a/2 + 3 [1]. So a = 4 and y = 4/(x − 1) + 3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-pwr-28",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "Show that y = x⁻³ is an odd function, and state its domain. (2 marks)",
+   "model_answer": "f(−x) = (−x)⁻³ = −x⁻³ = −f(x), so the function is odd [1]. Domain: R \\ {0} [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-pwr-29",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "Express y = (2x + 5)/(x + 1) in the form y = a/(x − h) + k, and hence state the equations of the asymptotes and the y-intercept. (3 marks)",
+   "model_answer": "2x + 5 = 2(x + 1) + 3, so y = 3/(x + 1) + 2 [1]. Asymptotes: x = −1 and y = 2 [1]. y-intercept: when x = 0, y = 5, so (0, 5) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-pwr-30",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "Evaluate 16^(3/4) and 125^(−2/3), giving exact values. (2 marks)",
+   "model_answer": "16^(3/4) = (⁴√16)³ = 2³ = 8 [1]. 125^(−2/3) = 1/(∛125)² = 1/5² = 1/25 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-pwr-31",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "Describe, in order, a sequence of transformations that maps the graph of y = 1/x onto the graph of y = −2/(x + 3) + 1. (3 marks)",
+   "model_answer": "Dilation by a factor of 2 from the x-axis (y = 2/x) [1]. Reflection in the x-axis (y = −2/x) [1]. Translation 3 units to the left and 1 unit up [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-pwr-32",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "The time T hours to fill a tank is inversely proportional to the number of pumps n, so T = k/n. With 4 pumps the tank fills in 6 hours. Find k, the time taken by 8 pumps, and the number of pumps needed to fill the tank in 2 hours. (3 marks)",
+   "model_answer": "6 = k/4, so k = 24 [1]. With 8 pumps, T = 24/8 = 3 hours [1]. 24/n = 2, so n = 12 pumps [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-pwr-33",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "Solve x^(3/2) = 27 and x^(−1/3) = 1/2. (4 marks)",
+   "model_answer": "Raise both sides of x^(3/2) = 27 to the power 2/3 [1]. x = 27^(2/3) = 9 [1]. x^(−1/3) = 1/2 gives x^(1/3) = 2 [1]. So x = 8 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-pwr-34",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "Find the points where the graphs of y = x⁻² and y = x⁻⁴ intersect, and state which graph is higher when |x| > 1. (3 marks)",
+   "model_answer": "x⁻² = x⁻⁴ gives x⁴ = x², so x²(x² − 1) = 0 and x = ±1 (x ≠ 0) [1]. Points: (1, 1) and (−1, 1) [1]. For |x| > 1, x⁻² > x⁻⁴ (e.g. x = 2: 1/4 > 1/16), so y = x⁻² is higher [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-pwr-35",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "Find the rule for the inverse of f(x) = 1/(x − 2) + 3, and state its domain and range. (3 marks)",
+   "model_answer": "Swap x and y: x = 1/(y − 2) + 3 [1]. Rearrange: y − 2 = 1/(x − 3), so f⁻¹(x) = 1/(x − 3) + 2 [1]. Domain R \\ {3}, range R \\ {2} [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-pwr-36",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What is the y-intercept of y = 4/(x − 2) + 1?",
+   "options": [
+    "3",
+    "1",
+    "−3",
+    "−1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-37",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What is the range of y = 2 − 3x^(1/3)?",
+   "options": [
+    "R",
+    "[2, ∞)",
+    "(−∞, 2]",
+    "R \\ {2}"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-38",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "Let f(x) = −1/(x − 3)² + 2. State the equations of the asymptotes, the domain, the range and the x-intercepts of f. (4 marks)",
+   "model_answer": "Asymptotes x = 3 and y = 2 [1]. Domain R \\ {3} [1]. Range (−∞, 2) [1]. Solving 1/(x − 3)² = 2 gives (x − 3)² = 1/2, so x = 3 ± √2/2 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-pwr-39",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "A power function has rule y = kx⁻² and passes through (3, 2). Find k and the value of y when x = −6, and explain why the graph is symmetrical about the y-axis. (3 marks)",
+   "model_answer": "2 = k/9 so k = 18 [1]. y = 18/36 = 1/2 when x = −6 [1]. f(−x) = 18/(−x)² = f(x), so the function is even and symmetrical about the y-axis [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-ph-c1",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "For y = 2/(x − 1) + 3, the asymptotes and x-intercept are:",
+   "options": [
+    "x = −1, y = 3; x-intercept at x = 1/3",
+    "x = 1, y = 3; no x-intercept",
+    "x = 3, y = 1; x-intercept at x = −1/3",
+    "x = 1, y = 3; x-intercept at x = 1/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-1",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = x² is reflected in the x-axis, then translated 3 units to the right and 2 units up. What is the equation of the image?",
+   "options": [
+    "y = (x − 3)² + 2",
+    "y = −(x + 3)² + 2",
+    "y = −(x − 3)² + 2",
+    "y = −(x − 3)² − 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-2",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The point (2, 5) lies on y = f(x). What is the corresponding point on the graph of y = 2f(x + 1) − 3?",
+   "options": [
+    "(1, 13)",
+    "(−1, 7)",
+    "(1, 7)",
+    "(3, 7)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-3",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "How is the graph of y = f(3x) obtained from the graph of y = f(x)?",
+   "options": [
+    "Dilation by factor 3 from the y-axis",
+    "Dilation by factor 3 from the x-axis",
+    "Dilation by factor 1/3 from the x-axis",
+    "Dilation by factor 1/3 from the y-axis"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-4",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = 1/x is dilated by a factor of 3 from the x-axis, reflected in the y-axis, then translated 1 unit up. What is the equation of the image?",
+   "options": [
+    "y = −1/(3x) + 1",
+    "y = 3/x − 1",
+    "y = −3/x + 1",
+    "y = 3/x + 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-5",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "What is the range of y = −√(4 − x) + 1?",
+   "options": [
+    "(−∞, 1]",
+    "(−∞, 4]",
+    "[4, ∞)",
+    "[1, ∞)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-6",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "Describe a sequence of transformations that maps y = x² onto y = −2(x + 1)² + 5, and state the coordinates of the vertex and the y-intercept of the image. (3 marks)",
+   "model_answer": "Dilation by factor 2 from the x-axis, reflection in the x-axis, translation 1 unit left and 5 units up [1]. Vertex (−1, 5) [1]. y-intercept: −2(1) + 5 = 3, so (0, 3) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-trf-7",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "The points (−3, 4), (0, 0) and (2, −1) lie on y = f(x). Find the corresponding points on y = −f(x − 1) + 2. (3 marks)",
+   "model_answer": "Each point (x, y) maps to (x + 1, −y + 2) [1]. (−3, 4) → (−2, −2) [1]; (0, 0) → (1, 2); (2, −1) → (3, 3) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-trf-8",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "The graph of y = x³ − x is dilated by a factor of 2 from the x-axis and then reflected in the y-axis. (a) Find the equation of the image. (b) The point (2, 6) is on the original graph. Find its image. (4 marks)",
+   "model_answer": "(a) Dilation gives y = 2(x³ − x) [1]; reflection in the y-axis replaces x with −x: y = 2(−x³ + x) = −2x³ + 2x [1]. (b) (x, y) → (−x, 2y), so (2, 6) → (−2, 12) [1]. Check: −2(−8) + 2(−2) = 16 − 4 = 12 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-trf-9",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = x² is translated 5 units to the left. What is the equation of the image?",
+   "options": [
+    "y = (x − 5)²",
+    "y = (x + 5)²",
+    "y = x² + 5",
+    "y = x² − 5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-10",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "Which equation gives the reflection of y = f(x) in the x-axis?",
+   "options": [
+    "y = f(−x)",
+    "y = 1/f(x)",
+    "y = −f(x)",
+    "y = f(x) + 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-11",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The point (6, −2) lies on y = f(x). What is the corresponding point on y = f(x/3)?",
+   "options": [
+    "(18, −2)",
+    "(2, −2)",
+    "(6, −6)",
+    "(6, −2/3)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-12",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "What is the domain of y = √(x + 3) − 2?",
+   "options": [
+    "[3, ∞)",
+    "[−3, ∞)",
+    "[−2, ∞)",
+    "(−∞, −3]"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-13",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "What is the range of y = −3(x + 2)² + 4?",
+   "options": [
+    "[4, ∞)",
+    "(−∞, −2]",
+    "(−∞, 4]",
+    "[−2, ∞)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-14",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "What are the asymptotes of y = 1/(x − 2) + 3?",
+   "options": [
+    "x = −2, y = 3",
+    "x = 3, y = 2",
+    "x = 2, y = −3",
+    "x = 2, y = 3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-15",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The line y = 2x + 1 is reflected in the y-axis. What is the equation of the image?",
+   "options": [
+    "y = −2x + 1",
+    "y = −2x − 1",
+    "y = 2x − 1",
+    "y = −x/2 + 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-16",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = f(x) has x-intercepts at x = −2 and x = 4. Where are the x-intercepts of y = f(2x)?",
+   "options": [
+    "x = −4 and x = 8",
+    "x = −1 and x = 2",
+    "x = −2 and x = 4",
+    "x = 0 and x = 6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-17",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = x² is translated 4 units up and then reflected in the x-axis. What is the equation of the image?",
+   "options": [
+    "y = −x² + 4",
+    "y = x² − 4",
+    "y = −x² − 4",
+    "y = −(x + 4)²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-18",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = x² + 2x is translated 2 units to the right. What is the equation of the image?",
+   "options": [
+    "y = x² + 6x + 8",
+    "y = x² + 2x − 2",
+    "y = x² + 2x + 2",
+    "y = x² − 2x"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-19",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = x² − 4 is dilated by factor 3 from the y-axis. What are the x-intercepts of the image?",
+   "options": [
+    "x = ±6",
+    "x = ±2",
+    "x = ±2/3",
+    "x = ±12"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-20",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "If f(x) = x², what is the y-intercept of y = 2f(x − 1) + 3?",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-21",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The function f has domain [−1, 5]. What is the domain of y = f(x − 3)?",
+   "options": [
+    "[−4, 2]",
+    "[−1, 5]",
+    "[2, 8]",
+    "[−3, 15]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-22",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The function f has range [−2, 6]. What is the range of y = −f(x) + 1?",
+   "options": [
+    "[−1, 7]",
+    "[−3, 5]",
+    "[−7, 1]",
+    "[−5, 3]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-23",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "Which sequence of translations maps y = x² onto y = x² − 6x + 11?",
+   "options": [
+    "3 units right and 2 units up",
+    "3 units left and 2 units up",
+    "3 units right and 11 units up",
+    "6 units right and 2 units up"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-24",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = √x is reflected in the y-axis and then translated 2 units to the right. What is the equation of the image?",
+   "options": [
+    "y = √(−x − 2)",
+    "y = √(2 − x)",
+    "y = −√(x − 2)",
+    "y = √(x + 2)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-25",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "A parabola is obtained from y = x² by a dilation from the x-axis and translations, has vertex (1, −2) and passes through (3, 6). What is its equation?",
+   "options": [
+    "y = 2(x + 1)² − 2",
+    "y = 4(x − 1)² − 2",
+    "y = 2(x − 1)² − 2",
+    "y = (x − 1)² + 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-26",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = x³ + x² is reflected in the y-axis. What is the equation of the image?",
+   "options": [
+    "y = −x³ + x²",
+    "y = −x³ − x²",
+    "y = x³ − x²",
+    "y = x³ + x²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-trf-27",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "Express y = x² − 4x + 1 in turning point form and describe the translation that maps y = x² onto it. (2 marks)",
+   "model_answer": "y = (x − 2)² − 3 [1]. Translation 2 units right and 3 units down, so the vertex is (2, −3) [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-trf-28",
+   "topic": "Transformations and other functions",
+   "subtopic": "Transformations of graphs",
+   "type": "written",
+   "prompt": "The graph of y = 1/x is dilated by factor 2 from the x-axis, translated 1 unit left and 3 units down. Find the equation of the image, its asymptotes and its axis intercepts. (3 marks)",
+   "model_answer": "Equation y = 2/(x + 1) − 3 [1]. Asymptotes x = −1 and y = −3 [1]. y-intercept 2 − 3 = −1, so (0, −1); x-intercept 2/(x + 1) = 3 gives x = −1/3, so (−1/3, 0) [1].",
+   "marks": 3
+  }
+ ]
+}

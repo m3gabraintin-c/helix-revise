@@ -1,0 +1,231 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-004.json",
+ "disputes": [
+  {
+   "id": "methods12a3-rc-1",
+   "a": {
+    "id": "methods12a3-rc-1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q3",
+     "methods-2021-mc-q13"
+    ],
+    "basis": "Average rate of change of a quadratic is a one-formula MCQ; omitting the division gives distractor 15."
+   },
+   "b": {
+    "id": "methods12a3-rc-1",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q9",
+     "methods-2019-mc-q3"
+    ],
+    "basis": "Average rate of a simple quadratic over an interval, a one-step calculation; cited average-rate MCQs were 78 and 80 percent."
+   }
+  },
+  {
+   "id": "methods12a3-rc-3",
+   "a": {
+    "id": "methods12a3-rc-3",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q13"
+    ],
+    "basis": "Units of a rate of change require reasoning about a quotient of units, a conceptual step beyond the calculation."
+   },
+   "b": {
+    "id": "methods12a3-rc-3",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q13"
+    ],
+    "basis": "Units of an average rate of change, a conceptual check on the same average-rate skill."
+   }
+  },
+  {
+   "id": "methods12a3-rc-4",
+   "a": {
+    "id": "methods12a3-rc-4",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q3"
+    ],
+    "basis": "Gradient of a straight-line graph with a negative change; the sign is the main trap."
+   },
+   "b": {
+    "id": "methods12a3-rc-4",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q3"
+    ],
+    "basis": "Gradient of a straight-line volume graph from two points; the sign of the answer is the main trap."
+   }
+  },
+  {
+   "id": "methods12a3-rc-12",
+   "a": {
+    "id": "methods12a3-rc-12",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q17"
+    ],
+    "basis": "Definition of instantaneous rate as a limit of average rates; distractor C mixes it up with the average rate."
+   },
+   "b": {
+    "id": "methods12a3-rc-12",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual definition of the instantaneous rate as a limit; no verified statistic matches it."
+   }
+  },
+  {
+   "id": "methods12a3-rc-13",
+   "a": {
+    "id": "methods12a3-rc-13",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q3"
+    ],
+    "basis": "Instantaneous velocity from a quadratic displacement by differentiating then substituting."
+   },
+   "b": {
+    "id": "methods12a3-rc-13",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4bi"
+    ],
+    "basis": "Instantaneous velocity needs a derivative then evaluation; the cited derivative-at-a-point written item is close."
+   }
+  },
+  {
+   "id": "methods12a3-rc-19",
+   "a": {
+    "id": "methods12a3-rc-19",
+    "p": 52,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q17",
+     "methods-2019-mc-q3"
+    ],
+    "basis": "Reverse use of the average rate formula to find f(6), a two-step reasoning MCQ with several distractors."
+   },
+   "b": {
+    "id": "methods12a3-rc-19",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q9"
+    ],
+    "basis": "Reverse average-rate problem to find f(6) from the average rate and f(2); the cited endpoint item is very close."
+   }
+  },
+  {
+   "id": "methods12a3-rc-20",
+   "a": {
+    "id": "methods12a3-rc-20",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q3"
+    ],
+    "basis": "Rate of change of a linear volume function; the negative gradient is the main trap, distractor 20."
+   },
+   "b": {
+    "id": "methods12a3-rc-20",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q3"
+    ],
+    "basis": "Rate of change of a linear volume model; the sign of the rate is the main trap."
+   }
+  },
+  {
+   "id": "methods12a3-rc-29",
+   "a": {
+    "id": "methods12a3-rc-29",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-2f"
+    ],
+    "basis": "Average rate of population per year over ten years; the trap is counting the years."
+   },
+   "b": {
+    "id": "methods12a3-rc-29",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q9"
+    ],
+    "basis": "Two-mark average rate of population per year: one subtraction and one division."
+   }
+  },
+  {
+   "id": "methods12a3-rc-33",
+   "a": {
+    "id": "methods12a3-rc-33",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-2f"
+    ],
+    "basis": "One-mark average growth rate; the main trap is using the wrong time interval length."
+   },
+   "b": {
+    "id": "methods12a3-rc-33",
+    "p": 90,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q3"
+    ],
+    "basis": "One-mark average growth rate from two points: one subtraction and one division."
+   }
+  },
+  {
+   "id": "methods12a3-rc-36",
+   "a": {
+    "id": "methods12a3-rc-36",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Secant gradient algebra for 3x squared minus 2x then a limit; the pack has no first-principles item."
+   },
+   "b": {
+    "id": "methods12a3-rc-36",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-2f"
+    ],
+    "basis": "Three-mark secant gradient and limit for 3x squared minus 2x; the same expand-and-cancel demand as rc-26."
+   }
+  },
+  {
+   "id": "methods12a3-fp-12",
+   "a": {
+    "id": "methods12a3-fp-12",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Meaning of h as the horizontal distance between the secant points; conceptual wording."
+   },
+   "b": {
+    "id": "methods12a3-fp-12",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Meaning of h as horizontal distance on the secant; conceptual with no verified statistic."
+   }
+  }
+ ]
+}

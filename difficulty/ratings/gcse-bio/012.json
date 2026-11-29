@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/012.json",
+ "items": [
+  {
+   "id": "g13-mns-8",
+   "p": 36,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark explain on hormone interactions; students muddle which hormone inhibits/stimulates FSH vs LH.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     38,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "con-1",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very familiar fact; condom is obvious.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "con-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall, distractors implausible.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "con-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One mark needs both an advantage and a disadvantage. Both are well known (more effective; no STI protection), but some answers give only one, which lowers the score.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g13-con-1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mechanism recall; 'kills sperm' plausible distractor.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-con-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Diaphragm is clear barrier; spermicide pill distractor minor.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-con-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "'No STI protection' is the standard answer and the distractors are weak for an implant compared with condoms.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g13-con-4",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vasectomy known; some confuse with urethra blocking.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-con-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The copper IUD mechanism is less familiar, and 'stopping ovulation' is a tempting hormonal-method distractor.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g13-con-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "STI protection is almost always given. 'No hormonal side effects' is a common second point, but some answers repeat the first.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g13-con-7",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs cervical mucus thickening and/or the uterus lining point. Many answers just say 'stops egg release', which the question rules out.",
+   "judges": {
+    "haiku": [
+     30,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g13-con-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A 3-mark evaluation. Effectiveness and side effects are usually given, but balance or a conclusion is often missing.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "art-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "IVF in a dish is well known.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     87,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "art-2",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clomifene less familiar; distractors weak though.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "art-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two disadvantages needed; commonly known but marks listed as 1.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-art-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "FSH and LH stimulation known; testosterone and insulin distractors weak.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-art-2",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clomifene recall with fairly clear correct option.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-art-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "'Ball of cells' is standard recall, and the other options are mostly implausible.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-art-4",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multiple births obvious reasoning.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-art-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The spare-embryo ethical objection is very familiar, and the distractors are plainly false.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-art-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "An ordered recall of the stages for 4 marks. The collect, fertilise and implant stages are usually given, and the hormone stimulation step is often left out.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-art-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clomifene is a less familiar named drug, and answers often lack the chain from FSH/LH to egg maturation to ovulation.",
+   "judges": {
+    "haiku": [
+     30,
+     "low"
+    ],
+    "sonnet": [
+     52,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-art-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard advantage and disadvantage points are easy to give, but a fully balanced 3-mark answer is less common.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "hom-1",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic definition.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hom-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard definition; clear answer.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hom-3",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Enzyme optimum is well drilled.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hom-4",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three conditions listed; mostly easy but marks listed as 1.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-hom-1",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Analogy question; the 'only' distractors make it manageable but abstract.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-hom-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of coordination centre role.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-hom-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A sweat gland as an effector is standard. Some answers confuse the receptor or hypothalamus with the effector.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-hom-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparison of nervous vs hormonal; negatively phrased distractors confuse.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-hom-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The correct option is clear and the distractors are weak.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     87,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-hom-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs osmosis in both directions plus the effect on cells. Answers are often vague and do not mention osmosis.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-hom-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard definitions that are commonly recalled, though the role of the coordination centre is often vague.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-hom-8",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs the kinetic energy and collision reasoning. Many answers wrongly say that enzymes denature in the cold.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     48,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "thr-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hypothalamus well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "thr-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vasodilation when hot; some confuse terms.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "thr-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The shivering mechanism is familiar and the distractors are clearly wrong.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "thr-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Evaporation transferring heat needed; many say sweat is cold.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-thr-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straightforward.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-thr-2",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hair erection fact, standard.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-thr-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A clear definition. Option D (vasodilation) and the 'vessels move deeper' misconception catch a minority.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-thr-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The 'receptors' wording is slightly odd, but the hypothalamus is the obvious answer among the options.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-thr-5",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Evaporation transfers heat is standard.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-thr-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sweating and vasodilation are usually given, but a full 3 marks needs accurate detection or mechanism detail. Vessels 'moving' is a common error.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-thr-7",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Muscle contraction and heat are commonly given, but the respiration link is often missing.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-thr-8",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Application of enzyme activity to reaction times; vague answers common.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "glu-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulin recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "glu-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glucagon glycogen to glucose; well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     87,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "glu-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Liver and muscles is standard recall, though 'pancreas' attracts some students.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "glu-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One mark needs glucagon and the liver converting glycogen to glucose. Confusion between glucagon and glycogen, and with insulin, is common.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-glu-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pancreas well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-glu-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple two-part reasoning.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-glu-3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The function of insulin is standard and the distractors are fairly weak.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-glu-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The correct option is the clear description of opposite effects returning glucose to normal.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-glu-5",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glucagon for low glucose is core.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g14-glu-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulin and glycogen are usually given, but detection by the pancreas or the cell uptake detail is often missed in this 4-mark answer.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-glu-7",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glucagon raising glucose is usually known, but the target organ (liver) and the conversion step are often omitted, along with glycogen/glucagon confusion.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g14-glu-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulin release is usually given. The second mark, for the mechanism of the return to normal, is often incomplete.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "dia-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Type 1 diabetes as a lack of insulin production is core recall. 'Cells not responding' (type 2) catches a minority.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

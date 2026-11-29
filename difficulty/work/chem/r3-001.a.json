@@ -1,0 +1,562 @@
+{
+ "items": [
+  {
+   "id": "chem34a1-cte-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Per-mole value from a two-mole equation with distractors; similar molar energy calc is verified at 55%."
+  },
+  {
+   "id": "chem34a1-cte-3",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q3"
+   ],
+   "basis": "Incomplete combustion products MCQ matches verified 78% item."
+  },
+  {
+   "id": "chem34a1-cte-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q14"
+   ],
+   "basis": "Reversing and doubling a thermochemical equation; reverse-reaction MCQ verified at 53%."
+  },
+  {
+   "id": "chem34a1-cte-5",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6a",
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Balancing an incomplete combustion equation: written item 80%, combustion balancing MCQ 22%."
+  },
+  {
+   "id": "chem34a1-cte-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q7a",
+    "chem-2021-wr-Q1bi"
+   ],
+   "basis": "Thermochemical equation with states for complete combustion, 2 marks."
+  },
+  {
+   "id": "chem34a1-cte-7",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c",
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Energy from a fuel mass using molar enthalpy; one molar-mass step."
+  },
+  {
+   "id": "chem34a1-cte-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3aiv"
+   ],
+   "basis": "Explaining data-book state convention and its effect on magnitude; related energy explanation scored 25%."
+  },
+  {
+   "id": "chem-1-2-c1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6a",
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Balancing octane incomplete combustion; non-integer 8.5 trap."
+  },
+  {
+   "id": "chem-1-3-1",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two-step mass-to-energy calc for methane with a half-value distractor."
+  },
+  {
+   "id": "chem-1-3-2",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Energy per gram from molar value and molar mass; inversion distractor."
+  },
+  {
+   "id": "chem-1-3-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Kilogram to mole to energy with unit conversion; one-mole trap."
+  },
+  {
+   "id": "chem-1-3-4",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Per-gram energy from molar enthalpy and molar mass, 1 mark."
+  },
+  {
+   "id": "chem-1-3-5",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Mass of fuel from energy and molar enthalpy; mole-only trap."
+  },
+  {
+   "id": "chem-1-3-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Energy to gas volume at SLC adds a volume step to a mass-based skill."
+  },
+  {
+   "id": "chem-1-3-7",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Gas volume at SLC to energy for propane, three steps."
+  },
+  {
+   "id": "chem-1-3-8",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2018-wr-Q8ci"
+   ],
+   "basis": "Fuel mass per MJ then CO2 stoichiometry, two linked steps."
+  },
+  {
+   "id": "chem-1-3-9",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Per-gram comparison of fuels; hydrogen needs the molar mass step, octane trap."
+  },
+  {
+   "id": "chem-1-3-10",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8ciii"
+   ],
+   "basis": "Energy per mole of CO2 comparison; methane wins against octane and propane traps."
+  },
+  {
+   "id": "chem-1-3-11",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Mass-to-energy for ethanol with per-gram and missing-divide distractors."
+  },
+  {
+   "id": "chem-1-3-12",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Energy to methane volume at SLC with MJ unit conversion, 1 mark."
+  },
+  {
+   "id": "chem-1-3-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci",
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Per-gram to molar enthalpy with required negative sign."
+  },
+  {
+   "id": "chem-1-3-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Volume, density, mass, mole and energy chain; longest calc in the batch."
+  },
+  {
+   "id": "chem-1-3-15",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Carbon mass to energy via one mole conversion."
+  },
+  {
+   "id": "chem-1-3-16",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Propane kg to energy in MJ, 1 mark."
+  },
+  {
+   "id": "chem-1-3-17",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Tonne-scale carbon to energy via moles; unit scaling traps."
+  },
+  {
+   "id": "chem-1-3-18",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Energy to CO2 mass via methane stoichiometry."
+  },
+  {
+   "id": "chem-1-3-19",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Single mole-times-enthalpy calculation for octane."
+  },
+  {
+   "id": "chem-1-3-20",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q4ci",
+    "chem-2022-wr-Q4cii"
+   ],
+   "basis": "Equal-energy mass comparison across two fuels, 1 mark."
+  },
+  {
+   "id": "chem-1-3-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7a"
+   ],
+   "basis": "Per-mole value taken from a two-mole equation; factor-of-two trap."
+  },
+  {
+   "id": "chem-1-3-22",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1bii",
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Biogas volume percentage then methane energy at SLC."
+  },
+  {
+   "id": "chem-1-3-23",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8ci"
+   ],
+   "basis": "Energy to hydrogen mass with rounding and unit traps."
+  },
+  {
+   "id": "chem-1-3-24",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8ci"
+   ],
+   "basis": "Energy to hydrogen mass, 1 mark written."
+  },
+  {
+   "id": "chem-1-3-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Short explanation of why per-mass fuel value matters; related fuel comparison item."
+  },
+  {
+   "id": "chem34a1-eep-1",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q18"
+   ],
+   "basis": "Reading an exothermic energy profile; energy profile MCQ verified at 73%."
+  },
+  {
+   "id": "chem34a1-eep-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q18",
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Forward activation energy and sign of delta H from a profile; subtraction and sign traps."
+  },
+  {
+   "id": "chem34a1-eep-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Reverse activation energy needs subtraction from products; related profile item 38%."
+  },
+  {
+   "id": "chem34a1-eep-4",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q2"
+   ],
+   "basis": "Sign of enthalpy matched to energy flow for a dissolving process."
+  },
+  {
+   "id": "chem34a1-eep-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Bond breaking endothermic and bond forming exothermic; standard concept."
+  },
+  {
+   "id": "chem34a1-eep-6",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q4bi"
+   ],
+   "basis": "Energy diagram drawing plus reverse activation energy, 3 marks."
+  },
+  {
+   "id": "chem34a1-eep-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Activation energy explanation for a stable methane-air mixture; catalyst energy item 88%."
+  },
+  {
+   "id": "chem34a1-eep-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Bond energy estimate of delta H over a stoichiometric equation, 3 marks."
+  },
+  {
+   "id": "chem34a1-gse-1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Propane mass to moles, then CO2 volume at SLC by stoichiometry."
+  },
+  {
+   "id": "chem34a1-gse-2",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Methane gas volume at SLC to energy released."
+  },
+  {
+   "id": "chem34a1-gse-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Ideal gas amount with kPa and Celsius-to-kelvin conversion."
+  },
+  {
+   "id": "chem34a1-gse-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Gas-volume stoichiometry ratio for oxygen to ethane."
+  },
+  {
+   "id": "chem34a1-gse-5",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q4ci",
+    "chem-2022-wr-Q4cii"
+   ],
+   "basis": "Equal-energy mass across two fuels from per-gram values."
+  },
+  {
+   "id": "chem34a1-gse-6",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c",
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Two-part propane calc: energy per hour and CO2 volume, 3 marks."
+  },
+  {
+   "id": "chem34a1-gse-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q17",
+    "chem-2023-mc-Q17",
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Ideal gas moles, combustion energy and 65% efficiency chained over 3 marks."
+  },
+  {
+   "id": "chem34a1-gse-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Per-litre energy from molar values plus a storage comment, 3 marks."
+  },
+  {
+   "id": "chem-1-3-c1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Methane volume at SLC to energy released, 1 mark."
+  },
+  {
+   "id": "chem-1-4-1",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Heat from mass, specific heat and temperature rise."
+  },
+  {
+   "id": "chem-1-4-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1ci"
+   ],
+   "basis": "Recall of the specific heat definition; related specific heat application item."
+  },
+  {
+   "id": "chem-1-4-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Hydrogen bonding explanation of high specific heat; related IMF ranking item only 20%."
+  },
+  {
+   "id": "chem-1-4-4",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Calibration factor from electrical energy and temperature rise, 1 mark."
+  },
+  {
+   "id": "chem-1-4-5",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q26",
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Calibration factor from electrical energy and temperature rise in MCQ form."
+  },
+  {
+   "id": "chem-1-4-6",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Energy from calibration factor times temperature rise, one step."
+  },
+  {
+   "id": "chem-1-4-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1ci",
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Spirit-burner molar enthalpy with heat to water, multi-step."
+  },
+  {
+   "id": "chem-1-4-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q8ei",
+    "chem-2023-wr-Q8d"
+   ],
+   "basis": "Calibrated calorimetry to molar enthalpy, 1 mark."
+  },
+  {
+   "id": "chem-1-4-9",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1cii"
+   ],
+   "basis": "Heat loss to surroundings as cause of low calorimetry result; related item 70%."
+  },
+  {
+   "id": "chem-1-4-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8f"
+   ],
+   "basis": "Method change to improve calorimetry accuracy; related written item 45%."
+  }
+ ]
+}

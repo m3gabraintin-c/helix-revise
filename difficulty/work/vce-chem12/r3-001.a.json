@@ -1,0 +1,442 @@
+{
+  "items": [
+    {
+      "id": "chem12a1-ec-27",
+      "p": 40,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two configurations with the 4s-before-3d removal step; a common slip is leaving 4s electrons in V3+."
+    },
+    {
+      "id": "chem12a1-ec-28",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two short reasons linking the last electron's subshell to block; students often state the rule without naming the subshell."
+    },
+    {
+      "id": "chem12a1-ec-29",
+      "p": 42,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Three linked parts (configuration, unpaired count, which electrons leave first) with the 4s-first rule easy to miss."
+    },
+    {
+      "id": "chem12a1-ec-30",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Count of unpaired electrons in Mn2+ 3d5; the half-filled idea is taught in Unit 1 but distractors are plausible."
+    },
+    {
+      "id": "chem12a1-ec-31",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Identify the element from a given configuration by counting electrons and reading period and group."
+    },
+    {
+      "id": "chem12a1-ec-32",
+      "p": 52,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Full configuration of Br, its ion and the matching noble gas; the 3d10 subshell is often omitted."
+    },
+    {
+      "id": "vce-chem12-ec-c1",
+      "p": 45,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Fe3+ needs the 4s electrons removed first and then one 3d electron; the 3d6 distractor is tempting."
+    },
+    {
+      "id": "chem12a1-pt-1",
+      "p": 80,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Radius falling across period 3 is explained by rising core charge with the same number of shells; a standard MCQ."
+    },
+    {
+      "id": "chem12a1-pt-2",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Highest first ionisation energy in period 3 is argon, a recall of the trend across the period."
+    },
+    {
+      "id": "chem12a1-pt-3",
+      "p": 72,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Core charge of sulfur is group number minus inner-shell electrons, a one-step recall."
+    },
+    {
+      "id": "chem12a1-pt-4",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Potassium's valence electron is further out and more shielded than sodium's; comparative MCQ with plausible distractors."
+    },
+    {
+      "id": "chem12a1-pt-5",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Identify X as chlorine from core charge and shell count, then compare with fluorine across several trends."
+    },
+    {
+      "id": "chem12a1-pt-6",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q5b"
+      ],
+      "basis": "Explaining the smaller Na+ radius needs both greater nuclear charge and the same electron count; the explanation is the hard part."
+    },
+    {
+      "id": "chem12a1-pt-7",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q5b"
+      ],
+      "basis": "Three-mark explanation of the IE trend down group 1 needs shielding, distance and nuclear attraction, all stated."
+    },
+    {
+      "id": "chem12a1-pt-8",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Describe a period 3 electronegativity trend and explain it with core charge and radius, a two-mark structure explanation."
+    },
+    {
+      "id": "chem12a1-pt-9",
+      "p": 80,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Core charge of magnesium is +2, a direct recall once the shell count is known."
+    },
+    {
+      "id": "chem12a1-pt-10",
+      "p": 75,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Largest atomic radius identified by the group-down and period-left trends."
+    },
+    {
+      "id": "chem12a1-pt-11",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Electronegativity decreases down group 17; a common error is to reverse the trend."
+    },
+    {
+      "id": "chem12a1-pt-12",
+      "p": 90,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Fluorine has the highest electronegativity, a widely memorised fact."
+    },
+    {
+      "id": "chem12a1-pt-13",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Halogen reactivity decreases down the group; the ordering is recalled from the trend."
+    },
+    {
+      "id": "chem12a1-pt-14",
+      "p": 45,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Identify the period 3 element with a dip in ionisation energy (Al or S); subshell effects make it harder than the trend."
+    },
+    {
+      "id": "chem12a1-pt-15",
+      "p": 85,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Same group means same number of valence electrons, a core idea of the periodic table."
+    },
+    {
+      "id": "chem12a1-pt-16",
+      "p": 85,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Sodium is the most metallic period 3 element, a recall of the trend."
+    },
+    {
+      "id": "chem12a1-pt-17",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Mg2+ is smaller because the outer shell is lost; the common error is attributing it to extra protons."
+    },
+    {
+      "id": "chem12a1-pt-18",
+      "p": 65,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Cl- is larger because the added electron increases repulsion with the same nuclear charge."
+    },
+    {
+      "id": "chem12a1-pt-19",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Group 15 period 3 is phosphorus with core charge +5; a two-step recall."
+    },
+    {
+      "id": "chem12a1-pt-20",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Compare atomic radii with reasons; distractors mix up shells and core charge."
+    },
+    {
+      "id": "chem12a1-pt-21",
+      "p": 65,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Highest first ionisation energy among listed elements, requiring the trend across and down."
+    },
+    {
+      "id": "chem12a1-pt-22",
+      "p": 65,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Rubidium has a larger radius and lower ionisation energy than sodium, a group-down comparison."
+    },
+    {
+      "id": "chem12a1-pt-23",
+      "p": 45,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Neon versus argon IE comparison hinges on the shell and core charge reasoning; the first option is a long, close answer."
+    },
+    {
+      "id": "chem12a1-pt-24",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Define core charge and calculate for aluminium (+3); students may give +13 or +10."
+    },
+    {
+      "id": "chem12a1-pt-25",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q5b"
+      ],
+      "basis": "Three-mark explanation linking Ca and Mg reactivity to atomic structure, all parts needed for full marks."
+    },
+    {
+      "id": "chem12a1-pt-26",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q5b"
+      ],
+      "basis": "Describe a radius trend across period 3 and explain it; three marks need core charge reasoning as well as the trend."
+    },
+    {
+      "id": "chem12a1-pt-27",
+      "p": 65,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Lowest first ionisation energy in group 2, a group-down recall."
+    },
+    {
+      "id": "chem12a1-pt-28",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Largest radius among species mixes ions and atoms, so the comparison needs both trends."
+    },
+    {
+      "id": "chem12a1-pt-29",
+      "p": 40,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Read the ionisation energy jump after the fifth value to deduce group; data reading is the core skill."
+    },
+    {
+      "id": "chem12a1-pt-30",
+      "p": 35,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Use the big jump in ionisation energies to state group, justify it and name the element, three marks total."
+    },
+    {
+      "id": "chem12a1-pt-31",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Compare Na and Cl ionisation energies and explain the difference; two marks need both trend and reason."
+    },
+    {
+      "id": "vce-chem12-pt-c1",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Radius decrease across period 3 is due to increasing core charge; a recognition MCQ."
+    },
+    {
+      "id": "chem12a1-mb-1",
+      "p": 85,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Metallic bonding model recall: cations in a sea of delocalised electrons."
+    },
+    {
+      "id": "chem12a1-mb-2",
+      "p": 75,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Malleability explained by layers sliding while bonding persists; distractors are plausible but recall-based."
+    },
+    {
+      "id": "chem12a1-mb-3",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Identify the property the simple model does not explain; needs the limits of the model, which are less commonly taught."
+    },
+    {
+      "id": "chem12a1-mb-4",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Annealing effect on steel (softer, more ductile); a process recall."
+    },
+    {
+      "id": "chem12a1-mb-5",
+      "p": 85,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Delocalised electrons carry current in solid metals, a core recall."
+    },
+    {
+      "id": "chem12a1-mb-6",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q5b"
+      ],
+      "basis": "Two-mark comparison of Mg and Na melting points using the metallic bonding model, needs charge and radius reasons."
+    },
+    {
+      "id": "chem12a1-mb-7",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q5b"
+      ],
+      "basis": "Two-mark explanation of steel's hardness: carbon atoms distort the lattice and stop layers sliding."
+    },
+    {
+      "id": "chem12a1-mb-8",
+      "p": 25,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Three marks describing quench and temper effects on crystal structure; both treatments and their structural outcomes must be stated."
+    },
+    {
+      "id": "chem12a1-mb-9",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Lustre explained by delocalised electrons reflecting light; distractors are semi-plausible."
+    },
+    {
+      "id": "chem12a1-mb-10",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Heat conduction by delocalised electrons transferring energy, a recall."
+    },
+    {
+      "id": "chem12a1-mb-11",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Drawing without breaking follows from layers sliding while metallic bonds remain intact."
+    },
+    {
+      "id": "chem12a1-mb-12",
+      "p": 65,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Order of melting points for Na, Mg and Al follows increasing charge and smaller radius."
+    },
+    {
+      "id": "chem12a1-mb-13",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Group 1 melting points decreasing down group are explained by larger atoms and weaker metallic bonding."
+    },
+    {
+      "id": "chem12a1-mb-14",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Brass classified as a substitutional alloy; distractor interstitial is tempting."
+    },
+    {
+      "id": "chem12a1-mb-15",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Brass harder because different-sized atoms distort layers; standard alloy reasoning."
+    },
+    {
+      "id": "chem12a1-mb-16",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Hammering a copper sheet makes it harder, a work hardening recall."
+    },
+    {
+      "id": "chem12a1-mb-17",
+      "p": 65,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Alloys generally harder and less conductive than pure metals; a recall of the general property change."
+    },
+    {
+      "id": "chem12a1-mb-18",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q6b",
+        "chem-2023-wr-Q3bi"
+      ],
+      "basis": "Multi-step: amount of Mg times 2 delocalised electrons per atom times Avogadro's constant."
+    },
+    {
+      "id": "chem12a1-mb-19",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q6b",
+        "chem-2023-wr-Q3bi"
+      ],
+      "basis": "Requires 3 delocalised electrons per Al atom, so 1 mol electrons needs 1/3 mol Al, then mass from molar mass."
+    },
+    {
+      "id": "chem12a1-mb-20",
+      "p": 75,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "MgO does not conduct because ions are fixed in the lattice, not because electrons are absent."
+    },
+    {
+      "id": "chem12a1-mb-21",
+      "p": 75,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "NaCl shatters because like-charged ions are brought together when layers shift; a standard explanation."
+    }
+  ]
+}

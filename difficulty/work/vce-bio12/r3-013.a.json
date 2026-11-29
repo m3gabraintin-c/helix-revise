@@ -1,0 +1,454 @@
+{
+ "items": [
+  {
+   "id": "bio12a3-sex-11",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that binary fission gives clones; easy 4-option MCQ; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-12",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multi-step count (2^3 x 2^3 = 64) with 8/16/32 distractors; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-13",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Oogenesis vs spermatogenesis comparison; two distractors clearly wrong; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-14",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11b"
+   ],
+   "basis": "Mutation as source of new alleles; same area as a mutation-inheritance item (70%); recombination distractors."
+  },
+  {
+   "id": "bio12a3-sex-15",
+   "p": 83,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Clonal monoculture vulnerability; same concept as low-diversity vulnerability item (90%); analogous only, capped at medium."
+  },
+  {
+   "id": "bio12a3-sex-16",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Zygote chromosome count and ploidy; 24-haploid distractor is a common error; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-17",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of sister chromatids; homologous-pair distractor is the main trap; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-18",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Definition recall of genetic diversity; same area as founder-effect item (64%), this recall is easier."
+  },
+  {
+   "id": "bio12a3-sex-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Klinefelter cause by meiotic non-disjunction; other options clearly off-topic; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromosome number after meiosis for 2n=4; halving reasoning; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Polar body chromosome number needs haploid reasoning; 40 and 10 are common errors; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-22",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2-mark fertilisation and chromosome restoration; both points needed; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-23",
+   "p": 32,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark contrast of non-disjunction in MI vs MII; multi-part reasoning; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11b"
+   ],
+   "basis": "Explain gamete mutations reach offspring; analogous explain-mutation-inheritance 2-mark item 70%."
+  },
+  {
+   "id": "bio12a3-sex-25",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q7d"
+   ],
+   "basis": "4-mark structured comparison; analogous 4-mark method item mean 2.2/4 (55%)."
+  },
+  {
+   "id": "bio12a3-sex-26",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark explanation requiring the 2^n x 2^n calculation; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-27",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromatid count at anaphase I; 4 is a common error; no pack analogue."
+  },
+  {
+   "id": "bio12a3-sex-28",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sex chromosome determination of offspring; standard content; no pack analogue."
+  },
+  {
+   "id": "vce-bio12-sr2-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Which process does NOT add variation; the negative wording lowers accuracy slightly; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "SCNT recipient cell; enucleated egg is the only sensible option; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dolly's nuclear DNA source; egg-donor and combination distractors; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Embryo splitting offspring identity; surrogate-identity distractor; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Micropropagation outcome; standard content; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Cloning adds no diversity to a low-diversity population; analogous low-diversity item 64%."
+  },
+  {
+   "id": "bio12a3-clone-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q7d"
+   ],
+   "basis": "4-mark outline of a biotech method sequence; analogous 4-mark method item 55%."
+  },
+  {
+   "id": "bio12a3-clone-7",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two reasons a clone differs in phenotype; second reason (X-inactivation or mitochondria) is hard; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Benefit plus risk of cloned crops; the risk is low diversity, same concept as 90% item."
+  },
+  {
+   "id": "bio12a3-clone-9",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitochondrial DNA source in SCNT; the egg cytoplasm is the non-obvious answer; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-10",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Purpose of the electric pulse; fertilisation distractor is a trap; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reprogramming meaning; the keyed option is the only sensible long option; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-12",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Compare embryo splitting with SCNT; needs both outcomes; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-13",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Meristem as explant and why; recall; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cytokinin to auxin ratio favours shoots; root/shoot confusion; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reason SCNT fails; reprogramming is the keyed idea, faulty-allele distractor is plausible; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-16",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sex of an SCNT clone; egg-determines-sex distractor; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-17",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-cycle multiplication to 81 after four cycles; multi-step calculation; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-18",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Disadvantage of tissue culture (mutation with subculturing); only plausible option; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-19",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Natural process most like micropropagation (vegetative reproduction); no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-20",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromosome number of an SCNT embryo; 30 is a common halving error; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-21",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Why early embryo cells can be separated; totipotency reasoning; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-22",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sterile conditions in tissue culture; standard content; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q7d"
+   ],
+   "basis": "Method to confirm genetic identity by DNA markers; analogous DNA-comparison item 2.2/4 (55%)."
+  },
+  {
+   "id": "bio12a3-clone-24",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Limit on embryo splitting; cell-number reasoning; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "4-mark comparison of micropropagation and SCNT; analogous 4-mark item mean 1.9/4 (48%)."
+  },
+  {
+   "id": "bio12a3-clone-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q6b"
+   ],
+   "basis": "Two welfare concerns; analogous 2-mark ethical-issue item mean 1.1/2 (55%)."
+  },
+  {
+   "id": "bio12a3-clone-27",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage calculation 12/250 x 100 with working; no pack analogue."
+  },
+  {
+   "id": "bio12a3-clone-28",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11b"
+   ],
+   "basis": "Explain a donor mutation copied to all clones; analogous mutation-effect item 70%, lower for the extra step."
+  },
+  {
+   "id": "vce-bio12-rc-c1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dolly's nuclear DNA source; same concept as clone-2 with letter mapping; no pack analogue."
+  },
+  {
+   "id": "bio12a3-adapt-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Behavioural adaptation (basking) from four options; no pack analogue."
+  },
+  {
+   "id": "bio12a3-adapt-2",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area to volume reasoning for heat and water; two plausible options; no pack analogue."
+  },
+  {
+   "id": "bio12a3-adapt-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hydrophyte adaptation matched to function; cuticle distractor is a xerophyte feature; no pack analogue."
+  },
+  {
+   "id": "bio12a3-adapt-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Aestivation vocabulary; hibernation confusion; no pack analogue."
+  },
+  {
+   "id": "bio12a3-adapt-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classify features as physiological; needs mapping of three features; no pack analogue."
+  },
+  {
+   "id": "bio12a3-adapt-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1bii"
+   ],
+   "basis": "Distinguish three adaptation types with examples; analogous 2-mark description item 55%."
+  },
+  {
+   "id": "bio12a3-adapt-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "4-mark structured explanation of two xerophyte features; analogous 4-mark item 48%."
+  },
+  {
+   "id": "bio12a3-adapt-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q8b"
+   ],
+   "basis": "Explain a latitude pattern in a trait; analogous 2-mark explain-pattern item 50%."
+  },
+  {
+   "id": "bio12a3-adapt-9",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Physiological adaptation (camel temperature) against behavioural and structural options; no pack analogue."
+  },
+  {
+   "id": "bio12a3-adapt-10",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Feathers trapping air classed as structural; no pack analogue."
+  },
+  {
+   "id": "bio12a3-adapt-11",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Meerkat sentry as behavioural adaptation; no pack analogue."
+  },
+  {
+   "id": "bio12a3-adapt-12",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area to volume ratios for two cubes; calculation and comparison; no pack analogue."
+  }
+ ]
+}

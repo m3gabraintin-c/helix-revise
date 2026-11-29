@@ -1,0 +1,516 @@
+{
+ "items": [
+  {
+   "id": "chem12a2-rm-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q29"
+   ],
+   "basis": "Conceptual MS ionisation MCQ; the pack's comparable MS item scored 46%, this recall item is easier."
+  },
+  {
+   "id": "chem12a2-rm-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the carbon-12 reference scale; no matching pack entry."
+  },
+  {
+   "id": "chem12a2-rm-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two-isotope weighted mean MCQ with close distractors; the pack's single-step molar mass MCQ scored 70%."
+  },
+  {
+   "id": "chem12a2-rm-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5ci"
+   ],
+   "basis": "Explaining an isotope peak pattern; the pack's comparable isotope item scored 0.1 of 1 mark."
+  },
+  {
+   "id": "chem12a2-rm-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5c"
+   ],
+   "basis": "Three-isotope weighted mean to 4 s.f.; the pack's multi-term calculation averaged 63%."
+  },
+  {
+   "id": "chem12a2-rm-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguish two definitions and explain why Ar is not whole; no pack analogue."
+  },
+  {
+   "id": "chem12a2-rm-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5c"
+   ],
+   "basis": "Two-isotope mean followed by element identification; multi-part calculation in pack averaged 63%."
+  },
+  {
+   "id": "chem12a2-rm-9",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two-isotope weighted mean MCQ with close distractors; comparable calculation MCQ scored 70%."
+  },
+  {
+   "id": "chem12a2-rm-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two-isotope weighted mean MCQ with close distractors; comparable calculation MCQ scored 70%."
+  },
+  {
+   "id": "chem12a2-rm-11",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reason why relative atomic mass has no units; no pack analogue."
+  },
+  {
+   "id": "chem12a2-rm-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q29"
+   ],
+   "basis": "Conceptual MS deflection MCQ; the pack's comparable MS MCQ scored 46%, this one is simpler."
+  },
+  {
+   "id": "chem12a2-rm-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7cii"
+   ],
+   "basis": "Recognising the vertical axis as abundance; the pack's axis-naming item scored 0.3 of 1 mark."
+  },
+  {
+   "id": "chem12a2-rm-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Percentage abundance from weighted-mean algebra; the pack's percentage calculation averaged 27%."
+  },
+  {
+   "id": "chem12a2-rm-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Counting molecular-ion peaks for a diatomic with two isotopes; the pack's isotope-peak item scored very low."
+  },
+  {
+   "id": "chem12a2-rm-16",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Isotopes differ in neutron number; basic recall with no pack analogue."
+  },
+  {
+   "id": "chem12a2-rm-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Three-isotope weighted mean MCQ with near-identical distractors."
+  },
+  {
+   "id": "chem12a2-rm-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify an element from isotope peaks, needing a weighted mean and data-book matching; no pack analogue."
+  },
+  {
+   "id": "chem12a2-rm-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ion m/z after losing two electrons; common error is choosing 24; no pack analogue."
+  },
+  {
+   "id": "chem12a2-rm-20",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step molecular-ion m/z for HCl with isotope combinations; no pack analogue."
+  },
+  {
+   "id": "chem12a2-rm-21",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Qualitative weighted-mean reasoning from an isotope peak pattern; no pack analogue."
+  },
+  {
+   "id": "chem12a2-rm-22",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that relative atomic mass lies within the isotopic range; no pack analogue."
+  },
+  {
+   "id": "chem12a2-rm-23",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5c"
+   ],
+   "basis": "Two-isotope weighted mean to 4 s.f., 2 marks; pack's multi-term calculation averaged 63%."
+  },
+  {
+   "id": "chem12a2-rm-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7cii"
+   ],
+   "basis": "Four-mark description of MS stages; the pack's MS principles item scored 0.3 of 1 mark."
+  },
+  {
+   "id": "chem12a2-rm-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Solving isotope abundances from a given Ar; the pack's isotope-abundance item averaged very low."
+  },
+  {
+   "id": "chem12a2-rm-26",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q7cii"
+   ],
+   "basis": "Same skill (naming the MS horizontal axis); pack item scored 0.3 of 1 mark, this adds an easy m/z value."
+  },
+  {
+   "id": "chem12a2-rm-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5c"
+   ],
+   "basis": "Three-isotope weighted mean to 4 s.f.; multi-term calculation in pack averaged 63%."
+  },
+  {
+   "id": "chem12a2-rm-28",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain isotope mass difference and similar chemistry; no pack analogue."
+  },
+  {
+   "id": "chem12a2-rm-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two-isotope weighted mean to 2 d.p. MCQ with near distractors; comparable calculation MCQ scored 70%."
+  },
+  {
+   "id": "chem12a2-rm-30",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single peak implies one isotope; reasoning MCQ with distractors, no pack analogue."
+  },
+  {
+   "id": "chem12a2-rm-31",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Isotope abundance from a given Ar, 2 marks; the pack's isotope-abundance item averaged very low."
+  },
+  {
+   "id": "chem12a2-rm-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7ciii"
+   ],
+   "basis": "Explaining why ionisation and vacuum are needed; the pack's explain-why MS item averaged 0.8 of 2 marks."
+  },
+  {
+   "id": "vce-chem12-rm-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Single-step weighted mean in written form; comparable calculation MCQ scored 70%."
+  },
+  {
+   "id": "chem12a2-mol-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mole to molecule count in one step; comparable mole calculation MCQ scored 70%."
+  },
+  {
+   "id": "chem12a2-mol-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Molar mass of a nitrate salt; distractors come from miscounted atoms."
+  },
+  {
+   "id": "chem12a2-mol-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Comparing total atoms across four samples needs several molar masses and atom counts."
+  },
+  {
+   "id": "chem12a2-mol-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Moles to mass with molar mass in one step; comparable MCQ scored 70%."
+  },
+  {
+   "id": "chem12a2-mol-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Atoms of one element across moles of a formula unit; multi-step counting."
+  },
+  {
+   "id": "chem12a2-mol-6",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Same mass-to-moles skill with molar mass, 3 marks; this adds a molecule count step."
+  },
+  {
+   "id": "chem12a2-mol-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Multi-step atom-to-mass conversion; the pack's multi-step amount item averaged 43%."
+  },
+  {
+   "id": "chem12a2-mol-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Define the mole and explain the molar mass difference; no pack analogue."
+  },
+  {
+   "id": "chem12a2-mol-9",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Same mass-to-moles MCQ skill; single step with a standard molar mass."
+  },
+  {
+   "id": "chem12a2-mol-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Molar mass MCQ with distractors from miscounted atoms."
+  },
+  {
+   "id": "chem12a2-mol-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Amount to atoms in one step."
+  },
+  {
+   "id": "chem12a2-mol-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Molecules to mass needs two conversions and the O2 molar mass."
+  },
+  {
+   "id": "chem12a2-mol-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Counting H atoms in an amount of NH3; two steps."
+  },
+  {
+   "id": "chem12a2-mol-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Comparing masses of four samples requires several molar masses."
+  },
+  {
+   "id": "chem12a2-mol-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Counting Cl atoms from formula subscripts."
+  },
+  {
+   "id": "chem12a2-mol-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Hydrated salt molar mass; common error is omitting the water."
+  },
+  {
+   "id": "chem12a2-mol-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Molar mass of Al(OH)3 then mass; two steps."
+  },
+  {
+   "id": "chem12a2-mol-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mass to total atoms; two steps."
+  },
+  {
+   "id": "chem12a2-mol-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual comparison of moles of Na and K; no pack analogue."
+  },
+  {
+   "id": "chem12a2-mol-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Ions from formula units; two steps."
+  },
+  {
+   "id": "chem12a2-mol-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Molar mass to single-molecule mass with unit conversion."
+  },
+  {
+   "id": "chem12a2-mol-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mass of nitrogen in ammonium sulfate; formula counting."
+  },
+  {
+   "id": "chem12a2-mol-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Moles to mass with molar mass, 2 marks; the pack's mass-to-moles item scored 75%."
+  },
+  {
+   "id": "chem12a2-mol-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Multi-step atom count from a mass; the pack's multi-step amount item averaged 43%."
+  },
+  {
+   "id": "chem12a2-mol-25",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguish relative molecular mass from molar mass; definitional, no pack analogue."
+  },
+  {
+   "id": "chem12a2-mol-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Multi-step ratio from oxygen atoms to formula mass; pack's multi-step item averaged 43%."
+  },
+  {
+   "id": "chem12a2-mol-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Two-sample molecule comparison across several steps; pack's multi-step item averaged 43%."
+  },
+  {
+   "id": "chem12a2-mol-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Molar mass from molecule count and mass, then identifying the gas; multi-step."
+  }
+ ]
+}

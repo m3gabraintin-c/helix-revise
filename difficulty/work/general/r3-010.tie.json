@@ -1,0 +1,77 @@
+{
+ "items": [
+  {
+   "id": "general-6-4-8",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Tie-break: both judges cite the same verified 84% MCQ on reading matrix entries. Judge A's 75 ignores that the item needs a full 16-entry count, and judge B's 62 is too low for a direct count. Error-prone summing with close distractors (6 and 8) pulls it below the 84% anchor, so 72."
+  },
+  {
+   "id": "general-6-4-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28",
+    "general-2023-e1-27"
+   ],
+   "basis": "Tie-break: the 84% entry-reading item is the closer skill, which supports judge A's 72. The row-reading distractor (B and C) is a real trap, which supports judge B's 55. The 39% steady-state item tests a different skill, so it is only weak support. Settled between the two at 65."
+  },
+  {
+   "id": "general-6-4-20",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9b"
+   ],
+   "basis": "Tie-break: judge B is right that the verified matrix-product item (mean 0.8/1) is the same skill and format. Judge A's 65 gives no evidence for the match. The added row-swap description costs a little, so 76 rather than 80."
+  },
+  {
+   "id": "general-6-4-22",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9c"
+   ],
+   "basis": "Tie-break: the verified ranking item (mean 0.7) covers only the ordering step. Here the D squared row sums must be computed first, which judge B's 50 underweights and judge A's 35 overweights. Four totals across multi-step written working gives 42."
+  },
+  {
+   "id": "general-7-1-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-12bi"
+   ],
+   "basis": "Tie-break: judge B's high confidence overstates the match. The verified 90% item asks for a state, while this asks for a switch count, which needs reading the direction of the 0.3 entry. Judge A's 45 overweights the misreading risk. The single-entry multiplication is the anchor, so 60."
+  },
+  {
+   "id": "general-7-1-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-12bi"
+   ],
+   "basis": "Tie-break: the state-after-one-step calculation (90%) is verified support, but writing T from the word problem is a separate and common error (rows and columns swapped). Judge A's 40 weights that too heavily and judge B's 58 ignores it. Settled at 50."
+  },
+  {
+   "id": "general-7-1-25",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9c"
+   ],
+   "basis": "Tie-break: judge B is right. The verified 70% item applies a matrix rule to find a state, the same skill and similar demand as a three-term product. Judge A's 40 ignores that match. The 'after two months' wording with S1 given leaves a risk of applying the matrix twice, so 55 rather than 70."
+  },
+  {
+   "id": "general-7-2-3",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Tie-break: this is recall of the steady-state condition TS = S, which is easier than applying it. Judge B's 72 is slightly high given the close distractors T²S = 2S and T = S. The verified 39% steady-state item is the same concept but a harder application, so it gives a weak anchor. Settled at 66."
+  }
+ ]
+}

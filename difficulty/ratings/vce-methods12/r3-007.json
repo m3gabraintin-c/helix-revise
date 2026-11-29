@@ -1,0 +1,1292 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-007.json",
+ "items": [
+  {
+   "id": "methods12a3-ad-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q9",
+    "methods-2022-e2-1di",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Normal gradient is the negative reciprocal of the derivative at a point; a one-step MCQ where sign and reciprocal slips are the main risk.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-26",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-1di"
+   ],
+   "basis": "Three-step tangent equation for a cubic at a given x; routine but needs the point and gradient both.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Stationary points plus a sign-change test for a cubic; many stop at x-values, reducing marks.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q16",
+    "methods-2021-mc-q4",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Extrema on a closed interval need endpoint checks, a common omission for Year 11 students.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-29",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Show-that box surface area then minimise a cubic-root case; algebra load is moderate-high.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-1di"
+   ],
+   "basis": "Normal line at a point on a quadratic; same steps as the tangent item with a reciprocal gradient.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-31",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f",
+    "methods-2022-e2-2g",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Velocity and acceleration from displacement, then solving v=0; multi-part with a sign of acceleration at each time.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-32",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Profit from revenue and cost in an unfamiliar economic context, then a maximum via derivative.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-33",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g",
+    "methods-2023-mc-q5",
+    "methods-2024-mc-q10"
+   ],
+   "basis": "Show f' is always positive via a sum of squares; the meaning of no stationary points needs stating.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-34",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2023-e2-3d",
+    "methods-2023-mc-q5",
+    "methods-2024-mc-q15"
+   ],
+   "basis": "Stationary point of inflection needs the sign check on both sides; common confusion with max or min.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-35",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-e2-2aii",
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Vertex of a downward quadratic model; the MCQ distractors are reachable from common slips.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-36",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Single derivative evaluation at a point (3s^2 = 27). Judge B's same-skill evidence (derivative at a point, 73%) holds; the average-rate distractor (9) is the main trap, covered by 2019-mc-q3 (80%).",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-ad-37",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Rectangle perimeter minimisation with a reciprocal term; show-that step plus x squared equals 36.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-ad-38",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4",
+    "methods-2022-e2-2aii"
+   ],
+   "basis": "Maximum on a closed interval; the endpoints equal the same value, which can confuse the final choice.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-ad-c1",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Open-box volume maximisation with no working shown; students must set up and differentiate the cubic themselves.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Antiderivative of a quadratic with a constant term; the missing-constant distractor is the main trap.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-2",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Antiderivative of a two-term linear-derivative function, then constant from f(1) = 5, then evaluate at x = 2. Same skill as 2024-mc-q2 (81%), with two steps and a sign-prone linear term.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     76,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-an-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Power-rule integration of x^5; the x^6/5 slip is the common error.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Integrate 3x^2 - 2, fix c from (1, 4), then read the y-intercept. Two integration steps plus a trivial read-off; judge A's 60 is too low for this pattern.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     76,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-an-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Conceptual check that a family of antiderivatives differs only by a constant; the 2x^2 distractor is the trap.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-6",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Cubic antiderivative then constant from a point; routine three-mark sequence.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2022-mc-q11",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Position from velocity with an initial condition, then evaluation at t=3.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2023-e2-1b",
+    "methods-2023-mc-q5",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Stationary point gives a, then integrate and fit a point; four marks with two conditions.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-9",
+   "p": 91,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Integral of a constant; the answer 7x + c is near-automatic.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     92,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-10",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Negative-power integration; the sign and the reciprocal are where errors occur.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2023-mc-q6"
+   ],
+   "basis": "Fractional-power integration of root x; needs the exponent rule with 1/2 plus one.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-12",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Sum of a power and a negative power; the x^2/2 and -1/x terms both need integrating.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-13",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Identify f as the derivative of a given antiderivative; a direct differentiation.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q12",
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Expand then integrate; the expansion step is where most distractors come from.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Conceptual MCQ on why the constant of integration is needed. Judge A's cited evidence (2022-mc-q11, 66%) is the closest conceptual match; judge B's 2019-mc-q5 is computational and weak support. The distractors are fairly weak, so the estimate sits between the two.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-an-16",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Antiderivative of a quadratic-derivative with f(0) given; two steps with a simple constant.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-17",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2018-mc-q17",
+    "methods-2019-mc-q5",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Curve from gradient and point, then the minimum of a parabola; the minimum step is the hard part.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-18",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Position from velocity with x(0) = 2, then evaluate at t = 2 (answer 2 m). Single integration plus substitution, but the -4t term and sign errors at evaluation (distractor -2 m) lower it. Judge B's 68 holds with judge A's sign-error caution.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-an-19",
+   "p": 73,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Curve from gradient and point; one constant to find.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     76,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-20",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Integrating a negative power with a coefficient; the -12/x^4 distractor is common.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-21",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q12",
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11",
+    "methods-2024-mc-q4"
+   ],
+   "basis": "Divide first, then integrate; the division step is the main error source.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-22",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2018-mc-q17",
+    "methods-2022-mc-q19",
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Curve from gradient and point, then maximum at the vertex; needs the max value, not the x-value.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-23",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Constant acceleration gives v = at + v0 with a negative v0, then one evaluation (14 m/s). Judge B's 80 is slightly high given the sign trap; judge A's 65 is too low for a single-step result. Set between them.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-an-24",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Term-by-term integration with a constant; routine two-mark item.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-25",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Cubic antiderivative with fractional coefficient, then constant and f(3).",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     66,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-26",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2022-e2-1c",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Curve from a gradient and point, then the y-intercept; three marks.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     66,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2022-e2-2aii",
+    "methods-2022-e2-2g",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Height from velocity with initial height, then maximum via v=0; four steps.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-28",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Two-mark written item: the example antiderivatives are routine, but the explanation mark (derivative of a constant is zero) is where students lose marks. 2022-mc-q11 (66%) is the only conceptual match, so the expected mean score sits near it.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-an-29",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Negative-power integration of 2/x^2 plus a constant term, then a point to fix c.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-30",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q12",
+    "methods-2019-mc-q5",
+    "methods-2021-mc-q2",
+    "methods-2024-mc-q4"
+   ],
+   "basis": "Factorise and cancel before integrating; the cancellation step is the trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-31",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2022-e2-1c",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Find both k and the curve from two points; solving a linear equation for k.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-32",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Three-mark chain: two successive integrations, each needing an initial condition, then evaluation at t = 2. Written evidence from 2022-e2-2f (mean 0.9 of 2, about 45%) suggests the chain loses marks. Judge A's 35 is slightly low and judge B's 52 slightly high; set between them.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-an-33",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Two-mark written check: differentiate F and conclude F' = f. The differentiation is routine; the explanation of the conclusion is the only real risk. Cited evidence is the conceptual antiderivative item (66%), so the estimate sits between the judges' 70 and 84.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-an-34",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2024-mc-q4"
+   ],
+   "basis": "Two power-rule terms with fractional coefficients, answer x^4/2 - 3x^2/2 + c. The halving of the x^2 term is the common slip, and the distractor missing the divisor is plausible. 2020-mc-q3 (86%) supports the power-rule core, and 2024-mc-q4 (70%) supports the multi-part integration load.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     74,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-an-35",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Integrate 8x^3 to 2x^4, fix c from (0, 5), then evaluate at x = 1 (answer 7). Three short steps with simple powers, so the estimate is in the upper band. Judge B's 80 is slightly high; judge A's 65 is too low.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-an-36",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2022-mc-q11",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Position from velocity with x(0)=0, then evaluate at t=3.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-37",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Cubic antiderivative then a constant from f(-1); negative input adds sign risk.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-an-38",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Volume from a rate with decimal coefficients, then evaluation at t=10.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     64,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-an-c1",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Cubic antiderivative and constant from f(1); a one-mark answer with no working shown.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     66,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-challenge-1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q2",
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Parametric discriminant for two distinct real roots (-2 < k < 2 with k not 0). Closest skill match is 2019-mc-q2 (59%) for values of k giving two real solutions; the parametric discriminant items at 32% (2017-mc-q7) show how hard the family is. The k not 0 requirement is a known trap, so the estimate sits below 2019-mc-q2 and above judge A's 30.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-methods12-challenge-2",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2020-mc-q10",
+    "methods-2021-mc-q2",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Quadratic in 2^x by substitution; students often give only one of the two solutions.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-challenge-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Inverse evaluation by solving f(x)=9; the distractor 730 is f(9), a common confusion.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-challenge-4",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Maximum of a reflected and shifted cosine; the negative coefficient flips the extremum.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-challenge-5",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11",
+    "methods-2021-mc-q15",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Conditional probability over a reduced sample space of eleven outcomes; the 1/6 distractor is common.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-challenge-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q17",
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Permutations with repeated letters, 5!/2!; the no-repeat answer 120 is the common trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

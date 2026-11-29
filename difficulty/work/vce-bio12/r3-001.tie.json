@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "id": "vce-bio12-pe-c1",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "biology-2023-mc-q5",
+        "biology-2021-mc-q12"
+      ],
+      "basis": "Tie-break: prokaryote recognition has no close pack item. Judge a (78, low) and judge b (65, medium) both lean on the wrong evidence: b cites nucleic-acid items from another area. Same-area cell-structure MCQs average about 70-74%, and the cellulose and internal-membrane distractors are recognisable, so 70."
+    },
+    {
+      "id": "bio12a1-pm-2",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "biology-2021-e1-q1a"
+      ],
+      "basis": "Tie-break: standard recall of amphipathic phospholipids. Judge b (70) penalises a tail-hydrophilic reversal distractor too heavily, and judge a (85, low) gives no evidence. Only area-level evidence exists (membrane transport), so medium; the other distractors are weak, so 80."
+    },
+    {
+      "id": "bio12a1-pm-12",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "biology-2021-e1-q1a"
+      ],
+      "basis": "Tie-break: the fused-cell fluorescence option is the only one showing movement; the other options show structure or irrelevant lipid features. No pack item tests protein mobility, so area-level medium only. Midpoint of 72 and 55, leaning to the clear distractors, gives 70."
+    },
+    {
+      "id": "bio12a1-pm-17",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "biology-2021-e1-q1a"
+      ],
+      "basis": "Tie-break: kinetic-energy explanation of fluidity requires particle-level reasoning, and the cholesterol-melts distractor is tempting. Judge b (60) is closer to the tempting-distractor risk than judge a (75, low, no evidence), so 70 with area-level medium confidence."
+    }
+  ]
+}

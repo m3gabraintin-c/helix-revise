@@ -1,0 +1,717 @@
+{
+ "course": "vce-english34",
+ "course_name": "English and EAL (VCE · Units 3 & 4)",
+ "pack": "english",
+ "questions": [
+  {
+   "id": "vce-english34-my-brilliant-career-qc1",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "Link “This was life—my life—my career, my brilliant career!” (Chapter 5) with “I am only one of yourselves…” (final chapter). How has the meaning of Sybylla's ‘career’ changed?",
+   "model_answer": "In Chapter 5 ‘brilliant career’ is bitter irony: her ambitions are crushed by drudgery and drought. At the end she still has no career in the usual sense, but she claims a voice and an identity with ordinary bush people. The novel itself, her outspoken account, becomes the ‘career’ that society denied her.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i1",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Why does Sybylla's family move from Bruggabrong to Possum Gully?",
+   "options": [
+    "Her father's financial ruin pushes them into a hard life on a small dairy farm",
+    "Her mother inherits land there",
+    "Her grandmother orders them to move",
+    "Her father takes a job as a teacher"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i2",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Where does Sybylla have her happiest time in the novel?",
+   "options": [
+    "As a governess at Barney's Gap",
+    "At Possum Gully during the drought",
+    "At school in Goulburn",
+    "At her grandmother's home, Caddagat"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i3",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Why is Sybylla sent to work for the M'Swat family?",
+   "options": [
+    "To learn to keep house before marriage",
+    "Because her grandmother wants her to meet a husband",
+    "To pay off a debt her father owes",
+    "To teach at the local school"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i4",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "How does the novel end?",
+   "options": [
+    "Sybylla marries Harold and moves to Five-Bob Downs",
+    "Sybylla becomes a famous actress in Sydney",
+    "Sybylla refuses Harold Beecham and stays at Possum Gully, writing her story",
+    "Sybylla marries Frank Hawden"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i5",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "Why does Sybylla refuse to marry Harold Beecham?",
+   "model_answer": "She fears marriage would trap her and end her ambitions; she feels she is not suited to be a conventional wife; and she believes she would make Harold unhappy. Her refusal is an assertion of independence, even though it leaves her future uncertain.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i6",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "How does Franklin present the bush in My Brilliant Career?",
+   "model_answer": "Ambivalently. The bush is a source of beauty, pride and national identity (as in the final chapter), but it is also a place of drought, poverty and endless labour that crushes ambition, especially for women.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i7",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "How does Sybylla's plainness affect her view of herself and her prospects?",
+   "model_answer": "She believes she is ugly, which makes her insecure and defensive. Her family treat beauty as a woman's main asset in the marriage market, so her plainness makes her feel worthless and fuels her bitterness about women's value being judged by appearance.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-ic1",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "Why does Sybylla finally refuse Harold Beecham, and is her refusal a victory or a loss?",
+   "model_answer": "She sees marriage as a trap that is unfair to women, doubts she could make him happy, and wants freedom and a life of her own mind. It is both: she keeps her independence and integrity, but she returns to hardship and loneliness, and the novel lets readers feel the cost of that choice in a society that offers women few alternatives.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c1",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "Who narrates My Brilliant Career?",
+   "options": [
+    "An omniscient third-person narrator",
+    "Harold Beecham",
+    "Sybylla's grandmother, through letters",
+    "Sybylla Melvyn, in the first person"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c2",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "The title 'My Brilliant Career' is best described as:",
+   "options": [
+    "Literal, because Sybylla becomes famous",
+    "A reference to Harold's success",
+    "A metaphor for the Australian landscape",
+    "Ironic, because Sybylla's life seems to offer no career at all"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c3",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "Sybylla tells the reader 'This is not a romance'. What does this do?",
+   "options": [
+    "It reveals the ending of the novel",
+    "It introduces Harold as the hero",
+    "It challenges readers' expectations of a conventional romantic ending",
+    "It explains the setting of Possum Gully"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c4",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Structure, style and techniques",
+   "type": "written",
+   "prompt": "How does Franklin's use of sarcasm and humour shape our view of Sybylla?",
+   "model_answer": "Sybylla's sarcasm ('sweet thought!') and self-mockery make her lively and rebellious, and they expose the absurdity of the expectations placed on her. The humour also hides pain: her jokes about being ugly or unmarriageable reveal insecurity.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c5",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Structure, style and techniques",
+   "type": "written",
+   "prompt": "What is the effect of the novel's dashes and exclamations, as in 'my career, my brilliant career!'?",
+   "model_answer": "They create an urgent, spoken voice full of emotion, as if Sybylla is talking directly to us. They convey frustration, despair and passion, and make the novel feel like a confession rather than a polished story.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-cc1",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "Franklin's narrator addresses readers directly and repeatedly undercuts romantic expectations. The main effect is to:",
+   "options": [
+    "Present the novel as an anti-romance and align readers with Sybylla's frank, ironic view of women's lives",
+    "Present the novel as a traditional romance, so that readers expect Sybylla to marry for love",
+    "Hide Sybylla's opinions behind an objective narrator, so that readers judge her for themselves",
+    "Show that Sybylla is an unreliable narrator whose account of the bush cannot be trusted"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-e1",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Practice essays",
+   "type": "multipart",
+   "title": "Essay: Sybylla's independence",
+   "stem": "Sybylla's fierce independence is both her greatest strength and the cause of her unhappiness. Discuss.",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Plan your essay: write a contention and three topic sentences.",
+     "marks": 3,
+     "answer": "Franklin presents Sybylla's independence as her defining strength, the source of her honesty, ambition and refusal to be traded in marriage, but in a society with few choices for women it also isolates her and leaves her unfulfilled."
+    },
+    {
+     "label": "b",
+     "question": "Write an analytical essay on this topic (about 800–1000 words in the exam).",
+     "marks": 10,
+     "answer": "A full essay with an introduction that sets out the contention, three body paragraphs that each develop one part of the argument with embedded evidence and analysis of the author's choices, and a conclusion."
+    }
+   ],
+   "marks": 13
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-e2",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Practice essays",
+   "type": "multipart",
+   "title": "Essay plan: the limits placed on women",
+   "stem": "How does Franklin present the limits placed on women in rural Australia?",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Plan your essay: write a contention and three topic sentences.",
+     "marks": 3,
+     "answer": "Franklin presents women's lives in rural Australia as narrowly confined by marriage, appearance and labour, and uses Sybylla's rebellious voice to expose and protest these limits."
+    }
+   ],
+   "marks": 3
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-ec1",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Practice essays",
+   "type": "written",
+   "prompt": "Harder topic: ‘Sybylla's greatest enemy is herself.’ Do you agree? Write a contention and three topic sentences.",
+   "model_answer": "Contention: Sybylla's self-doubt and restlessness shape her choices, but Franklin shows that her inner conflict grows from the narrow roles her society allows women. (1) Her contempt for her own looks and moods leads her to push away those who care for her. (2) Yet poverty, drought and class trap her at Possum Gully and Barney's Gap, not her personality. (3) Her refusal of marriage is presented as resistance to a social system rather than self-sabotage.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-q1",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Ribbon, bell, emerald, stamp.” — Where does this list appear, and what is its effect?",
+   "model_answer": "In Chapter 1, as the narrator recalls things that once existed on the island. The plain list of ordinary objects shows how many small things have been lost, and how each loss is treated as simply a fact.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-q2",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“My favorite story was the one about “perfume,” a clear liquid in a small glass bottle.” — What does this show about the narrator's childhood?",
+   "model_answer": "From Chapter 1: as a child, the narrator heard stories from her mother about things that had disappeared. Perfume survives only as a story, and the narrator has to imagine what it was.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-q3",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Memories are a lot tougher than you might think. Just like the hearts that hold them.” — What idea about memory does this express?",
+   "model_answer": "That memory is resilient: even when objects are taken away, something of them may survive in people's hearts. It offers hope against the regime's attempt to erase the past.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-q4",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“But as things got thinner, more full of holes, our hearts got thinner, too, diluted somehow.” — How does this line connect objects and identity?",
+   "model_answer": "The narrator suggests that as the island loses things, the people lose part of themselves: their inner lives become thinner and emptier along with their world.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-q5",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“I have to make do with a hollow heart full of holes.” — What does this suggest about the narrator by this stage?",
+   "model_answer": "The narrator accepts her own emptiness. The disappearances have hollowed out her inner life, and she resigns herself to it rather than resisting.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-q6",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“When you lost your voice, you lost the ability to make sense of yourself.” — How does this line from the novel-within-the-novel relate to the main story?",
+   "model_answer": "The narrator's own novel is about a typist who loses her voice. The idea that losing your voice means losing your sense of self mirrors the islanders, who lose words, objects and memories and with them their identities.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-qc1",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "The novel contains both “Memories are a lot tougher than you might think. Just like the hearts that hold them.” and “I have to make do with a hollow heart full of holes.” How do the two lines work against each other?",
+   "model_answer": "The first offers hope: memory survives in the heart even when objects vanish. The second shows the narrator's resignation as disappearances empty her. Together they set up the novel's central tension between resilience and erosion, leaving the reader to ask whether memory can survive when the people who hold it give up.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-i1",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "What happens on the island when something 'disappears'?",
+   "options": [
+    "The object becomes invisible but people still remember it",
+    "The Memory Police physically steal every example overnight",
+    "People lose their memory and feeling for it, and get rid of any remaining examples",
+    "The object is moved to another island"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-i2",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Why does the narrator hide R in a secret room in her house?",
+   "options": [
+    "He has committed a crime against the island's mayor",
+    "He is one of the few people who keep their memories, so the Memory Police would take him",
+    "He is too ill to live alone",
+    "He wants to finish writing his own novel in secret"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-i3",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "What is the narrator's own profession?",
+   "options": [
+    "Sculptor",
+    "Ferry mechanic",
+    "Teacher of typing",
+    "Novelist"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-i4",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Which genre best describes The Memory Police?",
+   "options": [
+    "Historical romance",
+    "Detective fiction",
+    "Dystopian fiction",
+    "Comic satire"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-i5",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "How does Ogawa present the Memory Police as a form of power?",
+   "model_answer": "They enforce the disappearances, searching houses and taking away anyone who remembers. Their power works through fear and through people's willingness to accept losses, so control comes as much from compliance as from force.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-i6",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "Why is the narrator's relationship with the old man important?",
+   "model_answer": "The old man is a steady, gentle companion who helps her hide R. Their friendship shows kindness and care surviving under oppression, and it gives the novel much of its emotional warmth.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-i7",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "What does the ending suggest about memory and identity?",
+   "model_answer": "As the disappearances spread to parts of people's bodies, the narrator gradually fades away completely, while R, who remembers, leaves his hiding place. The ending suggests that without memory a person cannot survive, but that memory itself, held by someone, endures.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-ic1",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "Why does the narrator not resist the disappearances as R does? What might Ogawa suggest through this?",
+   "model_answer": "Unlike R, she loses the memories themselves, so she cannot miss what has gone. The regime makes each loss feel normal, and she adapts to survive. Ogawa seems more interested in quiet complicity and adaptation under authoritarian control than in heroic rebellion, yet the narrator's hiding of R and her writing are small, real acts of resistance.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-c1",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "The novel is narrated by:",
+   "options": [
+    "An unnamed first-person narrator",
+    "R, in the third person",
+    "The Memory Police, in reports",
+    "An all-knowing narrator who explains the regime"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-c2",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "The story of the typist who loses her voice is an example of:",
+   "options": [
+    "A flashback to the narrator's childhood",
+    "A dream sequence",
+    "A story within a story (embedded narrative)",
+    "An epilogue"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-c3",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "Ogawa describes terrible events in a calm, understated way. What effect does this have?",
+   "options": [
+    "It makes the losses feel normalised, which is more unsettling",
+    "It makes the novel comic",
+    "It shows that the events are not important",
+    "It reveals the narrator is lying"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-c4",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Structure, style and techniques",
+   "type": "written",
+   "prompt": "How does Ogawa use the setting of an unnamed island?",
+   "model_answer": "The island is isolated and unnamed, so it feels both specific and universal. Its isolation means there is no escape and no outside help, which intensifies the sense of control, and its vagueness lets readers apply the story to many societies.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-c5",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Structure, style and techniques",
+   "type": "written",
+   "prompt": "Why might Ogawa have chosen not to explain why the disappearances happen?",
+   "model_answer": "Leaving the cause unexplained makes the regime feel arbitrary and absolute, like a natural law the characters cannot question. It shifts the focus from politics to the experience of loss, and invites readers to bring their own interpretations.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-cc1",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "The narrator and the island are never named, and other characters are known only by an initial or a role (R, the old man). The main effect is to:",
+   "options": [
+    "Hide the setting, so that the final chapters can reveal it in a twist ending",
+    "Make the book easier to translate by avoiding Japanese names and places",
+    "Make the story feel like an allegory of any society under surveillance, and mirror the loss of identity",
+    "Show that the narrator is lying about who she is and where she lives"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-memory-police-e1",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Practice essays",
+   "type": "multipart",
+   "title": "Essay: losing memories means losing oneself",
+   "stem": "In The Memory Police, Ogawa suggests that losing our memories means losing ourselves. Discuss.",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Plan your essay: write a contention and three topic sentences.",
+     "marks": 3,
+     "answer": "Ogawa presents memory as the foundation of identity, so that each disappearance hollows out the islanders, yet she also suggests that memory can survive in hearts, stories and relationships even when the self is lost."
+    },
+    {
+     "label": "b",
+     "question": "Write an analytical essay on this topic (about 800–1000 words in the exam).",
+     "marks": 10,
+     "answer": "A full essay with an introduction that sets out the contention, three body paragraphs that each develop one part of the argument with embedded evidence and analysis of the author's choices, and a conclusion."
+    }
+   ],
+   "marks": 13
+  },
+  {
+   "id": "vce-english34-memory-police-e2",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Practice essays",
+   "type": "multipart",
+   "title": "Essay plan: the novel within the novel",
+   "stem": "How does the story of the typist who loses her voice deepen the ideas of The Memory Police?",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Plan your essay: write a contention and three topic sentences.",
+     "marks": 3,
+     "answer": "Ogawa uses the embedded story of the typist to mirror and intensify the main narrative, exploring how control, silence and confinement destroy identity, and how writing itself can be both resistance and loss."
+    }
+   ],
+   "marks": 3
+  },
+  {
+   "id": "vce-english34-memory-police-ec1",
+   "topic": "The Memory Police (Yoko Ogawa)",
+   "subtopic": "Practice essays",
+   "type": "written",
+   "prompt": "Harder topic: ‘The Memory Police suggests that resistance is futile.’ Discuss. Write a contention and three topic sentences.",
+   "model_answer": "Contention: the narrator's fate is bleak, but Ogawa suggests that quiet resistance matters even when it cannot defeat the regime. (1) The disappearances seem unstoppable, and the narrator herself finally vanishes. (2) Yet R survives, and objects and memories hidden in the secret room keep the past alive. (3) The novel-within-the-novel shows writing as a way of preserving a self, so the act of telling is a form of resistance.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-q1",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“But God withheld the flood.” — What is Westover describing in Chapter 9, and what is the effect of this short sentence?",
+   "model_answer": "The family's preparation for the end of the world at the new millennium (Y2K), which her father was certain would bring disaster. When nothing happens, the short, flat sentence deflates his prophecy.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-q2",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“I’m not driving faster than our angels can fly.” — Who says this, when, and what does it reveal?",
+   "model_answer": "Tara's father, in Chapter 10, while driving dangerously through the night. He trusts that faith will protect the family, which reveals his reckless certainty and the danger it puts his children in.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-q3",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“The skill I was learning was a crucial one, the patience to read things I could not yet understand.” — What does this show about Tara's self-education?",
+   "model_answer": "As she teaches herself at home, Tara realises that persevering with difficult texts, even before she understands them, is the key skill behind learning.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-q4",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Curiosity is a luxury for the financially secure.” — What is Westover suggesting?",
+   "model_answer": "That poverty limits learning: when you are struggling to survive, you cannot afford to wonder and explore. It reflects her early years at university, when money worries crowded out everything else.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-q5",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“I began to experience the most powerful advantage of money: the ability to think of things besides money.” — What changes for Tara here?",
+   "model_answer": "Once she has some financial support at university, she is no longer consumed by worry about money and can focus on learning.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-q6",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“My life was narrated for me by others. Their voices were forceful, emphatic, absolute. It had never occurred to me that my voice might be as strong as theirs.” — What realisation does this express?",
+   "model_answer": "Tara realises that others, especially her father, had defined her story and her identity, and that she has the right to interpret her own life.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-q7",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“I am not the child my father raised, but he is the father who raised her.” — What does this line suggest about Tara's identity?",
+   "model_answer": "She has changed so much that she is no longer the child her father shaped, yet she cannot deny that he raised that child. It expresses both separation from her family and an inescapable connection to it.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-q8",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“You could call this selfhood many things. Transformation. Metamorphosis. Falsity. Betrayal. I call it an education.” — Where does this come, and how does it sum up the memoir?",
+   "model_answer": "In the memoir's final lines. Tara acknowledges that her family might see her change as betrayal, but she names it education: the making of a new self.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-qc1",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "Link “My life was narrated for me by others…” with the memoir's final words, “…I call it an education.” How does Westover's relationship with her own story change?",
+   "model_answer": "At first others, especially her father, define her identity with forceful, absolute voices. By the end she names her own transformation, choosing ‘education’ over the family's words such as ‘betrayal’. She moves from being narrated to narrating, and the memoir itself is the proof.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-i1",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Why did Tara not attend school as a child?",
+   "options": [
+    "Her father distrusted the government and public education",
+    "There was no school near Buck's Peak",
+    "She was too ill to attend",
+    "Her mother taught at a private school she could not afford"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-i2",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Which family member encouraged Tara to go to college?",
+   "options": [
+    "Her brother Tyler",
+    "Her brother Shawn",
+    "Her father",
+    "Her grandmother on the farm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-i3",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Where did Tara go to university first?",
+   "options": [
+    "Brigham Young University",
+    "Harvard",
+    "Cambridge",
+    "Yale"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-i4",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "What is the main source of conflict between Tara and her parents later in the memoir?",
+   "options": [
+    "Her decision to become a doctor",
+    "Her marriage to a man they disliked",
+    "Her choice to sell the family scrapyard",
+    "Her refusal to accept their version of events, especially about her brother Shawn's violence"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-i5",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "How does Westover present the relationship between education and family loyalty?",
+   "model_answer": "As a painful conflict. Education teaches Tara to question her father's beliefs and to trust her own memories, but doing so is seen by her family as betrayal. She gains a new self but loses much of her family.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-i6",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "Why is memory such an important idea in Educated?",
+   "model_answer": "Westover repeatedly questions her own memories and compares them with her siblings' accounts, sometimes in footnotes. She shows that memory is unreliable and that owning your memories is part of owning your identity, especially when your family insists on a different story.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-i7",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "How does Westover present her father?",
+   "model_answer": "With complexity. He is dangerous, controlling and possibly unwell, putting his children in harm's way through his beliefs; yet he is also charismatic and loving in his way. Westover tries to understand him rather than simply condemn him.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-ic1",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "Westover writes about her father with both criticism and love. Why does the memoir resist presenting him simply as a villain?",
+   "model_answer": "She shows his fear, his beliefs and his skill, and she comes to consider whether mental illness shaped his behaviour, so he is complex rather than evil. Her line that he is ‘the father who raised her’ keeps the bond alive. This complexity makes her break from her family more painful and more convincing.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-c1",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "Educated is best described as:",
+   "options": [
+    "A novel based on real events",
+    "A biography of Tara's father",
+    "A memoir",
+    "A collection of essays"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

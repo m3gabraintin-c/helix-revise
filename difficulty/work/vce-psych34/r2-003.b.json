@@ -1,0 +1,546 @@
+{
+ "items": [
+  {
+   "id": "psych34a2-cur-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q26"
+   ],
+   "basis": "Basic definition of a 24-hour cycle, very accessible; only a 4-option recall item."
+  },
+  {
+   "id": "psych34a2-cur-2",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q28"
+   ],
+   "basis": "SCN as master clock is core recall; light-cue distractors are plausible but manageable."
+  },
+  {
+   "id": "psych34a2-cur-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q33"
+   ],
+   "basis": "Melatonin role recall with hormone-versus-neurotransmitter style distractors."
+  },
+  {
+   "id": "psych34a2-cur-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q22"
+   ],
+   "basis": "Requires separating ultradian from circadian cycles; example recognition within sleep stages."
+  },
+  {
+   "id": "psych34a2-cur-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q17"
+   ],
+   "basis": "Shift-work circadian misalignment; a related 2024 shift-work item was answered by only 19 percent."
+  },
+  {
+   "id": "psych34a2-cur-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5a"
+   ],
+   "basis": "Four-mark distinction with two examples; students often give one-sided or thin contrasts."
+  },
+  {
+   "id": "psych34a2-cur-7",
+   "p": 47,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-5b"
+   ],
+   "basis": "Same SCN and melatonin mechanism tested in a 3-mark written item that scored 47 percent."
+  },
+  {
+   "id": "psych34a2-cur-8",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-5e"
+   ],
+   "basis": "Jet lag versus shiftwork explanation; close match to a 2-mark item averaging 65 percent, extended to 3 marks."
+  },
+  {
+   "id": "vce-psych34-cr-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q26"
+   ],
+   "basis": "Requires knowing ultradian cycles recur during sleep; moderate recall with timing-based distractors."
+  },
+  {
+   "id": "psych34a2-sal-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q23"
+   ],
+   "basis": "Infant sleep pattern comparison; a related REM item had a common misattribution error."
+  },
+  {
+   "id": "psych34a2-sal-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q26"
+   ],
+   "basis": "Age-related change in sleep stage proportions; graph-based reasoning raises demand slightly."
+  },
+  {
+   "id": "psych34a2-sal-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q23"
+   ],
+   "basis": "Adolescent late-shift sleep timing linked to circadian phase; plausible distractors about sleep pressure."
+  },
+  {
+   "id": "psych34a2-sal-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q36"
+   ],
+   "basis": "Recall of typical adult sleep duration; numeric options are close together."
+  },
+  {
+   "id": "psych34a2-sal-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q24"
+   ],
+   "basis": "Requires reading REM proportion across lifespan; a comparable graph item scored 36 percent."
+  },
+  {
+   "id": "psych34a2-sal-6",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-e2-4d"
+   ],
+   "basis": "Two newborn-versus-adult differences; matches a 4-mark comparison item averaging about 52 percent, scaled to 2 marks."
+  },
+  {
+   "id": "psych34a2-sal-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6a"
+   ],
+   "basis": "Applied school-start explanation linking adolescent sleep-wake timing; multi-step reasoning."
+  },
+  {
+   "id": "psych34a2-sal-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-7a"
+   ],
+   "basis": "Two older-adult sleep changes linked to daytime function; a related 4-mark item averaged 43 percent."
+  },
+  {
+   "id": "vce-psych34-sl-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q23"
+   ],
+   "basis": "Adolescent delayed sleep onset tied to circadian shift; common misreading as simple habit."
+  },
+  {
+   "id": "psych34a3-sd-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q22"
+   ],
+   "basis": "Microsleep definition is a recall item; close distractors on sleep stages add some demand."
+  },
+  {
+   "id": "psych34a3-sd-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q26"
+   ],
+   "basis": "Direction of reaction-time effect after 24 hours awake; linked BAC-equivalence item averaged 72 percent."
+  },
+  {
+   "id": "psych34a3-sd-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q25"
+   ],
+   "basis": "Affective effect of sleep loss; a related prediction item averaged 51 percent, with mispairing errors."
+  },
+  {
+   "id": "psych34a3-sd-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q25"
+   ],
+   "basis": "Total versus partial deprivation definition statement; conceptual distinction is easily confused."
+  },
+  {
+   "id": "psych34a3-sd-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q26"
+   ],
+   "basis": "Five-hour nights producing concentration and error effects; recognisable cognitive symptoms."
+  },
+  {
+   "id": "psych34a3-sd-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7ei"
+   ],
+   "basis": "Define total deprivation and contrast with partial using examples; definition plus two distinct examples."
+  },
+  {
+   "id": "psych34a3-sd-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q26"
+   ],
+   "basis": "Four-mark application to a truck driver linking wakefulness to BAC and cognition; multi-step with context."
+  },
+  {
+   "id": "psych34a3-sd-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7eii"
+   ],
+   "basis": "Evaluate a claim using two effects; requires judgement that sleep debt cannot be fully repaid."
+  },
+  {
+   "id": "vce-psych34-sd-c1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q26"
+   ],
+   "basis": "Same 17-hours-awake versus blood alcohol equivalence skill; numeric distractors are close."
+  },
+  {
+   "id": "psych34a3-crsd-1",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-mc-q23"
+   ],
+   "basis": "Characterising a delayed sleep phase disorder; same disorder family as a 57 percent item."
+  },
+  {
+   "id": "psych34a3-crsd-2",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-5d"
+   ],
+   "basis": "Morning bright light to advance the sleep-wake cycle; matches a bright-light item averaging 40 percent, but MCQ is easier to score."
+  },
+  {
+   "id": "psych34a3-crsd-3",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q17"
+   ],
+   "basis": "Shift-work fatigue description; a closely related shift-work item scored only 19 percent."
+  },
+  {
+   "id": "psych34a3-crsd-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5b"
+   ],
+   "basis": "Melatonin mechanism for circadian disorder; same skill as a 3-mark written item averaging 47 percent."
+  },
+  {
+   "id": "psych34a3-crsd-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5e"
+   ],
+   "basis": "Jet lag effects and recovery time; a related jet lag item averaged 65 percent."
+  },
+  {
+   "id": "psych34a3-crsd-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-3"
+   ],
+   "basis": "Describe DSPD and one functional effect for a teenager; the related DSPS item averaged 54 percent of 5 marks."
+  },
+  {
+   "id": "psych34a3-crsd-7",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-3"
+   ],
+   "basis": "Outline two treatments for DSPD, each with mechanism; same skill as a 5-mark item averaging 54 percent."
+  },
+  {
+   "id": "psych34a3-crsd-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Zeitgeber-based explanation of day-to-night shift sleep difficulty; matches a 3-mark zeitgeber item at 57 percent."
+  },
+  {
+   "id": "vce-psych34-cd-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5d"
+   ],
+   "basis": "Timing of bright light therapy for delayed sleep; a related bright light item averaged 40 percent."
+  },
+  {
+   "id": "psych34a3-shz-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q17"
+   ],
+   "basis": "Zeitgeber definition recall; the related 2024 item had distractors that caught many students."
+  },
+  {
+   "id": "psych34a3-shz-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q17"
+   ],
+   "basis": "Identifying a good sleep hygiene practice; misconceptions about hygiene cause errors."
+  },
+  {
+   "id": "psych34a3-shz-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q21"
+   ],
+   "basis": "Light as strongest zeitgeber; distractors such as eating patterns caught many students at 38 percent."
+  },
+  {
+   "id": "psych34a3-shz-4",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Blue light from a phone delaying sleep; same blue-light zeitgeber skill averaged 57 percent on 3 marks."
+  },
+  {
+   "id": "psych34a3-shz-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6b"
+   ],
+   "basis": "Evaluating a sleep-onset-latency result as support for a programme; interpretation of data."
+  },
+  {
+   "id": "psych34a3-shz-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q21"
+   ],
+   "basis": "Define sleep hygiene and give two practices; recall with two specific examples."
+  },
+  {
+   "id": "psych34a3-shz-7",
+   "p": 57,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Light as zeitgeber regulating circadian rhythm; same skill as a 3-mark item averaging 57 percent."
+  },
+  {
+   "id": "psych34a3-shz-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Weekend circadian drift and Monday effects, using zeitgeber concepts across 4 marks; multi-step application."
+  },
+  {
+   "id": "vce-psych34-sh-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6b"
+   ],
+   "basis": "Blue-light screen mechanism for delayed sleep; a related blue-light item averaged 50 percent."
+  },
+  {
+   "id": "psych34a3-mw-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Definition of mental wellbeing from a key-knowledge item averaging 88 percent."
+  },
+  {
+   "id": "psych34a3-mw-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Placing a well-functioning person on the continuum; a related continuum item averaged 45 percent."
+  },
+  {
+   "id": "psych34a3-mw-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q41"
+   ],
+   "basis": "Distinguishing a mental health problem from a disorder; a related item averaged 50 percent."
+  },
+  {
+   "id": "psych34a3-mw-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Classifying a temporary sad response; a related adaptive-versus-maladaptive item averaged 28 percent."
+  },
+  {
+   "id": "psych34a3-mw-5",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Continuum versus all-or-nothing reasoning; same skill as an item at 45 percent with common error of treating disorder as binary."
+  },
+  {
+   "id": "psych34a3-mw-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Describe the continuum and why position changes; a related 3-mark item averaged 73 percent."
+  },
+  {
+   "id": "psych34a3-mw-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Contrast wellbeing and illness with examples; a related 3-mark healthy-person item averaged 73 percent."
+  },
+  {
+   "id": "psych34a3-mw-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6b"
+   ],
+   "basis": "Apply continuum to a scenario of job loss and isolation; context-specific application with 3 marks."
+  },
+  {
+   "id": "vce-psych34-mw-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42",
+    "psychology-2022-mc-q42"
+   ],
+   "basis": "Continuum statement with a common all-or-nothing misconception; related items ranged from 45 to 71 percent."
+  },
+  {
+   "id": "psych34a3-sew-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q11"
+   ],
+   "basis": "Holistic definition of SEWB; a related First Nations concept item averaged 77 percent."
+  },
+  {
+   "id": "psych34a3-sew-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q11"
+   ],
+   "basis": "Connection to Country as a SEWB support; concept recognition, moderately accessible."
+  },
+  {
+   "id": "psych34a3-sew-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q11"
+   ],
+   "basis": "Contrast of SEWB with a biomedical approach; requires conceptual comparison of two frameworks."
+  },
+  {
+   "id": "psych34a3-sew-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Social determinants negatively affecting SEWB; the related family-ties item averaged 45 percent on 2 marks."
+  },
+  {
+   "id": "psych34a3-sew-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8a"
+   ],
+   "basis": "Recognise kinship as a SEWB dimension; a related kinship item averaged 25 percent on 2 marks."
+  },
+  {
+   "id": "psych34a3-sew-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-8a",
+    "psychology-2024-e2-8b"
+   ],
+   "basis": "Describe SEWB and name two interrelated dimensions; same skill as written SEWB items averaging 25 to 43 percent."
+  }
+ ]
+}

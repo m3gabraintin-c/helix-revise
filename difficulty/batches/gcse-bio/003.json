@@ -1,0 +1,793 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "g04-syn-2",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "mcq",
+   "prompt": "In a reflex arc, which structure carries impulses from the spinal cord to an effector?",
+   "options": [
+    "Sensory neurone",
+    "Relay neurone",
+    "Motor neurone",
+    "Receptor"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g04-syn-3",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "mcq",
+   "prompt": "Why do nerve impulses travel in only one direction across a synapse?",
+   "options": [
+    "The gap is too wide for impulses to go backwards",
+    "Hormones block the return signal",
+    "The impulse changes into an electrical signal",
+    "Neurotransmitter is released from only one side and receptors are only on the other side"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g04-syn-4",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "mcq",
+   "prompt": "A person touches a hot pan and pulls their hand away before feeling pain. Which is the effector?",
+   "options": [
+    "The relay neurone in the spinal cord",
+    "The muscle in the arm",
+    "Temperature receptors in the skin",
+    "The sensory neurone"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g04-syn-5",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "mcq",
+   "prompt": "Which statement about reflex actions is correct?",
+   "options": [
+    "They only involve the brain",
+    "They are slow because they need conscious decisions",
+    "They are automatic and rapid",
+    "They are learned through practice"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g04-syn-6",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "written",
+   "prompt": "Describe how an impulse is transmitted across a synapse. (3 marks)",
+   "model_answer": "Neurotransmitter is released from the first neurone (vesicles at the end of the axon); it diffuses across the gap; it binds to receptors on the next neurone, which triggers a new electrical impulse.",
+   "marks": 3
+  },
+  {
+   "id": "g04-syn-7",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "written",
+   "prompt": "A knee-jerk reflex test is used by doctors. Explain why a reflex response is faster than a voluntary response. (2 marks)",
+   "model_answer": "The reflex pathway is short and uses few neurones/synapses; the impulse goes via a relay neurone in the spinal cord and does not pass through the conscious part of the brain, so no time is spent deciding.",
+   "marks": 2
+  },
+  {
+   "id": "g04-syn-8",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "written",
+   "prompt": "Give the sequence of structures an impulse passes through in a reflex arc, starting with the stimulus. (3 marks)",
+   "model_answer": "Stimulus; receptor; sensory neurone; (synapse); relay neurone in the CNS/spinal cord; (synapse); motor neurone; effector (muscle or gland); response.",
+   "marks": 3
+  },
+  {
+   "id": "brn-1",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "mcq",
+   "prompt": "Which part of the brain controls balance and coordinates movement?",
+   "options": [
+    "Cerebrum",
+    "Cerebellum",
+    "Medulla oblongata",
+    "Hypothalamus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "brn-2",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "mcq",
+   "prompt": "Which part of the brain controls breathing and heart rate?",
+   "options": [
+    "Cerebrum",
+    "Cerebellum",
+    "Medulla oblongata",
+    "Pituitary"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "brn-3",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "mcq",
+   "prompt": "Which technique uses a strong magnetic field to produce detailed images of the brain?",
+   "options": [
+    "CT scan",
+    "MRI scan",
+    "X-ray",
+    "PET scan"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "brn-4",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "written",
+   "prompt": "Give two reasons why treating brain damage is difficult.",
+   "model_answer": "Neurones do not regenerate easily; the brain is complex and well protected by the skull; treatments can damage other areas; drugs struggle to cross the blood-brain barrier.",
+   "marks": 1
+  },
+  {
+   "id": "g04-brn-1",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "mcq",
+   "prompt": "Which part of the brain is responsible for memory, language and consciousness?",
+   "options": [
+    "Cerebellum",
+    "Medulla oblongata",
+    "Spinal cord",
+    "Cerebral cortex"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g04-brn-2",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "mcq",
+   "prompt": "Why is the surface of the cerebral cortex highly folded?",
+   "options": [
+    "To allow faster blood flow",
+    "To make the brain lighter",
+    "To protect it from the skull",
+    "To increase the surface area so there is more room for neurones"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g04-brn-3",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "mcq",
+   "prompt": "A patient has a stroke that damages the cerebellum. Which symptom is most likely?",
+   "options": [
+    "Loss of the ability to see colour",
+    "Loss of the ability to speak",
+    "Stopped breathing",
+    "Poor balance and uncoordinated movement"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g04-brn-4",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "mcq",
+   "prompt": "Which method of studying the brain shows which areas are active during a task?",
+   "options": [
+    "Studying patients with brain damage only",
+    "PET scan",
+    "Stimulating the brain with electricity only",
+    "Taking a blood sample"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g04-brn-5",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "mcq",
+   "prompt": "Which part of the brain is damaged if a person can no longer control their heart rate or breathing?",
+   "options": [
+    "Cerebellum",
+    "Pituitary gland",
+    "Medulla oblongata",
+    "Cerebrum"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g04-brn-6",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "written",
+   "prompt": "Describe how scientists have used evidence from patients with brain damage to find out about brain function. (3 marks)",
+   "model_answer": "Damage to a specific area causes loss of a specific function; this suggests the damaged area controls that function; observing which abilities are lost allows areas to be mapped to functions.",
+   "marks": 3
+  },
+  {
+   "id": "g04-brn-7",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "written",
+   "prompt": "Give two advantages of using an MRI scan to study the brain compared with exploring it with electrical stimulation during surgery. (2 marks)",
+   "model_answer": "Non-invasive/no surgery needed; no risk of damaging brain tissue; gives detailed images of the structure; can be repeated safely.",
+   "marks": 2
+  },
+  {
+   "id": "g04-brn-8",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "written",
+   "prompt": "Explain why it is difficult to treat brain tumours with surgery. (2 marks)",
+   "model_answer": "The brain is complex and each area has important functions; surgery risks damaging healthy tissue and causing loss of function; neurones do not regenerate easily; tumours may be in places that are hard to reach.",
+   "marks": 2
+  },
+  {
+   "id": "eye-1",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "mcq",
+   "prompt": "Which part of the eye controls how much light enters?",
+   "options": [
+    "Cornea",
+    "Iris",
+    "Lens",
+    "Retina"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "eye-2",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "mcq",
+   "prompt": "Which receptor cells in the retina detect colour?",
+   "options": [
+    "Rods",
+    "Cones",
+    "Ciliary cells",
+    "Neurones"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "eye-3",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "mcq",
+   "prompt": "Short-sightedness can be corrected with:",
+   "options": [
+    "A converging (convex) lens",
+    "A diverging (concave) lens",
+    "A plane mirror",
+    "No lens"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "eye-4",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "mcq",
+   "prompt": "A cataract is:",
+   "options": [
+    "A cloudy lens",
+    "A damaged retina",
+    "An irregular cornea",
+    "Colour blindness"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "eye-5",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "written",
+   "prompt": "Explain what happens to the lens when you look at a near object.",
+   "model_answer": "Ciliary muscles contract, suspensory ligaments slacken, the lens becomes fatter (more convex) and refracts light more strongly.",
+   "marks": 1
+  },
+  {
+   "id": "g04-eye-1",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "mcq",
+   "prompt": "Which part of the eye does most of the refraction (bending) of light?",
+   "options": [
+    "Retina",
+    "Cornea",
+    "Optic nerve",
+    "Iris"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g04-eye-2",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "mcq",
+   "prompt": "What happens to the pupil in bright light?",
+   "options": [
+    "It gets smaller because circular muscles contract",
+    "It gets smaller because radial muscles contract",
+    "It stays the same size",
+    "It gets larger because radial muscles contract"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g04-eye-3",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "mcq",
+   "prompt": "In long-sightedness (hyperopia), light from near objects is focused:",
+   "options": [
+    "Behind the retina",
+    "On the optic nerve",
+    "In front of the retina",
+    "On the retina"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g04-eye-4",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "mcq",
+   "prompt": "Which row correctly describes the lens when focusing on a distant object?",
+   "options": [
+    "Ciliary muscles contracted, suspensory ligaments tight, lens thin",
+    "Ciliary muscles relaxed, suspensory ligaments tight, lens thin",
+    "Ciliary muscles contracted, suspensory ligaments slack, lens thick",
+    "Ciliary muscles relaxed, suspensory ligaments slack, lens thick"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g04-eye-5",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "mcq",
+   "prompt": "Which is NOT a treatment for short-sightedness?",
+   "options": [
+    "Contact lenses",
+    "Laser eye surgery to reshape the cornea",
+    "Replacement lens surgery",
+    "Wearing a converging lens in glasses"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g04-eye-6",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "written",
+   "prompt": "Explain how the eye adjusts to focus on a near object. (4 marks)",
+   "model_answer": "Ciliary muscles contract; suspensory ligaments slacken/loosen; the lens becomes thicker/more curved; so light is refracted more strongly and focused on the retina.",
+   "marks": 4
+  },
+  {
+   "id": "g04-eye-7",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "written",
+   "prompt": "Explain what causes short-sightedness and how glasses correct it. (3 marks)",
+   "model_answer": "The lens is too curved or the eyeball is too long, so light focuses in front of the retina; a diverging (concave) lens spreads the rays slightly before they enter the eye; so light then focuses on the retina.",
+   "marks": 3
+  },
+  {
+   "id": "g04-eye-8",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "written",
+   "prompt": "Describe the pupil reflex in dim light and explain why it is useful. (3 marks)",
+   "model_answer": "Radial muscles in the iris contract and circular muscles relax; the pupil gets larger; more light enters the eye so that the receptors (rods) can detect enough light to see.",
+   "marks": 3
+  },
+  {
+   "id": "sar-1",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "mcq",
+   "prompt": "Which is a feature of asexual reproduction?",
+   "options": [
+    "Two parents",
+    "Gametes fuse",
+    "Offspring are genetically identical",
+    "Produces lots of variation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "sar-2",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "mcq",
+   "prompt": "An advantage of sexual reproduction is:",
+   "options": [
+    "It is faster",
+    "Only one parent needed",
+    "Variation helps a species survive environmental change",
+    "No energy is needed to find a mate"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "sar-3",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "mcq",
+   "prompt": "Which organism can reproduce asexually?",
+   "options": [
+    "Strawberry plant using runners",
+    "Humans",
+    "Birds",
+    "Dogs"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "sar-4",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "written",
+   "prompt": "Give two advantages of asexual reproduction.",
+   "model_answer": "Only one parent needed; faster, so many offspring quickly; no energy spent finding a mate; good genes for the environment are passed on.",
+   "marks": 1
+  },
+  {
+   "id": "g04-sar-1",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "mcq",
+   "prompt": "What are gametes?",
+   "options": [
+    "Cells that contain two copies of every gene",
+    "Cells produced by mitosis that are identical to the parent",
+    "Sex cells with half the normal number of chromosomes",
+    "Fertilised egg cells"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g04-sar-2",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "mcq",
+   "prompt": "Which type of cell division is involved in asexual reproduction?",
+   "options": [
+    "Mitosis",
+    "Meiosis",
+    "Fertilisation",
+    "Binary fission only"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g04-sar-3",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "mcq",
+   "prompt": "Why does sexual reproduction produce variation in offspring?",
+   "options": [
+    "Mitosis copies DNA with mistakes",
+    "Gametes from two parents carry different alleles and fuse randomly",
+    "The parents are always different species",
+    "The offspring are produced from a single parent"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g04-sar-4",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "mcq",
+   "prompt": "Which organism can reproduce both sexually and asexually?",
+   "options": [
+    "Dogs",
+    "Birds",
+    "Humans",
+    "Malarial parasite"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g04-sar-5",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "mcq",
+   "prompt": "A farmer has one wheat variety that is well suited to local conditions. A new fungal disease appears. Why might a field of identical clones be at risk?",
+   "options": [
+    "Clones always mutate quickly",
+    "Clones all have the same alleles so all may be susceptible to the disease",
+    "Clones cannot photosynthesise",
+    "Clones grow too slowly to produce a crop"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g04-sar-6",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "written",
+   "prompt": "Compare sexual and asexual reproduction. Give two differences. (2 marks)",
+   "model_answer": "Sexual involves two parents and fusion of gametes; asexual involves one parent; sexual offspring are genetically different, asexual offspring are clones; sexual involves meiosis, asexual mitosis only.",
+   "marks": 2
+  },
+  {
+   "id": "g04-sar-7",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "written",
+   "prompt": "Explain why variation is an advantage to a species when the environment changes. (3 marks)",
+   "model_answer": "Variation means individuals have different alleles/characteristics; some may be better adapted to the new conditions (e.g. disease or climate); these survive and reproduce, so the species is less likely to become extinct.",
+   "marks": 3
+  },
+  {
+   "id": "g04-sar-8",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "written",
+   "prompt": "Give two disadvantages of sexual reproduction compared with asexual reproduction. (2 marks)",
+   "model_answer": "Needs two parents/must find a mate; takes more time and energy; slower to produce many offspring; successful characteristics may not be passed on.",
+   "marks": 2
+  },
+  {
+   "id": "mei-1",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "mcq",
+   "prompt": "Meiosis produces:",
+   "options": [
+    "2 identical diploid cells",
+    "4 genetically different haploid cells",
+    "4 identical diploid cells",
+    "2 different haploid cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mei-2",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "mcq",
+   "prompt": "How many chromosomes are in a human gamete?",
+   "options": [
+    "46",
+    "23",
+    "92",
+    "12"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mei-3",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "mcq",
+   "prompt": "Where does meiosis happen in humans?",
+   "options": [
+    "Skin",
+    "Testes and ovaries",
+    "Liver",
+    "Bone marrow"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mei-4",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "written",
+   "prompt": "Explain why gametes need to be haploid.",
+   "model_answer": "So when two gametes fuse at fertilisation the zygote has the normal diploid number of chromosomes (46 in humans).",
+   "marks": 1
+  },
+  {
+   "id": "g04-mei-1",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "mcq",
+   "prompt": "How many times does the cell divide in meiosis?",
+   "options": [
+    "Once",
+    "Twice",
+    "Three times",
+    "Four times"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g04-mei-2",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "mcq",
+   "prompt": "What happens to the genetic material before meiosis begins?",
+   "options": [
+    "It is destroyed",
+    "It is copied",
+    "It is moved out of the nucleus",
+    "It is halved"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g04-mei-3",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "mcq",
+   "prompt": "A human cell in the testis has 46 chromosomes. How many chromosomes will each sperm cell have?",
+   "options": [
+    "92",
+    "12",
+    "23",
+    "46"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g04-mei-4",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "mcq",
+   "prompt": "Why are the gametes produced by meiosis genetically different from each other?",
+   "options": [
+    "Gametes absorb DNA from nearby cells",
+    "The DNA is copied incorrectly each time",
+    "Chromosomes are shuffled and distributed randomly between the cells",
+    "Mitosis occurs afterwards"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g04-mei-5",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "mcq",
+   "prompt": "Which statement correctly compares mitosis and meiosis?",
+   "options": [
+    "Both produce haploid cells",
+    "Mitosis produces 2 identical cells, meiosis produces 4 different cells",
+    "Mitosis happens only in the ovaries",
+    "Meiosis is used for growth and repair"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g04-mei-6",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "written",
+   "prompt": "Describe what happens during meiosis. (4 marks)",
+   "model_answer": "DNA/chromosomes are copied; the cell divides twice; four cells are produced; each has half the number of chromosomes (haploid) and the cells are genetically different.",
+   "marks": 4
+  },
+  {
+   "id": "g04-mei-7",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "written",
+   "prompt": "A zebrafish body cell has 50 chromosomes. State the number of chromosomes in a gamete and in the zygote, and explain why. (3 marks)",
+   "model_answer": "Gamete 25; zygote 50; meiosis halves the number, and fertilisation fuses two gametes to restore the full diploid number.",
+   "marks": 3
+  },
+  {
+   "id": "g04-mei-8",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "written",
+   "prompt": "Explain how meiosis and fertilisation together lead to genetic variation in a population. (3 marks)",
+   "model_answer": "Meiosis produces gametes that each have a different mix of chromosomes/alleles; fertilisation is random, so any sperm can fuse with any egg; so the offspring have new combinations of alleles from both parents.",
+   "marks": 3
+  },
+  {
+   "id": "dna-1",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "mcq",
+   "prompt": "DNA is described as a:",
+   "options": [
+    "Single helix",
+    "Double helix",
+    "Triple helix",
+    "Straight chain"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "dna-2",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "mcq",
+   "prompt": "Which base pairs with adenine?",
+   "options": [
+    "Cytosine",
+    "Guanine",
+    "Thymine",
+    "Uracil"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "dna-3",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "mcq",
+   "prompt": "A gene is:",
+   "options": [
+    "A whole chromosome",
+    "A short section of DNA coding for a protein",
+    "A single base",
+    "A type of cell"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "dna-4",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "mcq",
+   "prompt": "The strands of DNA are held together by:",
+   "options": [
+    "Hydrogen bonds between bases",
+    "Covalent bonds between strands",
+    "Enzymes",
+    "Ionic bonds"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-007.json",
+ "disputes": [
+  {
+   "id": "methods12a3-ad-36",
+   "a": {
+    "id": "methods12a3-ad-36",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q3",
+     "methods-2021-mc-q13"
+    ],
+    "basis": "Instantaneous rate of change of s cubed at s = 3; average-rate confusion is the main error."
+   },
+   "b": {
+    "id": "methods12a3-ad-36",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q3"
+    ],
+    "basis": "Rate of change of a cube's volume at a point, a single derivative evaluation; the cm^3 per cm unit adds slight load."
+   }
+  },
+  {
+   "id": "methods12a3-an-2",
+   "a": {
+    "id": "methods12a3-an-2",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q5",
+     "methods-2024-mc-q2"
+    ],
+    "basis": "Antiderivative of a linear derivative then use of f(1) = 5 to find c; two steps."
+   },
+   "b": {
+    "id": "methods12a3-an-2",
+    "p": 76,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q5",
+     "methods-2020-mc-q3"
+    ],
+    "basis": "Antiderivative then constant from a point value; two steps."
+   }
+  },
+  {
+   "id": "methods12a3-an-4",
+   "a": {
+    "id": "methods12a3-an-4",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q2",
+     "methods-2019-mc-q5"
+    ],
+    "basis": "Integrate a derivative, use the point to find c, then read the y-intercept; common in this skill."
+   },
+   "b": {
+    "id": "methods12a3-an-4",
+    "p": 76,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q5"
+    ],
+    "basis": "Curve from a gradient and point, then the y-intercept; two steps."
+   }
+  },
+  {
+   "id": "methods12a3-an-15",
+   "a": {
+    "id": "methods12a3-an-15",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q11"
+    ],
+    "basis": "Conceptual reason for the constant of integration; recall rather than calculation, so weak match to evidence."
+   },
+   "b": {
+    "id": "methods12a3-an-15",
+    "p": 86,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q5"
+    ],
+    "basis": "Conceptual reason for the constant of integration; widely understood."
+   }
+  },
+  {
+   "id": "methods12a3-an-18",
+   "a": {
+    "id": "methods12a3-an-18",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q2",
+     "methods-2019-mc-q5"
+    ],
+    "basis": "Position from velocity with an initial condition, then evaluate; sign errors in evaluation are common."
+   },
+   "b": {
+    "id": "methods12a3-an-18",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q2",
+     "methods-2019-mc-q5"
+    ],
+    "basis": "Position from velocity with x(0) given, then evaluate at t=2; two integrations."
+   }
+  },
+  {
+   "id": "methods12a3-an-23",
+   "a": {
+    "id": "methods12a3-an-23",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q2",
+     "methods-2020-mc-q3"
+    ],
+    "basis": "Constant acceleration, so integrate once and substitute t = 3 with a negative initial velocity."
+   },
+   "b": {
+    "id": "methods12a3-an-23",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q5"
+    ],
+    "basis": "Constant acceleration gives velocity via v = at + v0; one evaluation."
+   }
+  },
+  {
+   "id": "methods12a3-an-28",
+   "a": {
+    "id": "methods12a3-an-28",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q11"
+    ],
+    "basis": "Give two antiderivatives and explain the constant; the explanation is what students often weaken on."
+   },
+   "b": {
+    "id": "methods12a3-an-28",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q11"
+    ],
+    "basis": "Two antiderivatives and a reason; the constant-derivative explanation is standard."
+   }
+  },
+  {
+   "id": "methods12a3-an-32",
+   "a": {
+    "id": "methods12a3-an-32",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-2f",
+     "methods-2024-mc-q2"
+    ],
+    "basis": "Acceleration to velocity to position with two initial conditions; two integrations, the main load."
+   },
+   "b": {
+    "id": "methods12a3-an-32",
+    "p": 52,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q5",
+     "methods-2022-mc-q11"
+    ],
+    "basis": "Two successive integrations with two initial conditions."
+   }
+  },
+  {
+   "id": "methods12a3-an-33",
+   "a": {
+    "id": "methods12a3-an-33",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q11"
+    ],
+    "basis": "Explain by differentiating F and comparing with f; a short check of the definition."
+   },
+   "b": {
+    "id": "methods12a3-an-33",
+    "p": 84,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q11"
+    ],
+    "basis": "Differentiate F to check it matches f; a direct verification with a short explanation."
+   }
+  },
+  {
+   "id": "methods12a3-an-34",
+   "a": {
+    "id": "methods12a3-an-34",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q3",
+     "methods-2024-mc-q4"
+    ],
+    "basis": "Integrate a cubic and a linear term; the 3x squared distractor and missing divisor are common."
+   },
+   "b": {
+    "id": "methods12a3-an-34",
+    "p": 74,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q5"
+    ],
+    "basis": "Integrate a cubic plus linear; the halving of the x^2 term is the common slip."
+   }
+  },
+  {
+   "id": "methods12a3-an-35",
+   "a": {
+    "id": "methods12a3-an-35",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q5",
+     "methods-2020-mc-q3"
+    ],
+    "basis": "Integrate 8x cubed, use (0, 5), then evaluate at x = 1; standard steps."
+   },
+   "b": {
+    "id": "methods12a3-an-35",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q5"
+    ],
+    "basis": "Integrate 8x^3 and use the point (0,5), then evaluate at x=1."
+   }
+  },
+  {
+   "id": "vce-methods12-challenge-1",
+   "a": {
+    "id": "vce-methods12-challenge-1",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q7",
+     "methods-2023-mc-q19"
+    ],
+    "basis": "Discriminant condition for two distinct roots with a parameter, and the k not zero exclusion; a known trap."
+   },
+   "b": {
+    "id": "vce-methods12-challenge-1",
+    "p": 48,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q2",
+     "methods-2017-mc-q7"
+    ],
+    "basis": "Discriminant inequality with the k not equal to zero trap; several sign errors are common."
+   }
+  }
+ ]
+}

@@ -1,0 +1,739 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a1-natu-21",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "During prolonged stress, a person's levels of the hormone cortisol rise and remain high, which affects mood and sleep. These changes are best classified as",
+   "options": [
+    "biological factors",
+    "psychological factors",
+    "social factors",
+    "nurture factors"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-22",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "A young child becomes afraid of dogs after watching her older brother scream and run away when a dog barks. This best demonstrates",
+   "options": [
+    "maturation of a fear response at a set age",
+    "observational learning, a form of nurture",
+    "an inherited temperament that causes fear of animals",
+    "a critical period for learning about animals that has now closed"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-23",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Which of the following is an environmental influence that acts before birth?",
+   "options": [
+    "eye colour inherited from the parents",
+    "first words spoken at about 12 months",
+    "exposure to alcohol in the womb",
+    "the influence of a teacher at school entry"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-24",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Which of the following best describes the nature-nurture debate?",
+   "options": [
+    "a long-running question about how much inherited and environmental factors contribute to development",
+    "a debate that was settled in favour of genes in the twentieth century",
+    "a question about whether psychological development occurs only after birth",
+    "a debate about whether behaviour is caused by free will alone"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-25",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "A child has a genetic tendency towards musical ability. She develops this ability only after many hours of lessons and practice. Which principle does this best illustrate?",
+   "options": [
+    "nature alone, since inherited ability is fully expressed without experience",
+    "nature and nurture interacting, so that inherited potential develops through environmental input",
+    "nurture alone, since the lessons created the ability from nothing",
+    "maturation, since skills appear at a biologically set age"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-26",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "A child who struggles with reading is teased by classmates and has become reluctant to attend school. Which intervention best reflects the biopsychosocial approach?",
+   "options": [
+    "teaching only relaxation techniques, since the problem is purely psychological",
+    "prescribing medication only, since the problem is purely biological",
+    "checking vision and hearing, building reading strategies and confidence, and working with family and teachers to stop the teasing",
+    "moving the child to another school, since social factors cannot be changed"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-27",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "Explain the term 'socialisation' and give one example of how it shapes a child's behaviour. (2 marks)",
+   "model_answer": "Socialisation is the process by which people learn the behaviours, values and norms of their culture or community through interaction with others [1]; e.g. a child learning to take turns during a game with friends [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-natu-28",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "State what is meant by the term 'temperament' in development. (1 mark)",
+   "model_answer": "A consistent, early-emerging pattern of emotional and behavioural reactivity to the environment [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-29",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "Explain how a family's socioeconomic status can be considered a social factor in the biopsychosocial approach, and how it may affect a child's psychological development. (3 marks)",
+   "model_answer": "Socioeconomic status is a social factor reflecting family income, parental education and neighbourhood resources [1]; lower income can increase family stress and reduce access to enriching activities [1]; parental stress may reduce responsive parenting, affecting the child's emotional development [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-natu-30",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "A Year 12 student experiences panic before every exam, which disrupts her sleep and study. Using the biopsychosocial approach, identify one biological, one psychological and one social factor that may contribute, and explain how two of these might interact. (4 marks)",
+   "model_answer": "Biological: disrupted sleep or raised stress hormones such as cortisol [1]; Psychological: catastrophic thinking about failing, or a fear-of-failure belief [1]; Social: high pressure from parents or school, or limited support from friends [1]; Interaction: poor sleep reduces concentration and recall, which increases self-critical thinking, which intensifies anxiety [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-natu-31",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "Explain why a biopsychosocial explanation of depression is generally preferred over a single-cause explanation. (2 marks)",
+   "model_answer": "Depression usually results from several interacting biological, psychological and social influences [1]; a single-cause explanation ignores these factors and may lead to incomplete understanding or to treatment that addresses only one of them [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-natu-32",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "Classify the exposure to a second language spoken at home as nature or nurture. (1 mark)",
+   "model_answer": "Nurture: an environmental influence on development [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-33",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "Describe the difference between a heritable trait and a trait that is present at birth. (2 marks)",
+   "model_answer": "A heritable trait is one whose variation is influenced by genes passed from parents to offspring [1]; a trait present at birth may instead be caused by the prenatal environment, such as infection during pregnancy, so being present at birth does not mean a trait is heritable [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-natu-34",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "Describe how a person's coping skills, a psychological factor, might lessen the effect of a stressful life event on their mental health. (2 marks)",
+   "model_answer": "Effective coping strategies, such as problem-solving or seeking support, reduce the impact of the stressor on mood and wellbeing [1]; poor coping may increase distress and make the person more vulnerable to a mental health problem [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-natu-35",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "A 15-year-old with asthma has more frequent attacks during exam periods and when living in a household where people smoke. Explain how the biopsychosocial approach differs from a purely biological model in understanding these attacks. Refer to one factor from each category. (4 marks)",
+   "model_answer": "The biopsychosocial approach considers biological, psychological and social factors together, whereas a purely biological model considers only physical causes [1]; biological: airway inflammation or an inherited tendency to asthma [1]; psychological: stress from exam pressure [1]; social: exposure to smoke in the household [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-natu-36",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "Explain why researchers studying nature and nurture in humans cannot simply assign children to different genes and environments, as in a controlled experiment. (3 marks)",
+   "model_answer": "Children's genes cannot be randomly assigned or manipulated [1]; deliberately creating harmful or deprived environments would be unethical [1]; researchers therefore rely on naturally occurring groups such as twins and adoptees, which contain confounding variables [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-natu-37",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "Describe one limitation of adoption studies for investigating nature and nurture. (2 marks)",
+   "model_answer": "Adoption agencies often place children in homes similar in socioeconomic status, which reduces the range of environments studied [1]; the early environment with the biological mother, including prenatal conditions, is not controlled, so genetic and environmental effects cannot be fully separated [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-natu-38",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "A study finds that children who are read to daily have larger vocabularies than children who are not. Identify whether reading to children is a nature or nurture influence, explain why this finding alone cannot show that reading causes larger vocabularies, and suggest one other factor the study should consider. (3 marks)",
+   "model_answer": "Nurture: reading to a child is an environmental influence [1]; correlation does not establish cause, because children who are read to may differ in other ways, such as family income [1]; another factor the study should consider is the child's inherited verbal ability [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-natu-39",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "A psychologist reports that the heritability of a trait is 0.6 in a particular population. Which statement is the most accurate interpretation?",
+   "options": [
+    "60 per cent of a typical individual's trait is caused by their genes",
+    "The environment has no effect on this trait in this population",
+    "About 60 per cent of the variation in the trait among people in that population is associated with genetic differences",
+    "The trait will be passed on to 60 per cent of the next generation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-nn-c1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Which set correctly classifies the three factors as biological, psychological and social?",
+   "options": [
+    "Genetic predisposition; self-esteem; peer group",
+    "Peer group; genetic predisposition; self-esteem",
+    "Self-esteem; peer group; genetic predisposition",
+    "Diet; culture; hormones"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "In Ainsworth's Strange Situation, an infant who shows little distress when the caregiver leaves and ignores the caregiver on return would be classified as",
+   "options": [
+    "insecure-avoidant",
+    "disorganised only",
+    "securely attached",
+    "insecure-resistant"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-2",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "In the Strange Situation, a securely attached infant typically",
+   "options": [
+    "shows no interest in exploring the room",
+    "uses the caregiver as a secure base, is distressed when they leave and is easily comforted on return",
+    "is indifferent to the stranger and the caregiver",
+    "resists contact with the caregiver on return"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-3",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "Harlow's experiments with infant rhesus monkeys and two surrogate mothers (wire with milk, cloth without milk) found that the infants",
+   "options": [
+    "showed no preference",
+    "were unaffected by being separated from their real mothers",
+    "preferred the wire mother because she provided food",
+    "spent more time clinging to the cloth mother, suggesting contact comfort is important for attachment"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-4",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "Which is an ethical concern commonly raised about Harlow's research?",
+   "options": [
+    "Infant monkeys experienced significant psychological harm through deprivation",
+    "The sample was too large",
+    "Results could not be replicated in any species",
+    "Participants were not randomly allocated"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-5",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "Which of the following is most likely to promote the development of secure attachment?",
+   "options": [
+    "A caregiver who is absent for long periods",
+    "A caregiver who responds sensitively and consistently to the infant's needs",
+    "A caregiver who is unpredictable in responding",
+    "A caregiver who ignores crying to teach independence"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-6",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Describe the procedure of Ainsworth's Strange Situation and explain what is measured. (3 marks)",
+   "model_answer": "Infant and caregiver are placed in an unfamiliar room with toys, with a series of episodes in which the caregiver and a stranger enter and leave, separating and reuniting the infant and caregiver (1+1); observers record the infant's exploration, reaction to separation, reaction to the stranger and behaviour on reunion to classify attachment type (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-emot-7",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Distinguish between insecure-avoidant and insecure-resistant attachment behaviour in the Strange Situation. (2 marks)",
+   "model_answer": "Insecure-avoidant: little distress when the caregiver leaves, avoids or ignores the caregiver on return (1); Insecure-resistant: highly distressed on separation, seeks contact on return but also resists or is angry and is not easily comforted (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-emot-8",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "A parent returning to work notices their 12-month-old cries intensely when dropped at childcare but is calmed quickly on pick-up and explores freely at home. What attachment type does this suggest and why? Identify one limitation of drawing this conclusion. (3 marks)",
+   "model_answer": "Secure attachment (1); distress at separation, quick comfort on return and exploration using the caregiver as a secure base (1); Limitation: a single observation or behaviour in one context may not reflect attachment, and temperament or cultural differences may influence behaviour (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-emot-9",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "Bowlby's theory of attachment is an evolutionary explanation. Which statement best reflects this view?",
+   "options": [
+    "Infants are biologically predisposed to form attachments with caregivers because this increases their chance of survival",
+    "Attachment is learned entirely through the caregiver providing food",
+    "Attachment only begins once a child has developed language",
+    "Attachment is a random outcome of the infant's temperament with no survival value"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-10",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "In Bowlby's theory, what is meant by monotropy?",
+   "options": [
+    "Attachment can only ever be formed with one person for the whole of life",
+    "Infants form one primary attachment that is special and qualitatively different from other attachments",
+    "Attachment has no biological basis and is entirely learned",
+    "The stage at which an infant first smiles at people"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-11",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "Schaffer and Emerson (1964) described an early phase, from about 6 weeks of age, in which infants show a preference for people in general rather than one particular caregiver. This phase is called",
+   "options": [
+    "specific attachment",
+    "multiple attachments",
+    "indiscriminate attachment",
+    "separation anxiety"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-12",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "An 8-month-old becomes upset when an unfamiliar adult approaches, but settles when a familiar parent picks them up. The infant's reaction is most likely an example of",
+   "options": [
+    "imprinting, which occurs in the first days after birth",
+    "a social releaser designed to attract any adult",
+    "the disorganised attachment pattern",
+    "stranger anxiety, which typically emerges around 7 to 9 months"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-13",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "Lorenz's research on goslings showed that the young birds followed the first moving object they saw after hatching. This process, called imprinting, suggests that attachment",
+   "options": [
+    "occurs during a short critical period and has a biological basis",
+    "is always learned through feeding over several months",
+    "can only be formed with the mother bird after she has fed the young",
+    "develops only once the young have learned to walk"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-14",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "According to learning theory, why does an infant become attached to a caregiver?",
+   "options": [
+    "The caregiver is genetically programmed to be the infant's preferred companion",
+    "The caregiver provides food, which reduces hunger, so the infant comes to associate the caregiver with comfort",
+    "The caregiver is the adult who plays with the infant most often",
+    "The infant follows the first person it sees, regardless of how that person behaves"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-15",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "A social smile, one that is directed at people rather than being a reflex, typically first appears at about which age?",
+   "options": [
+    "birth",
+    "2 weeks",
+    "6 to 8 weeks",
+    "12 months"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-16",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "Self-conscious emotions such as embarrassment, pride and guilt typically emerge at about which age?",
+   "options": [
+    "birth",
+    "3 months",
+    "6 months",
+    "18 to 24 months"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-17",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "A parent rocks a distressed toddler, speaks softly and waits with them until the child calms. This is an example of",
+   "options": [
+    "co-regulation of emotion by the caregiver",
+    "self-regulation, which the infant has fully achieved by 12 months",
+    "imprinting during a critical period",
+    "a social releaser that attracts adult attention"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-18",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "A meta-analysis of attachment studies across many countries (van IJzendoorn and Kroonenberg, 1988) found that",
+   "options": [
+    "secure attachment was equally common in every culture studied",
+    "variation in attachment classification within a culture was greater than the variation between cultures",
+    "insecure-resistant attachment was the most common classification in all countries",
+    "culture had no influence on the distribution of attachment types"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-19",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "Schaffer and Emerson's (1964) study suggested that the strength of an infant's attachment to a caregiver was best predicted by",
+   "options": [
+    "the amount of time the caregiver spent feeding the infant",
+    "how sensitively and promptly the caregiver responded to the infant's signals",
+    "the number of adults living in the household",
+    "the infant's position in the family's birth order"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-20",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "A toddler becomes distressed, moves towards the caregiver while turning their head away, and then freezes. This pattern is most closely associated with",
+   "options": [
+    "secure attachment",
+    "insecure-avoidant attachment",
+    "insecure-resistant attachment",
+    "disorganised attachment"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-21",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "Bowlby's concept of an internal working model refers to",
+   "options": [
+    "a set of expectations about self and others, formed through early caregiving experiences, that guides later relationships",
+    "a fixed genetic code that cannot be changed by experience",
+    "a memory of the caregiver's physical appearance",
+    "a measure of intelligence in infancy"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-22",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "In Rutter's English and Romanian Adoptees study, children who had been reared in severely deprived Romanian orphanages showed",
+   "options": [
+    "persistent and unchanging attachment problems regardless of when they were adopted",
+    "substantial recovery, with children adopted earlier generally doing better than those adopted later",
+    "no differences from children who had never experienced institutional care",
+    "only physical growth problems with no effects on attachment"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-23",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "Emotional display rules are best described as",
+   "options": [
+    "innate facial expressions that are identical in all cultures",
+    "the age at which a child first shows a particular emotion",
+    "the biochemical processes that produce emotion in the brain",
+    "culturally learned rules about which emotions may be shown, and when and how"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-24",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "Ekman's cross-cultural research on facial expressions, including a study of the Fore people of Papua New Guinea, most strongly supports the conclusion that",
+   "options": [
+    "some basic emotional facial expressions are recognised across cultures, suggesting a biological basis",
+    "emotional facial expressions are entirely culturally learned with no universal components",
+    "people from different cultures cannot recognise each other's facial expressions",
+    "emotions are not expressed on the face until adulthood"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-25",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Explain how Bowlby's evolutionary explanation of attachment differs from learning theory's explanation. (2 marks)",
+   "model_answer": "Bowlby proposed that attachment is an innate behaviour that evolved to keep infants close to protective caregivers and so improve survival [1]; learning theory proposes that attachment is learned through association with feeding and reinforcement [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-emot-26",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Outline Schaffer and Emerson's (1964) findings about the stages of attachment, and explain how their findings challenged learning theory. (3 marks)",
+   "model_answer": "Infants progress from indiscriminate attachment from about 6 weeks to a specific attachment, usually to a primary caregiver, by around 7 months [1]; many then form multiple attachments [1]; attachment strength was linked to the caregiver's responsiveness rather than to feeding, which challenges the view that attachment is based on feeding [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-emot-27",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Explain what is meant by an internal working model and describe how it may influence a person's later relationships. Describe one method used to investigate the internal working model. (4 marks)",
+   "model_answer": "An internal working model is a mental representation of self and others, built from early caregiving experiences, that sets expectations about how relationships will work [1]; these expectations guide how a person interprets and behaves in later relationships, such as friendships and romantic partnerships [1]; one method is the Adult Attachment Interview, which asks adults about their childhood experiences [1]; Main, Kaplan and Cassidy (1985) found that parents' Adult Attachment Interview classifications predicted the attachment type of their infants in the Strange Situation [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-emot-28",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Explain why stranger anxiety is used as evidence that an infant has formed a specific attachment. (2 marks)",
+   "model_answer": "Stranger anxiety shows the infant can distinguish familiar from unfamiliar people [1]; distress towards strangers, especially when the familiar caregiver is not present, shows that a specific attachment to that caregiver has formed [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-emot-29",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Describe the difference between primary (basic) emotions and self-conscious emotions, giving one example of each. (2 marks)",
+   "model_answer": "Primary emotions, such as happiness, sadness, fear and anger, appear in infancy [1]; self-conscious emotions, such as embarrassment, pride and guilt, emerge later, around 18 to 24 months, and depend on a sense of self [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-emot-30",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Explain how a caregiver's sensitive responses can help an infant develop the ability to regulate their emotions. (3 marks)",
+   "model_answer": "The caregiver helps calm the infant's distress, so the infant's emotional arousal is managed through co-regulation [1]; repeated experiences teach the infant that distress is followed by comfort, building expectations that needs will be met [1]; over time the infant gradually develops self-regulation and manages emotions independently [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-emot-31",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Discuss one strength and one limitation of using the Strange Situation to study attachment across different cultures. (4 marks)",
+   "model_answer": "Strength: the standardised, repeatable procedure allows researchers to compare attachment classifications across countries [1]; a large meta-analysis of studies from many countries (van IJzendoorn and Kroonenberg, 1988) was possible because the same procedure was used [1]. Limitation: the procedure takes place in an unfamiliar laboratory setting, which may not reflect how infants behave at home [1]; behaviours labelled insecure in one culture may be normal in another, so classifications may reflect cultural expectations rather than the quality of attachment [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-emot-32",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Explain what Bowlby meant by a sensitive period for attachment. (2 marks)",
+   "model_answer": "A sensitive period is a time in early childhood when an infant is most ready to form an attachment [1]; if attachment has not formed by the end of this period, forming one later may be more difficult [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-emot-33",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Explain how the idea of a secure base supports a toddler's exploration, giving one example. (3 marks)",
+   "model_answer": "The caregiver acts as a secure base, a safe point from which the toddler can explore the environment [1]; the toddler ventures away but returns for comfort or reassurance when frightened [1]; knowing the caregiver is available allows the toddler to explore with confidence, for example playing on a playground and returning to the parent for reassurance after a fall [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-emot-34",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Describe the social smile and explain why it is important for attachment. (2 marks)",
+   "model_answer": "The social smile is directed at people and typically appears around 6 to 8 weeks, unlike the reflexive smiles of newborns [1]; it encourages caregivers to respond and interact, strengthening the bond between infant and caregiver [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-emot-35",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Explain two ways early emotional development may influence later social relationships, and identify one limitation of longitudinal research into this link, explaining why it matters. (4 marks)",
+   "model_answer": "Early secure attachment builds an internal working model with positive expectations about relationships [1]; learning to regulate emotions helps children cope with friendships and social situations [1]; limitation: later experiences, such as changes in family circumstances, may explain outcomes [1]; this makes it hard to show that early emotional development caused later relationships, because the link cannot be separated from other influences [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-emot-36",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "A 10-month-old encounters an unfamiliar toy robot and looks at her mother's face before deciding whether to touch it. Her mother smiles, and the infant reaches out. This behaviour is best described as",
+   "options": [
+    "stranger anxiety",
+    "social referencing",
+    "a secure base response",
+    "imprinting"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-37",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "A 2-year-old notices a friend crying after a fall and brings over her own favourite toy to offer comfort. Which development does this behaviour best illustrate?",
+   "options": [
+    "The emergence of early empathy, a response to another person's emotional state",
+    "The self-conscious emotion of pride in her own achievement",
+    "An automatic reflex that is present at birth",
+    "The development of object permanence"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-emot-38",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Identify one strategy a 3-year-old may use to regulate frustration, and explain how an adult can help the child develop this skill. (2 marks)",
+   "model_answer": "A strategy such as turning away from the frustrating task, seeking comfort from a caregiver or using a toy to distract themselves [1]; adults can help by naming the feeling, modelling calm responses and offering support so the child gradually manages emotions independently [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-emot-39",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "written",
+   "prompt": "Explain why a child who can name and recognise emotions may be better able to regulate them. (3 marks)",
+   "model_answer": "Naming emotions helps children label what they feel, so the emotion is understood rather than overwhelming them [1]; recognising emotions in others allows the child to predict others' responses and adjust their own behaviour [1]; this emotional understanding supports the use of regulation strategies, such as calming down or asking for help [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych12-ea-c1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Emotional development and attachment",
+   "type": "mcq",
+   "prompt": "In the Strange Situation, an infant is very distressed when the caregiver leaves, and on return both seeks contact and pushes them away, staying hard to comfort. This attachment type is:",
+   "options": [
+    "Insecure-resistant (ambivalent)",
+    "Secure",
+    "Insecure-avoidant",
+    "Disorganised"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

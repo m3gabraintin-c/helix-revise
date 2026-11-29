@@ -1,0 +1,550 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-trf-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Two-step point image with a scale on x/2; the 2018 point-image item scored 48%."
+  },
+  {
+   "id": "methods12a1-trf-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Three transformations then vertex and y-intercept; dilation and point-image items scored 47-48%."
+  },
+  {
+   "id": "methods12a1-trf-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Four-mark square-root transformation needing domain, range and x-intercept."
+  },
+  {
+   "id": "methods12a1-trf-32",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Describing a reflected and translated parabola and solving with a surd; axis-of-symmetry item scored 53%."
+  },
+  {
+   "id": "methods12a1-trf-33",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Line translation by substitution with sign care; point-on-transformed-graph item scored 65%."
+  },
+  {
+   "id": "methods12a1-trf-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Find a parabola from vertex and a point, then describe its transformations; sequence item scored 60%."
+  },
+  {
+   "id": "methods12a1-trf-35",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Complete the square with leading coefficient 4 and solve; the translation-to-repeated-root item scored 25%."
+  },
+  {
+   "id": "methods12a1-trf-36",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Combined translation and dilation of intercepts and turning point, plus a nature check."
+  },
+  {
+   "id": "methods12a1-trf-37",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Inverse substitution for a horizontal scale and shift of a turning point; the image-point item scored 48%."
+  },
+  {
+   "id": "methods12a1-trf-38",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Reflection, shift and translation of a point with four options; closely similar point-image skill."
+  },
+  {
+   "id": "methods12a1-trf-39",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q2",
+    "methods-2020-mc-q5"
+   ],
+   "basis": "Multi-step reciprocal-square transformation with asymptotes and range; asymptote items scored 78-83% but the full chain is much harder."
+  },
+  {
+   "id": "vce-methods12-tg-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2017-mc-q10"
+   ],
+   "basis": "Dilation from the y-axis and translation; scaling inside the bracket is a common trap; image-point items scored 47-48%."
+  },
+  {
+   "id": "methods12a1-inv-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Linear inverse by swapping and solving; a sign slip produces a distractor."
+  },
+  {
+   "id": "methods12a1-inv-2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Range of the inverse equals the domain of f; the inverse domain/range item scored 47%."
+  },
+  {
+   "id": "methods12a1-inv-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Recognising a cubic is one-to-one on R; the one-to-one and domain item scored 74%."
+  },
+  {
+   "id": "methods12a1-inv-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q15"
+   ],
+   "basis": "Intersection of f and f inverse lies on y=x; an x-intercept distractor is tempting; inverse-related item scored 55%."
+  },
+  {
+   "id": "methods12a1-inv-5",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q2",
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Asymptote of the inverse swaps with the asymptote of f; two-step reasoning; inverse homographic item scored 50%."
+  },
+  {
+   "id": "methods12a1-inv-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Square-root inverse with domain and range; the written inverse-with-domain item scored 73% for Units 3&4."
+  },
+  {
+   "id": "methods12a1-inv-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Choose the largest domain for one-to-one, then invert and state its domain; restriction choice is a known weakness."
+  },
+  {
+   "id": "methods12a1-inv-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5b"
+   ],
+   "basis": "Show-that with two composites of rational functions; working is often too brief (60% in pack)."
+  },
+  {
+   "id": "methods12a1-inv-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Inverse value is the input giving the output; conceptual item with plausible reciprocal distractors."
+  },
+  {
+   "id": "methods12a1-inv-10",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Recall that an inverse exists exactly when the function is one-to-one."
+  },
+  {
+   "id": "methods12a1-inv-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q15"
+   ],
+   "basis": "Cube-root inverse of a shifted cubic; inverse item scored 55%."
+  },
+  {
+   "id": "methods12a1-inv-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Swap coordinates of a point on the inverse; graph-of-inverse item scored 88%."
+  },
+  {
+   "id": "methods12a1-inv-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Restricted domain selects the negative root; the plus-minus distractor is common."
+  },
+  {
+   "id": "methods12a1-inv-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Turning point x-coordinate sets the bound; a y-value distractor is tempting."
+  },
+  {
+   "id": "methods12a1-inv-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Domain of the inverse equals the range of f; the domain/range choice was the issue in the pack item."
+  },
+  {
+   "id": "methods12a1-inv-16",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Exponential inverse is a base-3 log; log item scored 83%."
+  },
+  {
+   "id": "methods12a1-inv-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Self-inverse linear check; the inverse-pair identification item scored 47%."
+  },
+  {
+   "id": "methods12a1-inv-18",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q2",
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Horizontal asymptote of the inverse comes from the vertical asymptote of f; two-step reasoning."
+  },
+  {
+   "id": "methods12a1-inv-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Complete the square to fix the domain, then invert with the correct root sign."
+  },
+  {
+   "id": "methods12a1-inv-20",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q4"
+   ],
+   "basis": "Evaluate an inverse at a point by solving a linear equation; composite evaluation item scored 75%."
+  },
+  {
+   "id": "methods12a1-inv-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Identify an inverse pair; a same-skill pack item scored 47%, but Units 1&2 allow only medium confidence."
+  },
+  {
+   "id": "methods12a1-inv-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Domain of the inverse is the given range of f; quick once the rule of inverse domains is known."
+  },
+  {
+   "id": "methods12a1-inv-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q18"
+   ],
+   "basis": "Count intersections of a cubic and its inverse; the counting-solutions item scored 39%."
+  },
+  {
+   "id": "methods12a1-inv-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Inverse of a restricted square root is a square with a domain; plus-minus and R distractors."
+  },
+  {
+   "id": "methods12a1-inv-25",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Linear inverse with domain and range; simple but domain statements are often omitted."
+  },
+  {
+   "id": "methods12a1-inv-26",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6",
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Homographic inverse with domain and range; multi-step rearrangement and exclusions."
+  },
+  {
+   "id": "methods12a1-inv-27",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5b"
+   ],
+   "basis": "Show-that inverse by checking both composites; a short two-line calculation."
+  },
+  {
+   "id": "methods12a1-inv-28",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Inverse of a restricted quadratic needs the correct root sign plus domain and range."
+  },
+  {
+   "id": "methods12a1-inv-29",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Inverse plus intersection with rejection of an extraneous root; multi-step."
+  },
+  {
+   "id": "methods12a1-inv-30",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6",
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Rearranging a homographic with y on both sides, then domain and range; four marks."
+  },
+  {
+   "id": "methods12a1-inv-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bii"
+   ],
+   "basis": "Written explanation via the horizontal line test and a restricted domain; reasoning is often thin."
+  },
+  {
+   "id": "methods12a1-inv-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Log inverse of a shifted exponential with domain and range; the range of the inverse is the tricky part."
+  },
+  {
+   "id": "methods12a1-inv-33",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Cube-root inverse and evaluation; cube roots are less familiar at Year 11."
+  },
+  {
+   "id": "methods12a1-inv-34",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q18"
+   ],
+   "basis": "Absolute-value piece on a restricted domain, then inverse with domain and range; split-domain item scored 43%."
+  },
+  {
+   "id": "methods12a1-inv-35",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Rearrange a linear formula for C and substitute; formula rearrangement item scored 64%."
+  },
+  {
+   "id": "methods12a1-inv-36",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Inverse of a negative square root needs sign and domain/range care; common errors noted."
+  },
+  {
+   "id": "methods12a1-inv-37",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Inverse of a linear fraction by rearranging; sign and order distractors."
+  },
+  {
+   "id": "methods12a1-inv-38",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Evaluate an inverse under a restricted domain, selecting the positive root."
+  },
+  {
+   "id": "methods12a1-inv-39",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Inverse with domain plus intersection where an extraneous root must be rejected."
+  },
+  {
+   "id": "vce-methods12-if-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Inverse of a shifted restricted square with domain; sign and domain distractors."
+  },
+  {
+   "id": "methods12a2-idx-1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Multi-step index simplification with negative powers; a similar algebraic simplification item scored 47%."
+  },
+  {
+   "id": "methods12a2-idx-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Fractional negative index on base 27; sign and reciprocal traps."
+  },
+  {
+   "id": "methods12a2-idx-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Rewrite base 8 as a power of 2; index/log manipulation item scored 81%."
+  },
+  {
+   "id": "methods12a2-idx-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surd simplification; no pack entry covers surds."
+  },
+  {
+   "id": "methods12a2-idx-5",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rationalising a surd denominator over several steps; no pack entry covers this."
+  },
+  {
+   "id": "methods12a2-idx-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Equate indices after a common base; exponential-equation item scored 64%."
+  },
+  {
+   "id": "methods12a2-idx-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Multi-part index law simplification with fractional and negative powers."
+  },
+  {
+   "id": "methods12a2-idx-8",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Show-that rationalising a sum of surd fractions; no pack entry covers this."
+  }
+ ]
+}

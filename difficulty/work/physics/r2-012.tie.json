@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "physics-7-4-22",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2020-e1-Q12b",
+        "physics-2021-e1-Q13a"
+      ],
+      "basis": "Tie-break: judge b better reflects that the spacing is given directly, so this is a one-step substitution (lambda = a*y/D) with a mm-to-m trap; judge a undervalues that. Judge a is closer on the written evidence, which requires fringe-division steps (mean 40-50%). 4-option MCQ with plausible unit and factor distractors lands between the two."
+    },
+    {
+      "id": "physics-8-1-5",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2020-mc-Q19"
+      ],
+      "basis": "Tie-break: judge b is closer. Distractors B and C are clearly not hypotheses, leaving A (full IV/DV/direction/reason) against D (a variables statement, a real trap). Judge a rated it low with no evidence, but physics-2020-mc-Q19 is a verified MCQ in the same area, so medium is supportable. That entry has no printed comment and an inferred area, so it is weak support and the rating is held below judge b."
+    },
+    {
+      "id": "physics-8-1-20",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2020-e1-Q18b"
+      ],
+      "basis": "Tie-break: a written 1-mark hypothesis must give IV, DV, direction and a physics reason (mg sin theta). Judge a is closer on difficulty; judge b overstates it by treating the 70% IV/DV-identification item as a direct analogue. physics-2020-e1-Q18b is a same-area written item (mean 1.4/2), so medium confidence is correct, not low as judge a had it."
+    }
+  ]
+}

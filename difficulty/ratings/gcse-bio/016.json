@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/016.json",
+ "items": [
+  {
+   "id": "g18-con-3",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall, obvious answer.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-con-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Only one plausible option.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-con-5",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious answer, distractors absurd.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-con-6",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3 marks, needs specific reasons; students often give vague answers.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     52,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-con-7",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common methods well known; 2 marks.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-con-8",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straightforward suggest but needs clear economic reason.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "fsc-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition with clear correct option.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "fsc-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious answer.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "fsc-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two biotech ways; some vague answers.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-food-1",
+   "p": 77,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear pest/pathogen option.",
+   "judges": {
+    "haiku": [
+     72,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-food-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard 1-mark MCQ; the correct option uses textbook wording and the distractors are weak, so p sits between the two judges and nearer Sonnet.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g19-food-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Overfishing obvious.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-food-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall where the correct option mentions both fungus and fermenter; the algae and bacteria distractors trap only some students.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g19-food-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trophic energy loss well taught.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-food-6",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three distinct biological factors; students drift to non-biological.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-food-7",
+   "p": 57,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain with quotas and mesh sizes plus reason; needs linkage.",
+   "judges": {
+    "haiku": [
+     62,
+     "low"
+    ],
+    "sonnet": [
+     52,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-food-8",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describe GM benefit; needs trait and outcome.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "crb-1",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "crb-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core recall; photosynthesis is the only plausible distractor and the other two are nonsense.",
+   "judges": {
+    "haiku": [
+     72,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "crb-3",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     93,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "crb-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "An open written question asking for a linked chain (feeding, biomass, respiration, decomposition) for one mark; incomplete answers are common.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g19-carb-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-carb-2",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-carb-3",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fossil fuel formation reasoning, long option.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-carb-4",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparative reasoning, subtle distinction.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-carb-5",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear complete option.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-carb-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3 marks, needs decomposers, respiration, CO2.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-carb-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain balance; students list processes without balance idea.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-carb-8",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Well-known content, needs imbalance statement.",
+   "judges": {
+    "haiku": [
+     68,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "wat-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "wat-2",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition; pure water distractor.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "wat-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straightforward.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "wat-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs energy/cost reason; some vague.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-wat-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     94,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-wat-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious answer.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-wat-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-wat-4",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear answer.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-wat-5",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reasoned choice, clear.",
+   "judges": {
+    "haiku": [
+     72,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-wat-6",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall of treatment steps, 3 marks.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-wat-7",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students struggle to explain why rain isn't potable.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-wat-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Application, needs transpiration link and consequence.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "nit-1",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bacteria types often confused but fixing obvious.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "nit-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nitrifying vs denitrifying confusion.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "nit-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Triple-only recall; the option itself gives the anaerobic hint, but root nodules confuses some students.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "nit-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common recall point.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-nit-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-nit-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear correct option.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-nit-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nitrates directly distractor tempting; ammonia less known.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-nit-4",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-nit-5",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "An application scenario, but only one option names a sound mechanism and the others are weak.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g19-nit-6",
+   "p": 39,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark multi-step sequence; steps often missed or confused.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     38,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-nit-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fixing bacteria easy, second way (lightning) less known.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g19-nit-8",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Eutrophication chain; common but sequence errors.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dec-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dec-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fridge reasoning clear.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dec-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step division with obviously wrong distractors; very easy for a Higher-tier cohort.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "dec-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs oxygen/aerobic link.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-dec-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-dec-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mineral ions return; reasonable.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-dec-3",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

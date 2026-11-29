@@ -1,0 +1,1162 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-001.json",
+ "items": [
+  {
+   "id": "physics12a1-shc-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Three chained steps (Pt, mc, then add to start temperature) with time unit conversion.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-28",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open experimental description needs apparatus, measurements and calculation; no close statistic.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-29",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Calorimetry energy balance across two substances with a shared final temperature over 4 marks.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-30",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Two steps, Q=mcΔT then t=Q/P, with clear data and no phase change.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-sh-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a",
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Mass-weighted mixing temperature; simple-average distractor is tempting.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step Q=mL substitution with clearly given data.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-2",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q11",
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Conceptual kinetic-particle reasoning about energy used in boiling.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual steam-versus-water comparison based on latent energy release on condensing.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Boiling is clearly the largest stage (about 2.26 MJ, against about 0.42 MJ for warming the water and 0.33 MJ for melting), but the warming-water stage is a plausible trap. No verified entry tests comparing stage energies. Judge A's 58 is closer than Judge B's 40, which cites an unrelated photon-power item.",
+   "judges": {
+    "a": [
+     58,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-lat-5",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2021-e1-Q8b",
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Two-stage energy total (fusion plus heating) with a unit-scale distractor set.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7aii"
+   ],
+   "basis": "Four-mark, five-stage energy total. Partial credit is available per stage, but students often omit or mishandle a stage. Judge A's cited item (multi-step planning, 2 marks, mean 1.1) is the closer skill type. Judge B's 22 is too low given partial credit.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     22,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-lat-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Must check whether all ice melts before a final temperature energy balance.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q16",
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Explain constant temperature during melting using the particle model, 3 marks.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a standard definition.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-10",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of an SI unit with close distractors.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-11",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step Q=mL calculation with unit-based substitution.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Inverse one-step calculation: mass from energy and latent heat.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Graph-feature MCQ with a standard concept (flat sections are changes of state). Distractors are reasonable, notably 'particles stop moving' and 'no energy absorbed'. Judge A's 75 is slightly high for the wordy correct option, and the cited graph-reading item (69%) is the closest verified match, so Judge A's medium confidence holds.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-lat-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explains large latent heat of vaporisation in terms of intermolecular bonds.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-15",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step Q=mL calculation with a sign-free energy release.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "Requires the most-energetic-particles-escape mechanism, and the distractors (sweat gains energy, particles stop) are plausible. Judge A's cited kinetic-energy item (31%) is in the same energy area, so it holds up. Judge B's cited magnetic-field item is unrelated and is rejected.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-lat-17",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Rearranged one-step Q=mL calculation for mass.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-18",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step Q=mL calculation for energy released by steam condensing.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "Correct answer needs internal energy as kinetic plus potential, while the 'stays the same' and 'KE decreases' options are strong misconceptions. Judge A's cited kinetic-energy misconception item (31%) is the closer match, so Judge A's 35 and medium confidence hold. Judge B's 50 with no evidence is not supported.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-lat-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q7",
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Solid-versus-liquid heating rate needs specific heat reasoning; common misconception.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-21",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the definition of sublimation.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-22",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard latent-heat reasoning (ice absorbs latent heat as it melts) with one clearly correct option. The specific-heat distractor is the main trap. No verified entry matches, so confidence stays low. Judge A's 75 holds, and Judge B's 60 undervalues a standard concept.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-lat-23",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Rearranged one-step Q=mL calculation for mass.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a",
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Two-stage energy total: latent release plus cooling of condensed water.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-25",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a definition and its unit, 2 marks.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-26",
+   "p": 33,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Steam condensing and cooling of water is a 4-mark energy balance with latent heat.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     28,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-27",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d",
+    "physics-2022-e1-Q4"
+   ],
+   "basis": "Describe a heating curve with stage-wise reasoning over 4 marks.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-lat-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Two-step energy balance (cooling water equals mL) with a sign-sensitive setup. The cited energy-conservation calculation (2 marks, mean 1.3) is a same-skill-type match. Both judges cite the same item, so the midpoint of 58 and 45, tilted toward the item's mean, is 55.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-lat-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Three-mark chain: cooling energy plus freezing energy, then t = E/P. Omitting the freezing term is a common error, and partial credit applies per stage. Judge A's 55 is supported by the power-as-energy-per-second item (56%). Judge B's 35 undervalues partial credit, so the final value is 50.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-lat-30",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Ice warming, melting and water cooling in one energy balance over 4 marks.",
+   "judges": {
+    "a": [
+     28,
+     "medium"
+    ],
+    "b": [
+     22,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-lh-c1",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a",
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Single-mark multi-stage energy total from ice at -10 °C to water at 20 °C.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that radiation needs no medium.",
+   "judges": {
+    "a": [
+     92,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of delocalised electrons carrying energy in metals. The distractors are weak apart from the specific-heat option. No verified entry matches. Judge A's 70 holds, and Judge B's 55 is slightly low.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ccr-3",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Convection current explanation from a common everyday context.",
+   "judges": {
+    "a": [
+     68,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Proportional reasoning: doubling thickness halves conduction rate.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-5",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Double-glazing explanation (trapped air limits conduction and convection). The 'perfect insulator' and 'second pane heats the room' options are obvious traps, but 'glass reflects IR' is a plausible one. No verified entry matches. The value falls between the two judges.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ccr-6",
+   "p": 49,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain a perceived temperature difference via conduction, 3 marks.",
+   "judges": {
+    "a": [
+     48,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three-mark description of two mechanisms (conduction then convection) with a required sequence. Students often describe only one mechanism. The cited describe-transformations item (3 marks, mean 1.0) is the same skill type, so Judge B's 40 and medium confidence hold. Judge A's cited basis is absent.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ccr-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Match three flask features to transfer modes over 3 marks.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that convection requires a fluid.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-10",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of conduction mechanism in non-metals.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-11",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall that matt black is the best absorber. All other options are reflective surfaces, so the item is easy for a Year 11 student. No verified entry matches. Judge A's 88 is slightly high and Judge B's 65 is too low, so 85 is taken.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ccr-12",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Proportional reasoning: doubling area doubles conduction rate.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-13",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Proportional reasoning: doubling temperature difference doubles rate.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-14",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Single substitution into P = kAΔT/L with SI units given. The main risks are the 0.010 m power-of-ten step and the distractors (0.080 W, 80 W). The cited direct-substitution MCQ (1 mark, 86%) is an easier formula but the same demand, so medium holds. Judge B's photon-power citation is unrelated and is rejected.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ccr-15",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reasoning on density change from heating.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-16",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reasoning on convection current placement.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-17",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reasoning on cold air sinking.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-18",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of SI unit for thermal conductivity.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-19",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognise convection in an everyday example.",
+   "judges": {
+    "a": [
+     62,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ccr-20",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trapped-air insulation recall. The 'perfect insulator' trap is obvious, and the other distractors are weak. No verified entry matches. Judge A's 75 is close and the value is set slightly lower because of the plausible convection distractor.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ccr-21",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Radiation travels as electromagnetic waves at light speed. The 'carried by particles' option is a plausible trap for students who think of radiation as particles. No verified entry matches. Judge A's 80 is closer than Judge B's 55.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ccr-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equilibrium exchange: emission equals absorption. The 'neither emitted nor absorbed' and 'emitted but not absorbed' options are common misconceptions. Judge B's cited item (magnetic force on a charge) is unrelated and is rejected, so no evidence is cited. Judge A's 55 and low confidence hold.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ccr-23",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that emission rate rises with temperature. The distractors (decreases, stays the same, shiny-only) are weak. No verified entry matches. Judge A's 85 holds, and Judge B's 65 is too low for a basic recall item.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ccr-24",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Metal conducts faster because of higher thermal conductivity. The reversed wood option and the 'hotter' option are weak traps, though the radiation distractor is a slight trap. No verified entry matches. Judge A's 80 holds, and Judge B's 60 underrates a standard comparison.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

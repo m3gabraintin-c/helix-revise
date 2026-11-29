@@ -1,0 +1,90 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-003.json",
+ "disputes": [
+  {
+   "id": "methods12a1-spe-1",
+   "a": {
+    "id": "methods12a1-spe-1",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1a"
+    ],
+    "basis": "Factor out x then difference of squares; options that omit the zero root catch students."
+   },
+   "b": {
+    "id": "methods12a1-spe-1",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1a"
+    ],
+    "basis": "Factor out x then difference of squares; the zero-solution omission is the main trap."
+   }
+  },
+  {
+   "id": "methods12a1-spe-13",
+   "a": {
+    "id": "methods12a1-spe-13",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1a"
+    ],
+    "basis": "One-step cube root; distractors +/-2 and 8 tempt students who ignore unique real cube roots."
+   },
+   "b": {
+    "id": "methods12a1-spe-13",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1a"
+    ],
+    "basis": "One-step cube-root solve; distractors are mainly complex or sign errors."
+   }
+  },
+  {
+   "id": "methods12a1-spe-36",
+   "a": {
+    "id": "methods12a1-spe-36",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1a"
+    ],
+    "basis": "Factor x(x - 5)(x + 3) and sum all three roots including 0; sign slips on -3 are common."
+   },
+   "b": {
+    "id": "methods12a1-spe-36",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1a"
+    ],
+    "basis": "Factor, then sum the real roots including 0; a sum-of-roots trap."
+   }
+  },
+  {
+   "id": "methods12a1-pwr-8",
+   "a": {
+    "id": "methods12a1-pwr-8",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-5d"
+    ],
+    "basis": "Solve two equations for a and n (2^n = 8) and classify the function; exponent-finding evidence was low."
+   },
+   "b": {
+    "id": "methods12a1-pwr-8",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-5d",
+     "methods-2022-e2-4c"
+    ],
+    "basis": "Two substitutions for a and n, then classify odd; power-function items vary in the pack."
+   }
+  }
+ ]
+}

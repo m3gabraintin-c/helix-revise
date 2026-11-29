@@ -1,0 +1,823 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-1-3-9",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "The standard deviation of the data 7, 7, 7, 7, 7 is:",
+   "options": [
+    "0",
+    "7",
+    "1",
+    "35"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-10",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "The heights of a group of students are recorded in centimetres. The standard deviation of the heights is measured in:",
+   "options": [
+    "square centimetres",
+    "centimetres",
+    "no units",
+    "percentages"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-11",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "For a positively skewed distribution, the mean is generally:",
+   "options": [
+    "less than the median",
+    "equal to the median",
+    "greater than the median",
+    "equal to the mode"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-12",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "For the data 3, 3, 3, 3, 28, which statement is correct?",
+   "options": [
+    "The mean (8) better represents a typical value than the median (3)",
+    "The mean and median are both 3",
+    "The mean is 7 and the median is 3",
+    "The median (3) better represents a typical value than the mean (8)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-13",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "The sample standard deviation of 10, 12, 14, 16, 18 is closest to:",
+   "options": [
+    "3.16",
+    "2.83",
+    "10",
+    "4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-14",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "Daily maximum temperatures have mean 20 °C and standard deviation 3 °C. Converting to Fahrenheit using F = 1.8C + 32, the standard deviation becomes:",
+   "options": [
+    "37.4 °F",
+    "5.4 °F",
+    "3 °F",
+    "8.4 °F"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-15",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "For the data 5, 6, 7, 8, 9, which change would increase the standard deviation?",
+   "options": [
+    "Replacing 9 with 7",
+    "Adding 10 to every value",
+    "Replacing 9 with 15",
+    "Replacing 5 with 6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-16",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "Which statement about the standard deviation is always true?",
+   "options": [
+    "It is always less than the mean",
+    "It is always a whole number",
+    "It is unaffected by outliers",
+    "It cannot be negative"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-17",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "Find the mean of: 1.2, 1.5, 1.8, 2.1, 2.4",
+   "options": [
+    "1.8",
+    "1.5",
+    "2.0",
+    "9.0"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-18",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "Removing a very large outlier from a data set will most likely:",
+   "options": [
+    "increase both the mean and the standard deviation",
+    "decrease both the mean and the standard deviation",
+    "decrease the mean but increase the standard deviation",
+    "leave the mean unchanged"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-19",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "written",
+   "prompt": "Calculate the mean and sample standard deviation of 8, 10, 11, 13, 18 (standard deviation correct to two decimal places).",
+   "model_answer": "Mean = 12; standard deviation ≈ 3.81",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-20",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "written",
+   "prompt": "In context, explain what the standard deviation of a data set measures.",
+   "model_answer": "It measures the typical (average) distance of the data values from the mean, i.e. how spread out the values are around the mean.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-21",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "written",
+   "prompt": "Five employees at a Shepparton bakery have a mean weekly wage of $900. The owner, who earns $3000 a week, is included. Find the new mean weekly wage.",
+   "model_answer": "$1250",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-22",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "written",
+   "prompt": "Explain why the median, rather than the mean, is usually reported for house prices in Melbourne suburbs.",
+   "model_answer": "House prices are positively skewed with some very expensive properties; these inflate the mean, whereas the median is resistant and better represents a typical price.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-23",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "written",
+   "prompt": "A data set has mean 10 and standard deviation 2. Each value is multiplied by 3 and then 4 is added. Find the new mean and standard deviation.",
+   "model_answer": "New mean = 34; new standard deviation = 6",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-24",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "written",
+   "prompt": "Four values 12, 14, 20 and x have a mean of 15. Find x.",
+   "model_answer": "x = 14",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-25",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "written",
+   "prompt": "Two Year 12 classes both have a mean test score of 70. Class P has standard deviation 4 and Class Q has standard deviation 12. Interpret this.",
+   "model_answer": "Both classes have the same typical score, but Class Q's scores are much more spread out (more variable) about 70 than Class P's.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-3-c1",
+   "topic": "Univariate data",
+   "subtopic": "Mean and standard deviation",
+   "type": "mcq",
+   "prompt": "Every value in a data set is doubled and then increased by 5. The standard deviation:",
+   "options": [
+    "Doubles and increases by 5",
+    "Increases by 5",
+    "Is unchanged",
+    "Doubles"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-1",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "A variable is normally distributed with mean 50 and standard deviation 5. The percentage of values between 45 and 55 is approximately:",
+   "options": [
+    "95%",
+    "34%",
+    "68%",
+    "99.7%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-2",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "A variable is normally distributed with mean 50 and standard deviation 5. The percentage of values above 60 is approximately:",
+   "options": [
+    "5%",
+    "16%",
+    "0.15%",
+    "2.5%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-3",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "A variable is normally distributed with mean 50 and standard deviation 5. The percentage of values between 40 and 55 is approximately:",
+   "options": [
+    "81.5%",
+    "68%",
+    "95%",
+    "47.5%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-4",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "A variable is normally distributed with mean 50 and standard deviation 5. The percentage of values below 35 is approximately:",
+   "options": [
+    "0.3%",
+    "0.15%",
+    "2.5%",
+    "5%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-5",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "Test scores have mean 60 and standard deviation 8. The z-score of a score of 72 is:",
+   "options": [
+    "12",
+    "−1.5",
+    "1.5",
+    "0.67"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-6",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "Test scores have mean 60 and standard deviation 8. The z-score of a score of 48 is:",
+   "options": [
+    "1.5",
+    "−12",
+    "−0.67",
+    "−1.5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-7",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "Heights of adult men have mean 176 cm and standard deviation 6 cm. The height with a z-score of −2 is:",
+   "options": [
+    "164 cm",
+    "188 cm",
+    "174 cm",
+    "170 cm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-8",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "For a normal distribution, the percentage of values with z-scores between 1 and 2 is approximately:",
+   "options": [
+    "34%",
+    "13.5%",
+    "47.5%",
+    "27%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-9",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "Mia scored 80 in Maths (mean 65, SD 10) and 78 in English (mean 70, SD 4). Relative to her classmates, she performed:",
+   "options": [
+    "better in Maths, with z = 1.5 compared with z = 2",
+    "equally well in both",
+    "better in English, with z = 2 compared with z = 1.5",
+    "better in Maths, because her raw score was higher"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-10",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "A data value with a z-score of 0 is:",
+   "options": [
+    "equal to zero",
+    "one standard deviation below the mean",
+    "an outlier",
+    "equal to the mean"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-11",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "Birth weights at a Melbourne hospital are normally distributed with mean 3.4 kg and standard deviation 0.5 kg. Of 1000 babies, approximately how many weigh more than 4.4 kg?",
+   "options": [
+    "25",
+    "50",
+    "160",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-12",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "Heights of 400 Year 12 students are normally distributed. Approximately how many have heights between the mean and one standard deviation above the mean?",
+   "options": [
+    "272",
+    "136",
+    "68",
+    "190"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-13",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "Pizza delivery times are normally distributed with mean 30 minutes and standard deviation 4 minutes. The percentage of deliveries taking less than 26 minutes is approximately:",
+   "options": [
+    "34%",
+    "2.5%",
+    "16%",
+    "32%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-14",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "For a normal distribution, the percentage of values more than 3 standard deviations from the mean (in either direction) is approximately:",
+   "options": [
+    "0.15%",
+    "5%",
+    "99.7%",
+    "0.3%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-15",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "A score of 92 has a z-score of 2.5. If the standard deviation is 6, the mean is:",
+   "options": [
+    "77",
+    "107",
+    "86",
+    "89.5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-16",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "A distribution has mean 80. A value of 68 has a z-score of −1.5. The standard deviation is:",
+   "options": [
+    "12",
+    "8",
+    "18",
+    "6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-17",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "The 68–95–99.7% rule can be applied appropriately when the data are:",
+   "options": [
+    "strongly positively skewed",
+    "bimodal",
+    "approximately symmetric and bell-shaped",
+    "categorical"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-18",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "Battery life is normally distributed with mean 500 hours and standard deviation 40 hours. The percentage of batteries lasting between 460 and 620 hours is approximately:",
+   "options": [
+    "81.5%",
+    "84%",
+    "97.35%",
+    "83.85%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-19",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "written",
+   "prompt": "Heights of Year 12 girls are normally distributed with mean 165 cm and standard deviation 7 cm. Between what two heights do the middle 95% of heights lie?",
+   "model_answer": "Between 151 cm and 179 cm",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-20",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "written",
+   "prompt": "Lachlan scored 74 in Chemistry (mean 62, SD 8) and 81 in Physics (mean 75, SD 6). In which subject did he perform better relative to his peers? Justify using z-scores.",
+   "model_answer": "Chemistry. z(Chem) = (74 − 62) ÷ 8 = 1.5 and z(Physics) = (81 − 75) ÷ 6 = 1.0; his Chemistry score is further above the mean in standard deviations.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-21",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "written",
+   "prompt": "At a Melbourne fun run, 5000 runners' times are normally distributed with mean 48 minutes and standard deviation 6 minutes. Approximately how many runners finish in under 36 minutes?",
+   "model_answer": "Approximately 125 runners",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-22",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "written",
+   "prompt": "A student's test result has a z-score of −0.75. Interpret this value.",
+   "model_answer": "The student's score is 0.75 standard deviations below the mean score.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-23",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "written",
+   "prompt": "A distribution has mean 55 and standard deviation 15. Find the raw score corresponding to z = 1.2.",
+   "model_answer": "73",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-24",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "written",
+   "prompt": "Milk cartons are filled with volumes normally distributed with mean 1000 mL and standard deviation 5 mL. What percentage of cartons contain between 985 mL and 1010 mL?",
+   "model_answer": "97.35%",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-25",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "written",
+   "prompt": "Explain why the 68–95–99.7% rule should not be used for a strongly skewed distribution.",
+   "model_answer": "The percentages in the rule rely on the data being symmetric and bell-shaped (normal); in a skewed distribution the values are not spread evenly about the mean, so the stated percentages would be inaccurate.",
+   "marks": 1
+  },
+  {
+   "id": "general-1-4-c1",
+   "topic": "Univariate data",
+   "subtopic": "Normal distribution and z-scores",
+   "type": "mcq",
+   "prompt": "Sam scored 72 on Test A (mean 60, sd 8) and 77 on Test B (mean 70, sd 4). Relative to each class, Sam did:",
+   "options": [
+    "Better on Test A (z = 1.5 versus 1.75)",
+    "Equally well on both",
+    "Better on Test A because 72 is further from its mean",
+    "Better on Test B (z = 1.75 versus 1.5)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-1",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "A teacher investigates whether the number of hours spent studying per week can be used to predict a student's exam score. The explanatory variable is:",
+   "options": [
+    "hours spent studying per week",
+    "exam score",
+    "the number of students in the class",
+    "the date of the exam"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-2",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "A scatterplot shows points rising from left to right, tightly clustered around a straight line. The association is best described as:",
+   "options": [
+    "weak, positive and linear",
+    "strong, positive and linear",
+    "strong, negative and linear",
+    "moderate, positive and non-linear"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-3",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "For 30 days in a Ballarat winter, the correlation between daily maximum temperature (°C) and household heater use (hours) is r = −0.82. Using the VCE guidelines, the association is:",
+   "options": [
+    "moderate and negative",
+    "weak and negative",
+    "strong and negative",
+    "strong and positive"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-4",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "The correlation between the number of hours of part-time work per week and weekly savings for a group of Year 12 students is r = 0.42. The strength of this linear association is:",
+   "options": [
+    "no association",
+    "moderate",
+    "strong",
+    "weak"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-5",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "For a sample of AFL players, the correlation between height (cm) and number of marks taken in a season is r = 0.63. The association is best described as:",
+   "options": [
+    "moderate and positive",
+    "weak and positive",
+    "strong and positive",
+    "moderate and negative"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-6",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "The correlation between the last digit of a person's mobile number and their age is r = 0.15. Using the VCE guidelines, this indicates:",
+   "options": [
+    "a weak positive association",
+    "no association",
+    "a moderate positive association",
+    "a strong positive association"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-7",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "Which of the following values of Pearson's correlation coefficient indicates the strongest linear association?",
+   "options": [
+    "r = 0.85",
+    "r = 0.40",
+    "r = −0.91",
+    "r = −0.05"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-8",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "Pearson's correlation coefficient, r, is appropriate to use only when:",
+   "options": [
+    "one of the variables is categorical",
+    "the scatterplot shows a clearly curved pattern",
+    "the sample contains more than 30 data points",
+    "both variables are numerical and the scatterplot shows a linear form with no clear outliers"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-9",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "Over one summer, data from Victorian beaches show a strong positive correlation between daily ice-cream sales and the number of shark sightings. The most likely explanation is that:",
+   "options": [
+    "both variables increase with hot weather, which brings more people and sharks closer to shore",
+    "eating ice-cream attracts sharks to the beach",
+    "shark sightings make people buy more ice-cream",
+    "the correlation must be the result of a calculation error"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-10",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "Heights of a group of students are recorded in centimetres and correlated with their arm spans, giving r = 0.88. If the heights are converted to metres, the new value of r will be:",
+   "options": [
+    "0.0088",
+    "0.88",
+    "88",
+    "−0.88"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-11",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "A researcher calculates r = 0.71 using rainfall as the explanatory variable and wheat yield as the response variable. If the variables are swapped, r becomes:",
+   "options": [
+    "−0.71",
+    "0.5041",
+    "0.71",
+    "1/0.71 ≈ 1.41"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-12",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "Which of the following could NOT be a value of Pearson's correlation coefficient?",
+   "options": [
+    "−0.99",
+    "0",
+    "1",
+    "1.2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-13",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "A data set shows a strong positive linear association with r = 0.92. A single new point is added that lies far below the trend in the middle of the data. The most likely effect on r is that it will:",
+   "options": [
+    "decrease in value",
+    "increase to exactly 1",
+    "not change at all",
+    "become negative regardless of the other points"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-14",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "A scatterplot of car age (years) against resale value ($) shows values falling steeply for the first few years and then levelling off. The form of the association is:",
+   "options": [
+    "linear",
+    "non-linear",
+    "no association",
+    "positive"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-15",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "Across Melbourne suburbs, households with more hours of winter sunlight per day tend to have smaller heating bills. The direction of the association between sunlight hours and heating bill is:",
+   "options": [
+    "positive",
+    "neutral",
+    "negative",
+    "non-linear"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-16",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "For students in a primary school, there is a strong positive correlation (r = 0.90) between shoe size and reading ability score. Which conclusion is most valid?",
+   "options": [
+    "Buying larger shoes will improve a child's reading",
+    "Better reading causes children's feet to grow",
+    "Because r is so close to 1, shoe size must cause reading ability",
+    "The association is likely explained by a third variable, age, which affects both"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

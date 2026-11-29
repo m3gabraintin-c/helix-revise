@@ -1,0 +1,1241 @@
+{
+ "batch": "difficulty/batches/methods/r2-011.json",
+ "items": [
+  {
+   "id": "methods-7-4-22",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11",
+    "methods-2024-mc-q3",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Two-step conditional probability with a reverse conditional; pack shows reverse conditionals and independence-based conditionals are only moderately handled.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-4-23",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Needs a conditional probability and an independence test with a justification, and the independence check was weak in the pack.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-4-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14",
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Independent-events union calculation, same skill as the 2018 MCQ on independent events and union (60%).",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-4-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3",
+    "methods-2019-mc-q17",
+    "methods-2022-mc-q12"
+   ],
+   "basis": "Two draws without replacement with exactly one success; close to the pack's without-replacement items.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-4-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Independence check via P(A and B) from the union formula, closely matching the 2018 union/independence item.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-1",
+   "p": 73,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q14",
+    "methods-2024-mc-q14"
+   ],
+   "basis": "Single power-function integral to normalise the density; routine but needs the constant reciprocal.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-2",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q14",
+    "methods-2023-mc-q10",
+    "methods-2024-mc-q14"
+   ],
+   "basis": "Single cumulative integral of a linear-type density; distractor 0.5 is a common slip.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-3",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q14"
+   ],
+   "basis": "Expected value of a continuous variable from its density, same skill and MCQ format (75%).",
+   "judges": {
+    "a": [
+     66,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-4",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14",
+    "methods-2022-mc-q14"
+   ],
+   "basis": "Variance needs E(X squared) and a subtraction, a two-step extension of the expected-value skill.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q19"
+   ],
+   "basis": "Only the first option fails (negative near x=0), and all four integrate to 1, so area checks cannot separate them and students must test non-negativity. Judge A's evidence (2017 Q19, pdf validity, 59%) matches the skill; Judge B's 2023 Q10 is a quantile item, so its match is weak. Sits a little above A's 45 given the 59% anchor on the same skill.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-1-6",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual fact that P(X = a) = 0 for a continuous variable; no matching statistic in the pack.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q18",
+    "methods-2019-mc-q4"
+   ],
+   "basis": "Trig density integral then a CDF evaluation at pi/3, several by-hand steps.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q15"
+   ],
+   "basis": "Median of a density via a CDF equation, same skill and format as the 2018 median item (49%).",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     48,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q18",
+    "methods-2024-mc-q14"
+   ],
+   "basis": "Exponential tail probability from a density; routine integral but distractors are plausible.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-10",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q14"
+   ],
+   "basis": "Expected value of an exponential density needs integration by parts or a known result.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-11",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Variance of a linear transformation (scale squared); no matching statistic in the pack.",
+   "judges": {
+    "a": [
+     62,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q10",
+    "methods-2024-mc-q14"
+   ],
+   "basis": "Uniform density gives an interval probability as a length ratio; quick once the density is recognised.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q14"
+   ],
+   "basis": "Variance of a uniform density needs an integral or formula; distractor sqrt(3) and 3 are plausible.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-14",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q10",
+    "methods-2024-mc-q14"
+   ],
+   "basis": "Solve for k in a linear-type density by area; a single integral with a constant.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15",
+    "methods-2023-e2-4e",
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Conditional probability of a continuous variable needs two tail probabilities and a division.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4b",
+    "methods-2023-mc-q10"
+   ],
+   "basis": "Quantile of a density, solving the CDF for a given probability, same skill and MCQ format (60%).",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q14"
+   ],
+   "basis": "Expected value of a continuous variable from its density, same skill and MCQ format (75%).",
+   "judges": {
+    "a": [
+     76,
+     "medium"
+    ],
+    "b": [
+     74,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-18",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14",
+    "methods-2022-mc-q14"
+   ],
+   "basis": "Variance needs E(X squared) and a subtraction giving 3/80; the distractors 3/5 and 9/16 trap students.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3bii",
+    "methods-2024-mc-q4"
+   ],
+   "basis": "Find the constant in a 1/x density needs a log integral and normalisation.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-20",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4h",
+    "methods-2023-e2-4i",
+    "methods-2024-mc-q14"
+   ],
+   "basis": "Integral of a linear density over a sub-interval, with two antiderivative evaluations.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-21",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3bii",
+    "methods-2023-e2-4i"
+   ],
+   "basis": "Exact mean of a continuous variable from its density, same skill as 2023 e2-4i (60%), but here integration by parts with a trig factor.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     42,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-22",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q15"
+   ],
+   "basis": "Median of an exponential density needs solving an exponential equation exactly, a step harder than the MCQ median item.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-23",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of two defining conditions for 1 mark; full credit needs both non-negativity and total area 1, and the non-negativity condition is the one often dropped. No pack statistic matches a written recall item of this kind. Judge A's 55 weighs the omission; Judge B's 72 assumes both conditions are routinely recalled. Midpoint leaning to A.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-1-24",
+   "p": 59,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Uses Var = E(X squared) minus E(X) squared; recall-based with no matching statistic in the pack.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-25",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4h",
+    "methods-2023-mc-q10",
+    "methods-2024-mc-q14"
+   ],
+   "basis": "Interval probability from a cubic density via two antiderivative evaluations; standard, but several steps.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-1-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q15"
+   ],
+   "basis": "Median of a cubic density needs x cubed equal to a half, giving a cube root that many students miss, the same median skill as the 2018 item (49%).",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14",
+    "methods-2020-mc-q11"
+   ],
+   "basis": "Tail probability after finding sd = 5 from a variance of 25; the variance-versus-sd trap lowers it.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-2",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14"
+   ],
+   "basis": "Recall of the 95 percent rule (mean plus or minus 2 sd); four plausible intervals.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-3",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14"
+   ],
+   "basis": "Single z-score standardisation, a routine one-step calculation.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-4",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14"
+   ],
+   "basis": "Compare two z-scores and reason which is larger; several steps and raw-score distractors.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-5",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14",
+    "methods-2020-mc-q11"
+   ],
+   "basis": "Standard normal lower tail from a table or technology; distractors near the right answer.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs the symmetry of the normal about the mean to reflect 100 minus a; no matching statistic in the pack.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     42,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14",
+    "methods-2020-mc-q11",
+    "methods-2020-mc-q14"
+   ],
+   "basis": "Find the standard deviation from a tail probability, same skill as the 2019 normal sd-from-threshold item (67%).",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-8",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14"
+   ],
+   "basis": "Interval probability for a standard normal needs a subtraction of two tail areas.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-9",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14"
+   ],
+   "basis": "Two z-values from a standardised interval with sd 4; a multi-step interval probability.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-10",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14",
+    "methods-2020-mc-q11"
+   ],
+   "basis": "Inverse normal for a 5 percent tail with a plus sign on the z-value; the 1.96 distractor catches students.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-11",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that the standardised variable has mean 0 and sd 1; no matching statistic in the pack.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14",
+    "methods-2020-mc-q11"
+   ],
+   "basis": "Solve for the mean from a probability statement via inverse normal; a sign-handling step.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-13",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q11",
+    "methods-2020-mc-q14",
+    "methods-2023-e2-4f"
+   ],
+   "basis": "Two tail probabilities give two z equations to solve simultaneously for mu and sigma.",
+   "judges": {
+    "a": [
+     32,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14"
+   ],
+   "basis": "Linear transformation of a normal: mean scales and shifts, sd scales only; the sd-shift trap is common.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-15",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14"
+   ],
+   "basis": "Proportion within 1.5 sd needs 2 times the upper tail minus 1; several distractors near the answer.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-16",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14",
+    "methods-2022-mc-q10",
+    "methods-2023-e2-4g"
+   ],
+   "basis": "Recall or inverse-normal of the two-sided 95 percent critical value; 1.645 is a common trap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-17",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e",
+    "methods-2024-mc-q19"
+   ],
+   "basis": "Conditional normal probability needs a ratio of two tails; the written version scored 60 percent.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     32,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4c"
+   ],
+   "basis": "Same skill (lower-tail normal probability below a threshold) scored 0.8 of 1 mark in the 2023 Exam 2 written item, with a note that it was answered well. The MCQ format adds sign-error distractors (0.8944, 0.3944), which pulls it below that, and it is a routine calculator step. Judge A's evidence and estimate hold up; Judge B's 2019 Q14 tests finding a standard deviation, a different skill.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-2-19",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4c",
+    "methods-2023-e2-4h"
+   ],
+   "basis": "Normal interval probability, same skill and written format as the normal probability item (80%).",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-20",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explanation that P(X = a) = 0 for a continuous variable; no matching statistic in the pack.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-21",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4b"
+   ],
+   "basis": "Inverse normal for a given upper tail then rescaling to two decimals, same skill as the quantile item (60%).",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q14",
+    "methods-2022-mc-q10",
+    "methods-2023-e2-4c"
+   ],
+   "basis": "Empirical-rule estimate needs the 2 sd and 1 sd split; students often mishandle the lower tail.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-23",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4a",
+    "methods-2023-e2-4c"
+   ],
+   "basis": "Normal tail probability with a standardised value and four decimals, same skill as the 2023 normal item (80%).",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-24",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4d",
+    "methods-2023-e2-4j",
+    "methods-2023-mc-q8"
+   ],
+   "basis": "Cube of the earlier probability for three independent draws; an extra step on a result already computed.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-25",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4b",
+    "methods-2023-e2-4f"
+   ],
+   "basis": "Find the mean from a tail probability; the sign on the z-value is a common error.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-2-c1",
+   "p": 33,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4f",
+    "methods-2023-e2-4j"
+   ],
+   "basis": "Simultaneous normal equations for mu and sigma from two tail probabilities; two unknowns with technology.",
+   "judges": {
+    "a": [
+     28,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q16",
+    "methods-2021-mc-q12",
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Expected value of a sample proportion equals the population proportion; a recall fact.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q16",
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Standard deviation of a sample proportion from sqrt(p(1-p)/n); the 0.24 and 0.49 distractors are plausible.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12",
+    "methods-2021-mc-q17"
+   ],
+   "basis": "Sd scales with 1 over root n, so quadrupling n halves sd; a common error is quartering.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

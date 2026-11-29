@@ -1,0 +1,681 @@
+{
+ "course": "vce-english34",
+ "course_name": "English and EAL (VCE · Units 3 & 4)",
+ "pack": "english",
+ "questions": [
+  {
+   "id": "vce-english34-jane-eyre-q1",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“You have no business to take our books; you are a dependent, mama says” — Who says this, when, and what does it reveal?",
+   "model_answer": "John Reed says it to Jane in Chapter 1 at Gateshead, before he throws a book at her. It shows that the Reeds treat Jane as a dependent outsider with no rights in the household, and it introduces the novel's concern with class, power and belonging.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-q2",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Unjust!—unjust!” said my reason — When does Jane think this, and why is it important?",
+   "model_answer": "In Chapter 2, when she is locked in the red-room as punishment after fighting John Reed. It is the first time Jane names the injustice done to her, the beginning of her lifelong refusal to accept unfair treatment.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-q3",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Women are supposed to be very calm generally: but women feel just as men feel” — What is Jane arguing here, and where?",
+   "model_answer": "In Chapter 12, restless at Thornfield, the narrator Jane argues that women need action, purpose and fields for their talents just as men do, and that it is narrow to confine them to domestic tasks.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-q4",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Do you think, because I am poor, obscure, plain, and little, I am soulless and heartless?” — Who is speaking, to whom, and what does it show?",
+   "model_answer": "Jane says it to Rochester in the orchard in Chapter 23, when she thinks he is about to marry Blanche Ingram. She insists that, despite her low social position and plainness, she has as much soul and feeling as he does.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-q5",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“I am no bird; and no net ensnares me; I am a free human being with an independent will” — What does this line show about Jane?",
+   "model_answer": "In the same Chapter 23 scene with Rochester, Jane asserts that she is a free person who chooses for herself and cannot be caught or owned.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-q6",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“I care for myself. The more solitary, the more friendless, the more unsustained I am, the more I will respect myself.” — When does Jane say this, and why is it significant?",
+   "model_answer": "In Chapter 27, after the wedding is stopped and she learns Rochester already has a wife, Bertha Mason. Rochester begs her to stay as his companion; Jane decides she must leave to keep her self-respect.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-q7",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“God and nature intended you for a missionary's wife” — Who says this, and why does Jane reject him?",
+   "model_answer": "St John Rivers, in Chapter 34, proposing that Jane marry him and go with him as a missionary to India. Jane refuses because he does not love her; she would have to suppress her nature for a marriage of duty.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-q8",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Reader, I married him.” — Where does this appear, and what is significant about the wording?",
+   "model_answer": "At the start of Chapter 38, the final chapter, when Jane tells the reader she has married Rochester at Ferndean.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-qc1",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "Link “I am no bird; and no net ensnares me” (Chapter 23) with “I care for myself…” (Chapter 27). How does Jane's idea of freedom change between the two scenes?",
+   "model_answer": "In Chapter 23, freedom is a declaration: Jane claims an independent will and equality with Rochester while confessing her love. In Chapter 27, freedom becomes a costly choice: she leaves the man she loves rather than become his mistress, because her self-respect and principles matter more than her happiness. Freedom moves from words to sacrifice.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-i1",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Why is Jane locked in the red-room at Gateshead?",
+   "options": [
+    "She stole a book from the library",
+    "She was ill and needed to be kept apart",
+    "She refused to go to Lowood",
+    "She fought back when John Reed attacked her"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-i2",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Who at Lowood teaches Jane to endure suffering patiently through faith?",
+   "options": [
+    "Miss Temple",
+    "Mr Brocklehurst",
+    "Bessie",
+    "Helen Burns"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-i3",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Why does Jane leave Thornfield?",
+   "options": [
+    "Rochester dismisses her after an argument",
+    "St John Rivers asks her to marry him",
+    "She inherits money and no longer needs to work",
+    "Rochester is already married to Bertha Mason, and Jane will not become his mistress"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-i4",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "What makes it possible for Jane and Rochester to marry as equals at the end?",
+   "options": [
+    "Rochester has become a clergyman",
+    "St John Rivers gives his blessing",
+    "Jane has inherited money of her own and Rochester has been humbled by the fire",
+    "Jane has returned to work as a governess"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-i5",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "How does Brontë use Bertha Mason in the novel?",
+   "model_answer": "Bertha is the hidden first wife confined in Thornfield's attic. In plot terms she is the obstacle to Jane's marriage; in Gothic terms she is the source of the mysterious laughter and the fire. Many readers see her as a dark double of Jane, showing what rage and confinement can do to a woman, and as a figure who exposes Rochester's past and the way women could be shut away.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-i6",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "What does Lowood School show about religion and institutions in the novel?",
+   "model_answer": "Mr Brocklehurst preaches humility and self-denial to the girls while his own family live in luxury, so Lowood exposes religious hypocrisy and cruelty towards poor children. Helen Burns and Miss Temple show genuine faith and kindness instead, so Brontë separates true Christianity from the institution's abuse of it.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-i7",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "How do Rochester and St John Rivers offer Jane two different threats to her independence?",
+   "model_answer": "Rochester offers passionate love but tries to bind Jane in a marriage that would be illegal and immoral, which would make her his mistress. St John offers a lawful marriage of duty but without love, demanding that Jane suppress her feelings. Jane rejects both because each would require her to give up part of herself.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-ic1",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "Bertha Mason is often read as Jane's ‘double’. Explain this reading, and give one limitation of it.",
+   "model_answer": "The reading: Bertha embodies the rage and passion Jane learns to contain. Young Jane's fury at John Reed and her imprisonment in the red-room echo Bertha's confinement in the attic, and Bertha tearing Jane's wedding veil acts out Jane's unspoken fears about the marriage. Limitation: it turns Bertha into a symbol of Jane's mind and ignores her as a Creole woman from Jamaica whose own story is never told, a gap postcolonial critics and Jean Rhys's Wide Sargasso Sea address.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-c1",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "From which perspective is Jane Eyre narrated?",
+   "options": [
+    "Third person, by an all-knowing narrator",
+    "First person, by Rochester",
+    "First person, by an adult Jane looking back on her life",
+    "Through letters exchanged between characters"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-c2",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "After Rochester's proposal, the horse-chestnut tree in the orchard is split by lightning. This is an example of:",
+   "options": [
+    "Dramatic irony",
+    "Foreshadowing through pathetic fallacy",
+    "Flashback",
+    "Satire"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-c3",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "The novel follows Jane through Gateshead, Lowood, Thornfield, Moor House and Ferndean. Which form does this structure suit?",
+   "options": [
+    "A detective story",
+    "An epistolary novel",
+    "A bildungsroman (a novel of growth)",
+    "A tragedy in five acts"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-c4",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Structure, style and techniques",
+   "type": "written",
+   "prompt": "What is the effect of Jane's direct addresses to the reader, such as 'Reader, I married him'?",
+   "model_answer": "They create intimacy and make the reader a confidant, so we share Jane's judgements. They also remind us that Jane is the author of her own story, which reinforces her control and independence.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-c5",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Structure, style and techniques",
+   "type": "written",
+   "prompt": "How does Brontë use the red-room as a symbol?",
+   "model_answer": "The red-room, where Mr Reed died, is cold, silent and blood-coloured. Jane's imprisonment there represents her powerlessness and the injustice of her life at Gateshead, and its Gothic terror introduces the novel's pattern of confinement that Jane must escape (later echoed by Bertha's attic).",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-cc1",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Structure, style and techniques",
+   "type": "written",
+   "prompt": "Explain how Brontë's retrospective first-person narrator, who directly addresses the ‘Reader’, shapes our response to Jane.",
+   "model_answer": "The older narrator can judge her younger self, combining intense feeling with reflection, so we trust her account. Direct address makes the reader a confidant, drawing us into her moral choices and on to her side. It also shows Jane controlling her own story, fitting the subtitle ‘An Autobiography’ and the novel's concern with a woman's voice.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-jane-eyre-e1",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Practice essays",
+   "type": "multipart",
+   "title": "Essay: Jane refuses to be owned",
+   "stem": "“I am no bird; and no net ensnares me.” Jane Eyre is the story of a woman who refuses to be owned. Discuss.",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Plan your essay: write a contention and three topic sentences.",
+     "marks": 3,
+     "answer": "Brontë presents Jane as a woman who repeatedly refuses to be possessed, by the Reeds, by Rochester and by St John, but her goal is not isolation: it is a relationship in which she can remain herself."
+    },
+    {
+     "label": "b",
+     "question": "Write an analytical essay on this topic (about 800–1000 words in the exam).",
+     "marks": 10,
+     "answer": "A full essay with an introduction that sets out the contention, three body paragraphs that each develop one part of the argument with embedded evidence and analysis of the author's choices, and a conclusion."
+    }
+   ],
+   "marks": 13
+  },
+  {
+   "id": "vce-english34-jane-eyre-e2",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Practice essays",
+   "type": "multipart",
+   "title": "Essay plan: settings and Jane's growth",
+   "stem": "How does Brontë use settings to show Jane's development?",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Plan your essay: write a contention and three topic sentences.",
+     "marks": 3,
+     "answer": "Brontë uses each setting as a stage in Jane's growth, moving her from confinement and powerlessness towards freedom and equality, so that place becomes a measure of her inner development."
+    }
+   ],
+   "marks": 3
+  },
+  {
+   "id": "vce-english34-jane-eyre-ec1",
+   "topic": "Jane Eyre (Charlotte Brontë)",
+   "subtopic": "Practice essays",
+   "type": "written",
+   "prompt": "Harder topic: ‘Jane's happiness at the end of the novel depends on Rochester being diminished.’ To what extent do you agree? Write a contention and three topic sentences.",
+   "model_answer": "Contention: Rochester's injuries and Jane's inheritance do rebalance power, but Brontë presents the ending as a union of equals that Jane has earned through her own choices, not a triumph over a weakened man. (1) Rochester's blindness and lost hand reverse their earlier inequality, so the topic has some force. (2) Yet Jane's independence comes first from her inheritance, her new family and her refusal of St John, before she returns. (3) Brontë frames their marriage as mutual dependence and companionship, which complicates any reading of Jane's happiness as a victory.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-q1",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“If music be the food of love, play on” — Who says this, and what does it suggest about him?",
+   "model_answer": "Orsino, in the opening line of the play (Act 1, Scene 1). He asks for 'excess' of music so that, 'surfeiting, / The appetite may sicken and so die', which shows that he is in love with the idea of love and enjoys his own melancholy.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-q2",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Conceal me what I am” — Who says this, and why is it important?",
+   "model_answer": "Viola, in Act 1, Scene 2, after the shipwreck. Alone in Illyria and believing her brother drowned, she asks the Captain to help disguise her so that she can serve Orsino.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-q3",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Make me a willow cabin at your gate” — What is happening when Viola says this, and what is ironic about it?",
+   "model_answer": "In Act 1, Scene 5, Viola (as Cesario) describes how she would woo Olivia if she were Orsino. The speech is so passionate that Olivia falls in love with Cesario.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-q4",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“O, you are sick of self-love, Malvolio” — Who says this, and how does it prepare for what happens to Malvolio?",
+   "model_answer": "Olivia, in Act 1, Scene 5, after Malvolio sneers at Feste. It identifies Malvolio's flaw, his vanity and self-importance, which Maria later exploits with the forged letter.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-q5",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“O time, thou must untangle this, not I, / It is too hard a knot for me t'untie” — What situation is Viola describing?",
+   "model_answer": "In Act 2, Scene 2, Viola realises that Olivia loves Cesario, while Viola loves Orsino, who loves Olivia. She cannot fix the love triangle while she is in disguise, so she leaves it to time.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-q6",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Dost thou think, because thou art virtuous, there shall be no more cakes and ale?” — Who says this to whom, and what conflict does it express?",
+   "model_answer": "Sir Toby Belch says it to Malvolio in Act 2, Scene 3, when Malvolio tries to stop the late-night revelry. It sets festivity and pleasure against Malvolio's puritanical disapproval.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-q7",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Some are born great, some achieve greatness, and some have greatness thrust upon 'em” — Where does this come from, and what does it show?",
+   "model_answer": "It is part of the letter Maria forges in Olivia's handwriting, which Malvolio reads in Act 2, Scene 5 while the others watch from hiding. It flatters his ambition and convinces him that Olivia loves him.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-q8",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“I'll be revenged on the whole pack of you” — Who says this, when, and why does it matter?",
+   "model_answer": "Malvolio, as he storms out in the final scene (Act 5, Scene 1), after learning he was tricked and humiliated. It is a discordant note in the happy ending.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-qc1",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "Link “Conceal me what I am” (1.2) with “O time, thou must untangle this, not I” (2.2). What do the two lines together suggest about Viola's disguise?",
+   "model_answer": "In 1.2 the disguise is Viola's choice and gives her safety and freedom to act in Illyria. By 2.2 the same disguise traps her: she loves Orsino, Olivia loves ‘Cesario’, and she cannot reveal herself. She moves from taking control to handing her fate to time, showing how disguise both empowers and constrains.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-i1",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Why does Viola disguise herself as a young man?",
+   "options": [
+    "She wants to escape an arranged marriage",
+    "She is spying for her brother Sebastian",
+    "Olivia asks her to",
+    "She is shipwrecked alone in Illyria and wants protection and a place in Orsino's service"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-i2",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Who forges the letter that tricks Malvolio?",
+   "options": [
+    "Sir Toby",
+    "Maria",
+    "Feste",
+    "Olivia"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-i3",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "How is the confusion of identities finally resolved?",
+   "options": [
+    "Orsino discovers the truth from the Captain",
+    "Feste reveals the disguise in a song",
+    "Viola and Sebastian appear together in the final scene",
+    "Olivia sees through Cesario's disguise"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-i4",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Characters, themes and values",
+   "type": "mcq",
+   "prompt": "Viola says Feste is 'wise enough to play the fool'. What role does Feste play in the play?",
+   "options": [
+    "Olivia's steward and rival suitor",
+    "A wise fool who exposes other characters' folly",
+    "A comic villain who plots against Viola",
+    "Orsino's messenger to Olivia"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-i5",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "How does the play present love as a kind of foolishness or madness?",
+   "model_answer": "Almost every lover is deluded: Orsino loves an idea of Olivia, Olivia falls for a woman in disguise, Malvolio believes a forged letter, and Sir Andrew hopes for Olivia with no chance. Love makes characters act against reason, which is both comic and, for Viola, painful.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-i6",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "Does the audience's view of Malvolio change during the play? Explain.",
+   "model_answer": "At first he is a pompous killjoy and his gulling seems deserved and funny. But when he is locked in a dark room and told he is mad (Act 4, Scene 2), the joke becomes cruel, and his final threat of revenge leaves the audience uneasy about how he has been treated.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-i7",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "How does the subplot with Sir Toby, Sir Andrew and Maria relate to the main plot?",
+   "model_answer": "Both plots are about deception and self-deception. The main plot's disguise is innocent and leads to love; the subplot's trick is deliberate and leads to humiliation. The subplot also brings festivity and disorder, contrasting with the romantic melancholy of Orsino's court.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-ic1",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Characters, themes and values",
+   "type": "written",
+   "prompt": "Is the treatment of Malvolio comic or cruel? Explain how audience responses might shift across the play.",
+   "model_answer": "The letter scene is comic: Malvolio's vanity and ambition make his gulling feel deserved. The dark-room scene, where Feste as Sir Topas torments him while he insists he is sane, moves towards cruelty. In the final scene Olivia acknowledges he has been badly wronged, and his exit vowing revenge leaves a discordant note, so many audiences end with sympathy as well as laughter.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-c1",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "Olivia falls in love with Cesario while the audience knows Cesario is Viola. This is:",
+   "options": [
+    "Soliloquy",
+    "Pathetic fallacy",
+    "Foreshadowing",
+    "Dramatic irony"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-c2",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "In general, which characters speak in verse and which in prose?",
+   "options": [
+    "Everyone speaks verse",
+    "The servants speak verse and the nobles speak prose",
+    "Only Feste speaks verse",
+    "The nobles in romantic scenes mostly speak verse; the comic characters mostly speak prose"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-c3",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "What does the title 'Twelfth Night' refer to?",
+   "options": [
+    "The twelfth night of Viola's journey",
+    "The last night of the Christmas festivities, a time of revelry and turning order upside down",
+    "Orsino's twelve nights of courtship",
+    "The night of the shipwreck"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-c4",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Structure, style and techniques",
+   "type": "written",
+   "prompt": "What is the effect of Viola's line 'I am not what I am' (Act 3, Scene 1)?",
+   "model_answer": "Spoken to Olivia, it is literally true (Viola is not a man) and the audience hears both meanings, creating dramatic irony. It also sums up the play's interest in identity: characters are not what they seem, and disguise reveals hidden desires.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-c5",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Structure, style and techniques",
+   "type": "written",
+   "prompt": "How does Shakespeare use Feste's final song and lines to close the play?",
+   "model_answer": "Feste's reference to 'the whirligig of time' bringing 'his revenges' and his closing song bring a note of melancholy and realism after the weddings. They remind the audience that festivity ends and time moves on, which keeps the comedy from feeling simply happy.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-cc1",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "In the letter scene (2.5), the comedy depends chiefly on:",
+   "options": [
+    "Dramatic irony: the audience sees Toby, Andrew and Fabian hiding while Malvolio misreads the letter",
+    "Soliloquy: Malvolio reveals to the audience that he knows the letter is a forgery",
+    "Pathetic fallacy: a storm breaks out as Malvolio's hopes rise and then collapse",
+    "A chorus: a narrator steps forward to explain Maria's trick to the audience"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-twelfth-night-e1",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Practice essays",
+   "type": "multipart",
+   "title": "Essay: disguise reveals as much as it conceals",
+   "stem": "“I am not what I am.” In Twelfth Night, disguise reveals as much as it conceals. Discuss.",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Plan your essay: write a contention and three topic sentences.",
+     "marks": 3,
+     "answer": "Shakespeare uses disguise, literal and figurative, to expose characters' true natures and desires: Viola's disguise reveals her constancy, Olivia's love for Cesario reveals her capacity for feeling, and Malvolio's 'disguise' in yellow stockings reveals his vanity."
+    },
+    {
+     "label": "b",
+     "question": "Write an analytical essay on this topic (about 800–1000 words in the exam).",
+     "marks": 10,
+     "answer": "A full essay with an introduction that sets out the contention, three body paragraphs that each develop one part of the argument with embedded evidence and analysis of the author's choices, and a conclusion."
+    }
+   ],
+   "marks": 13
+  },
+  {
+   "id": "vce-english34-twelfth-night-e2",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Practice essays",
+   "type": "multipart",
+   "title": "Essay plan: Malvolio, fool or victim?",
+   "stem": "To what extent is Malvolio a victim rather than a fool?",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Plan your essay: write a contention and three topic sentences.",
+     "marks": 3,
+     "answer": "Malvolio is initially presented as a fool whose vanity invites mockery, but Shakespeare deliberately pushes the joke too far, so that by the end he is also a victim, and his treatment exposes the cruelty of the festive world."
+    }
+   ],
+   "marks": 3
+  },
+  {
+   "id": "vce-english34-twelfth-night-ec1",
+   "topic": "Twelfth Night (William Shakespeare)",
+   "subtopic": "Practice essays",
+   "type": "written",
+   "prompt": "Harder topic: ‘In Twelfth Night, no one gets exactly what they want.’ Discuss. Write a contention and three topic sentences.",
+   "model_answer": "Contention: the comic ending pairs the lovers, but Shakespeare undercuts its harmony, suggesting that desire is rarely fulfilled cleanly. (1) The marriages rest on mistaken identity and sudden shifts of feeling: Olivia marries Sebastian believing him Cesario, and Orsino turns quickly to Viola. (2) Several characters are left outside the celebration: Malvolio humiliated, Antonio unresolved and Sir Andrew rejected. (3) Feste's melancholy closing song reminds the audience that the festive world gives way to ordinary life.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q1",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“This is not a romance—I have too often faced the music of life to the tune of hardship to waste time in snivelling and gushing over fancies and dreams” — Where does this appear, and what does it set up?",
+   "model_answer": "In the Introduction, which Sybylla addresses to 'My dear fellow Australians'. She declares that her story is a real 'yarn' about hardship, not a romantic novel.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q2",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“This was life—my life—my career, my brilliant career!” — When does Sybylla say this, and why is it ironic?",
+   "model_answer": "In Chapter 5, during the drought at Possum Gully, as she faces endless drudgery on the dairy farm at fifteen. 'Brilliant career' is bitterly ironic: her future looks like nothing but weariness.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q3",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“My grandmother is one of the good old school, who believed that a girl’s only proper sphere in life was marriage” — What does this show?",
+   "model_answer": "In Chapter 7, Sybylla explains why her grandmother wants to bring her to Caddagat: to find her a husband. It shows the expectation that marriage is a woman's only destiny.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q4",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“I was not a valuable article in the marriage market, sweet thought!” — What is Sybylla's tone, and what is she criticising?",
+   "model_answer": "Sarcastic. In Chapter 7 she notes that, because she is considered plain, she will be given more time to find a husband. She mocks the way women are treated as goods to be traded.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q5",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“Marriage to me appeared the most horribly tied-down and unfair-to-women existence going.” — Why is this line important to the novel's ending?",
+   "model_answer": "Sybylla states, in Chapter 7, her deep aversion to marriage as a trap that is unfair to women. It explains why, despite her feelings for Harold Beecham, she ultimately refuses to marry him.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q6",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“If you want me—if I am of any use to you—I will marry you when I attain my majority.” — When does Sybylla say this to Harold, and what does it show about her?",
+   "model_answer": "In Chapter 25, after Harold has lost his fortune. She agrees to marry him when she turns twenty-one, showing loyalty and compassion: she offers herself when he is poor, not when he was rich.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q7",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“I am proud that I am an Australian, a daughter of the Southern Cross, a child of the mighty bush.” — Where does this appear, and what does it express?",
+   "model_answer": "In Chapter 38, the final chapter. Sybylla celebrates her Australian identity and her bond with the bush and its working people.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q8",
+   "topic": "My Brilliant Career (Miles Franklin)",
+   "subtopic": "Key quotes",
+   "type": "written",
+   "prompt": "“I am only one of yourselves, I am only an unnecessary, little, bush commoner, I am only a—woman!” — What is the effect of this line?",
+   "model_answer": "In the final chapter, Sybylla identifies with ordinary bush people while protesting her limited place as a woman. The repeated 'I am only' and the dash before 'woman' show both humility and bitterness.",
+   "marks": 1
+  }
+ ]
+}

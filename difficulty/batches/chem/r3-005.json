@@ -1,0 +1,793 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-3-4-19",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "Extra H₂ is added to the Haber equilibrium mixture at constant volume and temperature. Once equilibrium is re-established, how does [N₂] compare with its value before the H₂ was added?",
+   "options": [
+    "It is lower",
+    "It is higher",
+    "It is the same",
+    "It is zero"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-20",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "Explain why adding a catalyst does not increase the yield of an equilibrium reaction, yet catalysts are still essential in industrial processes such as the Haber process.",
+   "model_answer": "A catalyst speeds up the forward and reverse reactions equally, so the equilibrium position and yield are unchanged. However, equilibrium is reached much faster, and a reasonable rate can be achieved at a lower temperature, where the equilibrium yield is higher, saving time and energy costs.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-21",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "Steam reforming of methane is CH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g), ΔH = +206 kJ mol⁻¹. Which conditions favour the highest equilibrium yield of hydrogen?",
+   "options": [
+    "Low temperature and high pressure",
+    "High temperature and low pressure",
+    "High temperature and high pressure",
+    "Low temperature and low pressure"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-22",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "Which statement best expresses Le Chatelier's principle?",
+   "options": [
+    "If an equilibrium system is subjected to a change, the system adjusts to completely reverse that change",
+    "If an equilibrium system is subjected to a change, the system adjusts to partially oppose the effect of that change",
+    "An equilibrium system always shifts towards the products when disturbed",
+    "The value of K changes to oppose any change made to an equilibrium system"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-23",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "The temperature of an equilibrium mixture for an endothermic reaction is increased. Which statement is correct once equilibrium is re-established?",
+   "options": [
+    "The value of K has decreased and the yield of products is smaller",
+    "The value of K has increased and the yield of products is greater",
+    "The value of K is unchanged but the yield of products is greater",
+    "The value of K has increased but the yield of products is smaller"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-24",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "For the esterification CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O, suggest two ways to increase the yield of ethyl ethanoate and explain each.",
+   "model_answer": "1) Use an excess of ethanol (or ethanoic acid): increasing a reactant concentration shifts the equilibrium right. 2) Remove a product as it forms, e.g. by distilling off the ester or using concentrated H₂SO₄ to absorb water: lowering product concentration shifts the equilibrium right.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-25",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "Extra O₂ is added at constant volume and temperature to an equilibrium mixture of 2SO₂(g) + O₂(g) ⇌ 2SO₃(g). Describe how [O₂], [SO₂], [SO₃] and Kc compare with their original values once equilibrium is re-established.",
+   "model_answer": "[O₂] is higher than originally (but lower than immediately after the addition); [SO₂] is lower; [SO₃] is higher; Kc is unchanged because the temperature is constant.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-lc-1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "N₂O₄(g) ⇌ 2NO₂(g), ΔH = +58 kJ mol⁻¹. N₂O₄ is colourless and NO₂ is brown. A sealed syringe of the equilibrium mixture is placed in hot water. Which observation and explanation are correct?",
+   "options": [
+    "The mixture becomes paler because the reverse reaction is endothermic.",
+    "The mixture becomes browner and the value of K increases.",
+    "The mixture becomes browner but the value of K is unchanged.",
+    "No colour change occurs because temperature only affects rate."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-lc-2",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "A catalyst is added to a system already at equilibrium. Which statement is correct?",
+   "options": [
+    "The equilibrium position shifts to the right.",
+    "The value of K increases.",
+    "The forward rate increases more than the reverse rate.",
+    "The forward and reverse rates increase equally, so the position does not change."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-lc-3",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "The volume of a vessel containing H₂(g) + I₂(g) ⇌ 2HI(g) at equilibrium is suddenly halved at constant temperature. I₂ is purple. What is observed?",
+   "options": [
+    "The colour becomes darker and the equilibrium position does not shift.",
+    "The colour becomes darker and then fades as the equilibrium shifts right.",
+    "The colour becomes paler because the reaction shifts right.",
+    "There is no change in colour or concentrations."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-lc-4",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "Argon gas is added to an equilibrium mixture of 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) in a rigid, sealed container at constant temperature. What happens?",
+   "options": [
+    "The equilibrium shifts right because total pressure increased.",
+    "The equilibrium shifts left because argon reacts with SO₃.",
+    "The equilibrium position does not change.",
+    "K increases because total pressure increased."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-lc-5",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "A concentration–time graph for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) shows that at time t, [SO₃] jumps up vertically and then gradually decreases, while [SO₂] and [O₂] gradually increase from t until new constant values. What change was made at time t?",
+   "options": [
+    "The temperature was increased.",
+    "Some SO₃ was added to the vessel.",
+    "The volume of the vessel was decreased.",
+    "A catalyst was added."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-lc-6",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "Methanol is made by CO(g) + 2H₂(g) ⇌ CH₃OH(g), ΔH = −91 kJ mol⁻¹. Explain the effect of increasing pressure, by decreasing the volume at constant temperature, on the equilibrium yield of methanol and on K. (3 marks)",
+   "model_answer": "Decreasing volume increases the concentrations of all gases (increases pressure); by Le Chatelier's principle the system partially opposes this by shifting to the side with fewer gas particles, i.e. forward (3 mol → 1 mol); so the yield of methanol increases; K is unchanged because temperature is constant.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-lc-7",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq). FeSCN²⁺ is deep red. Water is added to double the volume of an equilibrium mixture. Using the reaction quotient, explain the direction of the shift and the colour change observed. (3 marks)",
+   "model_answer": "Dilution halves every concentration, so Q = [FeSCN²⁺]/([Fe³⁺][SCN⁻]) becomes (½)/(½ × ½) = 2 × the original value, i.e. Q > K; the net reverse reaction occurs (towards the side with more particles in solution) until Q = K; the solution becomes paler red, both due to dilution and to some FeSCN²⁺ converting back to Fe³⁺ and SCN⁻.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-lc-8",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "For the exothermic reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), the temperature of an equilibrium mixture is increased at constant volume. Describe the changes you would see on a concentration–time graph for all three species, and state the effect on K. (3 marks)",
+   "model_answer": "There is no sudden vertical jump in any concentration at the moment of change; [NH₃] gradually decreases while [N₂] and [H₂] gradually increase (the changes in N₂ : H₂ : NH₃ are in the ratio 1 : 3 : 2) until new constant (horizontal) values are reached; K decreases because the reverse (endothermic) reaction is favoured at higher temperature.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-ind-1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "The Haber process (N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹) operates at about 400–450 °C. Why is a lower temperature not used?",
+   "options": [
+    "Lower temperatures would decrease the equilibrium yield of ammonia.",
+    "The iron catalyst only works below 200 °C.",
+    "Lower temperatures would give a higher yield, but the rate would be too slow to be economical.",
+    "Ammonia decomposes at temperatures below 400 °C."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-ind-2",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "Which statement best describes the role of the iron catalyst in the Haber process?",
+   "options": [
+    "It increases the rate of reaction without changing the equilibrium yield.",
+    "It increases the equilibrium yield by shifting the position to the right.",
+    "It increases the value of K.",
+    "It makes the reaction more exothermic."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-ind-3",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "In the Haber process, the gas mixture leaving the reactor is cooled so that ammonia condenses and is removed; the unreacted N₂ and H₂ are recycled. What is the main effect of this?",
+   "options": [
+    "It increases K for the reaction.",
+    "It increases the overall conversion of N₂ and H₂ into ammonia.",
+    "It increases the rate by raising the temperature of the reactor.",
+    "It reduces the need for high pressure to zero."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-ind-4",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "In the contact process, 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) is exothermic and has fewer gas particles on the product side, yet it is run at only slightly above atmospheric pressure. What is the best reason?",
+   "options": [
+    "High pressure would decrease the yield of SO₃.",
+    "The V₂O₅ catalyst is destroyed at high pressure.",
+    "Pressure has no effect on this equilibrium.",
+    "Conversion is already very high (about 99%) at low pressure, so the extra cost of high-pressure equipment is not justified."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-ind-5",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "An engineer proposes raising the temperature of an exothermic equilibrium reaction in an industrial reactor. Which pair of effects is expected?",
+   "options": [
+    "Rate increases; equilibrium yield increases.",
+    "Rate decreases; equilibrium yield increases.",
+    "Rate increases; equilibrium yield decreases.",
+    "Rate is unchanged; equilibrium yield decreases."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-ind-6",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "Methanol is manufactured by CO(g) + 2H₂(g) ⇌ CH₃OH(g), ΔH = −91 kJ mol⁻¹, at about 250 °C and 50–100 atm with a Cu/ZnO catalyst. Explain why these conditions are a compromise. (3 marks)",
+   "model_answer": "Lower temperature would favour a higher equilibrium yield (exothermic forward reaction) but the rate would be too slow, so a moderate temperature with a catalyst gives an acceptable rate; high pressure increases both rate (more frequent collisions) and yield (shift to fewer gas particles, 3 mol → 1 mol); pressure is not raised further because of the energy cost of compression and the cost and safety risk of stronger equipment.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-ind-7",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "A Haber process plant uses 10.0 tonnes of N₂ in excess H₂ and collects 2.50 tonnes of NH₃ in a single pass. Calculate the percentage yield. (3 marks)",
+   "model_answer": "n(N₂) = 10.0 × 10⁶ g / 28.0 g mol⁻¹ = 3.57 × 10⁵ mol; n(NH₃) theoretical = 2 × 3.57 × 10⁵ = 7.14 × 10⁵ mol, mass = 7.14 × 10⁵ × 17.0 = 1.21 × 10⁷ g (12.1 t); percentage yield = 2.50/12.1 × 100 = 20.6%.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-ind-8",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "Explain how the use of a catalyst in an industrial process supports the green chemistry principle of energy efficiency. (2 marks)",
+   "model_answer": "A catalyst lowers the activation energy, so an acceptable rate can be reached at a lower temperature; this means less energy (often from fossil fuels) is needed for heating, reducing costs and CO₂ emissions; a catalyst is also not consumed, so it can be reused.",
+   "marks": 2
+  },
+  {
+   "id": "chem-3-4-c1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "Argon is added to an equilibrium mixture of N₂, H₂ and NH₃ in a rigid container at constant temperature. The equilibrium position:",
+   "options": [
+    "Shifts right, because the total pressure increases and the right side has fewer particles",
+    "Does not change, because the concentrations of the reacting gases are unchanged",
+    "Shifts left, because argon dilutes the mixture and the left side has more particles",
+    "Shifts right, because adding an inert gas increases the value of K"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-1",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "In an electrolytic cell, oxidation occurs at the",
+   "options": [
+    "anode, which is connected to the positive terminal of the power supply",
+    "cathode, which is connected to the negative terminal of the power supply",
+    "anode, which is connected to the negative terminal of the power supply",
+    "cathode, which is connected to the positive terminal of the power supply"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-2",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Which energy transformation occurs in an electrolytic cell?",
+   "options": [
+    "Chemical energy to electrical energy",
+    "Electrical energy to chemical energy",
+    "Chemical energy to thermal energy only",
+    "Light energy to chemical energy"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-3",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Molten sodium chloride is electrolysed using inert electrodes. The product at the cathode is",
+   "options": [
+    "chlorine gas",
+    "hydrogen gas",
+    "sodium liquid",
+    "oxygen gas"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-4",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "written",
+   "prompt": "Write the anode and cathode half-equations for the electrolysis of molten potassium bromide.",
+   "model_answer": "Anode: 2Br⁻(l) → Br₂(g) + 2e⁻. Cathode: K⁺(l) + e⁻ → K(l).",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-5",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Molten sodium chloride is electrolysed using inert electrodes. The product at the anode is",
+   "options": [
+    "sodium liquid",
+    "oxygen gas",
+    "hydrogen gas",
+    "chlorine gas"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-6",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "A 1.0 M aqueous sodium chloride solution is electrolysed with inert graphite electrodes. What forms at the cathode?",
+   "options": [
+    "Hydrogen gas and hydroxide ions",
+    "Sodium metal",
+    "Chlorine gas",
+    "Oxygen gas and hydrogen ions"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-7",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Dilute aqueous sodium sulfate is electrolysed with platinum electrodes. The ratio of the volume of gas at the cathode to that at the anode (same conditions) is",
+   "options": [
+    "1 : 1",
+    "2 : 1",
+    "1 : 2",
+    "4 : 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-8",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "written",
+   "prompt": "Explain why sodium metal is not produced when dilute aqueous sodium chloride is electrolysed.",
+   "model_answer": "Water is a stronger oxidant than Na⁺ (E° −0.83 V compared with −2.71 V), so water is reduced at the cathode to H₂ and OH⁻ instead of Na⁺ being reduced to Na.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-9",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "During electrolysis of aqueous copper(II) sulfate with graphite electrodes, which observation is expected over time?",
+   "options": [
+    "The blue colour deepens and the solution becomes basic",
+    "The solution colour stays constant and the pH stays constant",
+    "The blue colour fades and the solution becomes more acidic",
+    "A green gas forms at the anode"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-10",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Aqueous copper(II) sulfate is electrolysed using copper electrodes. Which statement is correct?",
+   "options": [
+    "Oxygen gas forms at the anode and the solution becomes acidic",
+    "Hydrogen gas forms at the cathode",
+    "The concentration of Cu²⁺ decreases steadily",
+    "The anode is oxidised to Cu²⁺ and the concentration of Cu²⁺ in solution stays approximately constant"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-11",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "In the industrial electrolysis of concentrated brine, chlorine rather than oxygen is the main anode product. This is mainly because",
+   "options": [
+    "the high Cl⁻ concentration and the large overpotential for O₂ formation favour oxidation of Cl⁻",
+    "Cl⁻ is a stronger reductant than water under standard conditions",
+    "oxygen cannot be formed in any aqueous electrolysis",
+    "sodium ions block water from reaching the anode"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-12",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "written",
+   "prompt": "Write the overall equation for the electrolysis of dilute sulfuric acid using platinum electrodes.",
+   "model_answer": "2H₂O(l) → 2H₂(g) + O₂(g)",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-13",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Aqueous potassium iodide is electrolysed with inert electrodes. The products at the anode and cathode respectively are",
+   "options": [
+    "oxygen and potassium",
+    "iodine and hydrogen",
+    "iodine and potassium",
+    "oxygen and hydrogen"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-14",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Aluminium is produced by electrolysing alumina dissolved in molten cryolite rather than an aqueous solution because",
+   "options": [
+    "Al³⁺ is a stronger oxidant than water",
+    "aluminium compounds are insoluble in all solvents",
+    "water would be reduced in preference to Al³⁺",
+    "molten electrolytes do not conduct electricity"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-15",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Using standard electrode potentials (Cu²⁺/Cu = +0.34 V, O₂/H₂O = +1.23 V), the theoretical minimum voltage to electrolyse aqueous CuSO₄ with inert electrodes is",
+   "options": [
+    "1.57 V",
+    "0.34 V",
+    "1.23 V",
+    "0.89 V"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-16",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "written",
+   "prompt": "Aqueous nickel(II) sulfate is electrolysed with inert electrodes. Write the overall equation.",
+   "model_answer": "2Ni²⁺(aq) + 2H₂O(l) → 2Ni(s) + O₂(g) + 4H⁺(aq)",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-17",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "In an electrolytic cell, electrons in the external circuit flow",
+   "options": [
+    "from the anode to the positive terminal of the power supply, and from the negative terminal to the cathode",
+    "from the cathode to the anode through the electrolyte",
+    "from the cathode through the power supply to the anode",
+    "through the electrolyte from anode to cathode"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-18",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "In an electrolytic cell, cations in the electrolyte migrate towards the",
+   "options": [
+    "anode, which is negative",
+    "cathode, which is negative",
+    "cathode, which is positive",
+    "anode, which is positive"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-19",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Aqueous silver nitrate is electrolysed using platinum electrodes. The products are",
+   "options": [
+    "hydrogen at the cathode and oxygen at the anode",
+    "silver at the cathode and nitrogen dioxide at the anode",
+    "silver at the cathode and oxygen at the anode",
+    "silver at the anode and oxygen at the cathode"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-20",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "written",
+   "prompt": "Using E°(I₂/I⁻) = +0.54 V and E°(H₂O/H₂) = −0.83 V, calculate the minimum theoretical voltage needed to electrolyse aqueous potassium iodide.",
+   "model_answer": "0.54 − (−0.83) = 1.37 V",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-21",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "During electrolysis of aqueous sodium chloride, the pH of the solution near the cathode",
+   "options": [
+    "decreases",
+    "stays at 7",
+    "first increases and then returns to 7 immediately",
+    "increases"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-22",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "In the Downs cell for producing sodium from molten NaCl, calcium chloride is added mainly to",
+   "options": [
+    "lower the melting point of the electrolyte and reduce energy costs",
+    "act as a catalyst for chlorine formation",
+    "increase the melting point so sodium does not boil",
+    "provide calcium ions to be reduced instead of sodium"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-23",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "In the Downs cell, the sodium and chlorine products must be kept separated mainly because",
+   "options": [
+    "chlorine dissolves in liquid sodium without reacting",
+    "they would react together to re-form sodium chloride",
+    "sodium is a gas at the operating temperature",
+    "chlorine would be reduced back to Cl⁻ at the anode"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-24",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "written",
+   "prompt": "Explain why an electrolytic cell requires an external power supply.",
+   "model_answer": "The reaction in an electrolytic cell is non-spontaneous (the strongest oxidant present lies below the strongest reductant in the electrochemical series), so electrical energy must be supplied to force electrons from the anode to the cathode.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-1-25",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "written",
+   "prompt": "Explain why graphite or platinum is often chosen as the electrode material in electrolysis.",
+   "model_answer": "They are inert: they conduct electricity but do not react themselves, so the products depend only on the species in the electrolyte.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-ely-1",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Which statement about an electrolytic cell is correct?",
+   "options": [
+    "Oxidation occurs at the anode, which is the positive electrode.",
+    "Oxidation occurs at the anode, which is the negative electrode.",
+    "Reduction occurs at the anode, which is the positive electrode.",
+    "Reduction occurs at the cathode, which is the positive electrode."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-ely-2",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Molten sodium chloride is electrolysed using inert electrodes. What are the products at the cathode and anode?",
+   "options": [
+    "Cathode: H₂(g); anode: Cl₂(g)",
+    "Cathode: Na(l); anode: Cl₂(g)",
+    "Cathode: Cl₂(g); anode: Na(l)",
+    "Cathode: Na(l); anode: O₂(g)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-ely-3",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "A 1.0 M Na₂SO₄(aq) solution is electrolysed using platinum electrodes. Which products form?",
+   "options": [
+    "Na(s) at the cathode and SO₂(g) at the anode",
+    "Na(s) at the cathode and O₂(g) at the anode",
+    "H₂(g) at the anode and O₂(g) at the cathode",
+    "H₂(g) at the cathode and O₂(g) at the anode, in a 2 : 1 volume ratio"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-ely-4",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "CuSO₄(aq) is electrolysed using copper electrodes. Which statement is correct?",
+   "options": [
+    "Oxygen gas forms at the anode and [Cu²⁺] decreases.",
+    "Copper dissolves from the cathode and deposits on the anode.",
+    "The anode loses mass, the cathode gains mass, and [Cu²⁺] stays approximately constant.",
+    "Hydrogen forms at the cathode and the solution becomes basic."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-ely-5",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Which statement correctly compares an electrolytic cell with a galvanic cell?",
+   "options": [
+    "An electrolytic cell converts chemical energy into electrical energy.",
+    "An electrolytic cell uses electrical energy to drive a non-spontaneous redox reaction.",
+    "Both cells require a salt bridge to function.",
+    "In both cells the cathode is the negative electrode."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-ely-6",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "written",
+   "prompt": "1.0 M KI(aq) is electrolysed with inert graphite electrodes. Using the electrochemical series, write the half-equations at each electrode, the overall equation, and one observation at each electrode. (4 marks)",
+   "model_answer": "Cathode: 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq) (water, −0.83 V, is a stronger oxidant than K⁺, −2.93 V); anode: 2I⁻(aq) → I₂(aq) + 2e⁻ (I⁻ is a stronger reductant than H₂O, since I₂/I⁻ at +0.54 V is below O₂/H₂O at +1.23 V); overall: 2I⁻(aq) + 2H₂O(l) → I₂(aq) + H₂(g) + 2OH⁻(aq); observations: bubbles of colourless gas at the cathode (pH rises there), brown/yellow colour forming around the anode.",
+   "marks": 4
+  },
+  {
+   "id": "chem34a2-ely-7",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "written",
+   "prompt": "Explain why sodium metal is produced industrially by electrolysis of molten NaCl rather than aqueous NaCl. (2 marks)",
+   "model_answer": "In aqueous solution water is a much stronger oxidant than Na⁺ (E° −0.83 V vs −2.71 V), so water would be reduced to H₂ at the cathode instead of Na⁺; in addition, any sodium formed would react vigorously with water; in molten NaCl there is no water, so Na⁺ is the only species that can be reduced.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a2-ely-8",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "written",
+   "prompt": "A steel spoon is to be electroplated with silver. Describe the setup (electrode materials, polarity and electrolyte) and write the half-equations at each electrode. (3 marks)",
+   "model_answer": "The spoon is the cathode, connected to the negative terminal; a silver anode is connected to the positive terminal, with AgNO₃(aq) (a solution of Ag⁺) as the electrolyte; cathode: Ag⁺(aq) + e⁻ → Ag(s); anode: Ag(s) → Ag⁺(aq) + e⁻, which replaces the Ag⁺ removed so [Ag⁺] stays constant.",
+   "marks": 3
+  },
+  {
+   "id": "chem-4-1-c1",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electrolytic cell design and products",
+   "type": "mcq",
+   "prompt": "Dilute aqueous potassium iodide is electrolysed with inert electrodes. The main products at the cathode and the anode are:",
+   "options": [
+    "Potassium at the cathode; iodine at the anode",
+    "Hydrogen gas at the cathode; oxygen gas at the anode",
+    "Hydrogen gas at the cathode; iodine at the anode",
+    "Iodine at the cathode; hydrogen gas at the anode"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-1",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "A current of 2.00 A flows for 10.0 minutes. The charge passed is",
+   "options": [
+    "1.20 × 10³ C",
+    "20.0 C",
+    "1.20 × 10² C",
+    "1.20 × 10⁴ C"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-2",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "How many moles of electrons are delivered by 9650 C of charge? (F = 96 500 C mol⁻¹)",
+   "options": [
+    "1.00 mol",
+    "0.100 mol",
+    "0.0100 mol",
+    "10.0 mol"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

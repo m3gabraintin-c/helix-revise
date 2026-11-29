@@ -1,0 +1,563 @@
+{
+ "items": [
+  {
+   "id": "chem12a3-rr-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Oxidation-number bookkeeping for a polyatomic ion; a common sign slip, but a single calculation."
+  },
+  {
+   "id": "chem12a3-rr-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q4"
+   ],
+   "basis": "Oxygen in peroxide is -1, not the usual -2; the peroxide exception catches many students."
+  },
+  {
+   "id": "chem12a3-rr-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q4"
+   ],
+   "basis": "Reducing agent in a simple combustion-type reaction; students must track Mg 0 to +2 and pick the species that is oxidised."
+  },
+  {
+   "id": "chem12a3-rr-13",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22",
+    "chem-2023-wr-Q1fi"
+   ],
+   "basis": "Balancing a reduction half-equation in acid with H+ and electrons; the distractors differ only in H+ and e- counts."
+  },
+  {
+   "id": "chem12a3-rr-14",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Electrons accepted per Cl2 follow from Cl going 0 to -1 across two atoms; a short reasoning step."
+  },
+  {
+   "id": "chem12a3-rr-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q3",
+    "chem-2022-mc-Q4"
+   ],
+   "basis": "Identify the reduction among four changes; choose the one where the oxidation number falls."
+  },
+  {
+   "id": "chem12a3-rr-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22"
+   ],
+   "basis": "Oxidation half-equation for iodide; distractors are reversed or unbalanced, so the correct form must be recognised."
+  },
+  {
+   "id": "chem12a3-rr-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q4"
+   ],
+   "basis": "Oxidation-number changes in combustion; the carbon change must be found, and the other options are plausible errors."
+  },
+  {
+   "id": "chem12a3-rr-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Balanced overall ionic equation for a metal-ion displacement; the 2:1 silver stoichiometry is the trap."
+  },
+  {
+   "id": "chem12a3-rr-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22",
+    "chem-2023-wr-Q1fi"
+   ],
+   "basis": "Oxidation half-equation for sulfite in acid needs water, H+ and two electrons all balanced by charge and atoms."
+  },
+  {
+   "id": "chem12a3-rr-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q4"
+   ],
+   "basis": "Identify the species reduced in Fe with H+; students must check which species gains electrons (H+)."
+  },
+  {
+   "id": "chem12a3-rr-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Chlorine oxidation number in ClO3- needs the -2 oxygen sum; +7 and +3 are the common wrong answers."
+  },
+  {
+   "id": "chem12a3-rr-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Observation of a displacement reaction in copper and silver nitrate; standard content with a clear visual outcome."
+  },
+  {
+   "id": "chem12a3-rr-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22"
+   ],
+   "basis": "Electron count from charge balance in acidic nitrate reduction; requires tracking total charge on both sides."
+  },
+  {
+   "id": "chem12a3-rr-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii",
+    "chem-2023-wr-Q6b"
+   ],
+   "basis": "Four oxidation-number calculations of routine difficulty; the elemental S8 and the sulfate sum are the usual slips."
+  },
+  {
+   "id": "chem12a3-rr-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7d",
+    "chem-2023-wr-Q6ci"
+   ],
+   "basis": "Multi-step: oxidation half-equation for SO2 in acid, reduction for MnO4-, then cancel electrons; few students finish all four marks."
+  },
+  {
+   "id": "chem12a3-rr-26",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii"
+   ],
+   "basis": "Routine Mg and HCl half-equations and overall equation; the marks are for standard working, with the species oxidised named."
+  },
+  {
+   "id": "chem12a3-rr-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6b"
+   ],
+   "basis": "Oxidation-number change for Fe and Al in a thermite-type reaction, then name the oxidising and reducing agents."
+  },
+  {
+   "id": "chem12a3-rr-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6b"
+   ],
+   "basis": "Two-mark explanation contrasting oxidation-number change with no change; students often give a reasoning without the numbers."
+  },
+  {
+   "id": "chem12a3-rr-29",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Mole calculation from mass, a 1:1 ratio, then mass of copper; routine stoichiometry with three clear steps."
+  },
+  {
+   "id": "chem12a3-rr-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q3"
+   ],
+   "basis": "Conceptual explanation that electron loss and gain must balance; reasoning is familiar but answers often stay vague."
+  },
+  {
+   "id": "chem12a3-rr-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22",
+    "chem-2023-wr-Q1fi"
+   ],
+   "basis": "Two half-equations plus an overall equation with H2O2 in acid; the balancing of H+ and water is the hard part."
+  },
+  {
+   "id": "vce-chem12-rx-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22",
+    "chem-2021-mc-Q20"
+   ],
+   "basis": "Electron count in the MnO4- to Mn2+ half-equation; distractors include H+ counts and the wrong side."
+  },
+  {
+   "id": "chem12a3-rs-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q26",
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Pick the metal above iron in the reactivity series; the lead distractor needs the electrochemical series to rule out."
+  },
+  {
+   "id": "chem12a3-rs-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Observation for copper in silver nitrate; the displacement outcome is standard and the 'no change' distractor is easy to reject."
+  },
+  {
+   "id": "chem12a3-rs-3",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q26"
+   ],
+   "basis": "Strongest reducing agent among four metals is recall of the reactivity order; the most reactive is Mg."
+  },
+  {
+   "id": "chem12a3-rs-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Deduce reactivity order from two displacement results; a logic step, with the Z-no-reaction clue easy to misread."
+  },
+  {
+   "id": "chem12a3-rs-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q26"
+   ],
+   "basis": "Recall that potassium reacts with water; the answer is conceptual and the other options are clearly off."
+  },
+  {
+   "id": "chem12a3-rs-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q26",
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Predict reaction from E-values, justify, and write a balanced ionic equation with states; three linked parts."
+  },
+  {
+   "id": "chem12a3-rs-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Explain container corrosion from reactivity and give a balanced equation; the equation is routine once the reactivity is clear."
+  },
+  {
+   "id": "chem12a3-rs-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q26",
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Multi-part deduction of reactivity order and oxidising strength from four displacement results; several inferences needed."
+  },
+  {
+   "id": "chem12a3-rs-9",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Sodium reacts with cold water; standard recall with clearly wrong distractors for the less reactive metals."
+  },
+  {
+   "id": "chem12a3-rs-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q26"
+   ],
+   "basis": "Silver in copper sulfate: no reaction because Ag is the weaker reducing agent; the 'dissolves' option is a tempting error."
+  },
+  {
+   "id": "chem12a3-rs-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Iron nail in copper sulfate: reddish coating and pale green colour; a standard observation the course expects."
+  },
+  {
+   "id": "chem12a3-rs-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q4"
+   ],
+   "basis": "Oxidising agent in Zn and Cu2+; students often pick Zn, the species oxidised, rather than the ion reduced."
+  },
+  {
+   "id": "chem12a3-rs-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Identify the one displacement combination among four; requires checking order for each pair."
+  },
+  {
+   "id": "chem12a3-rs-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Iron dissolved for 0.100 mol Cu: 1:1 ratio and Fe molar mass; the half and double distractors catch ratio errors."
+  },
+  {
+   "id": "chem12a3-rs-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Place metal M between Zn and Cu from two reactions; reasoning from the displacement pattern."
+  },
+  {
+   "id": "chem12a3-rs-16",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Copper does not react with dilute HCl; the metal below hydrogen is standard recall."
+  },
+  {
+   "id": "chem12a3-rs-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Protective oxide layer explains aluminium cookware; a standard conceptual point with plausible distractors."
+  },
+  {
+   "id": "chem12a3-rs-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Two-electron ratio (Cu to 2Ag) plus molar masses; the 5.40 g answer is the 1:1 ratio trap."
+  },
+  {
+   "id": "chem12a3-rs-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q3"
+   ],
+   "basis": "Conceptual: the more reactive metal loses electrons to the less reactive ion; the correct statement is easy to spot with electron-transfer knowledge."
+  },
+  {
+   "id": "chem12a3-rs-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii"
+   ],
+   "basis": "Two observations plus balanced ionic equation with states for Mg and Cu2+; the observations need precise wording."
+  },
+  {
+   "id": "chem12a3-rs-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2d",
+    "chem-2020-wr-Q9f"
+   ],
+   "basis": "Design a practical to order four metals and state the order; design questions are weak in the evidence (about a third of marks)."
+  },
+  {
+   "id": "chem12a3-rs-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii",
+    "chem-2023-wr-Q6ci"
+   ],
+   "basis": "Half-equations and overall equation for Al and Cu2+; the 2:3 balancing from 3+ charge is the key step."
+  },
+  {
+   "id": "chem12a3-rs-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Mole conversion from mass, 1:1 ratio, then copper mass; routine stoichiometry with a familiar outcome."
+  },
+  {
+   "id": "chem12a3-rs-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6b"
+   ],
+   "basis": "Explain H2 evolution from Zn but not Cu using position relative to hydrogen; a two-mark reasoning answer."
+  },
+  {
+   "id": "chem12a3-rs-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Explain no reaction using the reducing-agent comparison; the answer needs both the comparison and the consequence."
+  },
+  {
+   "id": "chem12a3-rs-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q3"
+   ],
+   "basis": "Define displacement in electron-transfer terms and give an equation; definitional, with the example being routine."
+  },
+  {
+   "id": "chem12a3-rs-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Pick the metal that reacts with Pb2+ but not Zn2+; requires two checks on the electrochemical series."
+  },
+  {
+   "id": "chem12a3-rs-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Copper from excess zinc and 50.0 mL of 0.100 mol/L: volume conversion, then 1:1 ratio; the 0.318 g answer needs both steps."
+  },
+  {
+   "id": "vce-chem12-rs-c1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Identify the reacting combination among four; requires checking the reactivity order of copper and silver."
+  },
+  {
+   "id": "chem12a3-cd-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Moles from mass, then divide by 0.250 L; routine two-step calculation with unit-conversion distractors."
+  },
+  {
+   "id": "chem12a3-cd-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Dilution by C1V1 = C2V2 with a volume-unit check; the 0.0100 distractor catches a mL/L slip."
+  },
+  {
+   "id": "chem12a3-cd-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "ppm to mg/L with density 1.00 g/mL; no verified statistic in the pack covers ppm conversion."
+  },
+  {
+   "id": "chem12a3-cd-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Sulfate concentration needs the 3 ions per formula unit; the stoichiometric-ratio trap is common."
+  },
+  {
+   "id": "chem12a3-cd-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Percent (m/v) from mass and volume: 12.0 g in 300 mL, a single calculation with unit traps."
+  },
+  {
+   "id": "chem12a3-cd-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Stock volume by C1V1 = C2V2, then a practical outline; the procedure part is often vague."
+  },
+  {
+   "id": "chem12a3-cd-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Two conversions (mg/L and mol/L) with molar mass of nitrate; several unit steps and sig figs."
+  },
+  {
+   "id": "chem12a3-cd-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Two serial dilutions and then moles in the final volume; multi-step with a unit change at each stage."
+  }
+ ]
+}

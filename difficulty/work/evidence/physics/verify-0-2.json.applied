@@ -1,0 +1,164 @@
+{
+  "patches": {
+    "physics-2021-e1-Q1a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q1b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q2a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q2b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q2c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q3": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q4": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q5a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q5b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q5c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q6a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q6b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q6ci": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q6cii": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q7a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q7b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q7c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q8a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q8b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q8c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q8d": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q9a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q9b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q9c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q9d": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q10a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q10b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q11": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q12a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q12b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q13a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q13b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q14a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q14b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q15": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q16": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q17a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q17b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q18a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2021-e1-Q18b": {
+      "verified": true,
+      "verified_by": "haiku"
+    }
+  }
+}

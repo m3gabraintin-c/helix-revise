@@ -1,0 +1,553 @@
+{
+ "items": [
+  {
+   "id": "chem-7-2-6",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1"
+   ],
+   "basis": "Glycogen recall as the animal storage polysaccharide; same-type storage-polymer MCQ scored 73%."
+  },
+  {
+   "id": "chem-7-2-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5biii"
+   ],
+   "basis": "Humans lack the enzyme for beta links; same skill tested in written form at 70%."
+  },
+  {
+   "id": "chem-7-2-8",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3e",
+    "chem-2023-wr-Q2bi"
+   ],
+   "basis": "Amylose vs amylopectin branching plus GI link; GI reasoning raises demand."
+  },
+  {
+   "id": "chem-7-2-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2bi"
+   ],
+   "basis": "High GI definition; written GI item scored 45%, MCQ recall easier."
+  },
+  {
+   "id": "chem-7-2-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q8",
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Triglyceride condensation products; hydrolysis-product MCQs scored 71% and 46%."
+  },
+  {
+   "id": "chem-7-2-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Ester linkage recognition; ester-naming MCQ scored 43%, recall is simpler."
+  },
+  {
+   "id": "chem-7-2-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii",
+    "chem-2022-wr-Q6f"
+   ],
+   "basis": "Counting C=C from a formula requires working unsaturation; related items 43% and 53%."
+  },
+  {
+   "id": "chem-7-2-13",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Same skill as unsaturation and packing MCQ scoring 70%; distractors include plausible saturated-chain reasoning."
+  },
+  {
+   "id": "chem-7-2-14",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q19"
+   ],
+   "basis": "Omega naming convention, same skill as MCQ at 59%."
+  },
+  {
+   "id": "chem-7-2-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1b"
+   ],
+   "basis": "Oxidative rancidity at C=C; related rancidity item scored 60%, MCQ recall easier."
+  },
+  {
+   "id": "chem-7-2-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7ci"
+   ],
+   "basis": "Triglyceride formula deduction, multi-step arithmetic; related item 45%."
+  },
+  {
+   "id": "chem-7-2-17",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Iodine addition needs counting C=C across three chains; related item 43%."
+  },
+  {
+   "id": "chem-7-2-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q8",
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Water needed for triglyceride hydrolysis (3 mol); related hydrolysis MCQs 71% and 46%."
+  },
+  {
+   "id": "chem-7-2-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Solubility explained by H-bonding versus dispersion forces; related IMF item 35%."
+  },
+  {
+   "id": "chem-7-2-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5bii",
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Hydrolysis products; monosaccharide naming scored 90%, triglyceride products 46%."
+  },
+  {
+   "id": "chem-7-2-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3",
+    "chem-2018-wr-Q4d"
+   ],
+   "basis": "Kinks and melting point; MCQ 70%, written unsaturated-vs-saturated item 45%."
+  },
+  {
+   "id": "chem-7-2-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Two-step mole and mass calculation with given molar mass; related mole items 60% and 43%."
+  },
+  {
+   "id": "chem-7-2-23",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q4bii"
+   ],
+   "basis": "Same skill (mechanism by which an antioxidant protects against oxidation), written, scored 40%."
+  },
+  {
+   "id": "chem-7-2-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3e",
+    "chem-2023-wr-Q2bi"
+   ],
+   "basis": "Amylose vs amylopectin structure and GI; related items 57% and 45%."
+  },
+  {
+   "id": "chem-7-2-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "C18H30O2 unsaturation count and classification; related unsaturation MCQ 70%, extra count step."
+  },
+  {
+   "id": "chem34a3-carb-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3e"
+   ],
+   "basis": "Sucrose disaccharide composition recall; related carbohydrate-structure item 57%."
+  },
+  {
+   "id": "chem34a3-carb-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5bii"
+   ],
+   "basis": "Condensation equation with water release; related hydrolysis naming 90%, equation step harder."
+  },
+  {
+   "id": "chem34a3-carb-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5biii"
+   ],
+   "basis": "Starch digestible, cellulose not; same skill in written form at 70%."
+  },
+  {
+   "id": "chem34a3-carb-4",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3e"
+   ],
+   "basis": "Amylopectin branching recognition; related carbohydrate structure item 57%."
+  },
+  {
+   "id": "chem34a3-carb-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "n-1 water molecules for a linear polymer; counting-based item at 43%."
+  },
+  {
+   "id": "chem34a3-carb-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2bi",
+    "chem-2021-wr-Q3e"
+   ],
+   "basis": "Two-mark glycogen vs starch branching and release rate; related items 45% and 57%."
+  },
+  {
+   "id": "chem34a3-carb-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci",
+    "chem-2020-wr-Q5c"
+   ],
+   "basis": "Sweetness vs energy reasoning; energy-per-gram items 50% and 63%."
+  },
+  {
+   "id": "chem34a3-carb-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q2bi"
+   ],
+   "basis": "Same skill (GI and blood glucose) in written form, scored 45%; three marks add demand."
+  },
+  {
+   "id": "chem34a3-fat-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7ci",
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Condensation releases three water molecules; triglyceride formation items 45% and 46%."
+  },
+  {
+   "id": "chem34a3-fat-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Counting C=C from a fatty acid formula; related counting item 43%."
+  },
+  {
+   "id": "chem34a3-fat-3",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Same skill (cis kinks and packing), MCQ at 70%; distractor on saturated dispersion forces."
+  },
+  {
+   "id": "chem34a3-fat-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Fat-soluble vitamin recall; related vitamin solubility item 35%, recall simpler."
+  },
+  {
+   "id": "chem34a3-fat-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Three C=C per linolenic chain gives 9 H2; related C=C counting item 43%."
+  },
+  {
+   "id": "chem34a3-fat-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q19"
+   ],
+   "basis": "Omega-3 definition plus essentiality reasoning; related omega MCQ 59%."
+  },
+  {
+   "id": "chem34a3-fat-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1b",
+    "chem-2022-wr-Q4bii"
+   ],
+   "basis": "Rancidity at C=C and antioxidant control; related items 60% and 40%, three marks."
+  },
+  {
+   "id": "chem34a3-fat-8",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Same skill (vitamin solubility via intermolecular forces), written, scored 35%; consequence adds demand."
+  },
+  {
+   "id": "chem-7-2-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Six H2 for three linoleic chains; related C=C counting and iodine item 43%."
+  },
+  {
+   "id": "chem-7-3-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Catalyst lowers activation energy; related catalyst energy-profile MCQ 38%, this recall is simpler."
+  },
+  {
+   "id": "chem-7-3-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Active site definition; related enzyme-behaviour MCQ 66%."
+  },
+  {
+   "id": "chem-7-3-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Induced fit versus lock-and-key; related enzyme MCQ 66%."
+  },
+  {
+   "id": "chem-7-3-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6e"
+   ],
+   "basis": "Heat denatures enzyme and stops rate; related written item 35%, MCQ easier."
+  },
+  {
+   "id": "chem-7-3-5",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q12"
+   ],
+   "basis": "Same skill (acid or pH alters enzyme side groups and shape), MCQ at 42%."
+  },
+  {
+   "id": "chem-7-3-6",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Enzyme specificity from active-site complementarity; related enzyme MCQ 66%."
+  },
+  {
+   "id": "chem-7-3-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q5"
+   ],
+   "basis": "Same skill (coenzyme properties), MCQ at 42%."
+  },
+  {
+   "id": "chem-7-3-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q5",
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Zn2+ as inorganic cofactor versus coenzyme; related enzyme MCQs 42% and 66%."
+  },
+  {
+   "id": "chem-7-3-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Competitive inhibition binds active site; related enzyme MCQ 66%."
+  },
+  {
+   "id": "chem-7-3-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6e"
+   ],
+   "basis": "Cold slows enzymes without denaturing; related heat-denaturation item 35%."
+  },
+  {
+   "id": "chem-7-3-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Fat-soluble vitamin group recall; related vitamin solubility item 35%."
+  },
+  {
+   "id": "chem-7-3-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Hydroxyl groups and hydrogen bonding with water; related IMF item 35%."
+  },
+  {
+   "id": "chem-7-3-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Non-polar hydrocarbon with one OH explains fat solubility; related IMF item 35%."
+  },
+  {
+   "id": "chem-7-3-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Storage and excretion of vitamins by solubility; related vitamin solubility item 35%."
+  },
+  {
+   "id": "chem-7-3-15",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3a"
+   ],
+   "basis": "Essential nutrient definition; related essential amino acid item 70%."
+  },
+  {
+   "id": "chem-7-3-16",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified statistic on vitamin D synthesis; recall of UV exposure is widely known."
+  },
+  {
+   "id": "chem-7-3-17",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified statistic on vitamin C leaching or heat loss; two-factor MCQ with a combined distractor."
+  },
+  {
+   "id": "chem-7-3-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2bii"
+   ],
+   "basis": "Lactase role in lactose breakdown; related lactose item 50%, MCQ recall simpler."
+  },
+  {
+   "id": "chem-7-3-19",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q5biii"
+   ],
+   "basis": "Same skill (enzyme specificity and digestion limit), written, 70%."
+  },
+  {
+   "id": "chem-7-3-20",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q6e"
+   ],
+   "basis": "Same skill (temperature effect on enzyme activity and denaturation), written, 35%; two-part temperature reasoning."
+  },
+  {
+   "id": "chem-7-3-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q5"
+   ],
+   "basis": "Cofactor vs coenzyme distinction with examples; related coenzyme MCQ 42%."
+  },
+  {
+   "id": "chem-7-3-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Storage of fat-soluble vs water-soluble vitamins; related IMF item 35%."
+  },
+  {
+   "id": "chem-7-3-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q6"
+   ],
+   "basis": "Denaturation breaks tertiary structure, not peptide bonds; related denaturation MCQ 61%."
+  }
+ ]
+}

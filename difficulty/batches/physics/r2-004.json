@@ -1,0 +1,811 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-3-2-7",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "Ignoring air resistance, which launch angle gives the maximum range for a projectile launched from and landing on level ground?",
+   "options": [
+    "45°",
+    "30°",
+    "60°",
+    "90°"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-8",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "On level ground with no air resistance, which pair of launch angles gives the same range for the same launch speed?",
+   "options": [
+    "25° and 55°",
+    "25° and 65°",
+    "30° and 45°",
+    "20° and 80°"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-9",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "Ignoring air resistance, how does the horizontal component of a projectile's velocity change during its flight?",
+   "options": [
+    "It decreases to zero at the highest point",
+    "It increases as the projectile falls",
+    "It remains constant",
+    "It decreases uniformly throughout the flight"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-10",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "From the same height and at the same instant, one ball is dropped and an identical ball is launched horizontally at 10 m/s. Ignoring air resistance, which reaches the level ground first?",
+   "options": [
+    "The dropped ball",
+    "The launched ball",
+    "It depends on the height of release",
+    "Both land at the same time"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-11",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A ball is thrown vertically upwards at 14.7 m/s. How long does it take to reach its highest point? Take g = 9.8 m/s². Ignore air resistance.",
+   "options": [
+    "1.5 s",
+    "3.0 s",
+    "0.67 s",
+    "2.3 s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-12",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A netball is thrown horizontally at 8.0 m/s and is in the air for 0.60 s before it is caught at a lower height. What is its speed just before it is caught? Take g = 9.8 m/s². Ignore air resistance.",
+   "options": [
+    "13.9 m/s",
+    "9.9 m/s",
+    "5.9 m/s",
+    "8.0 m/s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-13",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "An archer fires an arrow horizontally at 50 m/s at a target 25 m away. How far does the arrow drop vertically before it hits the target? Take g = 9.8 m/s². Ignore air resistance.",
+   "options": [
+    "2.5 m",
+    "4.9 m",
+    "1.2 m",
+    "0.61 m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-14",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A projectile is launched on level ground. If the launch speed is doubled with the angle unchanged, the range (ignoring air resistance) is:",
+   "options": [
+    "multiplied by 2",
+    "multiplied by √2",
+    "multiplied by 8",
+    "multiplied by 4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-15",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A ball is launched at 15 m/s at 60° above the horizontal. What is the horizontal component of its velocity?",
+   "options": [
+    "7.5 m/s",
+    "13 m/s",
+    "15 m/s",
+    "9.8 m/s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-16",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A projectile is launched with a horizontal velocity component of 15 m/s and a vertical component of 20 m/s upwards. What is its speed 1.0 s after launch? Take g = 9.8 m/s². Ignore air resistance.",
+   "options": [
+    "25 m/s",
+    "18 m/s",
+    "15 m/s",
+    "10 m/s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-17",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "Compared with the ideal (no air resistance) path, a real cricket ball hit at the same speed and angle has:",
+   "options": [
+    "the same range but a lower maximum height",
+    "a longer range because the air supports the ball",
+    "a lower maximum height, a shorter range and a steeper descent than ascent",
+    "a symmetrical path with a shorter range"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-18",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A marble rolls horizontally off a bench 1.8 m high and lands 1.2 m from the base of the bench. What was its launch speed? Take g = 9.8 m/s². Ignore air resistance.",
+   "options": [
+    "0.67 m/s",
+    "3.3 m/s",
+    "1.2 m/s",
+    "2.0 m/s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-19",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "written",
+   "prompt": "A golf ball is hit from level ground at 30 m/s at 40° above the horizontal. Ignoring air resistance, calculate its horizontal range. (g = 9.8 m/s²)",
+   "model_answer": "Range = v² sin 2θ/g = 900 × sin 80°/9.8 ≈ 90 m. (Equivalently: t = 2 × 19.3/9.8 ≈ 3.94 s, and 23.0 × 3.94 ≈ 90 m.)",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-20",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "written",
+   "prompt": "A golf ball is hit from level ground at 30 m/s at 40° above the horizontal. Ignoring air resistance, calculate its maximum height. (g = 9.8 m/s²)",
+   "model_answer": "uy = 30 sin 40° ≈ 19.3 m/s; h = uy²/(2g) = 19.3²/19.6 ≈ 19 m.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-21",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "written",
+   "prompt": "A stone is thrown horizontally at 12 m/s from a bridge 45 m above a river. Calculate the time of flight and how far horizontally it travels. (g = 9.8 m/s², ignore air resistance)",
+   "model_answer": "t = √(2 × 45/9.8) ≈ 3.0 s; horizontal distance = 12 × 3.03 ≈ 36 m.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-22",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "written",
+   "prompt": "Explain why the horizontal and vertical components of a projectile's motion can be analysed independently.",
+   "model_answer": "Ignoring air resistance, the only force is gravity, which acts vertically. So there is no horizontal acceleration (constant horizontal velocity), while the vertical motion has constant acceleration g. Perpendicular vectors do not affect each other, and the two components are linked only by time.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-23",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "written",
+   "prompt": "A footballer kicks a ball at 18 m/s at 35° above the horizontal towards goalposts 20 m away. The crossbar is 2.4 m high. Determine whether the ball passes over the crossbar. (g = 9.8 m/s², ignore air resistance)",
+   "model_answer": "vx = 18 cos 35° ≈ 14.7 m/s, so t = 20/14.7 ≈ 1.36 s. y = (18 sin 35°)(1.36) − 4.9(1.36)² ≈ 14.0 − 9.0 ≈ 5.0 m. Since 5.0 m > 2.4 m, it passes over the crossbar.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-24",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "written",
+   "prompt": "A stone is thrown horizontally at 12 m/s from a bridge 45 m above a river. Calculate its speed just before it hits the water. (g = 9.8 m/s², ignore air resistance)",
+   "model_answer": "vy² = 2gh = 2 × 9.8 × 45 = 882, so vy ≈ 29.7 m/s. v = √(12² + 882) = √1026 ≈ 32 m/s.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-25",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "written",
+   "prompt": "A supply package is released from a plane flying horizontally at 60 m/s at an altitude of 500 m. Ignoring air resistance, how far horizontally from the release point does it land, and where is the plane when it lands?",
+   "model_answer": "t = √(2 × 500/9.8) ≈ 10.1 s, so the horizontal distance = 60 × 10.1 ≈ 606 m (about 610 m). The plane is directly above the package when it lands, because both have the same horizontal velocity.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-c1",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "written",
+   "prompt": "A ball is thrown horizontally at 15 m/s from the top of a 20 m cliff. How long is it in the air and how far from the base of the cliff does it land? (Ignore air resistance.)",
+   "model_answer": "2.0 s; 30 m",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-1",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A 1000 kg car travels around a flat curve of radius 50 m at a constant 15 m/s. What friction force is needed to keep it on the curve?",
+   "options": [
+    "4500 N",
+    "300 N",
+    "9800 N",
+    "2250 N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-2",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "For an object in uniform circular motion, the net force on it is directed:",
+   "options": [
+    "tangent to the circle in the direction of motion",
+    "towards the centre of the circle",
+    "away from the centre of the circle",
+    "in the direction of the velocity"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-3",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A ball on a string moves in a horizontal circle of radius 0.80 m, completing 2.0 revolutions per second. What is its speed?",
+   "options": [
+    "2.5 m/s",
+    "5.0 m/s",
+    "10 m/s",
+    "1.6 m/s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-4",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A curve of radius 80 m is to be banked so that cars at 20 m/s need no sideways friction. What is the required banking angle? Take g = 9.8 m/s².",
+   "options": [
+    "63°",
+    "31°",
+    "14°",
+    "27°"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-5",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A car travels around a banked track at exactly its design speed. Ignoring friction and air resistance, which statement is correct?",
+   "options": [
+    "Only gravity and the normal force act, and their resultant is horizontal towards the centre",
+    "Gravity, the normal force and a centripetal force act on the car",
+    "The resultant force points down the slope of the bank",
+    "The normal force equals the car's weight"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-6",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A car rounds a flat curve. If its speed doubles while the radius stays the same, the required centripetal force:",
+   "options": [
+    "is multiplied by 2",
+    "is multiplied by 4",
+    "is unchanged",
+    "is halved"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-7",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A roller-coaster car goes over the top of a vertical loop of radius 10 m on the inside of the track. What is the minimum speed at the top for it to stay in contact with the track? Take g = 9.8 m/s².",
+   "options": [
+    "14 m/s",
+    "7.0 m/s",
+    "9.9 m/s",
+    "98 m/s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-8",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A 0.50 kg ball on a string moves in a vertical circle of radius 1.0 m. At the lowest point its speed is 6.0 m/s. What is the tension in the string there? Take g = 9.8 m/s².",
+   "options": [
+    "13.1 N",
+    "18.0 N",
+    "4.9 N",
+    "22.9 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-9",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A 1200 kg car drives over the top of a hump-back bridge (radius 40 m) at 12 m/s. What is the normal force on the car at the top? Take g = 9.8 m/s².",
+   "options": [
+    "7440 N",
+    "16 080 N",
+    "11 760 N",
+    "4320 N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-10",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "What is the maximum speed at which a car can drive over the top of a hump of radius 25 m without losing contact with the road? Take g = 9.8 m/s².",
+   "options": [
+    "22.1 m/s",
+    "15.7 m/s",
+    "245 m/s",
+    "7.8 m/s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-11",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A car travels around a banked curve faster than its design speed. Sideways friction on the tyres acts:",
+   "options": [
+    "up the slope of the bank",
+    "horizontally away from the centre",
+    "down the slope of the bank",
+    "nowhere, because friction is not needed"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-12",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A cyclist rounds a flat corner at Albert Park. What provides the centripetal force?",
+   "options": [
+    "The normal force from the road",
+    "The cyclist's weight",
+    "A centrifugal force acting outwards",
+    "Friction between the tyres and the road"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-13",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "Which statement about an object in uniform circular motion is correct?",
+   "options": [
+    "Its speed is constant but its velocity is changing",
+    "Its velocity is constant but its speed is changing",
+    "Both its speed and its velocity are constant",
+    "Its acceleration is zero because its speed is constant"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-14",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A curve of radius 120 m is banked at 15°. What is its design speed? Take g = 9.8 m/s².",
+   "options": [
+    "34.3 m/s",
+    "17.8 m/s",
+    "315 m/s",
+    "8.9 m/s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-15",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A child rides a merry-go-round at a radius of 2.0 m and completes one revolution every 4.0 s. What is the child's centripetal acceleration?",
+   "options": [
+    "3.1 m/s²",
+    "9.9 m/s²",
+    "4.9 m/s²",
+    "1.6 m/s²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-16",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A car rounds a frictionless banked curve at its design speed. Compared with the car's weight, the normal force on the car is:",
+   "options": [
+    "equal to the weight",
+    "less than the weight",
+    "zero",
+    "greater than the weight"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-17",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A hammer thrower releases the hammer while it moves in a horizontal circle. Immediately after release, viewed from above, the hammer moves:",
+   "options": [
+    "along the tangent to the circle at the point of release",
+    "radially outwards from the centre",
+    "along a curved path continuing the circle",
+    "radially inwards towards the centre"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-18",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "mcq",
+   "prompt": "A 0.20 kg puck on a frictionless air table moves in a circle of radius 0.50 m on a string, with a period of 0.50 s. What is the tension in the string?",
+   "options": [
+    "2.5 N",
+    "15.8 N",
+    "7.9 N",
+    "2.0 N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-19",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "written",
+   "prompt": "Show that the design speed v of a curve of radius r banked at angle θ satisfies tan θ = v²/(rg).",
+   "model_answer": "Vertically: N cos θ = mg. Horizontally (towards the centre): N sin θ = mv²/r. Dividing the second equation by the first gives tan θ = v²/(rg).",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-20",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "written",
+   "prompt": "A racetrack curve of radius 200 m is to be designed for cars travelling at 108 km/h. Calculate the banking angle needed so that no friction is required. (g = 9.8 m/s²)",
+   "model_answer": "108 km/h = 30 m/s. tan θ = 30²/(200 × 9.8) = 900/1960 ≈ 0.459, so θ ≈ 25°.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-21",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "written",
+   "prompt": "A student swings a bucket of water in a vertical circle of radius 0.90 m. Calculate the minimum speed at the top so the water stays in the bucket, and explain why. (g = 9.8 m/s²)",
+   "model_answer": "v = √(gr) = √(9.8 × 0.90) ≈ 3.0 m/s. At this speed gravity alone provides exactly the centripetal force needed, so the water needs no push from the bucket base; any slower and gravity would pull it out of the circular path.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-22",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "written",
+   "prompt": "A 60 kg passenger passes through the bottom of a roller-coaster loop of radius 12 m at 20 m/s. Calculate the normal force on the passenger. (g = 9.8 m/s²)",
+   "model_answer": "N − mg = mv²/r, so N = 60 × (9.8 + 400/12) = 60 × 43.1 ≈ 2.6 × 10³ N (about 4.4 times their weight).",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-23",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "written",
+   "prompt": "A 1400 kg car rounds a flat curve of radius 40 m. The maximum sideways friction available is 7000 N. Calculate the maximum speed for the curve.",
+   "model_answer": "mv²/r = F, so v = √(Fr/m) = √(7000 × 40/1400) = √200 ≈ 14 m/s (about 51 km/h).",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-24",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "written",
+   "prompt": "Passengers in a car going around a sharp corner feel 'thrown outwards'. Explain why this is not caused by a real outward force.",
+   "model_answer": "The passengers' inertia tends to keep them moving in a straight line (Newton's first law). The car turns inwards beneath them until the door or seat pushes them inwards, providing the centripetal force. No outward force acts; the sensation comes from the inward push of the car.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-25",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "written",
+   "prompt": "A 1500 kg car travels around a banked curve of radius 100 m at its design speed of 25 m/s. State the magnitude and direction of the net force on the car.",
+   "model_answer": "F = mv²/r = 1500 × 625/100 = 9375 N (about 9.4 × 10³ N), directed horizontally towards the centre of the curve.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-3-c1",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Circular motion and banked tracks",
+   "type": "written",
+   "prompt": "At what angle should a curve of radius 50 m be banked so that a car travelling at 20 m/s needs no sideways friction?",
+   "model_answer": "About 39°",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-1",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A 0.16 kg cricket ball travelling at 30 m/s is hit straight back at 40 m/s. What is the magnitude of the impulse on the ball?",
+   "options": [
+    "1.6 N s",
+    "4.8 N s",
+    "11.2 N s",
+    "6.4 N s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-2",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A 58 g tennis ball hits a racquet at 20 m/s and leaves in the opposite direction at 30 m/s. The contact time is 5.0 ms. What is the average force on the ball?",
+   "options": [
+    "116 N",
+    "348 N",
+    "232 N",
+    "580 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-3",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A 1200 kg car travelling at 15 m/s collides with a stationary 800 kg car, and they lock together. What is their speed just after the collision?",
+   "options": [
+    "9.0 m/s",
+    "15 m/s",
+    "6.0 m/s",
+    "7.5 m/s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-4",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A 1200 kg car at 15 m/s collides with a stationary 800 kg car and they move off together at 9.0 m/s. How much kinetic energy is transformed in the collision?",
+   "options": [
+    "81 000 J",
+    "54 000 J",
+    "135 000 J",
+    "0 J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-5",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "Which statement best describes an elastic collision?",
+   "options": [
+    "Momentum is conserved but kinetic energy is not",
+    "Kinetic energy is conserved but momentum is not",
+    "Both momentum and total kinetic energy are conserved",
+    "The objects stick together after colliding"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-6",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "Car airbags reduce injuries in a crash mainly because they:",
+   "options": [
+    "reduce the occupant's change in momentum",
+    "increase the occupant's change in momentum",
+    "reduce the occupant's kinetic energy before the crash",
+    "increase the time over which the occupant's momentum changes, reducing the average force"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-7",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A shopper pushes a 30 kg trolley 15 m across a level car park with a constant 80 N force directed 20° below the horizontal. How much work does this force do on the trolley?",
+   "options": [
+    "1.1 kJ",
+    "1.2 kJ",
+    "0.41 kJ",
+    "4.4 kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-8",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A spring with spring constant 200 N/m is compressed by 0.15 m. How much elastic potential energy does it store?",
+   "options": [
+    "4.5 J",
+    "2.25 J",
+    "30 J",
+    "15 J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-9",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A ball is dropped from rest from a height of 5.0 m. What is its speed just before it hits the ground? Take g = 9.8 m/s². Ignore air resistance.",
+   "options": [
+    "7.0 m/s",
+    "49 m/s",
+    "9.9 m/s",
+    "98 m/s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-10",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A 4.0 kg rifle fires a 10 g bullet horizontally at 400 m/s. What is the rifle's recoil speed?",
+   "options": [
+    "0.10 m/s",
+    "10 m/s",
+    "100 m/s",
+    "1.0 m/s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-11",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "The impulse acting on an object is equal to:",
+   "options": [
+    "its change in momentum",
+    "its change in kinetic energy",
+    "the force divided by the time",
+    "its final momentum multiplied by the time"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-12",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A lift raises an 800 kg load 20 m at constant speed in 16 s. What is the minimum average power output of the lift motor? Take g = 9.8 m/s².",
+   "options": [
+    "1.0 kW",
+    "9.8 kW",
+    "157 kW",
+    "4.9 kW"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-13",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A 0.50 kg mass hung from a spring stretches it by 4.9 cm. What is the spring constant? Take g = 9.8 m/s².",
+   "options": [
+    "10 N/m",
+    "0.10 N/m",
+    "100 N/m",
+    "1000 N/m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-14",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A 50 kg skateboarder rolls at 3.0 m/s at the bottom of a frictionless ramp. What maximum height can they reach up the ramp? Take g = 9.8 m/s².",
+   "options": [
+    "0.92 m",
+    "0.15 m",
+    "0.31 m",
+    "0.46 m"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

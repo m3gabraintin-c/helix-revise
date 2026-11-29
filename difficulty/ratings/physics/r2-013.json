@@ -1,0 +1,1247 @@
+{
+ "batch": "difficulty/batches/physics/r2-013.json",
+ "items": [
+  {
+   "id": "physics-8-3-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Basic definition of random error with an obvious key; same-area definitional MCQ averaged 84%.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Tie-break: neither judge fully holds. Definition recall of a basic term with one clearly matching option. The 2022 definition MCQ scored 84%, a closer format match than the 2021 precision/accuracy item (87%). The precision-only distractor pulls it below that.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-8-3-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Zero-offset reading must be classed as systematic; the word mistake is a tempting distractor.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-4",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Reaction-time scatter is a standard random-error example needing minimal reasoning.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Averaging reduces random error only, but many students expect averaging to fix all error.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q18",
+    "physics-2020-mc-Q20"
+   ],
+   "basis": "VCE terminology trap: a reading mistake is not an experimental error, and students often misclassify it.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q18",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Consistent parallax is systematic; the item is a one-step recall of the category.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q20",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Worn metre rule needs reasoning about how the scale offset affects a measured length, and the key is contestable.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18f",
+    "physics-2022-mc-Q19"
+   ],
+   "basis": "Non-zero intercept signals a systematic offset; a related graph-intercept item averaged 35% of marks.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-10",
+   "p": 83,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Correct handling of an outlier is recall with a clearly identifiable key among wordy options.",
+   "judges": {
+    "a": [
+     84,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-11",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Calibration as the fix for systematic error is standard recall with obvious distractors.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q9",
+    "physics-2023-mc-Q8"
+   ],
+   "basis": "Air resistance giving a systematic low g needs directional reasoning; a related falling-object item averaged 68%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-13",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Electrical noise fluctuation is a random error, recognised directly.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-14",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1"
+   ],
+   "basis": "Same concept as precise but inaccurate (87%), but the 2% stopwatch scenario requires applying it.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-15",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Separating the effect of more trials on random versus systematic error is a conceptual step beyond definitions.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q20",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Offset cancelling in a temperature difference is a non-obvious insight, and students often expect a propagated error.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-17",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q19",
+    "physics-2023-e1-Q17d"
+   ],
+   "basis": "Percentage effect of a wrong length on derived speed needs ratio reasoning, and the 25 percent versus 20 percent trap is common.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-18",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1"
+   ],
+   "basis": "Pairing random error with precision and systematic error with accuracy is recall, with a swapped-pairing distractor.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-19",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18b",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "One-mark distinction requiring two examples; students often give vague or non-matching examples.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-20",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18c",
+    "physics-2022-e1-Q10dii"
+   ],
+   "basis": "Judging a result against an accepted value using uncertainty limits; a comparable uncertainty-judgement item averaged 43%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-21",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18c",
+    "physics-2022-e1-Q10dii"
+   ],
+   "basis": "Explaining why averaging cannot remove systematic error is conceptual reasoning similar to uncertainty-judgement items.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q17e"
+   ],
+   "basis": "Tie-break: judge B closer. One-step zero-offset subtraction, 1 mark. No evidence tests zero-offset correction; the 2023 derived-value item (85% of marks) only shows the arithmetic is easy. The +0.03 reading makes adding the likely sign slip, so the rating sits between the two judges.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-8-3-23",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18d",
+    "physics-2023-e1-Q17d"
+   ],
+   "basis": "Outlier identification then a mean of four values is simple arithmetic; a comparable derived-value item averaged 85%.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q10dii",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Explaining why human error is inadequate is conceptual reasoning with a vague-wording trap, worth one mark.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-25",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8c",
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Friction-induced systematic error on an incline needs a directional comparison; a comparable incline-friction item averaged 50%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-3-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Unnoticed zero offset as a systematic error that repetition cannot remove; the key is clear among four options.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-1",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18b",
+    "physics-2022-e1-Q10a"
+   ],
+   "basis": "Identifying the independent variable for the x-axis is basic; a comparable variable-identification item averaged 87%.",
+   "judges": {
+    "a": [
+     93,
+     "medium"
+    ],
+    "b": [
+     92,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14e",
+    "physics-2023-e1-Q17h"
+   ],
+   "basis": "Choosing T squared against L requires recognising the square-root relation; a related gradient item averaged 55%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-3",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14e",
+    "physics-2023-e1-Q17h"
+   ],
+   "basis": "Computing g as 4 pi squared over the gradient needs a multi-step calculation; the gradient-use item averaged 30%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18c",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Recognising I against 1/r squared as the test graph for an inverse-square law; a comparable inverse-square item averaged 55%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Linear force-against-v-squared graph with gradient m/r; a circular-motion scaling item averaged 58%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18f"
+   ],
+   "basis": "Resistance is the reciprocal of the I-V gradient; a related graph item showed frequent gradient and intercept confusion (35%).",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-7",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q10b",
+    "physics-2023-e1-Q17f"
+   ],
+   "basis": "Describing a line of best fit is conceptual; a related plotting-with-uncertainty item averaged 73%.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-8",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18f",
+    "physics-2022-mc-Q19"
+   ],
+   "basis": "A non-zero intercept signals systematic error; intercept reading in a related item averaged 35% of marks.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14d",
+    "physics-2023-e1-Q15b"
+   ],
+   "basis": "Threshold frequency from a photoelectric intercept; a related intercept item averaged 70%, but the work function distractor is tempting.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q17g",
+    "physics-2023-e1-Q17h"
+   ],
+   "basis": "Acceleration from an s against t squared gradient needs the factor of one half; a related gradient item averaged 60%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14a",
+    "physics-2023-e1-Q17g"
+   ],
+   "basis": "Linearising lambda equals h over p to a gradient of h needs a rearrangement; a related gradient item averaged 60%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-12",
+   "p": 71,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q12"
+   ],
+   "basis": "Same skill and format: area under a force-extension graph as stored energy, where the matching MCQ averaged 68%.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-13",
+   "p": 89,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q10b",
+    "physics-2023-e1-Q17f"
+   ],
+   "basis": "Purpose of error bars is basic recall; a related uncertainty-bar plotting item averaged 73%.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-14",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q17f",
+    "physics-2023-e1-Q17g"
+   ],
+   "basis": "Steepest and least-steep lines to estimate gradient uncertainty is a less practised technique; a related gradient item averaged 60%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-15",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q17g"
+   ],
+   "basis": "Gradient from two points is arithmetic with a rise-over-run trap; a related gradient item averaged 60%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Tie-break: judge B closer. The formula is given, so the task is recognising a linear power relation. The 2023 MCQ on a power-law scaling item scored 55%, the closest skill match. The 2022 orbital-period item (63%) is multi-step and less direct, so judge A runs high.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-8-4-17",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q2b",
+    "physics-2023-e1-Q2b"
+   ],
+   "basis": "Multi-step planet mass from a gradient with powers of ten and unit traps; a related orbital-period item averaged 53%.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Tie-break: judge B holds. Area under an acceleration-time graph as change in velocity is basic graph reading. The 2021 area-under-graph item (23%) tests counting squares for a force-distance estimate, a different demand, so judge A over-weights it. The 2021 MCQ graph-reading item scored 69%, which places this just above that.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-8-4-19",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q17h"
+   ],
+   "basis": "Linearising T equals 2 pi root m over k needs squaring and reading the gradient as 4 pi squared over k; the gradient-use item averaged 30%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14e",
+    "physics-2023-e1-Q17h"
+   ],
+   "basis": "Spring constant from 4 pi squared over the gradient is a short calculation, though rearrangement errors are common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-21",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18c",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Describing an I against 1/r squared plot to test an inverse-square law; a comparable inverse-square item averaged 55%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q17g"
+   ],
+   "basis": "Gradient uncertainty from steepest and least-steep lines needs averaging and half-range; the method is less practised than basic gradients.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14d",
+    "physics-2023-e1-Q15a"
+   ],
+   "basis": "Work function from a photoelectric intercept using phi equals h f0; the intercept-reading item averaged 70% and unit handling lowers it.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-24",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c",
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Explaining why linearisation helps is conceptual reasoning requiring several linked points for one mark.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-25",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q17g",
+    "physics-2023-e1-Q17h"
+   ],
+   "basis": "Acceleration from a d against t squared gradient needs the factor of two, the same trap as the MCQ version.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-8-4-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14e",
+    "physics-2023-e1-Q17h"
+   ],
+   "basis": "Explaining the T squared against L linearisation and computing g as 4 pi squared over the gradient; the gradient-use item averaged 30%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-challenge-1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4c",
+    "physics-2023-mc-Q8"
+   ],
+   "basis": "Weightlessness as free fall, with a strong no-gravity misconception distractor; a falling-object item averaged 68%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-challenge-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3a",
+    "physics-2020-e1-Q3b"
+   ],
+   "basis": "Velocity selector speed from v equals E over B needs the force balance plus unit handling; a velocity-selector balance item averaged 50%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-challenge-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8a"
+   ],
+   "basis": "Maximum safe speed from friction as centripetal force needs rearrangement to v equals root of mu r g; a centripetal force item averaged 80%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-challenge-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Tie-break: between the judges. One substitution: v = x*sqrt(k/m) = 6.3 m/s, 1 mark. The 2021 conservation-of-energy speed item (2 marks, 65%) is the closest skill match. The 2023 spring-energy MCQ (31%) tests energy difference, a different skill, so judge B runs low.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-challenge-5",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Relativistic kinetic energy as gamma minus one times rest energy; a comparable relativistic KE item averaged 5%, though the MCQ format helps.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-challenge-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q7c",
+    "physics-2023-e1-Q4b"
+   ],
+   "basis": "Primary current and turns ratio from the ideal transformer relation; a related primary-current item averaged 45%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-challenge-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2023-e1-Q14a"
+   ],
+   "basis": "Electron de Broglie wavelength from accelerating voltage is a multi-step energy-to-momentum chain plus an explanation; a related electron-speed item averaged 70%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-challenge-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Dividing the time and its uncertainty by ten and choosing the correct significant figures; a related uncertainty item averaged 84%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

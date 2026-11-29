@@ -1,0 +1,781 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-2-1-17",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "Which pair of variables would be most appropriate to display on a scatterplot?",
+   "options": [
+    "daily rainfall (mm) and number of umbrellas sold",
+    "favourite AFL team and age",
+    "postcode and eye colour",
+    "mode of transport to school and gender"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-18",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "A correlation coefficient of r = −1 means that:",
+   "options": [
+    "there is no association between the variables",
+    "all the points lie exactly on a straight line with a negative slope",
+    "the points follow a decreasing curve",
+    "the slope of the regression line is exactly −1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-19",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "written",
+   "prompt": "The correlation between the age (years) and height (m) of 20 eucalypts in a Gippsland plantation is r = 0.78. Describe the association in terms of direction, form and strength.",
+   "model_answer": "Positive, linear and strong: older trees tend to be taller.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-20",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "written",
+   "prompt": "Explain why a strong correlation between two variables does not show that one causes the other. Give an example.",
+   "model_answer": "Correlation only measures how strongly two variables are linearly associated; the association may be due to a third (lurking) variable, a confounding variable or coincidence. For example, ice-cream sales and drownings are correlated because both increase in hot weather.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-21",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "written",
+   "prompt": "A researcher studies whether the price of petrol (cents per litre) affects the number of kilometres people in Geelong drive per week. Identify the explanatory and response variables.",
+   "model_answer": "Explanatory variable: price of petrol (cents per litre). Response variable: kilometres driven per week.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-22",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "written",
+   "prompt": "Name three possible non-causal explanations for an observed association between two variables.",
+   "model_answer": "Common response (both variables respond to a third variable), confounding (the effect of another variable cannot be separated from the explanatory variable) and coincidence.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-23",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "written",
+   "prompt": "A scatterplot of the data shows a clear curved (U-shaped) pattern. Explain why Pearson's correlation coefficient should not be used to describe this association.",
+   "model_answer": "Pearson's r only measures the strength of a linear association. For a curved pattern r may be close to zero even though there is a strong non-linear relationship, so it would be misleading.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-24",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "written",
+   "prompt": "State the value of Pearson's correlation coefficient for the data points (1, 2), (2, 4), (3, 6) and (4, 8), and explain your answer.",
+   "model_answer": "r = 1, because all four points lie exactly on the straight line y = 2x, which has a positive slope.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-25",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "written",
+   "prompt": "A study finds r = 0.05 between two variables. A student claims this proves there is no relationship of any kind between them. Comment on this claim.",
+   "model_answer": "The claim is not justified. r ≈ 0 indicates no linear association, but there could still be a strong non-linear relationship, so the scatterplot should be checked.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-1-c1",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Scatterplots, association and correlation",
+   "type": "mcq",
+   "prompt": "For a sample of suburbs, the correlation between number of cafés and number of burglaries is r = 0.85. The most valid conclusion is:",
+   "options": [
+    "There is a strong positive linear association, so opening more cafés will cause more burglaries",
+    "There is a strong positive linear association, but cafés do not necessarily cause burglaries",
+    "About 85% of the variation in burglaries is explained by the number of cafés in each suburb",
+    "There is only a moderate positive linear association, because r is less than 0.9"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-1",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "For a bivariate data set, r = 0.8, s_{x} = 2 and s_{y} = 5. The slope of the least squares regression line of y on x is:",
+   "options": [
+    "0.32",
+    "2",
+    "1.6",
+    "3.125"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-2",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "The least squares regression line of y on x has slope 3. If x̄ = 10 and ȳ = 50, the y-intercept is:",
+   "options": [
+    "80",
+    "5",
+    "20",
+    "−20"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-3",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "The least squares regression line is the line that minimises the:",
+   "options": [
+    "sum of the residuals",
+    "sum of the x-values",
+    "number of outliers",
+    "sum of the squared residuals"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-4",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "The least squares regression line always passes through the point:",
+   "options": [
+    "(x̄, ȳ)",
+    "(0, 0)",
+    "the first data point",
+    "(median of x, median of y)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-5",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "For used cars, price ($) = 12 000 − 850 × age (years). The slope tells us that, on average:",
+   "options": [
+    "price increases by $850 for each additional year of age",
+    "price decreases by $850 for each additional year of age",
+    "a new car costs $850",
+    "age decreases by 1 year for every $850 increase in price"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-6",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "Using price ($) = 12 000 − 850 × age (years), the predicted price of a 6-year-old car is:",
+   "options": [
+    "$17 100",
+    "$5100",
+    "$6900",
+    "$11 150"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-7",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "For infants aged 0 to 12 months, length (cm) = 50 + 2.5 × age (months). The intercept tells us that:",
+   "options": [
+    "infants grow 50 cm per month",
+    "the average age of the infants is 50 months",
+    "infants grow 2.5 cm in total",
+    "the predicted length of a newborn (age 0 months) is 50 cm"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-8",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "Using a regression line to predict a response value for an explanatory value within the range of the data is called:",
+   "options": [
+    "interpolation",
+    "extrapolation",
+    "residual analysis",
+    "transformation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-9",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "A regression of reaction time on age was fitted to data from people aged 20 to 60. Using it to predict the reaction time of a 90-year-old is:",
+   "options": [
+    "interpolation, and the prediction is reliable",
+    "extrapolation, and the prediction may be unreliable",
+    "interpolation, and the prediction may be unreliable",
+    "extrapolation, and the prediction is always reliable"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-10",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "Using the regression equation y = 3.4 + 1.2x, the predicted value of y when x = 15 is:",
+   "options": [
+    "52.2",
+    "18.0",
+    "21.4",
+    "22.08"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-11",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "For a data set, r = −0.65. Which of the following could be the equation of its least squares regression line?",
+   "options": [
+    "y = 40 + 2.3x",
+    "y = −40 + 2.3x",
+    "y = 2.3 + 0.65x",
+    "y = 40 − 2.3x"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-12",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "For a bivariate data set, r = −0.6, s_{x} = 4 and s_{y} = 10. The slope of the least squares regression line of y on x is:",
+   "options": [
+    "−1.5",
+    "−0.24",
+    "1.5",
+    "−2.4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-13",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "For a data set, x̄ = 20, ȳ = 64, r = 0.9, s_{x} = 5 and s_{y} = 12. The equation of the least squares regression line of y on x is:",
+   "options": [
+    "y = 56.5 + 0.375x",
+    "y = 20.8 + 2.16x",
+    "y = 107.2 + 2.16x",
+    "y = −20.8 + 2.16x"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-14",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "In the regression equation fuel cost ($) = 15 + 0.12 × distance (km), the response variable is:",
+   "options": [
+    "distance",
+    "15",
+    "fuel cost",
+    "0.12"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-15",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "In the regression equation electricity bill ($) = 85 + 0.28 × usage (kWh), the units of the slope are:",
+   "options": [
+    "kWh per dollar",
+    "dollars",
+    "kWh",
+    "dollars per kWh"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-16",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "Which of the following statements about the least squares regression line is always true?",
+   "options": [
+    "The sum of the residuals equals zero",
+    "All residuals are positive",
+    "The line passes through the origin",
+    "The line passes through at least two data points"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-17",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "For a Melbourne café, hot drink sales = 320 − 9.5 × temperature (°C). The predicted number of hot drinks sold on a 22°C day is:",
+   "options": [
+    "529",
+    "111",
+    "209",
+    "310.5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-18",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "mcq",
+   "prompt": "The café model hot drink sales = 320 − 9.5 × temperature (°C) was fitted to temperatures from 8°C to 30°C. At 35°C it predicts −12.5 hot drinks. This illustrates that:",
+   "options": [
+    "interpolation always gives impossible values",
+    "the slope of the model must be positive",
+    "extrapolating beyond the range of the data can give unrealistic predictions",
+    "the café sells drinks at a loss on hot days"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-19",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "written",
+   "prompt": "For a data set, x̄ = 5, ȳ = 30, r = 0.75, s_{x} = 2 and s_{y} = 8. Find the equation of the least squares regression line of y on x.",
+   "model_answer": "b = 0.75 × 8 / 2 = 3, a = 30 − 3 × 5 = 15, so y = 15 + 3x.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-20",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "written",
+   "prompt": "For hospitality workers in Victoria, hourly wage ($) = 18 + 1.6 × years of experience. Interpret the slope in context.",
+   "model_answer": "On average, the hourly wage increases by $1.60 for each additional year of experience.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-21",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "written",
+   "prompt": "For a sample of adult dogs, weight (kg) = −2 + 0.5 × length (cm). Interpret the intercept and comment on whether it is meaningful.",
+   "model_answer": "The intercept predicts a weight of −2 kg for a dog of length 0 cm. This has no practical meaning because a dog cannot have zero length or negative weight; it is far outside the range of the data.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-22",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "written",
+   "prompt": "Explain why predictions made by extrapolation are less reliable than those made by interpolation.",
+   "model_answer": "Extrapolation predicts outside the range of the data, where there is no evidence that the linear relationship continues; the pattern may change, so predictions may be inaccurate.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-23",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "written",
+   "prompt": "A least squares line was fitted with height as the explanatory variable and weight as the response variable. Explain why it should not be rearranged to predict height from a given weight.",
+   "model_answer": "The line minimises the squared vertical residuals in weight (the response). Predicting height requires a different line that minimises errors in height, i.e. a regression with weight as the explanatory variable.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-24",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "written",
+   "prompt": "For Year 12 students studying between 2 and 20 hours per week, score = 42 + 2.1 × hours. Predict the score of a student who studies 12 hours per week and state whether this is interpolation or extrapolation.",
+   "model_answer": "Score = 42 + 2.1 × 12 = 42 + 25.2 = 67.2. This is interpolation because 12 hours lies within the 2–20 hour range.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-25",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "written",
+   "prompt": "Explain what is meant by the term 'least squares' in least squares regression.",
+   "model_answer": "The line is chosen so that the sum of the squares of the residuals (vertical distances between each data point and the line) is as small as possible.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-2-c1",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Least squares regression line",
+   "type": "written",
+   "prompt": "For a data set, r = 0.8, the mean and standard deviation of x are 20 and 5, and of y are 50 and 10. Find the equation of the least squares line of y on x.",
+   "model_answer": "y = 18 + 1.6x",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-1",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "A residual is calculated as:",
+   "options": [
+    "predicted value − actual value",
+    "actual value × predicted value",
+    "actual value − predicted value",
+    "explanatory value − response value"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-2",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "A regression line predicts a value of 54 but the actual value is 50. The residual is:",
+   "options": [
+    "4",
+    "104",
+    "1.08",
+    "−4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-3",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "Using the regression line y = 10 + 2x, the residual for the data point (7, 21) is:",
+   "options": [
+    "−3",
+    "3",
+    "24",
+    "45"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-4",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "A data point with a positive residual:",
+   "options": [
+    "lies below the regression line, so the model overestimates its value",
+    "lies above the regression line, so the model underestimates its value",
+    "lies exactly on the regression line",
+    "must be an outlier"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-5",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "For a bivariate data set, r = 0.9. The percentage of variation in the response variable explained by the explanatory variable is:",
+   "options": [
+    "90%",
+    "9%",
+    "81%",
+    "19%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-6",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "For a group of Victorian commuters, the coefficient of determination between distance from the CBD and travel time is 0.64. This means that:",
+   "options": [
+    "64% of the data points lie on the regression line",
+    "64% of the variation in distance can be explained by travel time",
+    "the correlation coefficient is 0.64",
+    "64% of the variation in travel time can be explained by the variation in distance from the CBD"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-7",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "A least squares regression line has a negative slope and r² = 0.49. The value of r is:",
+   "options": [
+    "−0.7",
+    "0.7",
+    "−0.49",
+    "−0.2401"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-8",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "A residual plot shows the residuals randomly scattered around zero with no clear pattern. This suggests that:",
+   "options": [
+    "a non-linear model must be used",
+    "a linear model is appropriate for the data",
+    "the correlation coefficient is zero",
+    "all the residuals are equal"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-9",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "A residual plot shows a clear U-shaped pattern. This indicates that:",
+   "options": [
+    "the linear model is a very good fit",
+    "the data contain no outliers",
+    "the association is non-linear, so a linear model is not appropriate",
+    "r must equal zero"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-10",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "A residual plot is a graph of:",
+   "options": [
+    "residuals against the correlation coefficient",
+    "the response variable against residuals squared",
+    "the explanatory variable against the response variable",
+    "residuals against the explanatory variable"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-11",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "For daily temperature and ice-cream sales at a Mornington Peninsula kiosk, r² = 0.36. The percentage of variation in ice-cream sales NOT explained by temperature is:",
+   "options": [
+    "64%",
+    "36%",
+    "40%",
+    "60%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-12",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "For a bivariate data set, r = −0.85. The coefficient of determination, as a percentage correct to one decimal place, is:",
+   "options": [
+    "85.0%",
+    "72.3%",
+    "−72.3%",
+    "15.0%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-13",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "Using the regression line y = 5 + 3x, which of the data points (2, 12), (4, 15), (6, 26), (8, 28) has the residual with the largest magnitude?",
+   "options": [
+    "(2, 12)",
+    "(4, 15)",
+    "(6, 26)",
+    "(8, 28)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-14",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "Which of the following could NOT be a value of the coefficient of determination?",
+   "options": [
+    "0",
+    "0.5",
+    "1",
+    "−0.25"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-15",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "When y is regressed on x, the coefficient of determination is 0.8. If instead x is regressed on y, the coefficient of determination will be:",
+   "options": [
+    "0.8",
+    "0.64",
+    "1.25",
+    "0.2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-16",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "A data point has a residual of 0. This means that the point:",
+   "options": [
+    "is an outlier",
+    "lies exactly on the regression line",
+    "lies at the origin",
+    "has an x-value of 0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-17",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "A regression model predicts a weekly wage of $1240 for a worker whose actual weekly wage is $1180. The residual is:",
+   "options": [
+    "$60",
+    "$2420",
+    "−$60",
+    "−$1180"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-18",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "A least squares regression line has a positive slope and r² = 0.16. Using the VCE guidelines, the strength of the linear association is:",
+   "options": [
+    "no association",
+    "moderate",
+    "strong",
+    "weak"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-19",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "written",
+   "prompt": "For bike couriers in Melbourne, delivery time (min) = 4 + 1.5 × distance (km). A 10 km delivery took 21 minutes. Calculate the residual and interpret its sign.",
+   "model_answer": "Predicted time = 4 + 1.5 × 10 = 19 min. Residual = 21 − 19 = +2 min. The delivery took 2 minutes longer than the model predicted (the model underestimated).",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-20",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "written",
+   "prompt": "For a group of Year 12 students, the coefficient of determination between arm span and height is 0.72, with height as the response variable. Interpret this value in context.",
+   "model_answer": "72% of the variation in students' heights can be explained by the variation in their arm spans.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-21",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "written",
+   "prompt": "A least squares regression line has a negative slope and r² = 0.5625. Find r and describe the strength and direction of the association.",
+   "model_answer": "r = −√0.5625 = −0.75, a strong negative linear association.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-22",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "written",
+   "prompt": "Describe what a residual plot should look like if a linear model is appropriate, and what feature would suggest it is not.",
+   "model_answer": "If a linear model is appropriate, the residuals are randomly scattered above and below zero with no clear pattern. A clear pattern, such as a curve (U shape or inverted U), suggests the relationship is non-linear.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-23",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "written",
+   "prompt": "A model predicting house prices in a Melbourne suburb gives a residual of +$45 000 for one house. Interpret this residual.",
+   "model_answer": "The actual sale price was $45 000 higher than the price predicted by the model, so the model underestimated the price of this house.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-24",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "written",
+   "prompt": "For a data set, r = 0.6. Calculate the coefficient of determination and state what percentage of variation in the response variable is due to other factors.",
+   "model_answer": "r² = 0.36, so 36% of the variation is explained by the explanatory variable and 64% is due to other factors.",
+   "marks": 1
+  }
+ ]
+}

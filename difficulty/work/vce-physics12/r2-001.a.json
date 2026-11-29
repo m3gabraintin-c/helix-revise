@@ -1,0 +1,498 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-shc-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Three steps (Q=Pt, ΔT=Q/mc, then add 15 °C); minutes-to-seconds and the final addition are common losses."
+  },
+  {
+   "id": "physics12a1-shc-28",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18b",
+    "physics-2020-e1-Q18a"
+   ],
+   "basis": "Written method needs equipment, measurements and calculation; students often give vague procedures."
+  },
+  {
+   "id": "physics12a1-shc-29",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Four-step energy balance with a temperature-difference subtraction; sign and ΔT errors are common."
+  },
+  {
+   "id": "physics12a1-shc-30",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Two steps, Q=mcΔT then t=Q/P; routine substitution with multiplication and rounding risk."
+  },
+  {
+   "id": "vce-physics12-sh-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Mixing problem where the simple-average distractor (50 °C) is a strong trap; needs a weighted energy balance."
+  },
+  {
+   "id": "physics12a1-lat-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Single-step Q=mL with clear data; the main error is forgetting the mass."
+  },
+  {
+   "id": "physics12a1-lat-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "Conceptual energy item; the 'increase kinetic energy' misconception is a plausible distractor."
+  },
+  {
+   "id": "physics12a1-lat-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual latent heat application; no verified pack statistic for thermal topics."
+  },
+  {
+   "id": "physics12a1-lat-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires comparing four stage energies; boiling dominates but students must compare magnitudes."
+  },
+  {
+   "id": "physics12a1-lat-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Two-stage energy sum (melting then heating); the 4.18×10⁵ J distractor reflects a mass slip."
+  },
+  {
+   "id": "physics12a1-lat-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7aii"
+   ],
+   "basis": "Five-stage energy sum for four marks; students commonly omit a phase stage."
+  },
+  {
+   "id": "physics12a1-lat-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Energy balance with melted ice and cooling water; needs algebra and a check that all ice melts."
+  },
+  {
+   "id": "physics12a1-lat-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q16"
+   ],
+   "basis": "Particle-model explanation; examiners look for bond-breaking linked to unchanged kinetic energy."
+  },
+  {
+   "id": "physics12a1-lat-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Recall of a standard definition; distractors are related quantities."
+  },
+  {
+   "id": "physics12a1-lat-10",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit recall; the J kg⁻¹ K⁻¹ option is a plausible confusion with specific heat."
+  },
+  {
+   "id": "physics12a1-lat-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Single-step Q=mL; errors are a factor of ten or dropping the mass."
+  },
+  {
+   "id": "physics12a1-lat-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Rearranging m=Q/L; the inverted-division distractor (2.00 kg) catches some students."
+  },
+  {
+   "id": "physics12a1-lat-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Reading a graph feature; the correct option is wordy but the concept is standard."
+  },
+  {
+   "id": "physics12a1-lat-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual comparison of latent heats; the work-against-atmosphere detail is rarely known."
+  },
+  {
+   "id": "physics12a1-lat-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Single-step Q=mL for freezing; sign interpretation is the main hazard."
+  },
+  {
+   "id": "physics12a1-lat-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "Evaporative cooling explanation; the correct option needs the most-energetic-particles-escape idea."
+  },
+  {
+   "id": "physics12a1-lat-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Two steps, Q=mL then t=Q/P; wrong-power and unit slips catch students."
+  },
+  {
+   "id": "physics12a1-lat-18",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Single-step Q=mL for condensation; sign and mass are the only traps."
+  },
+  {
+   "id": "physics12a1-lat-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "Internal energy change at constant temperature; the 'stays the same' distractor is a strong misconception."
+  },
+  {
+   "id": "physics12a1-lat-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Links slope of a heating graph to specific heat; the reversed-answer distractor is common."
+  },
+  {
+   "id": "physics12a1-lat-21",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Recall of a state-change term; distractors are clearly wrong."
+  },
+  {
+   "id": "physics12a1-lat-22",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual; the latent heat reason is standard but the specific-heat distractor is plausible."
+  },
+  {
+   "id": "physics12a1-lat-23",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Rearranging m=Q/L for condensation; factor-of-two distractors."
+  },
+  {
+   "id": "physics12a1-lat-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Two energy stages (condense then cool) summed; the 2.26×10⁵ J option tests whether cooling is included."
+  },
+  {
+   "id": "physics12a1-lat-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Written definition needs 'at boiling point, no temperature change' plus the unit; partial answers are common."
+  },
+  {
+   "id": "physics12a1-lat-26",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Energy balance with condensation plus cooling of condensed water; multi-step algebra."
+  },
+  {
+   "id": "physics12a1-lat-27",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q4"
+   ],
+   "basis": "Describing a heating graph with four features; sketch-type items average about 43% in the pack."
+  },
+  {
+   "id": "physics12a1-lat-28",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Two-step energy balance (cooling water equals mL); standard but sign-sensitive."
+  },
+  {
+   "id": "physics12a1-lat-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Two energy stages then t=E/P; the freezing energy term is easily omitted."
+  },
+  {
+   "id": "physics12a1-lat-30",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Four-mark multi-stage balance including warming the ice and checking all ice melts; very demanding."
+  },
+  {
+   "id": "vce-physics12-lh-c1",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Three-stage sum for one mark, and the prompt omits c of ice, which students must recall."
+  },
+  {
+   "id": "physics12a1-ccr-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that radiation needs no medium; very familiar fact."
+  },
+  {
+   "id": "physics12a1-ccr-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of delocalised-electron conduction; the other distractors are weak."
+  },
+  {
+   "id": "physics12a1-ccr-3",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sea breeze as convection; the radiation and specific-heat distractors are plausible."
+  },
+  {
+   "id": "physics12a1-ccr-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Inverse proportionality of conduction to thickness; the 80 W option reverses it, a common scaling error."
+  },
+  {
+   "id": "physics12a1-ccr-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual double-glazing explanation; the 'perfect insulator' option is an obvious trap."
+  },
+  {
+   "id": "physics12a1-ccr-6",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark comparison of conduction rates; must link rate to conductivity, not temperature."
+  },
+  {
+   "id": "physics12a1-ccr-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark description of conduction then convection; students tend to omit one mechanism."
+  },
+  {
+   "id": "physics12a1-ccr-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three features each matched to a mechanism; partial answers likely."
+  },
+  {
+   "id": "physics12a1-ccr-9",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that convection needs a fluid; distractors are clearly wrong."
+  },
+  {
+   "id": "physics12a1-ccr-10",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Non-metal conduction by vibrations; the delocalised-electron distractor catches metal-versus-non-metal mix-ups."
+  },
+  {
+   "id": "physics12a1-ccr-11",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that matt black is the best absorber; other options are reflective surfaces."
+  },
+  {
+   "id": "physics12a1-ccr-12",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Direct proportionality of conduction to area; scaling reasoning as in the pack's radius-speed item."
+  },
+  {
+   "id": "physics12a1-ccr-13",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Direct proportionality to temperature difference; the 10 W-style inverse answer is a possible slip."
+  },
+  {
+   "id": "physics12a1-ccr-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Direct substitution in P=kAΔT/L with SI units already given; main risk is arithmetic."
+  },
+  {
+   "id": "physics12a1-ccr-15",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Heated air expands and becomes less dense; the 'more mass' distractor is a clear misconception."
+  },
+  {
+   "id": "physics12a1-ccr-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Convection current explanation; the 'hot water sinks' distractor is a plausible error."
+  },
+  {
+   "id": "physics12a1-ccr-17",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Density-driven convection in a room; students often reverse which air is denser."
+  },
+  {
+   "id": "physics12a1-ccr-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of SI unit of thermal conductivity; similar-looking unit options."
+  },
+  {
+   "id": "physics12a1-ccr-19",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify a convection example; the metal-spoon conduction distractor is plausible."
+  },
+  {
+   "id": "physics12a1-ccr-20",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulation by trapped air; the 'perfect insulator' distractor is obvious."
+  },
+  {
+   "id": "physics12a1-ccr-21",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that radiation travels as electromagnetic waves at light speed."
+  },
+  {
+   "id": "physics12a1-ccr-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equilibrium radiation exchange; the 'neither emitted nor absorbed' option is a common misconception."
+  },
+  {
+   "id": "physics12a1-ccr-23",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that emitted radiation increases with temperature."
+  },
+  {
+   "id": "physics12a1-ccr-24",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Metal conducts faster due to higher thermal conductivity; the reversed wood option is a weak trap."
+  }
+ ]
+}

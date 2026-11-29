@@ -1,0 +1,154 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-005.json",
+ "disputes": [
+  {
+   "id": "methods12a1-trf-37",
+   "a": {
+    "id": "methods12a1-trf-37",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q4",
+     "methods-2020-mc-q13"
+    ],
+    "basis": "Horizontal stretch-shift inside the argument reverses intuitive direction; distractors catch errors."
+   },
+   "b": {
+    "id": "methods12a1-trf-37",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q4"
+    ],
+    "basis": "Inverse substitution for a horizontal scale and shift of a turning point; the image-point item scored 48%."
+   }
+  },
+  {
+   "id": "methods12a1-inv-17",
+   "a": {
+    "id": "methods12a1-inv-17",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q6",
+     "methods-2017-mc-q6"
+    ],
+    "basis": "Recognise a self-inverse linear function; distractors are plausible but quick to check."
+   },
+   "b": {
+    "id": "methods12a1-inv-17",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q6"
+    ],
+    "basis": "Self-inverse linear check; the inverse-pair identification item scored 47%."
+   }
+  },
+  {
+   "id": "methods12a1-inv-24",
+   "a": {
+    "id": "methods12a1-inv-24",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q6",
+     "methods-2022-mc-q5"
+    ],
+    "basis": "Inverse of a square root on x>=0 is x squared with a restricted domain; -sqrt(x) distractor is common."
+   },
+   "b": {
+    "id": "methods12a1-inv-24",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q6"
+    ],
+    "basis": "Inverse of a restricted square root is a square with a domain; plus-minus and R distractors."
+   }
+  },
+  {
+   "id": "methods12a1-inv-31",
+   "a": {
+    "id": "methods12a1-inv-31",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q6",
+     "methods-2022-mc-q5"
+    ],
+    "basis": "Explanation via the horizontal line test with an example; recall-based written answer."
+   },
+   "b": {
+    "id": "methods12a1-inv-31",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4bii"
+    ],
+    "basis": "Written explanation via the horizontal line test and a restricted domain; reasoning is often thin."
+   }
+  },
+  {
+   "id": "methods12a1-inv-37",
+   "a": {
+    "id": "methods12a1-inv-37",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4d"
+    ],
+    "basis": "Linear fraction inverse by swap; order-of-operations errors are common."
+   },
+   "b": {
+    "id": "methods12a1-inv-37",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q8"
+    ],
+    "basis": "Inverse of a linear fraction by rearranging; sign and order distractors."
+   }
+  },
+  {
+   "id": "methods12a2-idx-2",
+   "a": {
+    "id": "methods12a2-idx-2",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q8"
+    ],
+    "basis": "Fractional negative index with a cube root; standard rule application."
+   },
+   "b": {
+    "id": "methods12a2-idx-2",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q8"
+    ],
+    "basis": "Fractional negative index on base 27; sign and reciprocal traps."
+   }
+  },
+  {
+   "id": "methods12a2-idx-5",
+   "a": {
+    "id": "methods12a2-idx-5",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q8"
+    ],
+    "basis": "Rationalise the denominator with a difference of squares; a few steps."
+   },
+   "b": {
+    "id": "methods12a2-idx-5",
+    "p": 35,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Rationalising a surd denominator over several steps; no pack entry covers this."
+   }
+  }
+ ]
+}

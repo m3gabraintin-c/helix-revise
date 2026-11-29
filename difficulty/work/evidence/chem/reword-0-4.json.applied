@@ -1,0 +1,139 @@
+{
+ "patches": {
+  "chem-2021-wr-Q6d": {
+   "skill": "Recognising an amide group within a molecule and drawing it correctly in skeletal form."
+  },
+  "chem-2021-wr-Q7b": {
+   "skill": "Using infrared spectral features to exclude compounds that do not match the given evidence.",
+   "examiner_note": "Many responses did not name the hydroxyl group of the alcohol as the basis for the reasoning."
+  },
+  "chem-2021-wr-Q7ci": {
+   "skill": "Identifying fragment ions that match a given mass spectrum peak."
+  },
+  "chem-2021-wr-Q7cii": {
+   "skill": "Defining what the quantity measured by a mass spectrometer represents.",
+   "examiner_note": "Many candidates struggled with the underlying principles of the main instrumental methods."
+  },
+  "chem-2021-wr-Q7ciii": {
+   "skill": "Explaining why a species must be charged for a signal to register in the instrument."
+  },
+  "chem-2021-wr-Q8a": {
+   "skill": "Applying equilibrium expressions and mole relationships to calculate a value for a reaction mixture.",
+   "examiner_note": "Students used more than one valid method, so answers were not limited to a single pathway."
+  },
+  "chem-2021-wr-Q8b": {
+   "skill": "Justifying a claim about the reaction using two distinct reasons."
+  },
+  "chem-2021-wr-Q8c": {
+   "skill": "Connecting a change in conditions to its effect on the concentration of one reactant.",
+   "examiner_note": "Some candidates added a concentration-time sketch, which was optional but helped explain the idea."
+  },
+  "chem-2021-wr-Q9ci": {
+   "skill": "Naming one valid operating-condition adjustment for the instrument.",
+   "examiner_note": "Suggesting extra repeat trials was a frequent error, since it does not alter the instrument's settings."
+  },
+  "chem-2021-wr-Q9cii": {
+   "skill": "Linking an instrumental limitation, such as overlapping signals, to errors in the measured values.",
+   "examiner_note": "A common gap was failing to tie the error to the overlapping signals."
+  },
+  "chem-2021-wr-Q9d": {
+   "skill": "Identifying one valid concept relevant to the scenario described in the question."
+  },
+  "chem-2021-wr-Q9ei": {
+   "skill": "Recognising factors that were not held constant during the experimental procedure."
+  },
+  "chem-2021-wr-Q9eii": {
+   "skill": "Judging how an uncontrolled factor from the previous part affects the validity of results."
+  },
+  "chem-2021-wr-Q10a": {
+   "skill": "Explaining how an energy source is converted in a biological and an electrochemical context.",
+   "examiner_note": "Several responses omitted cellular respiration even though the question explicitly required it."
+  },
+  "chem-2021-wr-Q10b": {
+   "skill": "Describing a multi-part energy-conversion process, covering each stage in sequence."
+  },
+  "chem-2020-mc-Q1": {
+   "skill": "Classifying a biological macromolecule by the type of monomer it is built from."
+  },
+  "chem-2020-mc-Q3": {
+   "skill": "Identifying the direction electrons travel between the two electrodes of a cell."
+  },
+  "chem-2020-mc-Q4": {
+   "skill": "Naming a compound that contains both hydroxyl and amine groups by applying priority rules."
+  },
+  "chem-2020-mc-Q5": {
+   "skill": "Deciding which listed reactions involve water as a reactant."
+  },
+  "chem-2020-mc-Q14": {
+   "skill": "Applying the effect of rescaling a balanced equation on its equilibrium constant."
+  },
+  "chem-2020-mc-Q16": {
+   "skill": "Relating boiling point trends in molecular substances to the forces between their molecules."
+  },
+  "chem-2020-mc-Q17": {
+   "skill": "Interpreting a concentration-time graph shape to infer the type of disturbance applied."
+  },
+  "chem-2020-mc-Q18": {
+   "skill": "Calculating energy transferred to water during combustion using specific heat capacity."
+  },
+  "chem-2020-mc-Q19": {
+   "skill": "Distinguishing how a temperature change alters reaction rate versus equilibrium position."
+  },
+  "chem-2020-mc-Q20": {
+   "skill": "Evaluating whether statements about mobile phase properties in chromatography are correct."
+  },
+  "chem-2020-mc-Q21": {
+   "skill": "Matching an infrared absorption region to the bond types that produce it."
+  },
+  "chem-2020-mc-Q23": {
+   "skill": "Using the number of acidic groups in a molecule to determine titrant stoichiometry."
+  },
+  "chem-2020-mc-Q24": {
+   "skill": "Calculating an unknown concentration from a titration using mole ratios and volumes."
+  },
+  "chem-2020-mc-Q26": {
+   "skill": "Explaining why a battery's stored energy is not fully converted to useful electrical output."
+  },
+  "chem-2020-mc-Q27": {
+   "skill": "Comparing fuels using the heat released when each burns completely."
+  },
+  "chem-2020-mc-Q28": {
+   "skill": "Writing balanced combustion equations for organic compounds and comparing them."
+  },
+  "chem-2020-wr-Q1bii": {
+   "skill": "Explaining how a change to an equilibrium system shifts its position, using a named principle.",
+   "examiner_note": "Many candidates described the process in terms of rate or yield changes, rather than the equilibrium principle that applies."
+  },
+  "chem-2020-wr-Q1c": {
+   "skill": "Writing the equilibrium constant expression for a given reaction from its balanced equation.",
+   "examiner_note": "A frequent slip was substituting carbon dioxide for carbon monoxide in the expression."
+  },
+  "chem-2020-wr-Q2b": {
+   "skill": "Determining the minimum voltage needed for an electrolysis reaction to proceed.",
+   "examiner_note": "Most candidates missed that the applied voltage must exceed the calculated minimum for electrolysis to proceed."
+  },
+  "chem-2020-wr-Q2c": {
+   "skill": "Writing a balanced equation for a process given its reactants and products.",
+   "examiner_note": "Several candidates reversed the equation, which points to uncertainty about which direction the half-reactions run."
+  },
+  "chem-2020-wr-Q2d": {
+   "skill": "Naming the oxidising agent in a redox reaction, using the correct chemical species.",
+   "examiner_note": "Frequently the element was named instead of the compound that actually acts as the oxidant."
+  },
+  "chem-2020-wr-Q2e": {
+   "skill": "Calculating charge passed through a cell from a reactant amount and a percentage efficiency.",
+   "examiner_note": "Skipping the mole-ratio step was common, but misusing the efficiency percentage caused bigger problems."
+  },
+  "chem-2020-wr-Q3a": {
+   "skill": "Naming a haloalkane using IUPAC conventions for position and punctuation.",
+   "examiner_note": "Hyphens should separate numbers from letters only; a hyphen between two name segments is wrong."
+  },
+  "chem-2020-wr-Q3c": {
+   "skill": "Drawing a structure for an organic compound consistent with a stated reaction or name."
+  },
+  "chem-2020-wr-Q3d": {
+   "skill": "Identifying reagents that could convert one functional group into another.",
+   "examiner_note": "Candidates were unsure which reagents formed compound L."
+  }
+ }
+}

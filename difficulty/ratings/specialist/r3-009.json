@@ -1,0 +1,1137 @@
+{
+ "batch": "difficulty/batches/specialist/r3-009.json",
+ "items": [
+  {
+   "id": "specialist-6-1-21",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2a",
+    "specialist-2020-e1-1c"
+   ],
+   "basis": "Two-step free-fall SUVAT, one mark; the constant-acceleration distance item in 2020 was 50%, but this is a more direct recall.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-22",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c"
+   ],
+   "basis": "Solve a=-2v as a differential equation and take a limit; the 2018 a=v dv/dx item was 50% and this needs an integration step.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-23",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9b",
+    "specialist-2018-e2-5d"
+   ],
+   "basis": "Needs the turning point and a distance split; the 2018 distance-from-velocity part was 30%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-24",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2a",
+    "specialist-2020-e2-5c"
+   ],
+   "basis": "Single substitution into v^2 = u^2 + 2as, one mark; the 2017 constant-acceleration speed item was 90%.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     86,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-25",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2c",
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Differentiate twice and read off a=0 and v; a calculus-led kinematics item, weaker than the 2023 acceleration-from-velocity item (45%).",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c",
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Derive v^2 in x from a=-4x and find max distance; similar to the 2023 and 2018 variable-acceleration items, which were 45% and 50%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "F = ma with one substitution; base rate for a one-mark MCQ of this kind.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-2",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Apparent weight in an upward lift needs N = m(g+a); a common distractor is using only g.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-3",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Apparent weight in a downward lift; the sign of the acceleration term is a common error.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Newton's third law pairing is conceptual, and the distractors are plausible.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-5",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Connected masses over a pulley; tension or acceleration needs two equations.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same pulley system asked for a different quantity; a sign or setup error is likely.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Block on a smooth table connected over a pulley; system-of-equations MCQ.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same table-and-pulley setup asked for a different quantity.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-9",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trailer tow: a from the system, then tension in the coupling; two steps with a common error of using the wrong mass.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a"
+   ],
+   "basis": "Magnitude of a resultant (3-4-5 triple, so easy) then divide by mass; two steps. Judge a's 70 is too low for this simple calculation, and judge b's 85 is too high: the distractors 7 (adding components) and 10 (forgetting the mass) are classic traps, and the 2017 resultant-magnitude item scored 55%, so 75 is the reasoned middle. Judge a's evidence is the right area but a harder item; judge b cites none.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-6-2-11",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Integrate a variable force to get speed; the answer depends on integrating correctly from rest.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Uniform deceleration from v and s, then F = ma; two steps.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-13",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual statement of Newton's first law; distractors are close in wording.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-14",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Terminal-speed setup with a linear drag term; requires equating forces.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-15",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Terminal speed with quadratic drag needs a square root; common algebra slips.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-16",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing the correct equation of motion for drag; conceptual setup with sign-direction distractors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-17",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Weight equals mass times lunar g; one substitution.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contact force within a pushed pair; needs the system acceleration then one body's equation.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-19",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5bi",
+    "specialist-2020-e2-5d"
+   ],
+   "basis": "Drag-resisted motion with constant thrust; the 2018 equation-of-motion item with resistance was 60%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-5cii"
+   ],
+   "basis": "Connected particles over a pulley released from rest; the 2019 connected-particles item was 60%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-1b"
+   ],
+   "basis": "Net force from tension and weight then a = F/m; the 2020 Newton's second law item was 70%.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-22",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c",
+    "specialist-2018-e2-5d"
+   ],
+   "basis": "Solve a variable-force differential equation for v(t) and a limit; close to the 2018 DE item at 50%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a"
+   ],
+   "basis": "Vector sum, divide by mass, then a surd magnitude (sqrt 10). Judge a's 60 is slightly low: the 2017 item needed the force extracted from motion data first, so this item is easier than the 55% benchmark. Judge b's 75 has no evidence and ignores the non-integer magnitude. 65 sits between them, closer to a's evidence-anchored reasoning.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-6-2-24",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-1b",
+    "specialist-2020-e1-1c"
+   ],
+   "basis": "Constant acceleration from kinematics then Newton's second law with resistance; the 2020 item was 70%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explanation of apparent weightlessness in free fall; written reasoning with no close evidence.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-2-c1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-5cii"
+   ],
+   "basis": "Pulley system with two masses; the 2019 connected-particles item was 60%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-1",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Smooth-incline acceleration g sin theta; a standard one-step setup.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-1a"
+   ],
+   "basis": "Normal reaction mg cos 30 on a smooth incline, one resolution step, but with the sin/cos trap (24.50 = mg sin 30) and a calculator-based two-decimal answer. The 2020 normal-reaction item scored 55% over 2 marks, so this 1-mark MCQ is somewhat easier. Judge a's 60 and judge b's 75 both cite the same item; 65 is the midpoint leaning to a's view that the sin/cos trap keeps it below 75.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-6-3-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Limiting friction gives mu = tan theta; a conceptual rearrangement.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-4",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Horizontal push with friction on a box; friction is limiting, so the net force needs care.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-5",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Push below limiting friction, so the box stays still; the trap is using kinetic friction.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-6",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Friction on a rough incline with two resolutions and a subtraction; common sign errors.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two symmetric strings supporting a lamp; resolve vertically.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-8",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-force equilibrium with a right angle; the third force is the resultant magnitude.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-9",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equilibrium force is the negative sum of the others; a vector addition.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-10",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Constant-speed ramp pull on a smooth incline; mg sin theta with a trig evaluation.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-11",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Horizontal holding force on a smooth incline: P = mg tan theta.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-12",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Deceleration from v and s, then friction and mu; several steps.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-13",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual statement about static friction on a stationary block.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-14",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rope at an angle with friction reduced by the vertical component; many steps and common errors.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-15",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual: compare tan 35 (about 0.70) with mu = 0.8 for limiting friction. Distractor D (cos 35 > 0.8) gives the right outcome with wrong reasoning, and B reverses the inequality, so the criterion must be known exactly. No verified statistic matches, so the estimate sits near the mechanics MCQ base rate. Judge a's 55 is the better-supported estimate; judge b's 70 underweights these traps.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-6-3-16",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Static friction on a rough incline in equilibrium with a rounding requirement.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-17",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of limiting equilibrium; recall.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-18",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two strings at different angles with resolution in both directions; the 60-degree tension needs solving simultaneous equations.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-1b",
+    "specialist-2019-e2-5d"
+   ],
+   "basis": "Deceleration on a rough incline then a distance; the 2018 incline acceleration item was 60%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-20",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-1b",
+    "specialist-2019-e2-5d"
+   ],
+   "basis": "Minimum holding force with limiting friction on a rough incline; close to the 2018 incline item at 60%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Derive a given result from resolving in two directions; the 2019 derivation item was 27%, but this is a short proof.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-9a",
+    "specialist-2020-e1-1a"
+   ],
+   "basis": "Resolve vertically for two symmetric cables; the 2019 vertical-resolution item was 50%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-23",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Constant speed means push equals friction; one substitution.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-24",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-5cii"
+   ],
+   "basis": "Connected block-and-pulley with friction on a table; the 2019 connected-particles item was 60%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-25",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equilibrium third force needs a resultant magnitude and bearing; the bearing convention is error-prone.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-3-c1",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Limiting friction on a 30-degree incline gives mu = tan 30; a conceptual rearrangement.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-4-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Momentum is mass times velocity; one substitution.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-4-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Impulse from a reversal requires adding the speeds; the sign is a common error.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "physics12a2-abg-26",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": ["physics-2021-mc-Q2", "physics-2020-mc-Q1"],
+   "basis": "One charge, one field, one step: the direction of force on a positive charge. Verified 2021-Q2 (charge signs from field lines, 92%) is the nearest skill; 2020-Q1 (two-charge field diagram, 65%) is harder. The toward-positive sign error pulls it down. Same area only, so medium."
+  },
+  {
+   "id": "physics12a2-nff-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that one neutron per fission sustains steady power, which is a conceptual point. 'Two to three' is a tempting distractor because that many are released, and the question asks only about those that cause another fission. No pack match."
+  },
+  {
+   "id": "physics12a2-cpd-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the conventional current convention outside the cell. The electron-flow reversal and the neg-to-pos option are common misconceptions, and two wrong options are equivalent, which helps with elimination. No pack match."
+  },
+  {
+   "id": "vce-physics12-cp-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two steps: convert 3.0 min to 180 s (a common slip), then Q = It, then N = Q/e. The elementary charge must be recalled or taken from the data sheet, which lowers the rate. Judge b's 70 ignores the constant and the minutes trap. No pack match."
+  }
+ ]
+}

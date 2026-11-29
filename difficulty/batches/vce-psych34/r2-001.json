@@ -1,0 +1,787 @@
+{
+ "course": "vce-psych34",
+ "course_name": "Psychology (VCE · Units 3 & 4)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych34a1-gba-7",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Gut-brain axis",
+   "type": "written",
+   "prompt": "Describe the role of gut microbiota in the gut-brain axis. (3 marks)",
+   "model_answer": "Gut microbiota are the community of microorganisms living in the gut; they influence the production of neurotransmitters such as serotonin and other signalling chemicals; these signals reach the brain via the vagus nerve, immune and hormonal pathways and so can influence mood, stress responses and behaviour.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-gba-8",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Gut-brain axis",
+   "type": "written",
+   "prompt": "A study gives one group of volunteers a probiotic and another group a placebo for four weeks. The probiotic group reports lower stress and anxiety scores. Use the gut-brain axis to explain this result and identify one limitation in concluding causation. (4 marks)",
+   "model_answer": "Probiotics may alter the composition of gut microbiota, changing production of neurotransmitters (e.g. serotonin) and signalling to the brain via the vagus nerve, which could reduce stress and anxiety; limitation: stress and anxiety were self-reported so subject to bias (or small sample, other lifestyle variables not controlled, placebo effect); a link is not enough to prove the probiotic alone caused the change, and the mechanism was not measured directly.",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych34-gb-c1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Gut-brain axis",
+   "type": "mcq",
+   "prompt": "Chronic stress changes a person's gut microbiota, and the changed microbiota then worsens their mood. This best illustrates that the gut–brain axis is:",
+   "options": [
+    "One-directional, from the gut to the brain only",
+    "Bidirectional: the brain affects the gut and the gut affects the brain",
+    "Controlled only by the somatic nervous system",
+    "Unrelated to the vagus nerve"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cop-1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Coping strategies and flexibility",
+   "type": "mcq",
+   "prompt": "Approach coping strategies are",
+   "options": [
+    "unconscious responses such as reflexes",
+    "strategies that aim to avoid or ignore the stressor",
+    "strategies that aim to confront and deal directly with the stressor",
+    "strategies that always reduce stress in every context"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cop-2",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Coping strategies and flexibility",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of an avoidance coping strategy?",
+   "options": [
+    "Talking to a teacher about difficulties with a subject",
+    "Spending hours playing video games to avoid thinking about an upcoming exam",
+    "Breaking a large assignment into smaller tasks",
+    "Making a study timetable for an upcoming exam"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cop-3",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Coping strategies and flexibility",
+   "type": "mcq",
+   "prompt": "Coping flexibility is best defined as",
+   "options": [
+    "the ability to avoid stress completely",
+    "always using the same coping strategy regardless of the situation",
+    "the ability to adapt coping strategies to suit the demands of different stressful situations",
+    "avoiding all stressful situations"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cop-4",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Coping strategies and flexibility",
+   "type": "mcq",
+   "prompt": "A strategy is considered 'context-specific' in its effectiveness when",
+   "options": [
+    "it works equally well in all situations",
+    "its effectiveness depends on the nature of the stressor and the situation",
+    "it is always an avoidance strategy",
+    "it is only effective for people with high stress levels"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cop-5",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Coping strategies and flexibility",
+   "type": "mcq",
+   "prompt": "Callum is anxious about a looming deadline and tries distraction by watching movies, but his anxiety increases as the deadline nears. He then makes a plan, breaks the task into steps and starts working. This change in approach is best described as",
+   "options": [
+    "primary appraisal",
+    "a spinal reflex",
+    "coping inflexibility",
+    "coping flexibility"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cop-6",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Coping strategies and flexibility",
+   "type": "written",
+   "prompt": "Distinguish between approach and avoidance coping strategies, giving one example of each. (3 marks)",
+   "model_answer": "Approach coping involves confronting or dealing directly with the stressor, e.g. making a plan or seeking social support; avoidance coping involves evading, ignoring or withdrawing from the stressor, e.g. distraction or procrastinating; correct example of each.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-cop-7",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Coping strategies and flexibility",
+   "type": "written",
+   "prompt": "Explain why the effectiveness of a coping strategy is described as context-specific. Use an example. (3 marks)",
+   "model_answer": "A coping strategy's effectiveness depends on the situation and the stressor; a strategy may be adaptive in one context and maladaptive in another; example: avoidance such as distraction may help short-term with an uncontrollable situation (e.g. waiting for medical results) but be ineffective for a controllable one (e.g. an upcoming assignment) where an approach strategy such as planning is more effective.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-cop-8",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Coping strategies and flexibility",
+   "type": "written",
+   "prompt": "Describe coping flexibility and explain why it may be beneficial for a person's wellbeing. (3 marks)",
+   "model_answer": "Coping flexibility is the ability to adapt or switch coping strategies according to the changing demands of the stressor/context and whether the current strategy is working; it is beneficial because it allows the person to choose the most appropriate strategy, e.g. approach when the stressor is controllable and avoidance when it is not; this leads to more effective stress management and better psychological wellbeing.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-cf-c1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Coping strategies and flexibility",
+   "type": "mcq",
+   "prompt": "Which example best shows coping flexibility?",
+   "options": [
+    "A student who always goes for a run to cope, whatever the stressor happens to be",
+    "A student who avoids thinking about an exam until the night before, to stay calm",
+    "A student who keeps using the same strategy because it worked well last year",
+    "A student who finds re-reading notes isn't working switches to practice exams and asking a teacher"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cc-1",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Classical conditioning",
+   "type": "mcq",
+   "prompt": "Classical conditioning was first systematically investigated by",
+   "options": [
+    "Bandura",
+    "Pavlov",
+    "Lazarus",
+    "Skinner"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cc-2",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Classical conditioning",
+   "type": "mcq",
+   "prompt": "In classical conditioning, the unconditioned response (UCR) is",
+   "options": [
+    "the consequence that follows a behaviour",
+    "a learned response to the conditioned stimulus",
+    "an automatic response to the unconditioned stimulus that does not need to be learned",
+    "the neutral stimulus before conditioning"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cc-3",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Classical conditioning",
+   "type": "mcq",
+   "prompt": "Marcus eats a particular brand of chips and later gets food poisoning from a different meal. Now, the smell of the chips makes him feel nauseous. In this scenario the conditioned stimulus is",
+   "options": [
+    "the nausea felt after food poisoning",
+    "the smell of the chips",
+    "the other meal",
+    "the food poisoning"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cc-4",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Classical conditioning",
+   "type": "mcq",
+   "prompt": "Extinction in classical conditioning occurs when",
+   "options": [
+    "the CS is presented before the UCS",
+    "the organism responds to stimuli similar to the CS",
+    "the CS is repeatedly presented without the UCS, so the CR gradually weakens and disappears",
+    "the CR suddenly reappears after a rest period"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cc-5",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Classical conditioning",
+   "type": "mcq",
+   "prompt": "A child who was frightened by a large brown dog now becomes fearful when they see any large dog. This is an example of",
+   "options": [
+    "stimulus discrimination",
+    "extinction",
+    "spontaneous recovery",
+    "stimulus generalisation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-cc-6",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Classical conditioning",
+   "type": "written",
+   "prompt": "Identify the NS, UCS, UCR, CS and CR in the following scenario: A student always hears the school bell just before being given a free lunch tray, which makes her salivate. After many weeks, the bell alone makes her salivate. (5 marks)",
+   "model_answer": "NS (before conditioning): the school bell; UCS: the free lunch/food; UCR: salivation in response to the food; CS (after conditioning): the school bell; CR: salivation in response to the bell alone.",
+   "marks": 5
+  },
+  {
+   "id": "psych34a1-cc-7",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Classical conditioning",
+   "type": "written",
+   "prompt": "Describe the process of acquisition in classical conditioning, including the role of timing between the stimuli. (3 marks)",
+   "model_answer": "Acquisition is the stage during which the association between the NS and UCS is formed; the NS is repeatedly paired with the UCS; learning is most effective when the NS is presented just before/slightly before the UCS (contiguity); once the NS elicits the response alone it becomes the CS and the response becomes the CR.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-cc-8",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Classical conditioning",
+   "type": "written",
+   "prompt": "A dog has been conditioned to salivate to a tone. After extinction, the tone is presented again following a rest period and the dog salivates slightly. Name this phenomenon and explain what it suggests about extinction. (3 marks)",
+   "model_answer": "Spontaneous recovery; the reappearance of a previously extinguished CR after a rest period without further pairing; suggests extinction does not completely erase the learned association, it is suppressed, and the CR is usually weaker than at acquisition.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-cc-c1",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Classical conditioning",
+   "type": "mcq",
+   "prompt": "Leo eats sushi that contains bacteria and is violently ill. Afterwards the smell of sushi makes him nauseous. In this example the unconditioned stimulus (UCS) is:",
+   "options": [
+    "The smell of sushi",
+    "Nausea",
+    "The restaurant",
+    "The bacteria that made him ill"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-oc-1",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Operant conditioning",
+   "type": "mcq",
+   "prompt": "Operant conditioning is best described as learning in which",
+   "options": [
+    "an association is formed between two stimuli",
+    "behaviour is shaped by its consequences",
+    "behaviour is acquired by observing others",
+    "reflexes are changed by repeated stimulus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-oc-2",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Operant conditioning",
+   "type": "mcq",
+   "prompt": "In the three-phase model of operant conditioning, the three phases are",
+   "options": [
+    "attention, retention, reproduction",
+    "stimulus, response, reflex",
+    "antecedent, behaviour, consequence",
+    "acquisition, extinction, spontaneous recovery"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-oc-3",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Operant conditioning",
+   "type": "mcq",
+   "prompt": "A parent stops nagging a teenager once they have finished their homework. The teenager is now more likely to complete their homework in the future. This is an example of",
+   "options": [
+    "negative reinforcement",
+    "positive punishment",
+    "negative punishment",
+    "positive reinforcement"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-oc-4",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Operant conditioning",
+   "type": "mcq",
+   "prompt": "A child's pocket money is taken away after they hit their sibling. The aim is to decrease hitting. This is best classified as",
+   "options": [
+    "positive punishment",
+    "negative punishment",
+    "positive reinforcement",
+    "negative reinforcement"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-oc-5",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Operant conditioning",
+   "type": "mcq",
+   "prompt": "A coach praises a swimmer every time she achieves a personal best. Which of the following is the antecedent in the three-phase model?",
+   "options": [
+    "The praise",
+    "The swimmer's improved performance",
+    "The swimming race or training session in which the swimmer attempts a personal best",
+    "The swimmer's increased motivation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-oc-6",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Operant conditioning",
+   "type": "written",
+   "prompt": "Using the three-phase model of operant conditioning, analyse the following: A toddler is given a sticker each time she puts her toys away after play time. Identify the antecedent, behaviour and consequence and state the effect on behaviour. (4 marks)",
+   "model_answer": "Antecedent: play time finishes (or being asked to tidy up); behaviour: she puts her toys away; consequence: she receives a sticker (positive reinforcement); effect: the behaviour is more likely to be repeated in the future.",
+   "marks": 4
+  },
+  {
+   "id": "psych34a1-oc-7",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Operant conditioning",
+   "type": "written",
+   "prompt": "Distinguish between positive reinforcement and negative reinforcement, giving an example of each. (4 marks)",
+   "model_answer": "Positive reinforcement is the addition of a pleasant stimulus after a behaviour, increasing the likelihood of the behaviour, e.g. a dog receives a treat for sitting; negative reinforcement is the removal of an unpleasant stimulus after a behaviour, also increasing the likelihood of the behaviour, e.g. taking painkillers to remove a headache; both increase behaviour, differing in whether a stimulus is added or removed.",
+   "marks": 4
+  },
+  {
+   "id": "psych34a1-oc-8",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Operant conditioning",
+   "type": "written",
+   "prompt": "A teacher gives detention (positive punishment) to a student who keeps arriving late, but the lateness continues. Suggest two reasons why the punishment may not be effective and one alternative using operant conditioning. (3 marks)",
+   "model_answer": "Reasons (any two): punishment may not be delivered consistently or immediately after the behaviour; the student may find detention not aversive or may gain attention from it (which could reinforce the behaviour); punishment shows what not to do rather than what to do; alternative: use positive reinforcement, e.g. praise or reward for arriving on time.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-oc-c1",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Operant conditioning",
+   "type": "mcq",
+   "prompt": "A car beeps until the driver fastens their seatbelt, and the driver now buckles up straight away. The behaviour has been strengthened by:",
+   "options": [
+    "Positive punishment",
+    "Negative reinforcement",
+    "Negative punishment",
+    "Positive reinforcement"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-obs-1",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Observational learning",
+   "type": "mcq",
+   "prompt": "Observational learning was extensively studied by",
+   "options": [
+    "Bandura",
+    "Selye",
+    "Pavlov",
+    "Skinner"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-obs-2",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Observational learning",
+   "type": "mcq",
+   "prompt": "According to Bandura, which of the following is the correct order of the stages of observational learning?",
+   "options": [
+    "Attention, retention, reproduction, motivation, reinforcement",
+    "Motivation, attention, retention, reproduction, reinforcement",
+    "Retention, attention, motivation, reproduction, reinforcement",
+    "Reproduction, retention, attention, reinforcement, motivation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-obs-3",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Observational learning",
+   "type": "mcq",
+   "prompt": "In observational learning, a model is",
+   "options": [
+    "the reinforcement that follows the behaviour",
+    "the memory of the observed behaviour",
+    "the person who is observed and whose behaviour is imitated",
+    "the observer who copies behaviour"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-obs-4",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Observational learning",
+   "type": "mcq",
+   "prompt": "A child sees an older cousin being praised for sharing toys. Later, the child shares their own toys. The child's behaviour is best explained by",
+   "options": [
+    "direct punishment",
+    "extinction",
+    "spontaneous recovery",
+    "vicarious reinforcement"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-obs-5",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Observational learning",
+   "type": "mcq",
+   "prompt": "Which of the following demonstrates the 'retention' stage of observational learning?",
+   "options": [
+    "A trainee watches a chef closely as she chops vegetables",
+    "A trainee remembers the chef's technique when practising later that evening",
+    "A trainee attempts to chop vegetables in the same way as the chef",
+    "A trainee is praised by the chef for improving"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-obs-6",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Observational learning",
+   "type": "written",
+   "prompt": "Outline the five stages of observational learning as proposed by Bandura. (5 marks)",
+   "model_answer": "Attention: the observer pays attention to the model's behaviour; retention: the observer stores the behaviour in memory; reproduction: the observer is physically able to replicate the behaviour; motivation: the observer has a reason or desire to perform the behaviour; reinforcement: the observer is reinforced (directly or vicariously) or expects reinforcement, making the behaviour more likely to be repeated.",
+   "marks": 5
+  },
+  {
+   "id": "psych34a1-obs-7",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Observational learning",
+   "type": "written",
+   "prompt": "Describe how Bandura's Bobo doll experiment demonstrated observational learning. (3 marks)",
+   "model_answer": "Children observed an adult model behaving aggressively toward an inflatable Bobo doll (or non-aggressively in a control condition); when later placed in a room with the doll, children who had seen aggression imitated the same aggressive acts; this showed behaviour can be learned by observation without direct reinforcement.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-obs-8",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Observational learning",
+   "type": "written",
+   "prompt": "Lena watches an online tutorial in which a baker is applauded for decorating a cake with a new piping technique. Lena wants to copy the technique, but her first attempt is messy. Explain how the stages of attention and reproduction apply, and why reproduction may have failed. (4 marks)",
+   "model_answer": "Attention: Lena watched and focused on the baker's technique; reproduction: Lena tries to physically replicate the behaviour from memory; reproduction may have failed because she lacks the motor skill or practice, or her retention of the details was incomplete; with more practice and feedback her reproduction can improve.",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych34-ol-c1",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Observational learning",
+   "type": "mcq",
+   "prompt": "A child watches a cooking show closely, remembers every step and wants to cook, but cannot reach the bench or use the knife safely. Which stage of observational learning is not met?",
+   "options": [
+    "Reproduction",
+    "Attention",
+    "Retention",
+    "Motivation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-atsi-1",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Aboriginal and Torres Strait Islander approaches to learning",
+   "type": "mcq",
+   "prompt": "Which statement best describes the role of Country in Aboriginal and Torres Strait Islander approaches to learning and memory?",
+   "options": [
+    "Learning occurs only inside formal classrooms and is later applied to Country",
+    "Country is used only to teach practical survival skills and not stories or law",
+    "Country is a backdrop that has little influence on what is learnt",
+    "Knowledge is closely tied to place, so features of the land act as cues that hold and help recall cultural knowledge"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-atsi-2",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Aboriginal and Torres Strait Islander approaches to learning",
+   "type": "mcq",
+   "prompt": "An Elder guides a group of young people along a route, telling a story and singing at each landmark. Later the young people can recount the route and the associated knowledge. This is best described as a use of",
+   "options": [
+    "songlines",
+    "the method of loci applied to a written map",
+    "rote rehearsal of unrelated lists",
+    "a Western standardised test"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-atsi-3",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Aboriginal and Torres Strait Islander approaches to learning",
+   "type": "mcq",
+   "prompt": "Which of the following is a common feature of Aboriginal and Torres Strait Islander approaches to learning?",
+   "options": [
+    "Learning is individual and competitive, with a focus on personal achievement",
+    "Learning is delivered only by written texts",
+    "Learning is community-based, often through observation, practice and storytelling with kin and Elders",
+    "Learning is limited to young children"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-atsi-4",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Aboriginal and Torres Strait Islander approaches to learning",
+   "type": "mcq",
+   "prompt": "Why are stories, art, dance and song particularly effective for passing on cultural knowledge across generations?",
+   "options": [
+    "They link information to meaningful, emotional, multisensory experiences that are shared and repeated, which supports memory",
+    "They are quicker to learn than any written record",
+    "They make knowledge more private to each individual",
+    "They remove the need for any social interaction"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-atsi-5",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Aboriginal and Torres Strait Islander approaches to learning",
+   "type": "mcq",
+   "prompt": "Kinship systems in many Aboriginal and Torres Strait Islander communities are relevant to learning because they",
+   "options": [
+    "are separate from cultural knowledge",
+    "decide who is allowed to attend school",
+    "define relationships and responsibilities, including who teaches particular knowledge and to whom",
+    "replace the need for oral traditions"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-atsi-6",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Aboriginal and Torres Strait Islander approaches to learning",
+   "type": "written",
+   "prompt": "Describe one way in which connection to Country supports learning and memory in Aboriginal and Torres Strait Islander cultures. (2 marks)",
+   "model_answer": "1 mark for a feature of Country-based learning (e.g. knowledge, story or law is linked to specific places/landmarks; songlines); 1 mark for explaining how it supports memory (e.g. landmarks act as retrieval cues, linking information to place and sequence makes it easier to recall, learning in context).",
+   "marks": 2
+  },
+  {
+   "id": "psych34a2-atsi-7",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Aboriginal and Torres Strait Islander approaches to learning",
+   "type": "written",
+   "prompt": "A teacher in a Victorian school wants to include learning approaches used by local Aboriginal communities in a unit on the history of the local area. Suggest two strategies consistent with Aboriginal and Torres Strait Islander approaches to learning and explain how each could aid students' learning. (4 marks)",
+   "model_answer": "Any two strategies, each with an explanation, 1 mark for strategy and 1 mark for explanation: invite a local Elder or community member to share stories (learning from Elders in a community context, knowledge held in oral stories, relevant and respectful); take learning outdoors onto Country (links knowledge to place, landmarks as retrieval cues, multisensory); use storytelling, art, song or dance to represent events (multisensory, emotional, shared and repeated); learning through observation and practice in small groups (collaborative, social learning).",
+   "marks": 4
+  },
+  {
+   "id": "psych34a2-atsi-8",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Aboriginal and Torres Strait Islander approaches to learning",
+   "type": "written",
+   "prompt": "Explain, with reference to memory, why oral traditions and songlines have been able to preserve detailed knowledge over thousands of years. (3 marks)",
+   "model_answer": "Information is encoded in song, story and rhythm, which gives structure and aids retrieval; the knowledge is linked to physical landmarks on Country, which act as cues and give a sequence; it is repeated, rehearsed and passed on through the community and Elders with shared responsibility, so it is maintained and checked across generations (also acceptable: multisensory and emotional meaning).",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-at-c1",
+   "topic": "Unit 3 AOS 2: Learning",
+   "subtopic": "Aboriginal and Torres Strait Islander approaches to learning",
+   "type": "mcq",
+   "prompt": "Which statement best describes the role of Country in many Aboriginal and Torres Strait Islander approaches to learning?",
+   "options": [
+    "Country is the place where formal written tests are held at the end of each stage of learning",
+    "Learning happens mainly by reading texts silently indoors, away from the distractions of Country",
+    "Country is relevant only to geography lessons, as a source of facts about landforms",
+    "Country acts as a teacher: knowledge is learned through relationships with land, kin and community"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-asm-1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Atkinson-Shiffrin multi-store model",
+   "type": "mcq",
+   "prompt": "In the Atkinson-Shiffrin multi-store model of memory, which of the following is the correct order in which information flows when it is successfully retained for a long time?",
+   "options": [
+    "Sensory memory, long-term memory, short-term memory",
+    "Long-term memory, short-term memory, sensory memory",
+    "Short-term memory, sensory memory, long-term memory",
+    "Sensory memory, short-term memory, long-term memory"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-asm-2",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Atkinson-Shiffrin multi-store model",
+   "type": "mcq",
+   "prompt": "Which of the following best describes the capacity and duration of short-term memory according to the Atkinson-Shiffrin model?",
+   "options": [
+    "Unlimited capacity and potentially permanent duration",
+    "About 7 ± 2 items and about 12 to 30 seconds without rehearsal",
+    "About 7 ± 2 items and several minutes without rehearsal",
+    "A few hundred items and about 3 to 4 seconds"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-asm-3",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Atkinson-Shiffrin multi-store model",
+   "type": "mcq",
+   "prompt": "Brian looks at a street scene as he walks past. He can recall almost nothing about it a minute later, because he did not pay attention to most of it. This is best explained by",
+   "options": [
+    "a lack of retrieval cues in long-term memory",
+    "failure of procedural memory",
+    "information being displaced from long-term memory",
+    "information in sensory memory decaying because it was not attended to"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-asm-4",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Atkinson-Shiffrin multi-store model",
+   "type": "mcq",
+   "prompt": "A researcher presents participants with a list of 20 words and then tests recall. People commonly recall the first few and last few words best. The better recall of the first words is typically explained by the Atkinson-Shiffrin model as",
+   "options": [
+    "more rehearsal, so these words are more likely to be transferred to long-term memory",
+    "the words being stored in procedural memory",
+    "the last words displacing the first words from long-term memory",
+    "the words still being held in sensory memory"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-asm-5",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Atkinson-Shiffrin multi-store model",
+   "type": "mcq",
+   "prompt": "Which of the following is a limitation of the Atkinson-Shiffrin multi-store model?",
+   "options": [
+    "It suggests that memory has more than one store",
+    "It describes sensory memory as having a very short duration",
+    "It treats short-term memory as a single store and does not explain how different types of long-term memory work or the role of processing beyond rehearsal",
+    "It proposes that information can be rehearsed"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-asm-6",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Atkinson-Shiffrin multi-store model",
+   "type": "written",
+   "prompt": "Distinguish between iconic memory and echoic memory, including the typical duration of each. (3 marks)",
+   "model_answer": "Iconic memory is the sensory memory for visual information; duration is a fraction of a second (about 0.2 to 0.4 seconds); echoic memory is the sensory memory for auditory information; duration about 3 to 4 seconds.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a2-asm-7",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Atkinson-Shiffrin multi-store model",
+   "type": "written",
+   "prompt": "Maya is trying to remember a phone number she has just been told. Using the Atkinson-Shiffrin multi-store model, explain how she could ensure the number is stored for a long period of time, and what will most likely happen if she is interrupted straight after hearing it. (4 marks)",
+   "model_answer": "She must attend to the number so it moves from sensory memory to short-term memory (1); she needs to rehearse it (e.g. maintenance or elaborative rehearsal) so it is transferred to long-term memory (1 to 2 marks for explaining rehearsal and transfer to LTM); if interrupted, the number will not be rehearsed and will be lost from STM within about 12 to 30 seconds through decay or displacement, so it is not transferred to LTM (1).",
+   "marks": 4
+  },
+  {
+   "id": "psych34a2-asm-8",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Atkinson-Shiffrin multi-store model",
+   "type": "written",
+   "prompt": "Describe how the serial position effect provides evidence for separate short-term and long-term memory stores. (3 marks)",
+   "model_answer": "Serial position effect: better recall of items at the start (primacy) and end (recency) of a list than the middle; primacy is explained by early items being rehearsed and transferred to LTM; recency is explained by the last items still being held in STM; the middle items are lost because they are displaced from STM before they are rehearsed enough to enter LTM, which supports the existence of two stores.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-as-c1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Atkinson-Shiffrin multi-store model",
+   "type": "mcq",
+   "prompt": "You were not listening, but a second after a friend asks a question you can 'replay' it and answer. Which memory store made this possible?",
+   "options": [
+    "Iconic sensory memory, which holds images for about 0.2–0.4 seconds",
+    "Long-term memory, because it has unlimited capacity",
+    "Echoic sensory memory, which holds sounds for about 3–4 seconds",
+    "Short-term memory, because it lasts 18–30 seconds without attention"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-eim-1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Explicit and implicit memory",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of implicit memory?",
+   "options": [
+    "Recalling the date of your last birthday party",
+    "Naming the capital city of France",
+    "Riding a bike without consciously thinking about each movement",
+    "Describing the plot of a film you saw last week"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-eim-2",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Explicit and implicit memory",
+   "type": "mcq",
+   "prompt": "Semantic memory is best described as",
+   "options": [
+    "memory of personal experiences tied to a particular time and place",
+    "memory of general facts and knowledge about the world",
+    "memory of skills and habits",
+    "memory of conditioned emotional responses"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-eim-3",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Explicit and implicit memory",
+   "type": "mcq",
+   "prompt": "A participant is shown a series of words and later asked to complete word fragments such as 'ch_ir'. They are more likely to complete fragments with previously seen words, but do not remember seeing the list. This is evidence of",
+   "options": [
+    "implicit memory, because past experience influenced performance without conscious recollection",
+    "episodic memory, because the words were seen in a specific place",
+    "the serial position effect",
+    "explicit memory, because they recalled the words"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

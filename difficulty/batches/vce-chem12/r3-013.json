@@ -1,0 +1,775 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a3-cd-9",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "A water sample contains 25 µg L⁻¹ of lead ions. What is this concentration in ppb?",
+   "options": [
+    "25 ppb",
+    "0.025 ppb",
+    "25 000 ppb",
+    "2.5 ppb"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-10",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "4.00 g of sodium hydroxide (M = 40.0 g mol⁻¹) is dissolved in water to make 500.0 mL of solution. What is the concentration of the solution?",
+   "options": [
+    "0.0200 mol L⁻¹",
+    "0.200 mol L⁻¹",
+    "0.800 mol L⁻¹",
+    "2.00 mol L⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-11",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "50.0 mL of 0.800 mol L⁻¹ KNO₃ solution is diluted with water to a total volume of 200.0 mL. What is the concentration of the diluted solution?",
+   "options": [
+    "3.20 mol L⁻¹",
+    "0.400 mol L⁻¹",
+    "0.200 mol L⁻¹",
+    "0.0500 mol L⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-12",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "What is the concentration of chloride ions in a 0.150 mol L⁻¹ solution of calcium chloride, CaCl₂?",
+   "options": [
+    "0.150 mol L⁻¹",
+    "0.450 mol L⁻¹",
+    "0.0750 mol L⁻¹",
+    "0.300 mol L⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-13",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "20.0 mL of 1.00 mol L⁻¹ HCl is to be diluted to 0.250 mol L⁻¹. Assuming volumes are additive, what volume of water must be added?",
+   "options": [
+    "60.0 mL",
+    "80.0 mL",
+    "5.00 mL",
+    "20.0 mL"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-14",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "Which piece of glassware is most suitable for making up a standard solution to an accurately known final volume?",
+   "options": [
+    "Beaker",
+    "Volumetric flask",
+    "Measuring cylinder",
+    "Conical flask"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-15",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "What mass of anhydrous sodium carbonate, Na₂CO₃ (M = 106.0 g mol⁻¹), is needed to prepare 250.0 mL of a 0.100 mol L⁻¹ solution?",
+   "options": [
+    "26.5 g",
+    "0.265 g",
+    "2.65 g",
+    "10.6 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-16",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "15.0 mL of ethanol is mixed with water to make 250.0 mL of solution. What is the concentration in % (v/v)?",
+   "options": [
+    "1.67 %",
+    "16.7 %",
+    "0.0600 %",
+    "6.00 %"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-17",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "10.0 mL of a stock solution is diluted to a final volume of 250.0 mL. What is the dilution factor?",
+   "options": [
+    "25.0",
+    "240",
+    "0.0400",
+    "2.50"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-18",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "A water supply contains 2.0 ppm fluoride. What mass of fluoride is present in 5.0 L of this water (assume density 1.00 g mL⁻¹)?",
+   "options": [
+    "0.40 mg",
+    "10 mg",
+    "2.5 mg",
+    "10 g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-19",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "What is the concentration, in g L⁻¹, of a 0.0500 mol L⁻¹ solution of potassium permanganate, KMnO₄ (M = 158.0 g mol⁻¹)?",
+   "options": [
+    "79.0 g L⁻¹",
+    "3.16 × 10⁻⁴ g L⁻¹",
+    "7.90 g L⁻¹",
+    "0.0500 g L⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-20",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "When a solution is diluted by adding water, which quantity remains unchanged?",
+   "options": [
+    "The concentration of the solution",
+    "The volume of the solution",
+    "The density of the solution",
+    "The amount of solute, in mol"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-21",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "100.0 mL of 0.200 mol L⁻¹ NaCl is mixed with 100.0 mL of 0.300 mol L⁻¹ NaCl. Assuming volumes are additive, what is the final concentration of NaCl?",
+   "options": [
+    "0.250 mol L⁻¹",
+    "0.500 mol L⁻¹",
+    "0.100 mol L⁻¹",
+    "0.0500 mol L⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-22",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "A solution of sodium hydroxide (M = 40.0 g mol⁻¹) has a concentration of 0.0400 g L⁻¹. What is its concentration in mol L⁻¹?",
+   "options": [
+    "1.60 mol L⁻¹",
+    "1.00 × 10⁻³ mol L⁻¹",
+    "1.00 × 10⁻⁶ mol L⁻¹",
+    "0.0400 mol L⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-23",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "What volume of 12.0 mol L⁻¹ stock hydrochloric acid is required to prepare 500.0 mL of 0.600 mol L⁻¹ HCl?",
+   "options": [
+    "250 mL",
+    "2.50 mL",
+    "25.0 mL",
+    "14.4 mL"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-24",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "written",
+   "prompt": "Calculate the mass of potassium chloride, KCl (M = 74.6 g mol⁻¹), required to prepare 500.0 mL of a 0.100 mol L⁻¹ solution. (2 marks)",
+   "model_answer": "n(KCl) = c × V = 0.100 × 0.5000 = 0.0500 mol [1]; m = n × M = 0.0500 × 74.6 = 3.73 g [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-cd-25",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "written",
+   "prompt": "The chloride concentration in a sample of river water is 2.50 × 10⁻⁴ mol L⁻¹. Calculate this concentration in ppm (mg L⁻¹). The molar mass of chlorine is 35.5 g mol⁻¹. (2 marks)",
+   "model_answer": "Mass concentration = 2.50 × 10⁻⁴ mol L⁻¹ × 35.5 g mol⁻¹ = 8.875 × 10⁻³ g L⁻¹ [1]; = 8.88 mg L⁻¹ = 8.88 ppm (assuming density 1.00 g mL⁻¹) [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-cd-26",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "written",
+   "prompt": "A 0.250 mol L⁻¹ solution of sodium phosphate, Na₃PO₄, is prepared. Write the equation for its dissociation in water and determine the concentration of each ion in the solution. (3 marks)",
+   "model_answer": "Na₃PO₄(s) → 3Na⁺(aq) + PO₄³⁻(aq) [1]; [Na⁺] = 3 × 0.250 = 0.750 mol L⁻¹ [1]; [PO₄³⁻] = 0.250 mol L⁻¹ [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-cd-27",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "written",
+   "prompt": "20.0 mL of 0.600 mol L⁻¹ nitric acid is mixed with 30.0 mL of water. Assuming volumes are additive, calculate the concentration of the diluted acid. (3 marks)",
+   "model_answer": "n(HNO₃) = 0.600 × 0.0200 = 0.0120 mol [1]; final volume = 20.0 + 30.0 = 50.0 mL [1]; c = 0.0120 ÷ 0.0500 = 0.240 mol L⁻¹ [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-cd-28",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "written",
+   "prompt": "Explain why a volumetric flask, rather than a beaker, is used to prepare a standard solution, and why the solvent is added in two stages (dissolving, then making up to the mark). (2 marks)",
+   "model_answer": "A volumetric flask is calibrated to hold one precise volume when filled to its mark, whereas a beaker's graduations are only approximate [1]; the solute is first dissolved in less water and then made up to the mark so that the total final volume of solution (not the volume of water added) is accurately known, giving an accurate concentration [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-cd-29",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "written",
+   "prompt": "A stock solution contains 1000 ppm of copper(II) ions. Calculate the volume of stock needed to prepare 100.0 mL of a 25.0 ppm solution, and describe how the dilution is carried out. (3 marks)",
+   "model_answer": "Use c₁V₁ = c₂V₂ (concentration in ppm is directly proportional to the amount of solute per volume) [1]; V₁ = 25.0 × 100.0 ÷ 1000 = 2.50 mL [1]; pipette 2.50 mL of stock into a 100.0 mL volumetric flask, then add deionised water to the mark and mix by inverting [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-cd-30",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "written",
+   "prompt": "50.0 mL of 0.400 mol L⁻¹ magnesium chloride, MgCl₂, solution is diluted to 200.0 mL with water. Calculate the concentration of Mg²⁺ and of Cl⁻ in the diluted solution. (3 marks)",
+   "model_answer": "c(MgCl₂) = 0.400 × 50.0 ÷ 200.0 = 0.100 mol L⁻¹ [1]; [Mg²⁺] = 0.100 mol L⁻¹ [1]; [Cl⁻] = 2 × 0.100 = 0.200 mol L⁻¹ [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-cd-31",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "A 1.5 L water sample contains 3.0 mg of dissolved lead. What is the lead concentration in ppm (mg kg⁻¹)? Assume the density of water is 1.00 g mL⁻¹.",
+   "options": [
+    "4.5 ppm",
+    "0.50 ppm",
+    "2.0 ppm",
+    "2.0 × 10³ ppm"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-cd-c1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "written",
+   "prompt": "25.0 mL of 2.00 M HCl is diluted to 500.0 mL. Find the new concentration. Separately, a 250 mL water sample contains 5.0 mg of lead: find its concentration in ppm.",
+   "model_answer": "0.100 M; 20 ppm",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "Methane burns completely: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g). What mass of CO₂ is produced from 8.0 g of CH₄?",
+   "options": [
+    "11 g",
+    "22 g",
+    "44 g",
+    "8.0 g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-2",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "4.0 g of H₂ and 16.0 g of O₂ are mixed and ignited: 2H₂(g) + O₂(g) → 2H₂O(l). Which statement is correct?",
+   "options": [
+    "H₂ is the limiting reactant",
+    "O₂ is the limiting reactant",
+    "Neither is in excess; they are in stoichiometric amounts",
+    "The limiting reactant cannot be found without the volume of the vessel"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-3",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "3.27 g of zinc (M = 65.4 g mol⁻¹) is added to 50.0 mL of 1.00 mol L⁻¹ HCl: Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g). What amount of H₂ forms?",
+   "options": [
+    "0.0125 mol",
+    "0.0500 mol",
+    "0.100 mol",
+    "0.0250 mol"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-4",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "The theoretical yield of a product is 12.0 g but only 9.00 g is collected. What is the percentage yield?",
+   "options": [
+    "25.0 %",
+    "133 %",
+    "75.0 %",
+    "9.00 %"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-5",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "In a blast furnace, Fe₂O₃(s) + 3CO(g) → 2Fe(s) + 3CO₂(g). What amount of CO is needed to produce 0.60 mol of Fe?",
+   "options": [
+    "0.90 mol",
+    "0.40 mol",
+    "0.60 mol",
+    "1.8 mol"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-6",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "50.0 mL of 0.200 mol L⁻¹ AgNO₃ is mixed with 30.0 mL of 0.150 mol L⁻¹ NaCl. Identify the limiting reactant, calculate the mass of AgCl precipitate (M = 143.4 g mol⁻¹), and state the amount of the excess ion remaining. (4 marks)",
+   "model_answer": "n(Ag⁺) = 0.200 × 0.0500 = 0.0100 mol; n(Cl⁻) = 0.150 × 0.0300 = 0.00450 mol; the ratio is 1:1, so Cl⁻ (NaCl) is limiting; m(AgCl) = 0.00450 × 143.4 = 0.645 g; excess Ag⁺ = 0.0100 − 0.00450 = 0.00550 mol.",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-sl-7",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "2.50 g of calcium carbonate (M = 100.1 g mol⁻¹) is added to 40.0 mL of 1.00 mol L⁻¹ HCl: CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g). Determine the limiting reactant and calculate the mass of CO₂ produced. (4 marks)",
+   "model_answer": "n(CaCO₃) = 2.50 ÷ 100.1 = 0.0250 mol; n(HCl) = 1.00 × 0.0400 = 0.0400 mol; 0.0250 mol CaCO₃ would need 0.0500 mol HCl, so HCl is limiting; n(CO₂) = ½ × 0.0400 = 0.0200 mol, m = 0.0200 × 44.0 = 0.880 g.",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-sl-8",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "Give two reasons why the actual yield of a reaction carried out in a school laboratory is usually less than the theoretical yield. (2 marks)",
+   "model_answer": "Any two of: the reaction may not go to completion (e.g. it is reversible or too slow); side reactions form other products; product is lost during transfer, filtration or washing; reactants are impure, so fewer moles are present than assumed.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-sl-9",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "Ammonia is made by N₂(g) + 3H₂(g) → 2NH₃(g). What amount of NH₃ can be made from 1.5 mol of H₂ with excess N₂?",
+   "options": [
+    "1.0 mol",
+    "0.50 mol",
+    "2.25 mol",
+    "4.5 mol"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-10",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "Magnesium burns in oxygen: 2Mg(s) + O₂(g) → 2MgO(s). What mass of MgO (M = 40.3 g mol⁻¹) forms when 4.86 g of Mg (M = 24.3 g mol⁻¹) burns completely?",
+   "options": [
+    "4.03 g",
+    "8.06 g",
+    "16.1 g",
+    "6.46 g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-11",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "Hydrogen peroxide decomposes: 2H₂O₂(aq) → 2H₂O(l) + O₂(g). What volume of O₂ forms at SLC (molar volume 24.8 L mol⁻¹) from 0.200 mol of H₂O₂?",
+   "options": [
+    "4.96 L",
+    "1.24 L",
+    "2.48 L",
+    "24.8 L"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-12",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "Which statement best describes the limiting reactant in a reaction?",
+   "options": [
+    "The reactant with the smaller mass at the start",
+    "The reactant with the smaller coefficient in the balanced equation",
+    "The reactant with the lower molar mass",
+    "The reactant that is completely used up first, so no more product can form"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-13",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "The theoretical yield of a salt is 25.0 g. If the percentage yield of the experiment is 84.0 %, what mass of salt is actually obtained?",
+   "options": [
+    "21.0 g",
+    "29.8 g",
+    "4.00 g",
+    "25.0 g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-14",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "0.30 mol of Al reacts with 0.30 mol of Cl₂: 2Al(s) + 3Cl₂(g) → 2AlCl₃(s). What amount of AlCl₃ forms?",
+   "options": [
+    "0.30 mol",
+    "0.20 mol",
+    "0.45 mol",
+    "0.15 mol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-15",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "2.0 mol of Mg and 0.50 mol of O₂ react completely: 2Mg(s) + O₂(g) → 2MgO(s). What amount of the excess reactant remains?",
+   "options": [
+    "2.0 mol",
+    "0.50 mol",
+    "1.0 mol",
+    "1.5 mol"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-16",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "What volume of 0.250 mol L⁻¹ NaOH is needed to react completely with 20.0 mL of 0.200 mol L⁻¹ H₂SO₄? H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l)",
+   "options": [
+    "16.0 mL",
+    "8.00 mL",
+    "64.0 mL",
+    "32.0 mL"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-17",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "Excess Na₂SO₄ solution is added to a solution containing 0.0200 mol of BaCl₂. What mass of BaSO₄ (M = 233.4 g mol⁻¹) precipitates?",
+   "options": [
+    "4.67 g",
+    "2.33 g",
+    "9.34 g",
+    "0.0200 g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-18",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "Propane burns: C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(g). At the same temperature and pressure, what volume of O₂ is needed to burn 10 L of propane completely?",
+   "options": [
+    "10 L",
+    "50 L",
+    "30 L",
+    "15 L"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-19",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "A student calculates a percentage yield of 108 % for a precipitate. Which is the most likely explanation?",
+   "options": [
+    "The reaction did not go to completion",
+    "Some precipitate was lost during filtration",
+    "The precipitate was not fully dried and still contained water or impurities",
+    "A side reaction consumed some of the reactants"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-20",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "In a balanced chemical equation, the coefficients represent the ratio of which quantity?",
+   "options": [
+    "Amounts in moles of reactants and products",
+    "Masses of reactants and products",
+    "Volumes of all reactants and products, whatever their states",
+    "Numbers of atoms of each element in one formula unit"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-21",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "mcq",
+   "prompt": "1.215 g of Mg (M = 24.3 g mol⁻¹) reacts with excess HCl: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). What volume of H₂ forms at SLC (24.8 L mol⁻¹)?",
+   "options": [
+    "2.48 L",
+    "1.24 L",
+    "0.620 L",
+    "24.8 L"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-sl-22",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "Explain why the limiting reactant determines the maximum amount of product formed in a reaction. (2 marks)",
+   "model_answer": "The limiting reactant is the reactant that is completely consumed first [1]; once it is used up the reaction stops, so no more product can form regardless of how much of the other reactants (in excess) remains [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-sl-23",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "Aluminium burns in oxygen: 4Al(s) + 3O₂(g) → 2Al₂O₃(s). Calculate the mass of Al₂O₃ (M = 102.0 g mol⁻¹) formed when 5.40 g of Al (M = 27.0 g mol⁻¹) burns completely in excess oxygen. (3 marks)",
+   "model_answer": "n(Al) = 5.40 ÷ 27.0 = 0.200 mol [1]; n(Al₂O₃) = 2/4 × 0.200 = 0.100 mol [1]; m(Al₂O₃) = 0.100 × 102.0 = 10.2 g [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-sl-24",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "0.540 g of aluminium (M = 27.0 g mol⁻¹) is added to 50.0 mL of 1.00 mol L⁻¹ HCl: 2Al(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂(g). Identify the limiting reactant and calculate the volume of H₂ produced at SLC (molar volume 24.8 L mol⁻¹). (4 marks)",
+   "model_answer": "n(Al) = 0.540 ÷ 27.0 = 0.0200 mol [1]; n(HCl) = 1.00 × 0.0500 = 0.0500 mol [1]; 0.0200 mol Al needs 0.0600 mol HCl, so HCl is limiting [1]; n(H₂) = 3/6 × 0.0500 = 0.0250 mol, V = 0.0250 × 24.8 = 0.620 L [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-sl-25",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "20.0 mL of 0.500 mol L⁻¹ CuSO₄ is mixed with excess NaOH solution: CuSO₄(aq) + 2NaOH(aq) → Cu(OH)₂(s) + Na₂SO₄(aq). After filtering and drying, 0.850 g of Cu(OH)₂ (M = 97.5 g mol⁻¹) is collected. Calculate the percentage yield. (3 marks)",
+   "model_answer": "n(CuSO₄) = 0.500 × 0.0200 = 0.0100 mol, so n(Cu(OH)₂) = 0.0100 mol (1:1) [1]; theoretical mass = 0.0100 × 97.5 = 0.975 g [1]; percentage yield = 0.850 ÷ 0.975 × 100 = 87.2 % [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-sl-26",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "A student has 10 g of substance X and 20 g of substance Y and states that X must be the limiting reactant because it has the smaller mass. Explain why this reasoning is flawed. (2 marks)",
+   "model_answer": "The limiting reactant depends on the amounts in mol available compared with the mole ratio in the balanced equation, not on mass [1]; substances have different molar masses and coefficients, so each mass must be converted to moles and compared with the stoichiometric ratio [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-sl-27",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "Ethanol burns completely: C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l). Calculate the volume of O₂ at SLC (molar volume 24.8 L mol⁻¹) required to burn 2.30 g of ethanol (M = 46.0 g mol⁻¹). (3 marks)",
+   "model_answer": "n(C₂H₅OH) = 2.30 ÷ 46.0 = 0.0500 mol [1]; n(O₂) = 3 × 0.0500 = 0.150 mol [1]; V(O₂) = 0.150 × 24.8 = 3.72 L [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-sl-28",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "25.0 mL of 0.400 mol L⁻¹ Pb(NO₃)₂ is mixed with 25.0 mL of 0.600 mol L⁻¹ KI: Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s). Determine the limiting reactant, calculate the mass of PbI₂ (M = 461.0 g mol⁻¹) formed, and find the concentration of Pb²⁺ remaining in the final solution (assume volumes are additive). (4 marks)",
+   "model_answer": "n(Pb²⁺) = 0.400 × 0.0250 = 0.0100 mol; n(I⁻) = 0.600 × 0.0250 = 0.0150 mol; 0.0100 mol Pb²⁺ needs 0.0200 mol I⁻, so I⁻ (KI) is limiting [1]; n(PbI₂) = ½ × 0.0150 = 0.00750 mol [1]; m = 0.00750 × 461.0 = 3.46 g [1]; Pb²⁺ remaining = 0.0100 − 0.00750 = 0.00250 mol in 0.0500 L, so c = 0.0500 mol L⁻¹ [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-sl-29",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "Limestone is heated: CaCO₃(s) → CaO(s) + CO₂(g). The percentage yield of CaO is 80.0 %. Calculate the mass of CaCO₃ (M = 100.1 g mol⁻¹) required to obtain 5.61 g of CaO (M = 56.1 g mol⁻¹). (3 marks)",
+   "model_answer": "Theoretical mass of CaO = 5.61 ÷ 0.800 = 7.01 g, so n(CaO) = 7.01 ÷ 56.1 = 0.125 mol [1]; n(CaCO₃) = 0.125 mol (1:1) [1]; m(CaCO₃) = 0.125 × 100.1 = 12.5 g [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-sl-30",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "4.60 g of sodium (M = 23.0 g mol⁻¹) reacts with 0.150 mol of chlorine gas: 2Na(s) + Cl₂(g) → 2NaCl(s). Identify the limiting reactant and calculate the mass of NaCl (M = 58.5 g mol⁻¹) formed. (3 marks)",
+   "model_answer": "n(Na) = 4.60 ÷ 23.0 = 0.200 mol, which needs only 0.100 mol Cl₂ [1]; Cl₂ (0.150 mol) is in excess, so Na is the limiting reactant [1]; n(NaCl) = 0.200 mol, m = 0.200 × 58.5 = 11.7 g [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-sl-31",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "Heating 5.00 g of calcium carbonate gave 2.05 g of calcium oxide. Write the equation and calculate the percentage yield. (CaCO₃ = 100.1, CaO = 56.1 g mol⁻¹) (3 marks)",
+   "model_answer": "CaCO₃(s) → CaO(s) + CO₂(g) [1]; n(CaCO₃) = 5.00 ÷ 100.1 = 0.04995 mol, so theoretical m(CaO) = 0.04995 × 56.1 = 2.80 g [1]; percentage yield = 2.05 ÷ 2.80 × 100 = 73.2% [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-chem12-sl-c1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Stoichiometry and limiting reactants",
+   "type": "written",
+   "prompt": "10.0 g of hydrogen reacts with 64.0 g of oxygen: 2H₂ + O₂ → 2H₂O. Which reactant is limiting, and what mass of water forms?",
+   "model_answer": "Oxygen is limiting; 72.0 g of water",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "What volume does 0.250 mol of oxygen gas occupy at SLC (25 °C and 100 kPa)?",
+   "options": [
+    "5.60 L",
+    "6.20 L",
+    "24.8 L",
+    "0.0101 L"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-2",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "A fixed amount of gas occupies 2.0 L at 100 kPa. At constant temperature it is compressed to 0.50 L. What is the new pressure?",
+   "options": [
+    "25 kPa",
+    "50 kPa",
+    "200 kPa",
+    "400 kPa"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-3",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "A 2.00 L flask contains a gas at 150 kPa and 300 K. Using R = 8.31 J K⁻¹ mol⁻¹, what amount of gas is present?",
+   "options": [
+    "0.120 mol",
+    "0.0120 mol",
+    "1.20 mol",
+    "8.31 mol"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-4",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "A balloon holds 500 mL of gas at 27 °C. At constant pressure it is warmed to 127 °C. What is its new volume?",
+   "options": [
+    "2350 mL",
+    "375 mL",
+    "667 mL",
+    "500 mL"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-mei-22",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a",
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "3-mark compare of two variation mechanisms. Judge A used the same-area explain item (genetic drift, 43%) plus a compare-format item (63%); Judge B used only the 43% item. The compare format is the closer match, but the 3-mark demand with a synthesis point pulls it down, so 52 sits between the two."
+  },
+  {
+   "id": "bio12a2-mei-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge A cited a table-completion item and a gel-interpretation item, neither tests chromosome or chromatid counting, so medium is not justified. Judge B is right that the pack has no matching statistic. Each part is simple (46, 92, 23), but chromatid counting is a common trap, so the expected mean is about 60%."
+  },
+  {
+   "id": "bio12a2-gpe-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "2-mark explain of variable severity from one genotype. Judge A cited the verified explain-environment item (33%), which is a close skill type even though the content differs. Full marks need the interaction idea plus the phenotype link, so the expected mean is about 50%. This is lower than Judge A for that reason."
+  },
+  {
+   "id": "bio12a3-mono-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step Punnett square for incomplete dominance, taught explicitly in Unit 2. Judge A relied on quantitative MCQ items from a different area (77% and 33%), which do not test genetic crosses, so medium is not justified. Judge B reasoned correctly that the main trap is the 25% dominance-ratio distractor. Estimate 72%, between the two judges, rated low confidence."
+  }
+ ]
+}

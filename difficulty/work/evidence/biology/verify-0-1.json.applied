@@ -1,0 +1,160 @@
+{
+  "patches": {
+    "biology-2020-e1-q1a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q1bi": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q1bii": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q2a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q2b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q2c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q3a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q3b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q3c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q4ai": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q4aii": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q4b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q4c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q5a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q5bi": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q5bii": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q6a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q6b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q7a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q7bi": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q7bii": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q7c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q8a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q8b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q8c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q9a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q9b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q9c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q9d": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q10a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q10b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q10ci": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q10cii": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q10ciii": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q10d": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q11a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q11b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q11c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "biology-2020-e1-q11d": {
+      "verified": true,
+      "verified_by": "haiku"
+    }
+  }
+}

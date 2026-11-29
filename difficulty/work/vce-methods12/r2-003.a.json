@@ -1,0 +1,536 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-frt-28",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Evaluate P(-3), divide and factorise a cubic over three steps; 3 marks of standard by-hand work."
+  },
+  {
+   "id": "methods12a1-frt-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Solve for k from a remainder, then evaluate the remainder at x = -1; two linked steps."
+  },
+  {
+   "id": "methods12a1-frt-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Root find, divide and quadratic solve for 4 marks; several steps where errors compound."
+  },
+  {
+   "id": "methods12a1-frt-31",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Two factor checks, a quadratic-factor division and full factorisation of a quartic for 4 marks."
+  },
+  {
+   "id": "methods12a1-frt-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder theorem at x = 1/2 with fractional arithmetic; 2 marks, moderate demand."
+  },
+  {
+   "id": "methods12a1-frt-33",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Find k from a factor condition at -1/2, then divide by a leading-2 linear factor for the quotient."
+  },
+  {
+   "id": "methods12a1-frt-34",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Single substitution and a yes/no conclusion; short, though negative cubes are error-prone."
+  },
+  {
+   "id": "methods12a1-frt-35",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Context setup, factor theorem, factorisation and a substitution for 4 marks across several steps."
+  },
+  {
+   "id": "methods12a1-frt-36",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Find all real roots of a cubic with a non-monic quadratic factor (2x - 1); 3 marks."
+  },
+  {
+   "id": "methods12a1-frt-37",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Show a factor, factorise fully and identify a repeated factor; standard but with a repeated-root trap."
+  },
+  {
+   "id": "methods12a1-frt-38",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Reverse the division by expanding (x - 3)(x^2 + 2x - 1) plus remainder, then verify; expansion slips are common."
+  },
+  {
+   "id": "methods12a1-frt-39",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Same remainder-theorem parameter skill as a verified MCQ at 56%; -3 and 3 are sign-slip distractors."
+  },
+  {
+   "id": "vce-methods12-fr-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Two-part answer (a and a remainder) packed into 1 mark; needs the factor condition then a remainder evaluation."
+  },
+  {
+   "id": "methods12a1-spe-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Factor out x then difference of squares; options that omit the zero root catch students."
+  },
+  {
+   "id": "methods12a1-spe-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Biquadratic reduced to a quadratic in x^2 with four real roots; distractors test the square-root step."
+  },
+  {
+   "id": "methods12a1-spe-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Must fully factorise the cubic and then sum all three roots (given -2); sum step adds error."
+  },
+  {
+   "id": "methods12a1-spe-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Factor x(x - 3)^2 and count distinct roots; repeated-root counting is a known trap."
+  },
+  {
+   "id": "methods12a1-spe-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Recognise a cube equal to -8 gives one real root; count-of-roots distractors are plausible."
+  },
+  {
+   "id": "methods12a1-spe-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Trial root, divide and factorise a quadratic for 3 marks; standard three-step cubic."
+  },
+  {
+   "id": "methods12a1-spe-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Two biquadratic parts with substitution u = x^2 for 4 marks; several sign and root checks."
+  },
+  {
+   "id": "methods12a1-spe-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Form a cubic from a volume, find the root by trial, then reject complex quadratic roots; word problem for 4 marks."
+  },
+  {
+   "id": "methods12a1-spe-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Read roots from a factored product; the only error is a sign slip in the distractors."
+  },
+  {
+   "id": "methods12a1-spe-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Factor x(x - 3)(x + 3) and list roots; options omit or wrongly scale the zero root."
+  },
+  {
+   "id": "methods12a1-spe-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Substitute x = 2 to find k from a polynomial condition; a sign slip gives the -3 distractor."
+  },
+  {
+   "id": "methods12a1-spe-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Third root must be inferred from the zero coefficient sum, then the smallest chosen; not given directly."
+  },
+  {
+   "id": "methods12a1-spe-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "One-step cube root; distractors +/-2 and 8 tempt students who ignore unique real cube roots."
+  },
+  {
+   "id": "methods12a1-spe-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Difference of squares, then recognise x^2 + 4 has no real roots; the count of roots is error-prone."
+  },
+  {
+   "id": "methods12a1-spe-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Distinct count with a repeated factor (x - 2)^2; counting the double root twice is a known trap."
+  },
+  {
+   "id": "methods12a1-spe-16",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rational root theorem candidate list is not covered by any verified entry; judged from the concept alone."
+  },
+  {
+   "id": "methods12a1-spe-17",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cubic substitution u = x^3 inside a sixth-degree equation; no verified evidence on this form."
+  },
+  {
+   "id": "methods12a1-spe-18",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Find roots (2 is one), then take a product; sign of the product via roots or Vieta is easy to miss."
+  },
+  {
+   "id": "methods12a1-spe-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Move terms, factor out x and the quadratic, then read three roots; sign distractors present."
+  },
+  {
+   "id": "methods12a1-spe-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Quadratic in x^2 with the negative root discarded; x = 9 and +/-2 distractors catch slips."
+  },
+  {
+   "id": "methods12a1-spe-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Factor x then a leading-2 quadratic; the signs of 1/2 and -2 are a common mix-up."
+  },
+  {
+   "id": "methods12a1-spe-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Reverse direction: build the product from given roots; the sign of each linear factor is the trap."
+  },
+  {
+   "id": "methods12a1-spe-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Factor out x, then x^2 + 4 has no real roots; answer 1 is clear once x is factored out."
+  },
+  {
+   "id": "methods12a1-spe-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Factor x(x - 4)(x + 2) and take the largest root; the -2 root is not the largest."
+  },
+  {
+   "id": "methods12a1-spe-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Move 4 across, factor the repeated root (x - 1)(x + 2)^2, and list distinct real roots."
+  },
+  {
+   "id": "methods12a1-spe-26",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Difference of squares after factoring x; 2 marks of routine work."
+  },
+  {
+   "id": "methods12a1-spe-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Trial root, divide and factor a quadratic for 3 marks; standard steps."
+  },
+  {
+   "id": "methods12a1-spe-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Factor by grouping then difference of squares; the grouping choice is the key step."
+  },
+  {
+   "id": "methods12a1-spe-29",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Substitution in x^2, factor a leading-2 quadratic, then two square roots with surds for 4 marks."
+  },
+  {
+   "id": "methods12a1-spe-30",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Find k, divide by (x + 1), then solve a quadratic with surd roots; 4 marks of layered steps."
+  },
+  {
+   "id": "methods12a1-spe-31",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Model a box as a cubic, show the equation, factor and reject a root by domain; multi-stage context."
+  },
+  {
+   "id": "methods12a1-spe-32",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Substitution u = x^2 - 3x, then two quadratics; four marks of layered steps."
+  },
+  {
+   "id": "methods12a1-spe-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Trial root, divide, then factor a quadratic into three roots; standard 3-mark cubic."
+  },
+  {
+   "id": "methods12a1-spe-34",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual error analysis (dividing by x^2 loses x = 0); no verified entry tests this form."
+  },
+  {
+   "id": "methods12a1-spe-35",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Real roots of a product with a positive quadratic factor; the x^2 + 4 factor is a distractor trap."
+  },
+  {
+   "id": "methods12a1-spe-36",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Factor x(x - 5)(x + 3) and sum all three roots including 0; sign slips on -3 are common."
+  },
+  {
+   "id": "methods12a1-spe-37",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Find root -5 by trial, then factor a quadratic; 3 marks with a root search that widens the task."
+  },
+  {
+   "id": "methods12a1-spe-38",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Form a cubic from a prism volume, solve by trial and factoring; 4 marks of word-problem steps."
+  },
+  {
+   "id": "vce-methods12-sp-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "One mark for a full cubic solution with three roots; several steps packed into a single mark."
+  },
+  {
+   "id": "methods12a1-pwr-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3"
+   ],
+   "basis": "Range of y = 1/x^2 must exclude 0 and give only positive values; distractors include 0 and all reals."
+  },
+  {
+   "id": "methods12a1-pwr-2",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q5"
+   ],
+   "basis": "Read asymptotes x = 3 and y = 1 from a shifted hyperbola; same skill as a verified 83% MCQ."
+  },
+  {
+   "id": "methods12a1-pwr-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5"
+   ],
+   "basis": "Set y = 0, solve 6/(x + 2) = 1 for the intercept; one step beyond reading asymptotes."
+  },
+  {
+   "id": "methods12a1-pwr-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Even-function test is basic, but no verified entry in the pack covers it."
+  },
+  {
+   "id": "methods12a1-pwr-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q18"
+   ],
+   "basis": "Compare power-function values on (0, 1); verified power-function reasoning scored only 14%."
+  },
+  {
+   "id": "methods12a1-pwr-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5"
+   ],
+   "basis": "Four parts (two asymptotes, intercepts, domain, range) for 4 marks of a shifted hyperbola."
+  },
+  {
+   "id": "methods12a1-pwr-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Solve 4/x = x + 3 to a quadratic and give two coordinate pairs; linear-cubic intersection was 90%, lowered for the quadratic."
+  },
+  {
+   "id": "methods12a1-pwr-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5d"
+   ],
+   "basis": "Solve two equations for a and n (2^n = 8) and classify the function; exponent-finding evidence was low."
+  }
+ ]
+}

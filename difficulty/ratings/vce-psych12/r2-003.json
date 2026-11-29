@@ -1,0 +1,1176 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-003.json",
+ "items": [
+  {
+   "id": "psych12a1-natu-21",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q5",
+    "psychology-2024-mc-q8"
+   ],
+   "basis": "Cortisol as a stress hormone classed as biological; the stress MCQ band is the closest analogue, with psychological and social distractors that are tempting.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q14",
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Observational learning recognised from a sibling scenario; the keyed option is named and the distractors are clearly different mechanisms.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-23",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a prenatal environmental influence with one clearly environmental option; no comparable verified statistic.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-24",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall of the nature-nurture debate; the correct option is the only general description.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-25",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interaction principle must be picked over nature-alone, nurture-alone and maturation distractors; no verified item tests this concept, so the estimate is low confidence. The cited 2023 protective-factor item is a different skill.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-natu-26",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Biopsychosocial intervention identified by its multi-factor option; the scenario is analogous to a social versus psychological factor item.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-27",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a"
+   ],
+   "basis": "Two-mark define-and-exemplify item. The cited 2-mark item on distinguishing daily pressures from life events with examples averaged 90 per cent, but a definition of socialisation is harder to word precisely, so the estimate sits below that.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-natu-28",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2a",
+    "psychology-2024-e2-4a"
+   ],
+   "basis": "One-mark definition recall; analogous to a one-mark naming item, but temperament is a less familiar term.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-29",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d",
+    "psychology-2024-e2-8b"
+   ],
+   "basis": "Three-mark explain item linking a social factor to psychological development; analogous 3-mark explanation averages about 43 per cent.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-30",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Four-mark multi-factor item needing identification of three categories plus an interaction; analogous 4-mark explanation averages about 43 per cent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-31",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-7bi",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark why-question on a biopsychosocial model; analogous 2-mark explanation averages about 45 per cent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-32",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4a",
+    "psychology-2024-e2-5a"
+   ],
+   "basis": "One-mark classification of a single exposure; analogous one-mark distinction averages about 90 per cent.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-33",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2022-e2-3b"
+   ],
+   "basis": "Two-mark distinction between heritable and present-at-birth traits; the subtle difference is a common confusion, so it is harder than a basic distinction.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-34",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Two-mark explanation of a psychological protective factor; analogous coping-strategy item averages about 50 per cent.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-35",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Four-mark multi-part item (a contrast plus one factor in each category). The cited 4-mark item averaged 42.5 per cent on similar multi-part demand, so the estimate is close to that.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-natu-36",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3d"
+   ],
+   "basis": "Three-mark reasoning about why experimental manipulation of genes and environments is impossible; analogous validity reasoning averages about 35 per cent.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-37",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3b",
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Two-mark limitation item; analogous limitation item on a research tool averages about 45 per cent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-38",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3c"
+   ],
+   "basis": "Three-part written item with a nature/nurture classification, a correlation-causation explanation and a third variable. The cited confounding-variable item averaged 45 per cent; the extra classification step pulls it slightly lower.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-natu-39",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Heritability is a commonly misread statistic; the keyed population-level option is correct but several distractors are close, so the MCQ is moderately hard.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-nn-c1",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classification of three factors into biological, psychological and social; the reordered option sets are a common error trap but no comparable verified statistic.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-1",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the avoidant pattern in the Strange Situation; the keyed option is the only one matching low distress and ignoring the caregiver.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of secure attachment behaviour with one option clearly matching a secure base and easy comfort.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of Harlow findings; the keyed option is the most specific and the distractors are clearly wrong.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-4",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b"
+   ],
+   "basis": "Ethical concern recall; analogous ethics-principle item averages about 75 per cent.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-5",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sensitive, consistent caregiving is the obvious keyed option; no comparable verified statistic.",
+   "judges": {
+    "a": [
+     92,
+     "medium"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1a"
+   ],
+   "basis": "Three-mark procedure-plus-measurement description; analogous 3-mark outline averages about 53 per cent, but the procedure is long to recall.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a"
+   ],
+   "basis": "Two-mark distinction between two similar insecure patterns; analogous distinction item averages about 90 per cent, but this pair is more easily confused.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Three-mark item: attachment type with supporting behaviours plus one limitation. The limitation part matches the cited 2-mark questionnaire-limitation item (75 per cent); the attachment classification is familiar, so the total sits mid-band.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-emot-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Evolutionary explanation recognised by its survival-based option; no comparable verified statistic.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Monotropy recall; the keyed option is specific, but a near-true distractor about a single attachment is present.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-11",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the term for the indiscriminate phase; the stem describes the phase, so the keyed term is recognisable among clearly different distractors. The cited sampling-versus-allocation item is a different skill.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-emot-12",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stranger anxiety recognised from an 8-month scenario; imprinting and social releaser are easy to rule out. Disorganised attachment is a plausible trap. No verified item tests this concept.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-emot-13",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Imprinting critical period recall; the keyed option is the biologically based one.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-14",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Learning-theory explanation of attachment through food association; the keyed option is the only learning-based one. No verified item tests this concept.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-emot-15",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the age of the social smile; the age options are close together, so recall is harder.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-16",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific recall of the age self-conscious emotions emerge; birth, 3 months and 6 months can be ruled out, but 18-24 months must be recalled. No verified item tests this fact.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-emot-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Co-regulation is described directly in the scenario (rocking, soft speech, waiting). The self-regulation distractor is a real trap. The cited coping-strategy item is a different area and skill.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-emot-18",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cross-cultural meta-analysis finding requires precise recall; the keyed option is subtle and near-true distractors are present.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Schaffer and Emerson finding that responsiveness predicts attachment strength. The feeding-time distractor is a well-known trap from learning theory. No verified item tests this study.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-emot-20",
+   "p": 34,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Disorganised attachment identified from a mixed approach-avoid-freeze description; the insecure-avoidant and resistant distractors are tempting.",
+   "judges": {
+    "a": [
+     28,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-21",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Internal working model definition recall; the keyed option is the only expectations-based one.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-22",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rutter findings on recovery by age at adoption; the keyed option is correct but a no-difference distractor is plausible.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-23",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall for display rules; the culturally learned option matches the stem directly. The innate-expressions distractor is a real trap for students who learned about universal emotions. The cited stress key-knowledge item is a different topic.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-emot-24",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ekman cross-cultural recognition conclusion; the keyed option matches the study, with clearly wrong distractors.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b",
+    "psychology-2022-e2-3a",
+    "psychology-2024-e2-6e"
+   ],
+   "basis": "Two-mark difference between two explanations; analogous 2-mark distinction averages about 90 per cent, but the contrast here needs more than a label.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-26",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1a",
+    "psychology-2022-e2-4b",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Three-mark outline of findings plus a challenge to learning theory; analogous 3-mark outline averages about 53 per cent, lowered for the extra reasoning step.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-27",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-5",
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Four-mark item with definition, influence and a research method; analogous 4-mark explanation averages about 43 per cent.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-28",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b",
+    "psychology-2023-e2-4b"
+   ],
+   "basis": "Two-mark reasoning about evidence of a specific attachment; analogous reason item averages about 70 per cent for a one-mark item.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-29",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2024-e2-5a"
+   ],
+   "basis": "Two-mark distinction with one example each; analogous distinction item averages about 90 per cent.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-30",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Three-mark explanation of a developmental mechanism; analogous 3-mark item averages about 50 per cent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-31",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7b",
+    "psychology-2024-e2-2a",
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Four-mark strength and limitation of a cross-cultural method; analogous 4-mark evaluation averages about 43 per cent, and cross-cultural limitations are often weak.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1a",
+    "psychology-2023-e2-2a",
+    "psychology-2023-e2-2c"
+   ],
+   "basis": "Two-mark definition of a sensitive period; analogous 2-mark definition item averages about 30 per cent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-33",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Three-mark explanation with an example; analogous 3-mark item averages about 50 per cent.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-34",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2a",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark description and importance; analogous one-mark recall averages about 60 per cent.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-35",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-5",
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Four-mark item with two effects and a research limitation; analogous 4-mark evaluation averages about 43 per cent, and longitudinal limitations are less well known.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-36",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Social referencing recognised from a scenario; stranger anxiety and secure base distractors are plausible.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-37",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Early empathy recognised from a toddler scenario; the other options are clearly unrelated.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-38",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6b"
+   ],
+   "basis": "Two-mark strategy plus adult help; analogous 3-mark context item averages about 67 per cent.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-emot-39",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b",
+    "psychology-2023-e2-6d",
+    "psychology-2024-e2-5c"
+   ],
+   "basis": "Three-mark explanation of a regulation link; analogous 3-mark item averages about 50 per cent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-ea-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insecure-resistant pattern from seek-contact-and-push-away behaviour. Disorganised attachment is the close distractor and avoidant is easy to rule out. No verified item tests this classification.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

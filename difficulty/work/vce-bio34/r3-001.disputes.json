@@ -1,0 +1,89 @@
+{
+ "batch": "difficulty/batches/vce-bio34/r3-001.json",
+ "disputes": [
+  {
+   "id": "bio34a1-rpt-8",
+   "a": {
+    "id": "bio34a1-rpt-8",
+    "p": 32,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q10b"
+    ],
+    "basis": "Open reasoning for two causes of no protein (promoter, reading frame, introns, ribosome binding); the related item averaged 15 percent."
+   },
+   "b": {
+    "id": "bio34a1-rpt-8",
+    "p": 52,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q10b"
+    ],
+    "basis": "Any two of four expression-failure reasons; the choice helps, but the gene-expression reasoning is demanding."
+   }
+  },
+  {
+   "id": "bio34a2-inh-3",
+   "a": {
+    "id": "bio34a2-inh-3",
+    "p": 75,
+    "confidence": "high",
+    "evidence": [
+     "biology-2022-mc-q11"
+    ],
+    "basis": "Identifying the factor that limits a maximum rate; same skill, and the related MCQ averaged 74 percent."
+   },
+   "b": {
+    "id": "bio34a2-inh-3",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q11"
+    ],
+    "basis": "Identifying the limiting factor at a plateau; the substrate-concentration distractor is tempting."
+   }
+  },
+  {
+   "id": "bio34a2-inh-7",
+   "a": {
+    "id": "bio34a2-inh-7",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q20"
+    ],
+    "basis": "Explain results at 10 C and 60 C from a practical, 3 marks; denaturation is familiar, but both results must be explained."
+   },
+   "b": {
+    "id": "bio34a2-inh-7",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q20"
+    ],
+    "basis": "Explain low activity at 10 C (kinetic energy and collisions) and near-zero at 60 C (denaturation); two linked parts, 3 marks."
+   }
+  },
+  {
+   "id": "vce-bio34-fe-c1",
+   "a": {
+    "id": "vce-bio34-fe-c1",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q11"
+    ],
+    "basis": "Substrate reversal implies competitive inhibition; this is a reasoning step, and the inhibitor MCQ averaged 66 percent."
+   },
+   "b": {
+    "id": "vce-bio34-fe-c1",
+    "p": 68,
+    "confidence": "high",
+    "evidence": [
+     "biology-2023-mc-q11"
+    ],
+    "basis": "Same skill (identifying a competitive inhibitor from substrate reversal), MCQ; the non-competitive distractor is tempting."
+   }
+  }
+ ]
+}

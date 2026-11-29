@@ -1,0 +1,757 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a3-ga-3",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "A 2.00 g sample produces 0.287 g of dry AgCl (M = 143.4 g mol⁻¹). What is the percentage by mass of chloride in the sample?",
+   "options": [
+    "14.4 %",
+    "3.55 %",
+    "7.10 %",
+    "1.78 %"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-4",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "A barium sulfate precipitate is not washed before drying, and soluble sodium chloride stays on it. How will this affect the calculated percentage of sulfate?",
+   "options": [
+    "It will be too low, because some BaSO₄ dissolves",
+    "No effect, because NaCl is soluble",
+    "It will be too low, because the precipitate mass decreases",
+    "It will be too high, because the dried precipitate mass includes NaCl"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-5",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "Excess BaCl₂ solution is added to a dissolved fertiliser sample and 0.466 g of BaSO₄ (M = 233.4 g mol⁻¹) is collected. What mass of sulfate (SO₄²⁻, M = 96.1 g mol⁻¹) was in the sample?",
+   "options": [
+    "0.466 g",
+    "0.0960 g",
+    "0.192 g",
+    "0.233 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-6",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "2.50 g of hydrated copper(II) sulfate, CuSO₄·xH₂O, is heated to constant mass, leaving 1.60 g of anhydrous CuSO₄ (M = 159.6 g mol⁻¹). Determine the value of x. (3 marks)",
+   "model_answer": "m(H₂O) = 2.50 − 1.60 = 0.90 g, n(H₂O) = 0.90 ÷ 18.0 = 0.050 mol; n(CuSO₄) = 1.60 ÷ 159.6 = 0.0100 mol; ratio H₂O : CuSO₄ = 0.050 ÷ 0.0100 ≈ 5, so x = 5 (CuSO₄·5H₂O).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-ga-7",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "Excess barium chloride solution is added to a 200.0 mL sample of mineral water. The washed and dried BaSO₄ precipitate has a mass of 0.0583 g. Calculate the sulfate ion concentration in the water in mg L⁻¹ (ppm). (M(BaSO₄) = 233.4 g mol⁻¹; M(SO₄²⁻) = 96.1 g mol⁻¹) (4 marks)",
+   "model_answer": "n(BaSO₄) = 0.0583 ÷ 233.4 = 2.50 × 10⁻⁴ mol; n(SO₄²⁻) = 2.50 × 10⁻⁴ mol (1:1); m(SO₄²⁻) = 2.50 × 10⁻⁴ × 96.1 = 0.0240 g = 24.0 mg; concentration = 24.0 mg ÷ 0.2000 L = 1.20 × 10² mg L⁻¹ = 120 ppm.",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-ga-8",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "Describe two sources of error in a gravimetric analysis and state the effect of each on the calculated result. (3 marks)",
+   "model_answer": "Any two with effect: the precipitate is not dried to constant mass, so the mass is too high and the result is overestimated; fine precipitate passes through the filter paper, or some precipitate stays dissolved, so the mass is too low and the result is underestimated; soluble impurities are not washed off or are co-precipitated, so the result is too high; not enough precipitating agent is added, so precipitation is incomplete and the result is too low.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-ga-9",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "Gravimetric analysis determines the amount of an analyte by:",
+   "options": [
+    "measuring the volume of a standard solution needed to react with it",
+    "converting it to a pure solid of known formula and measuring its mass",
+    "measuring the intensity of light absorbed by its solution",
+    "measuring the electrical conductivity of its solution"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-10",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "Which solution could be added to a water sample to precipitate sulfate ions for gravimetric analysis?",
+   "options": [
+    "sodium nitrate",
+    "potassium chloride",
+    "barium chloride",
+    "hydrochloric acid"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-11",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "In a gravimetric analysis, the clear liquid that passes through the filter paper is called the:",
+   "options": [
+    "residue",
+    "precipitate",
+    "supernatant solid",
+    "filtrate"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-12",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "Excess sodium carbonate solution is added to a solution of calcium chloride and 0.250 g of dry CaCO₃ (M = 100.1 g mol⁻¹) is collected. What mass of calcium (M = 40.1 g mol⁻¹) was in the solution?",
+   "options": [
+    "0.0250 g",
+    "0.100 g",
+    "0.150 g",
+    "0.250 g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-13",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "A sample containing sodium chloride is dissolved in water and treated with excess silver nitrate, giving 1.434 g of dry AgCl (M = 143.4 g mol⁻¹). What mass of NaCl (M = 58.5 g mol⁻¹) was in the sample?",
+   "options": [
+    "1.434 g",
+    "0.355 g",
+    "0.585 g",
+    "1.17 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-14",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT a requirement for a precipitate used in gravimetric analysis?",
+   "options": [
+    "It has a very low solubility in the solution",
+    "It has a known, fixed formula",
+    "It is stable when dried",
+    "It is soluble in water so that it is easy to wash"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-15",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "A crucible is heated, cooled and weighed repeatedly until its mass is constant before it is used to collect a precipitate. This is done so that:",
+   "options": [
+    "the crucible mass does not change during the experiment",
+    "the crucible becomes coated with a layer of precipitate",
+    "the precipitate dissolves more easily",
+    "the crucible reacts with the analyte"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-16",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "During transfer, some of the precipitate is left behind in the beaker and is not collected on the filter paper. The calculated percentage of the analyte in the sample will be:",
+   "options": [
+    "too high, because the filtrate contains extra solid",
+    "unaffected, because the precipitate is still produced",
+    "too high, because the beaker adds mass",
+    "too low, because the measured mass of precipitate is less than the actual mass"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-17",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "A 0.500 g sample containing barium is dissolved and excess sulfate ions are added. The dried BaSO₄ (M = 233.4 g mol⁻¹) has a mass of 0.2334 g. What is the percentage by mass of barium (M = 137.3 g mol⁻¹) in the sample?",
+   "options": [
+    "13.7 %",
+    "27.5 %",
+    "55.0 %",
+    "58.8 %"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-18",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "After filtering a BaSO₄ precipitate, a student wants to check that all the sulfate has been precipitated. The best test is to:",
+   "options": [
+    "add a few more drops of barium chloride to the filtrate and see whether more precipitate forms",
+    "heat the filtrate until it boils dry",
+    "add sodium hydroxide to the filtrate",
+    "weigh the filtrate"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-19",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "Excess potassium iodide is added to 50.0 mL of lead(II) nitrate solution, producing 0.461 g of dry PbI₂ (M = 461.0 g mol⁻¹). What was the concentration of Pb²⁺ in the original solution?",
+   "options": [
+    "0.0100 mol L⁻¹",
+    "0.0200 mol L⁻¹",
+    "0.0400 mol L⁻¹",
+    "0.00922 mol L⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-20",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "A precipitate is dried, cooled and weighed repeatedly, giving masses of 0.512 g, 0.498 g, 0.497 g and 0.497 g. Which statement is correct?",
+   "options": [
+    "The precipitate has reached constant mass and 0.497 g should be used",
+    "The precipitate should be dried until the mass reaches 0.512 g",
+    "The precipitate has not reached constant mass because the values are not all the same",
+    "The average of all four masses should be used"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-21",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "A 5.00 g sample of a hydrated salt is heated to constant mass, leaving 4.10 g of anhydrous solid. What is the percentage by mass of water in the hydrated salt?",
+   "options": [
+    "0.90 %",
+    "22.0 %",
+    "18.0 %",
+    "82.0 %"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-22",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "Explain why a precipitate is washed with distilled water before it is dried and weighed in a gravimetric analysis. (2 marks)",
+   "model_answer": "Washing removes soluble impurities (such as excess precipitating reagent or spectator ions) that are stuck to the surface of the precipitate [1]; if left, these would dry onto the precipitate, adding mass and making the calculated amount of analyte too high [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-ga-23",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "Outline the main steps in a gravimetric analysis to determine the percentage of chloride in a solid salt sample. (4 marks)",
+   "model_answer": "Accurately weigh the sample and dissolve it in distilled water [1]; add excess silver nitrate solution so that all chloride ions precipitate as AgCl [1]; filter the mixture and wash the precipitate with distilled water [1]; dry the precipitate to constant mass, weigh it and use the mole ratio n(Cl⁻) = n(AgCl) to calculate the percentage of chloride [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-ga-24",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "A 1.250 g sample of a salt mixture containing sodium chloride is dissolved in water and excess silver nitrate solution is added. The dried precipitate of AgCl has a mass of 2.868 g. Calculate the percentage by mass of NaCl in the sample. (M(AgCl) = 143.4 g mol⁻¹; M(NaCl) = 58.5 g mol⁻¹) (4 marks)",
+   "model_answer": "n(AgCl) = 2.868 ÷ 143.4 = 0.02000 mol [1]; n(NaCl) = n(AgCl) = 0.02000 mol (1:1 ratio) [1]; m(NaCl) = 0.02000 × 58.5 = 1.170 g [1]; % NaCl = 1.170 ÷ 1.250 × 100 = 93.6 % [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-ga-25",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "Excess sodium carbonate solution is added to a 25.0 mL sample of calcium chloride solution. The dried CaCO₃ precipitate has a mass of 0.350 g. Calculate the concentration of Ca²⁺ in the original solution in mol L⁻¹. (M(CaCO₃) = 100.1 g mol⁻¹) (3 marks)",
+   "model_answer": "n(CaCO₃) = 0.350 ÷ 100.1 = 3.50 × 10⁻³ mol [1]; n(Ca²⁺) = n(CaCO₃) = 3.50 × 10⁻³ mol (1:1) [1]; c(Ca²⁺) = 3.50 × 10⁻³ ÷ 0.0250 = 0.140 mol L⁻¹ [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-ga-26",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "4.92 g of hydrated magnesium sulfate, MgSO₄·xH₂O, is heated to constant mass, leaving 2.40 g of anhydrous MgSO₄ (M = 120.4 g mol⁻¹). Determine the value of x. (M(H₂O) = 18.0 g mol⁻¹) (3 marks)",
+   "model_answer": "m(H₂O) = 4.92 − 2.40 = 2.52 g, so n(H₂O) = 2.52 ÷ 18.0 = 0.140 mol [1]; n(MgSO₄) = 2.40 ÷ 120.4 = 0.0199 mol [1]; ratio H₂O : MgSO₄ = 0.140 ÷ 0.0199 ≈ 7, so x = 7 (MgSO₄·7H₂O) [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-ga-27",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "A student adds too little precipitating agent to a sample solution in a gravimetric analysis. Explain the effect on the calculated mass of analyte in the sample. (2 marks)",
+   "model_answer": "Not all of the analyte ions are precipitated, because the precipitating agent is the limiting reactant [1]; the mass of precipitate is lower than it should be, so the calculated mass of analyte is too low [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-ga-28",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "A student heats a precipitate in a crucible and records masses of 18.642 g, then 18.615 g, then 18.598 g after successive heating and cooling. Explain what these results show and describe what the student should do next. (3 marks)",
+   "model_answer": "The mass is still decreasing, so the precipitate has not reached constant mass and still contains water [1]; the student should reheat the precipitate and cool it in a desiccator to prevent water being reabsorbed [1]; then reweigh, repeating until two successive masses agree [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-ga-29",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "State two properties that a precipitate must have to be suitable for gravimetric analysis and explain why each is needed. (2 marks)",
+   "model_answer": "It must be very insoluble, so that almost none is lost in the filtrate or during washing [1]; it must have a known formula (composition), so that the amount of analyte can be calculated from its mass [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-ga-30",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "Excess silver nitrate solution is added to a 250.0 mL sample of river water. The washed and dried AgCl precipitate has a mass of 0.0287 g. Calculate the concentration of chloride ions in the river water in mg L⁻¹. (M(AgCl) = 143.4 g mol⁻¹; M(Cl) = 35.5 g mol⁻¹) (4 marks)",
+   "model_answer": "n(AgCl) = 0.0287 ÷ 143.4 = 2.00 × 10⁻⁴ mol [1]; n(Cl⁻) = n(AgCl) = 2.00 × 10⁻⁴ mol (1:1) [1]; m(Cl⁻) = 2.00 × 10⁻⁴ × 35.5 = 7.10 × 10⁻³ g = 7.10 mg [1]; concentration = 7.10 mg ÷ 0.2500 L = 28.4 mg L⁻¹ [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-ga-31",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "Excess BaCl₂(aq) is added to a solution containing 0.0500 mol of Na₂SO₄. What mass of BaSO₄ (M = 233.4 g mol⁻¹) is obtained?",
+   "options": [
+    "23.3 g",
+    "5.84 g",
+    "7.10 g",
+    "11.7 g"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-ga-c1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "written",
+   "prompt": "Excess silver nitrate is added to 50.0 mL of a water sample, and 0.287 g of dried AgCl (M = 143.4 g/mol) forms. Find the chloride concentration in g/L.",
+   "model_answer": "1.42 g/L",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "A colorimeter is used to find the concentration of a blue copper(II) solution. Which colour of light should be selected, and why?",
+   "options": [
+    "Blue light, because the solution is blue",
+    "Orange light, because the solution absorbs it most strongly",
+    "White light, because it contains all wavelengths",
+    "Green light, because it is in the middle of the visible spectrum"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-2",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "A calibration curve for a dye is a straight line through the origin. A 4.0 mg L⁻¹ standard has an absorbance of 0.40. An unknown sample has an absorbance of 0.26. What is the concentration of the unknown?",
+   "options": [
+    "2.6 mg L⁻¹",
+    "0.65 mg L⁻¹",
+    "6.2 mg L⁻¹",
+    "1.04 mg L⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-3",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "Before measuring standards and samples, a cuvette containing only the solvent (a blank) is placed in the spectrophotometer. Its purpose is to:",
+   "options": [
+    "calibrate the wavelength of the light source",
+    "find the concentration of the most dilute standard",
+    "check that the analyte is coloured",
+    "set absorbance to zero, so that any absorbance by the solvent and cuvette is not counted"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-4",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "The absorbance of an unknown sample is higher than that of the most concentrated standard on the calibration curve. The most appropriate action is to:",
+   "options": [
+    "extend the calibration line to estimate the concentration",
+    "use a different wavelength at which the sample absorbs more",
+    "dilute the sample by a known factor, remeasure, and multiply by the dilution factor",
+    "report the concentration as equal to the highest standard"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-5",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "UV-visible spectroscopy is based on the absorption of radiation that causes:",
+   "options": [
+    "bonds within molecules to vibrate",
+    "electrons to move to higher energy levels",
+    "nuclei to change their spin state",
+    "molecules to fragment into charged ions"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-6",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "Iron in tank water is reacted to form a red complex. Standards of 0, 2.0, 4.0, 6.0 and 8.0 mg L⁻¹ iron give absorbances of 0.00, 0.11, 0.22, 0.33 and 0.44. A 5.0 mL sample of tank water is treated and diluted to 50.0 mL, giving an absorbance of 0.15. Calculate the iron concentration in the original tank water. (3 marks)",
+   "model_answer": "The calibration is linear with slope 0.11 ÷ 2.0 = 0.055 per mg L⁻¹; diluted sample c = 0.15 ÷ 0.055 = 2.7 mg L⁻¹; dilution factor 50.0 ÷ 5.0 = 10, so original = 27 mg L⁻¹.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-cu-7",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "Explain why the wavelength of maximum absorbance (λmax) of the analyte is normally chosen for a UV-visible spectroscopic analysis. (2 marks)",
+   "model_answer": "At λmax the absorbance changes most for a given change in concentration, giving the greatest sensitivity and the lowest detection limit; the absorption peak is flattest there, so small shifts in wavelength have little effect on readings, which improves precision (it may also reduce interference from other species).",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-cu-8",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "Explain why a set of standard solutions must be measured to produce a calibration curve each time an analysis is done, and why sample absorbances should fall within the range of the standards. (3 marks)",
+   "model_answer": "Absorbance depends on the instrument, wavelength, cuvette path length and the analyte, so the relationship between absorbance and concentration must be found under the same conditions; the curve converts sample absorbance into concentration; the relationship is only known to be linear over the range measured, and at high concentrations it may stop being linear, so extrapolating beyond the standards is unreliable.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-cu-9",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "Which range of wavelengths corresponds to visible light?",
+   "options": [
+    "100–400 nm",
+    "400–700 nm",
+    "700–1100 nm",
+    "10–100 nm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-10",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "A dye solution within the linear range of a spectrophotometer has an absorbance of 0.80. A 10.0 mL portion is diluted to 20.0 mL with water. What absorbance is expected for the diluted solution?",
+   "options": [
+    "0.40",
+    "0.80",
+    "1.6",
+    "0.20"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-11",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "What are the units of absorbance?",
+   "options": [
+    "mol L⁻¹",
+    "nm",
+    "It has no units",
+    "cm⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-12",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "Why is a quartz cuvette, rather than a glass or plastic one, required for measurements in the ultraviolet region?",
+   "options": [
+    "Quartz is cheaper and easier to clean",
+    "Quartz scatters light, which increases sensitivity",
+    "Quartz absorbs visible light, which removes interference",
+    "Quartz is transparent to UV radiation, whereas glass and most plastics absorb it"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-13",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "Which statement correctly distinguishes a UV-visible spectrophotometer from a simple colorimeter?",
+   "options": [
+    "A colorimeter measures emitted light, whereas a spectrophotometer measures absorbed light",
+    "A colorimeter works only on colourless solutions",
+    "A spectrophotometer cannot be used with a calibration curve",
+    "A spectrophotometer can select any wavelength across the UV and visible range, whereas a colorimeter uses a few fixed filters in the visible range"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-14",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "When a calibration curve is plotted for a colorimetric analysis, which choice is standard?",
+   "options": [
+    "Concentration on the y-axis and absorbance on the x-axis",
+    "Absorbance on the y-axis and concentration of the standards on the x-axis",
+    "Absorbance on the y-axis and wavelength on the x-axis",
+    "Transmittance on the y-axis and time on the x-axis"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-15",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "Which of the following ions in aqueous solution could NOT be determined directly by visible colorimetry, without first reacting it to form a coloured species?",
+   "options": [
+    "Cu²⁺ (blue)",
+    "MnO₄⁻ (purple)",
+    "Zn²⁺ (colourless)",
+    "Cr₂O₇²⁻ (orange)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-16",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "A solution is measured and found to have an absorbance of 0 at the chosen wavelength, relative to a blank. This means that:",
+   "options": [
+    "the sample absorbs no more light at that wavelength than the blank does",
+    "the sample absorbs all of the light at that wavelength",
+    "the concentration of the sample is 1.0 mol L⁻¹",
+    "the instrument has failed"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-17",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "What is plotted on the axes of a UV-visible absorption spectrum?",
+   "options": [
+    "Concentration against absorbance",
+    "Absorbance against time",
+    "Wavelength against concentration",
+    "Absorbance against wavelength"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-18",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "Another species in a water sample absorbs light at the same wavelength as the analyte being measured. How will this affect the calculated concentration of the analyte?",
+   "options": [
+    "It will be too low, because less analyte absorbs light",
+    "It will be too high, because the measured absorbance includes the other species",
+    "It will be unaffected, because only the analyte is coloured",
+    "It will be zero"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-19",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "A student prepares standards and measures them in 1.0 cm cuvettes, but measures the sample in a 2.0 cm cuvette. The sample concentration read from the calibration curve will be:",
+   "options": [
+    "half the true value",
+    "unchanged, since concentration does not depend on cuvette",
+    "about double the true value",
+    "zero, as the beam cannot pass through"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-20",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "Why should a cuvette be held only by its frosted (non-optical) sides?",
+   "options": [
+    "Fingerprints on the clear faces absorb and scatter light, giving a falsely high absorbance",
+    "The frosted sides contain the sample",
+    "Oil from fingers reacts with the analyte to change its colour",
+    "The frosted sides are the only ones that are sterile"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-21",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "mcq",
+   "prompt": "Compared with visible light, ultraviolet radiation has:",
+   "options": [
+    "longer wavelength and higher energy per photon",
+    "longer wavelength and lower energy per photon",
+    "the same energy but a lower frequency",
+    "shorter wavelength and higher energy per photon"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cu-22",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "Describe how a student could prepare 100.0 mL of a 20 mg L⁻¹ standard solution from a 100 mg L⁻¹ stock solution. Include the volume of stock required. (3 marks)",
+   "model_answer": "Use c₁V₁ = c₂V₂: V₁ = 20 × 100.0 ÷ 100 = 20 mL of stock required [1]. Measure 20.0 mL of the stock accurately using a pipette (or burette) and transfer it to a 100.0 mL volumetric flask [1]. Add deionised water up to the mark, stopper and invert several times to mix thoroughly [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-cu-23",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "Standard solutions of 0.50, 1.0, 1.5 and 2.0 mmol L⁻¹ of a coloured complex give absorbances of 0.12, 0.24, 0.36 and 0.48 respectively. A 25.0 mL sample gives an absorbance of 0.30. Calculate the amount, in mol, of the complex in the 25.0 mL sample. (3 marks)",
+   "model_answer": "The calibration is linear through the origin with a slope of 0.24 per mmol L⁻¹ (0.12 ÷ 0.50) [1]. c = 0.30 ÷ 0.24 = 1.25 mmol L⁻¹ [1]. n = 1.25 × 10⁻³ mol L⁻¹ × 0.0250 L = 3.1 × 10⁻⁵ mol [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-cu-24",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "A colourless analyte is to be determined by visible colorimetry. Explain why it is first reacted with a reagent, and why the amount of reagent is controlled. (2 marks)",
+   "model_answer": "The reagent reacts with the analyte to form a coloured species that absorbs in the visible region, so absorbance can be measured [1]. The reagent is added in excess/fixed amounts so that all the analyte reacts and the colour intensity (absorbance) is proportional to the analyte concentration [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-cu-25",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "A calibration graph of absorbance against concentration curves towards the horizontal axis at high concentrations. Explain why this limits the analysis and state what should be done with a sample of high concentration. (2 marks)",
+   "model_answer": "The absorbance is no longer proportional to concentration at high concentrations, so the calibration is unreliable beyond the linear range and concentrations cannot be read accurately [1]. The sample should be diluted by a known factor so that its absorbance falls within the linear range, then the dilution factor is applied to the result [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-cu-26",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "A 0.500 g sample of brass is dissolved and made up to 250.0 mL. A 1.00 mL aliquot is diluted to 100.0 mL and its copper concentration is determined by colorimetry. A calibration line through the origin has a slope of 0.040 absorbance units per mg L⁻¹, and the diluted solution has an absorbance of 0.48. Calculate the percentage of copper by mass in the brass. (4 marks)",
+   "model_answer": "Concentration of diluted solution = 0.48 ÷ 0.040 = 12 mg L⁻¹ [1]. Dilution factor = 100.0 ÷ 1.00 = 100, so the 250.0 mL solution is 1200 mg L⁻¹ [1]. Mass of Cu = 1200 mg L⁻¹ × 0.2500 L = 300 mg [1]. % Cu = 300 ÷ 500 × 100 = 60% [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-cu-27",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "State two precautions that should be taken when filling and placing a cuvette in a spectrophotometer to ensure accurate absorbance readings. (2 marks)",
+   "model_answer": "Rinse the cuvette with a small amount of the solution to be measured, and avoid air bubbles in the light path [1]. Wipe the clear faces clean and handle only by the frosted sides; place the cuvette in the same orientation each time [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-cu-28",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "An aqueous solution of potassium permanganate appears purple. Explain this observation in terms of the light absorbed and transmitted by the solution. (3 marks)",
+   "model_answer": "White light contains all visible wavelengths, and the solution absorbs light of some wavelengths (mainly green, around 530 nm) as electrons are promoted to higher energy levels [1]. The remaining wavelengths (red and blue/violet) are transmitted [1]. The transmitted light combines to give the complementary colour, so the solution appears purple [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-cu-29",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "State how absorbance depends on the concentration of the analyte and on the path length of the cuvette, for a dilute solution at a fixed wavelength. (2 marks)",
+   "model_answer": "Absorbance is directly proportional to the concentration of the absorbing species [1]. Absorbance is also directly proportional to the path length of the cuvette [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-cu-30",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "Describe how a calibration curve is used to determine the concentration of Cu²⁺ in a water sample by colorimetry. (3 marks)",
+   "model_answer": "Prepare standard solutions of known Cu²⁺ concentration and measure their absorbance at the wavelength of maximum absorbance [1]; plot absorbance against concentration to give a straight-line calibration curve [1]; measure the absorbance of the sample (diluting if it is out of range) and read its concentration from the curve, allowing for any dilution [1].",
+   "marks": 3
+  }
+ ]
+}

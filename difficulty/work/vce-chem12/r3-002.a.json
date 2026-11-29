@@ -1,0 +1,468 @@
+{
+ "items": [
+  {
+   "id": "chem12a1-mb-22",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a common alloy composition; no close pack statistic."
+  },
+  {
+   "id": "chem12a1-mb-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Charge balance needs the idea that electron charge cancels ion charge; distractors are plausible."
+  },
+  {
+   "id": "chem12a1-mb-24",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explanation of two properties via mobile electrons; the distractors look close to correct."
+  },
+  {
+   "id": "chem12a1-mb-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Three-step calculation (moles, electrons per atom, Avogadro) with a 3-mark demand."
+  },
+  {
+   "id": "chem12a1-mb-26",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs comparison of ion charge and delocalised electron count; no pack analogue."
+  },
+  {
+   "id": "chem12a1-mb-27",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual comparison of alloy and pure iron; common-sense cues in the stem."
+  },
+  {
+   "id": "chem12a1-mb-28",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying an interstitial alloy needs the structural distinction from substitutional alloys."
+  },
+  {
+   "id": "chem12a1-mb-29",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inference from mercury's liquid state about bond strength; distractors are plausible."
+  },
+  {
+   "id": "chem12a1-mb-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3a"
+   ],
+   "basis": "Two-mark definition of the model; full marks need electrostatic attraction and the sea of electrons."
+  },
+  {
+   "id": "chem12a1-mb-31",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining alloy hardness via distorted layers; a common vague answer loses the mark."
+  },
+  {
+   "id": "vce-chem12-mb-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Charge and delocalised-electron comparison between Mg and Na; similar to mb-26."
+  },
+  {
+   "id": "chem12a1-ib-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q4"
+   ],
+   "basis": "Formula from polyatomic ion charges; nomenclature skill with a crossing-charges step."
+  },
+  {
+   "id": "chem12a1-ib-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Shatter explanation needs layers of like charges repelling; a common vague answer."
+  },
+  {
+   "id": "chem12a1-ib-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Highest melting point usually follows from the highest ion charges; a standard reasoning step."
+  },
+  {
+   "id": "chem12a1-ib-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electron transfer for Mg in MgO; distractors involve the wrong ion charge."
+  },
+  {
+   "id": "chem12a1-ib-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2c"
+   ],
+   "basis": "Conduction in molten salts from mobile ions; the explanation is standard but the pack shows this concept is missed."
+  },
+  {
+   "id": "chem12a1-ib-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii"
+   ],
+   "basis": "Formula of calcium nitride plus an electron-transfer explanation, 3 marks."
+  },
+  {
+   "id": "chem12a1-ib-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3a"
+   ],
+   "basis": "Three names including a Roman numeral and dichromate; the chromium naming is the hard part."
+  },
+  {
+   "id": "chem12a1-ib-8",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify ionic bonding from three properties; each property must be linked to the bonding."
+  },
+  {
+   "id": "chem12a1-ib-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3a"
+   ],
+   "basis": "Calcium phosphate formula needs the phosphate charge and crossing of charges."
+  },
+  {
+   "id": "chem12a1-ib-10",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ion with neon configuration; the student must count electrons for each ion."
+  },
+  {
+   "id": "chem12a1-ib-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3a"
+   ],
+   "basis": "Name of Cu(NO3)2 needs the Roman numeral for copper(II) and the nitrate name."
+  },
+  {
+   "id": "chem12a1-ib-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dissolving needs ion-dipole attraction to water; distractors describe the wrong force."
+  },
+  {
+   "id": "chem12a1-ib-13",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Coordination number of NaCl needs recall of the lattice; 6 versus 8 is a common mix-up."
+  },
+  {
+   "id": "chem12a1-ib-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counts ions in Fe2(SO4)3 from the formula; the polyatomic ion counts as one ion per unit."
+  },
+  {
+   "id": "chem12a1-ib-15",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Empirical formula reasoning for ionic compounds; needs the idea of the ratio of ions."
+  },
+  {
+   "id": "chem12a1-ib-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q20"
+   ],
+   "basis": "Writing the equation for oxide ion formation; same skill type as a half-equation."
+  },
+  {
+   "id": "chem12a1-ib-17",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparing NaCl and KCl melting points by ion size and charge; a comparison question."
+  },
+  {
+   "id": "chem12a1-ib-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3a"
+   ],
+   "basis": "Ammonium phosphate formula; polyatomic charges and crossing needed, a common error."
+  },
+  {
+   "id": "chem12a1-ib-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Group-based ion charges give X2Y3; a short inference step."
+  },
+  {
+   "id": "chem12a1-ib-20",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electron count for S2- from the atomic number; distractors reflect the common error of ignoring the charge."
+  },
+  {
+   "id": "chem12a1-ib-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3a"
+   ],
+   "basis": "Four formulas, including iron(III) hydroxide and ammonium carbonate; 4 marks."
+  },
+  {
+   "id": "chem12a1-ib-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5b"
+   ],
+   "basis": "Three-mark explanation of solubility via ion-dipole attraction; the pack has a related explanation skill."
+  },
+  {
+   "id": "chem12a1-ib-23",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two electron configurations and a 3+ explanation; both parts are needed for full marks."
+  },
+  {
+   "id": "chem12a1-ib-24",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describe a lattice with alternating ions in 3D and electrostatic attraction; 2 marks."
+  },
+  {
+   "id": "chem12a1-ib-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describe electron transfer for MgCl2 in terms of electron arrangements; 3 marks."
+  },
+  {
+   "id": "chem12a1-ib-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3a"
+   ],
+   "basis": "Formula of chromium(III) hydroxide from the 3+ charge; chromium naming is less familiar."
+  },
+  {
+   "id": "chem12a1-ib-27",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ion ratio in Al2O3 from charge balance; needs the 2:3 ratio."
+  },
+  {
+   "id": "chem12a1-ib-28",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3a"
+   ],
+   "basis": "Name iron(II) hydroxide from the formula; the Roman numeral is the check."
+  },
+  {
+   "id": "chem12a1-ib-29",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify soluble ionic substances that conduct in water; distractors include covalent compounds."
+  },
+  {
+   "id": "chem12a1-ib-30",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Configurations give Mg and Cl; the ratio follows from the valence electrons."
+  },
+  {
+   "id": "chem12a1-ib-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Explain MgO melting point via ion charge; comparing bonding strength is the same reasoning type."
+  },
+  {
+   "id": "chem12a1-ib-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Three-step calculation with moles, ions per formula unit and Avogadro; a common error is ignoring the ion count."
+  },
+  {
+   "id": "chem12a1-ib-33",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Formula of CaS, two electron configurations and a shared-configuration statement; 3 marks."
+  },
+  {
+   "id": "vce-chem12-ib-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3a"
+   ],
+   "basis": "Formula of chromium(III) sulfate needs the chromium charge and the sulfate charge."
+  },
+  {
+   "id": "chem12a1-nr-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the nanoparticle size range."
+  },
+  {
+   "id": "chem12a1-nr-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area increase from cutting a cube; the ratio step is the hard part."
+  },
+  {
+   "id": "chem12a1-nr-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the metal that reacts with cold water."
+  },
+  {
+   "id": "chem12a1-nr-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Products of zinc and dilute hydrochloric acid; a common recall item."
+  },
+  {
+   "id": "chem12a1-nr-5",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Colour of nanoparticles depends on size; a conceptual item with plausible distractors."
+  },
+  {
+   "id": "chem12a1-nr-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1bi"
+   ],
+   "basis": "Two balanced equations with state symbols; the state and balancing are the common marks lost."
+  },
+  {
+   "id": "chem12a1-nr-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rank three metals from observations and justify; 3 marks."
+  },
+  {
+   "id": "chem12a1-nr-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8a"
+   ],
+   "basis": "Explain surface area effect for nanoparticles plus one concern; the second part is often missed."
+  },
+  {
+   "id": "chem12a1-nr-9",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the nanometre definition."
+  },
+  {
+   "id": "chem12a1-nr-10",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area to volume ratio for a cube; a short calculation with units."
+  },
+  {
+   "id": "chem12a1-nr-11",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sodium in water is basic, so universal indicator goes purple; the colour is the check."
+  },
+  {
+   "id": "chem12a1-nr-12",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the metal that does not react with dilute acid."
+  },
+  {
+   "id": "chem12a1-nr-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Zinc displacing copper from solution; uses the electrochemical series reasoning."
+  },
+  {
+   "id": "chem12a1-nr-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the reactivity series order."
+  },
+  {
+   "id": "chem12a1-nr-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10a"
+   ],
+   "basis": "Hydrogen test with a lit splint; the observation (squeaky pop) is recall."
+  }
+ ]
+}

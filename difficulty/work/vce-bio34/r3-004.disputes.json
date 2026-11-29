@@ -1,0 +1,67 @@
+{
+ "batch": "difficulty/batches/vce-bio34/r3-004.json",
+ "disputes": [
+  {
+   "id": "bio34a3-aar-2",
+   "a": {
+    "id": "bio34a3-aar-2",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of horizontal gene transfer mechanisms; no matching verified statistic, so estimated from 4-option MCQ norms."
+   },
+   "b": {
+    "id": "bio34a3-aar-2",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q9"
+    ],
+    "basis": "No plasmid/conjugation item; genetic technology MCQ on transgenic traits scores 82%; recall item."
+   }
+  },
+  {
+   "id": "bio34a3-frd-2",
+   "a": {
+    "id": "bio34a3-frd-2",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q33"
+    ],
+    "basis": "Superposition conclusion from undisturbed layers is standard; related fossil-dating MCQ averages 52%, so a modest discount applies."
+   },
+   "b": {
+    "id": "bio34a3-frd-2",
+    "p": 84,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q33"
+    ],
+    "basis": "Superposition in undisturbed strata is a standard relative-dating concept; related dating MCQ scores 52%, but the principle is basic."
+   }
+  },
+  {
+   "id": "bio34a3-hev-3",
+   "a": {
+    "id": "bio34a3-hev-3",
+    "p": 80,
+    "confidence": "high",
+    "evidence": [
+     "biology-2021-mc-q26"
+    ],
+    "basis": "Inference of Neanderthal and Denisovan interbreeding from DNA and fossil ranges; close MCQ on Denisovan range averages 88%."
+   },
+   "b": {
+    "id": "bio34a3-hev-3",
+    "p": 60,
+    "confidence": "high",
+    "evidence": [
+     "biology-2023-e1-q8a",
+     "biology-2023-e1-q8b"
+    ],
+    "basis": "Neanderthal DNA distribution MCQ; the matching explain items average 50% of marks, and the MCQ stem is a direct recall."
+   }
+  }
+ ]
+}

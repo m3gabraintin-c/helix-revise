@@ -1,0 +1,47 @@
+{
+ "items": [
+  {
+   "id": "physics12a3-epe-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7c"
+   ],
+   "basis": "Part (a) is a one-step efficiency calculation; part (b) needs a power subtraction and a minutes-to-seconds conversion before E = Pt. The cited 3-mark power-after-loss item (40% of marks) shares the multi-step power and energy demand but is Units 3&4, so it sets medium confidence. Judge a (65) underrates the two-step waste-energy part; judge b (50) underrates the easy efficiency part. Set at 60."
+  },
+  {
+   "id": "physics12a3-es-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "RCD trip condition is the live-neutral current imbalance. Three of four distractors are clearly wrong, but the 'live current above 10 A' option tests overload confusion. Judge b cited an electricity-area MCQ (51%) that is same area but a different skill, so medium is the cap. Judge a's low confidence is not needed because the area evidence exists. Set at 65, between the judges."
+  },
+  {
+   "id": "physics12a3-es-5",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The correct option lists the three factors (current, path, duration). The 'voltage only' distractor is a known misconception that pulls students away from it. Judge b's cited entry (physics-2020-mc-Q3) is about charged particles in magnetic fields, not shock danger, so it is not a valid match and confidence stays low with no evidence. Judge a (75) is a little high given the misconception; judge b (55) is low for a one-mark recall item. Set at 68."
+  },
+  {
+   "id": "vce-physics12-es-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "The correct option states the RCD principle directly and the distractors (fuse, neutral-to-earth, voltage lowering) are clearly different devices or ideas. The only close confusion is the fuse distractor. Judge b's electricity-area citation supports medium confidence, but it is a different skill, so the rating stays near the upper middle. Judge a (78) is slightly high for a recall item with a fuse distractor; judge b (60) is slightly low. Set at 70."
+  },
+  {
+   "id": "physics12a3-eca-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q9"
+   ],
+   "basis": "Selecting the time-free SUVAT form is a recall-and-select task. The v = u + at distractor is familiar and includes time, so it is a real trap. Judge b's citation (physics-2023-mc-Q2, Coulomb force scaling) is in a different area and skill, so it is not valid. The verified motion-area MCQ physics-2021-mc-Q9 (77%, equation-based projectile item) is same area and equation-selection demand, so medium is supported. Judge a (80) is slightly high with no evidence; judge b (60) underrates a standard formula. Set at 72."
+  }
+ ]
+}

@@ -1,0 +1,1150 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-003.json",
+ "items": [
+  {
+   "id": "methods12a3-cp-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Independence property tested with four plausible options; similar independence-condition item scored 30 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Two-step product of a probability and a conditional probability; only simple multiplication needed.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Conditional probability from a Venn-style count; a common error is dividing by the wrong total.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q17"
+   ],
+   "basis": "Same skill (two draws without replacement, matching colour) and same format as the 43% item; the 1/16 with-replacement distractor catches students who ignore the reduced pack. Judge B's 2017-q3 (83%) tests a different skill (two different colours), so it does not support the high-confidence anchor or the 60 rating.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-cp-20",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Recognising the independence definition from Pr(A given B) = Pr(A) is a short, direct step.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-21",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11",
+    "methods-2021-mc-q15",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Several chained steps (intersections, total probability, then a reverse conditional) with close distractors.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     28,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Complement and independence used together for a joint probability; two short steps.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-23",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Must compute a conditional probability and then compare it to the marginal to test independence.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-24",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q8"
+   ],
+   "basis": "Two independent draws with replacement and a product; routine.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-25",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Complement rule applied to a conditional probability; one step.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Two-branch total probability (law of total probability) with a 0.045 distractor for a common error.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Needs independence of A and B' before using the product or ratio; the closest verified item (complement plus independence, 39%) supports the lower side. Judge B's 60 is anchored on 2019-q11 (30%), a harder independence-condition item, which does not support 60. Direct use of independence is a single key step, so the rating sits between the two judges.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-cp-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q17",
+    "methods-2022-mc-q12"
+   ],
+   "basis": "Two-part written tree without replacement; part (b) needs the complementary case handled correctly.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-29",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Multiplication rule then Bayes-style division; three marks across two standard steps.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Total probability then reverse conditional with rounding to three decimals; a multi-step problem.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11",
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Working backwards from an independence condition with a complement; needs an algebraic step.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-32",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "A general proof of independence for complements; few Year 11 students write proofs fluently.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-33",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Three parts with a justification; part (c) needs the independence test once Pr(Physics) is found.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-34",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Union rule then conditional and an independence check; three short linked parts.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15",
+    "methods-2024-mc-q7"
+   ],
+   "basis": "Conditional probability from a dice sample space; outcomes must be listed carefully.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-36",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14",
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Exactly-one probability with independence; students often miss one of the two cases.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-37",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Several linked parts using total probability, then Bayes and an independence justification.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-cp-38",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q3",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Conditional probability with a complement in the conditioning event; two direct steps.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-ci-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Must compute a conditional probability and compare it to the marginal to decide independence.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Solving nC2 = 45 is a one-step quadratic or trial check, so the item is easier than the cited selection item (40%, multi-step probability of an exact composition). That 40% is a lower-demand reference, not a close match. Judge A's 70 has no statistic (low confidence); the nC2 notation and close distractors (9, 11, 12) pull the rating below 70.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-pc-6",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-7",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-8",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-9",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-11",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-14",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-15",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-16",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-17",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-19",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-20",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-21",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-24",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-25",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-26",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-27",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-28",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-29",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-31",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-32",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-33",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-34",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-35",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-36",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

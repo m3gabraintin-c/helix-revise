@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/009.json",
+ "items": [
+  {
+   "id": "abx-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common-sense stewardship option, obvious distractors.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "abx-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "1 mark but needs resistance-selection idea; many just say kill all bacteria.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-abx-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Well-known recall of Fleming.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-abx-2",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear correct option; distractors weak.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-abx-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall; MRSA known as resistant.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-abx-4",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Antibiotics do not work on viruses; widely known.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-abx-5",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs 6 doublings, 200x64; powers slip, 25600 is a plausible distractor.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-abx-6",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard natural selection explanation; marks lost for mutation or reproduction links.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-abx-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core practical description; control, even spread, incubation temp and clear zone often missed.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-abx-8",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Easy common suggestions.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dnm-1",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Preclinical first is well taught.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dnm-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall, clear option.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dnm-3",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very standard definition.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dnm-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Safety/side effects answer is common; some say efficacy.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-dnm-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Aspirin from willow is well known; digitalis distractor.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-dnm-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Digitalis from foxglove is a named spec fact, and the distractors (penicillin, aspirin, statin) are drugs students know with other uses, so recall is fairly reliable but not universal.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g10-dnm-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard peer-review purpose.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     87,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-dnm-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Large sample reliability, clear option.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-dnm-5",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious best answer.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-dnm-6",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two easy percentage calculations plus a simple conclusion; most Higher students get 2 to 3 marks, with some losing marks on the comparison statement.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g10-dnm-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four marks of recall; sequence and detail partially missed.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-dnm-8",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common ethics points, 1 mark each.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mab-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hybridoma is core triple content, and only 'plasma cells only' is a plausible distractor; the word 'only' and the detailed correct option give it away for most students.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "mab-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specificity is the key idea, obvious option.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mab-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pregnancy test known use.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mab-4",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs targeting plus drug attachment idea in one mark; vague answers fail.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-mab-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tumour cells fused; clear distractors.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-mab-2",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mouse injection step recall; absurd distractors.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-mab-3",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Correct option descriptive, others implausible.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-mab-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Targeting statement obvious.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-mab-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The three distractors are clearly false ('only viruses', 'cannot be specific', 'red blood cells only'), so the correct option is easy to pick by elimination even without recall.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g10-mab-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-step production recall, hybridoma and cloning details often vague.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-mab-7",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs antigen specificity and binding logic; partial marks typical.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-mab-8",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pregnancy test and diagnosis accessible; second use sometimes vague.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ncd-1",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trivial.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     96,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ncd-2",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cirrhosis vs communicable diseases.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ncd-3",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Formula recall; some confuse with mass/height.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ncd-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Squaring then dividing, calculator; minor slips.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-ncd-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard definition.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-ncd-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ionising radiation clear against others.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-ncd-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very well-known link to obesity, and the distractors are obviously wrong.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g10-ncd-4",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The correlation vs causation option is heavily signposted by the stem mentioning smoking; the alternatives are absolute or unsupported.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g10-ncd-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple waist ÷ hip division; the inverse 0.94 traps some students who divide the wrong way round.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g10-ncd-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four points, mix of known facts; mechanism detail lacking.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-ncd-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three marks needs economy and families points; generic answers partial.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g10-ncd-8",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lifestyle factors are easy marks; the genetic factor (an inherited allele or BRCA) is known by most Higher students but sometimes stated vaguely.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "tcv-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Statins lower cholesterol well known.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "tcv-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stent definition common.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "tcv-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious risk answer.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "tcv-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Compare question for 1 mark; needs both-sided comparison.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-tcv-1",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Warfarin anticoagulants vs statins confusion.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-tcv-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Side effects option obvious.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-tcv-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Animal source known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-tcv-4",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clotting on artificial surface; thin blood distractor tempting.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-tcv-5",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Transplant clear.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-tcv-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three marks, simple mechanism.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-tcv-7",
+   "p": 46,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four marks, specific valve comparisons less known; sometimes mixed up.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     42,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-tcv-8",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Donor shortage and risk of rejection typical answers.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pho-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core equation.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pho-2",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Endothermic definition known; 'releases heat' distractor.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

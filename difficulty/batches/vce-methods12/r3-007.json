@@ -1,0 +1,733 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a3-ad-25",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The gradient of the normal to y = x² at x = 1 is",
+   "options": [
+    "2",
+    "1/2",
+    "−1/2",
+    "−2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-26",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "Find the equation of the tangent to y = x³ − 2x at the point where x = 2. (3 marks)",
+   "model_answer": "dy/dx = 3x² − 2, so the gradient at x = 2 is 10 [1]. When x = 2, y = 8 − 4 = 4, so the point is (2, 4) [1]. y − 4 = 10(x − 2), so y = 10x − 16 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ad-27",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "Find the stationary points of f(x) = x³ − 6x² + 9x and determine their nature. (4 marks)",
+   "model_answer": "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3) [1]. Stationary at x = 1 and x = 3, with f(1) = 4 and f(3) = 0 [1]. f′ > 0 for x < 1, f′ < 0 for 1 < x < 3 and f′ > 0 for x > 3 [1]. So (1, 4) is a local maximum and (3, 0) is a local minimum [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-ad-28",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "Find the greatest and least values of f(x) = 2x³ − 3x² − 12x on the interval −2 ≤ x ≤ 3. (4 marks)",
+   "model_answer": "f′(x) = 6x² − 6x − 12 = 6(x − 2)(x + 1), so x = −1 and x = 2 are stationary points in the interval [1]. f(−1) = 7 and f(2) = −20 [1]. Endpoints: f(−2) = −4 and f(3) = −9 [1]. Greatest value is 7 (at x = −1) and least value is −20 (at x = 2) [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-ad-29",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "An open-topped box has a square base of side x cm and volume 32 cm³. Show that the surface area is S = x² + 128/x, then find the value of x that minimises S and the minimum surface area. (4 marks)",
+   "model_answer": "Height h = 32/x², so S = x² + 4xh = x² + 128/x [1]. S′ = 2x − 128/x² = 0 gives x³ = 64, so x = 4 [1]. S′ is negative for x < 4 and positive for x > 4, so this is a minimum [1]. S(4) = 16 + 32 = 48 cm² [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-ad-30",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "Find the equation of the normal to y = x² − 3x at the point where x = 1. (3 marks)",
+   "model_answer": "When x = 1, y = 1 − 3 = −2, so the point is (1, −2) [1]. dy/dx = 2x − 3 = −1 at x = 1, so the normal gradient is 1 [1]. y + 2 = 1(x − 1), so y = x − 3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ad-31",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "A particle moves along a line with displacement x(t) = 2t³ − 9t² + 12t metres, t ≥ 0 seconds. (a) Find the velocity and acceleration. (b) Find when the particle is at rest and its acceleration at those times. (4 marks)",
+   "model_answer": "(a) v(t) = 6t² − 18t + 12 [1] and a(t) = 12t − 18 [1]. (b) v = 6(t − 1)(t − 2) = 0, so at rest when t = 1 s and t = 2 s [1]. a(1) = −6 m s⁻² and a(2) = 6 m s⁻² [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-ad-32",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "The demand for a product is given by price p = 50 − 2q dollars when q units are sold, and the cost of producing q units is C = 10q + 100 dollars. Find the number of units that maximises profit and the maximum profit. (3 marks)",
+   "model_answer": "Revenue R = q(50 − 2q), so profit P = 50q − 2q² − 10q − 100 = 40q − 2q² − 100 [1]. P′ = 40 − 4q = 0 gives q = 10, a maximum as the parabola opens downward [1]. P(10) = 400 − 200 − 100 = $100 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ad-33",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "Show that f(x) = x³ + 3x has no stationary points, and state what this means about the function. (2 marks)",
+   "model_answer": "f′(x) = 3x² + 3 ≥ 3 > 0 for all x, so f′(x) = 0 has no solution [1]. Hence the function is strictly increasing for all x [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-ad-34",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "Show that f(x) = x³ − 3x² + 3x has a stationary point of inflection at x = 1 and find its coordinates. (3 marks)",
+   "model_answer": "f′(x) = 3x² − 6x + 3 = 3(x − 1)², which is zero only at x = 1 [1]. f′(x) ≥ 0 on both sides of x = 1, so the gradient does not change sign and the point is a stationary point of inflection, not a maximum or minimum [1]. f(1) = 1 − 3 + 3 = 1, so the point is (1, 1) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ad-35",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "A ball is thrown upward so that its height is h(t) = 30t − 5t² metres after t seconds. The maximum height reached is",
+   "options": [
+    "45 m",
+    "90 m",
+    "30 m",
+    "60 m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-36",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The volume of a cube of side s cm is V = s³. The rate of change of V with respect to s when s = 3 is",
+   "options": [
+    "9 cm³ per cm",
+    "27 cm³ per cm",
+    "18 cm³ per cm",
+    "81 cm³ per cm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-37",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "A rectangular pen has an area of 36 m² and side lengths x m and 36/x m. Show that the perimeter is P = 2x + 72/x, then find the value of x that minimises P and the minimum perimeter. (3 marks)",
+   "model_answer": "P = 2(x + 36/x) = 2x + 72/x [1]; P′ = 2 − 72/x² = 0 gives x² = 36, so x = 6 m [1]; minimum perimeter P = 12 + 12 = 24 m [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ad-38",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "The temperature in a greenhouse is T(t) = −t² + 8t + 5 °C, t hours after 6 am, for 0 ≤ t ≤ 8. Find the maximum temperature and when it occurs. (3 marks)",
+   "model_answer": "T′(t) = −2t + 8 = 0 gives t = 4 [1]; T(4) = −16 + 32 + 5 = 21 [1]; endpoints T(0) = T(8) = 5, so the maximum is 21 °C at 10 am [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-ad-c1",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "An open box is made from a 12 cm × 12 cm sheet by cutting squares of side x cm from each corner and folding up the sides. Find the maximum volume.",
+   "model_answer": "128 cm³, when x = 2",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-1",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "The antiderivative of 6x² − 4x + 1 is",
+   "options": [
+    "12x − 4 + c",
+    "2x³ − 2x² + x + c",
+    "2x³ − 2x² + x",
+    "6x³ − 4x² + x + c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-2",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "If f′(x) = 4x − 3 and f(1) = 5, then f(2) equals",
+   "options": [
+    "8",
+    "2",
+    "5",
+    "6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-3",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "∫ x⁵ dx equals",
+   "options": [
+    "5x⁴ + c",
+    "x⁶/5 + c",
+    "x⁶/6 + c",
+    "x⁶ + c"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-4",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "A curve has gradient function dy/dx = 3x² − 2 and passes through (1, 4). The y-intercept of the curve is",
+   "options": [
+    "3",
+    "−5",
+    "5",
+    "4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-5",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT an antiderivative of f(x) = 2x?",
+   "options": [
+    "x²",
+    "x² + 7",
+    "x² − 3",
+    "2x²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-6",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "Find f(x) given that f′(x) = 3x² − 4x + 2 and f(2) = 9. (3 marks)",
+   "model_answer": "f(x) = x³ − 2x² + 2x + c (1 mark); f(2) = 8 − 8 + 4 + c = 9 (1 mark); c = 5, so f(x) = x³ − 2x² + 2x + 5 (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-an-7",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "A particle moves along a straight line with velocity v(t) = 6t − 12 m s⁻¹ and starts at x(0) = 5 m. Find an expression for its position x(t) and its position when t = 3. (3 marks)",
+   "model_answer": "x(t) = 3t² − 12t + c (1 mark); x(0) = 5 gives c = 5, so x(t) = 3t² − 12t + 5 (1 mark); x(3) = 27 − 36 + 5 = −4 m (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-an-8",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "A curve has gradient function dy/dx = 2x + a and a stationary point at (2, −1). Find a and the equation of the curve. (4 marks)",
+   "model_answer": "Stationary at x = 2: 4 + a = 0, so a = −4 (1 mark); dy/dx = 2x − 4, so y = x² − 4x + c (1 mark); at (2, −1): 4 − 8 + c = −1, so c = 3 (1 mark); y = x² − 4x + 3 (1 mark).",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-an-9",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "∫ 7 dx equals",
+   "options": [
+    "7x + c",
+    "7 + c",
+    "7x² + c",
+    "0 + c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-10",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "∫ x⁻² dx equals",
+   "options": [
+    "1/x + c",
+    "−1/x + c",
+    "−2/x³ + c",
+    "−x⁻³ + c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-11",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "∫ √x dx equals",
+   "options": [
+    "1/(2√x) + c",
+    "(3/2)x^(3/2) + c",
+    "(2/3)x^(3/2) + c",
+    "(2/3)x^(1/2) + c"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-12",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "∫ (x + 1/x²) dx, for x ≠ 0, equals",
+   "options": [
+    "x²/2 − 1/x + c",
+    "x²/2 + 1/x + c",
+    "x² − 1/x + c",
+    "x²/2 − 2/x³ + c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-13",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "F(x) = x³ − 5x + 2 is an antiderivative of f(x). Then f(x) equals",
+   "options": [
+    "x⁴/4 − 5x²/2 + 2x",
+    "3x² − 5",
+    "3x² − 5x",
+    "x³ − 5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-14",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "∫ (x + 3)(x − 1) dx equals",
+   "options": [
+    "(x²/2 + 3x)(x²/2 − x) + c",
+    "x³/3 + 2x² − 3x + c",
+    "x³/3 + x² − 3x + c",
+    "x³ + x² − 3x + c"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-15",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "Why must a constant c be included when finding an antiderivative?",
+   "options": [
+    "It makes the antiderivative larger than the original function",
+    "Integration always adds one to the power, which creates a constant",
+    "The constant always equals f(0)",
+    "The derivative of a constant is zero, so many functions share the same derivative"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-16",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "If f′(x) = 6x² − 2 and f(0) = 3, then f(2) equals",
+   "options": [
+    "15",
+    "12",
+    "19",
+    "13"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-17",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "A curve has gradient function dy/dx = 4x − 6 and passes through (0, 1). The minimum value of y is",
+   "options": [
+    "1.5",
+    "−3.5",
+    "−5",
+    "−3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-18",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "A particle has velocity v(t) = 3t² − 4 m s⁻¹ and position x(0) = 2 m. Its position at t = 2 s is",
+   "options": [
+    "−2 m",
+    "4 m",
+    "2 m",
+    "10 m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-19",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "A curve has gradient function dy/dx = 3x² and passes through (2, 10). Its equation is",
+   "options": [
+    "y = x³ + 2",
+    "y = x³ + 10",
+    "y = x³ − 2",
+    "y = 6x − 2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-20",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "∫ 4x⁻³ dx equals",
+   "options": [
+    "−12/x⁴ + c",
+    "−2/x² + c",
+    "2/x² + c",
+    "4/x² + c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-21",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "∫ (x⁴ − 2x²)/x dx, for x ≠ 0, equals",
+   "options": [
+    "x⁵/5 − 2x³/3 + c",
+    "x⁴/4 − 2x² + c",
+    "x⁴/4 − x² + c",
+    "x³/3 − 2x² + c"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-22",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "A curve has gradient function dy/dx = 6 − 2x and passes through (0, 2). The maximum value of y is",
+   "options": [
+    "2",
+    "9",
+    "3",
+    "11"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-23",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "A particle has constant acceleration a = 6 m s⁻² and initial velocity v(0) = −4 m s⁻¹. Its velocity at t = 3 s is",
+   "options": [
+    "18 m s⁻¹",
+    "14 m s⁻¹",
+    "10 m s⁻¹",
+    "22 m s⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-24",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "Find ∫ (4x³ − 6x + 5) dx. (2 marks)",
+   "model_answer": "Integrate term by term: x⁴ − 3x² + 5x [1]; add the constant of integration, so the answer is x⁴ − 3x² + 5x + c [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-an-25",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "Given that f′(x) = x² − 6x + 5 and f(0) = 2, find f(x) and hence f(3). (3 marks)",
+   "model_answer": "f(x) = x³/3 − 3x² + 5x + c [1]; f(0) = 2 gives c = 2, so f(x) = x³/3 − 3x² + 5x + 2 [1]; f(3) = 9 − 27 + 15 + 2 = −1 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-an-26",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "A curve has gradient function dy/dx = 3x² − 12 and passes through (2, −10). Find the equation of the curve and its y-intercept. (3 marks)",
+   "model_answer": "y = x³ − 12x + c [1]; at (2, −10): 8 − 24 + c = −10, so c = 6 and y = x³ − 12x + 6 [1]; the y-intercept is 6 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-an-27",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "A ball is thrown upwards from a height of 2 m with velocity v(t) = 10 − 10t m s⁻¹, where t is in seconds. Find its height h(t), the time at which it reaches its greatest height, and that greatest height. (4 marks)",
+   "model_answer": "h(t) = 10t − 5t² + c [1]; h(0) = 2 gives h(t) = 10t − 5t² + 2 [1]; greatest height when v = 0, so t = 1 s [1]; h(1) = 10 − 5 + 2 = 7 m [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-an-28",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "Give two different antiderivatives of f(x) = 4x and explain why more than one exists. (2 marks)",
+   "model_answer": "For example 2x² and 2x² + 5 (any two functions of the form 2x² + c) [1]; the derivative of a constant is zero, so any constant can be added to an antiderivative without changing its derivative [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-an-29",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "A curve with x > 0 has gradient function dy/dx = 2/x² + 3 and passes through (1, 4). Find the equation of the curve. (3 marks)",
+   "model_answer": "Write 2/x² as 2x⁻², so y = −2x⁻¹ + 3x + c [1]; at (1, 4): −2 + 3 + c = 4, so c = 3 [1]; y = 3x − 2/x + 3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-an-30",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "Find ∫ (x² − 4)/(x + 2) dx, for x ≠ −2. (3 marks)",
+   "model_answer": "Factorise the numerator: x² − 4 = (x − 2)(x + 2) [1]; cancel to get x − 2 [1]; integrate to get x²/2 − 2x + c [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-an-31",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "A curve has gradient function dy/dx = kx, where k is a constant. The curve passes through (0, 1) and (2, 9). Find k and the equation of the curve. (4 marks)",
+   "model_answer": "y = kx²/2 + c [1]; the point (0, 1) gives c = 1 [1]; the point (2, 9) gives 2k + 1 = 9, so k = 4 [1]; y = 2x² + 1 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-an-32",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "A particle has acceleration a(t) = 6t − 2 m s⁻², initial velocity 1 m s⁻¹ and initial position 0 m. Find its position when t = 2 s. (3 marks)",
+   "model_answer": "v(t) = 3t² − 2t + c and v(0) = 1 gives v(t) = 3t² − 2t + 1 [1]; x(t) = t³ − t² + t + c with x(0) = 0 giving x(t) = t³ − t² + t [1]; x(2) = 8 − 4 + 2 = 6 m [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-an-33",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "Explain how differentiation can be used to check that F(x) = x⁴/2 − 3x² + 7x is an antiderivative of f(x) = 2x³ − 6x + 7. (2 marks)",
+   "model_answer": "Differentiate F: F′(x) = 2x³ − 6x + 7 [1]; since F′(x) = f(x), F is an antiderivative of f [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-an-34",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "∫ (2x³ − 3x) dx equals",
+   "options": [
+    "6x² − 3 + c",
+    "2x⁴ − 3x² + c",
+    "x⁴/2 − 3x²/2 + c",
+    "x⁴/2 − 3x² + c"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-35",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "A curve has gradient function dy/dx = 8x³ and passes through (0, 5). The value of y when x = 1 is",
+   "options": [
+    "7",
+    "2",
+    "13",
+    "8"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-36",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "mcq",
+   "prompt": "A cyclist has velocity v(t) = 4t − 1 m s⁻¹ and starts at x(0) = 0 m. Her position at t = 3 s is",
+   "options": [
+    "11 m",
+    "9 m",
+    "18 m",
+    "15 m"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-an-37",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "Given that f′(x) = 9x² − 4x + 1 and f(−1) = 2, find f(x). (3 marks)",
+   "model_answer": "f(x) = 3x³ − 2x² + x + c [1]; f(−1) = −3 − 2 − 1 + c = 2 [1]; c = 8, so f(x) = 3x³ − 2x² + x + 8 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-an-38",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "The rate of change of the volume of water in a tank is dV/dt = 6t − 0.3t² litres per minute, and V(0) = 50 litres. Find V(t) and the volume at t = 10. (3 marks)",
+   "model_answer": "V(t) = 3t² − 0.1t³ + c [1]; V(0) = 50 gives c = 50, so V(t) = 3t² − 0.1t³ + 50 [1]; V(10) = 300 − 100 + 50 = 250 litres [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-an-c1",
+   "topic": "Introductory calculus",
+   "subtopic": "Antidifferentiation",
+   "type": "written",
+   "prompt": "Given f′(x) = 3x² − 4x + 1 and f(1) = 5, find f(x).",
+   "model_answer": "f(x) = x³ − 2x² + x + 5",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "For which values of k does kx² + 4x + k = 0 have two distinct real solutions?",
+   "options": [
+    "−2 < k < 2, k ≠ 0",
+    "k > 2",
+    "−2 ≤ k ≤ 2",
+    "k < −2 or k > 2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Solve 2^(2x) − 5 × 2^x + 4 = 0.",
+   "model_answer": "x = 0 or x = 2",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "If f(x) = x³ + 1, then f⁻¹(9) equals:",
+   "options": [
+    "730",
+    "1/730",
+    "∛8 + 1",
+    "2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "The maximum value of y = 2 − 3cos(x) is:",
+   "options": [
+    "2",
+    "−1",
+    "3",
+    "5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Two dice are rolled. Given that at least one die shows a 3, the probability that the sum is 7 is:",
+   "options": [
+    "2/11",
+    "1/6",
+    "1/18",
+    "2/36"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "How many different arrangements are there of the letters of PAPER?",
+   "options": [
+    "120",
+    "60",
+    "24",
+    "30"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

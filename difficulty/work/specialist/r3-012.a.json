@@ -1,0 +1,526 @@
+{
+ "items": [
+  {
+   "id": "specialist-7-4-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Two-step differentiation of a position vector plus a magnitude; the velocity-from-position entry scored 50%."
+  },
+  {
+   "id": "specialist-7-4-20",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1biii"
+   ],
+   "basis": "Constant helix speed then distance; the acceleration-magnitude-from-position entry scored 55%."
+  },
+  {
+   "id": "specialist-7-4-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1c"
+   ],
+   "basis": "Vertical kinematics from vector form: solve v=0 then substitute; the instant-property entry scored 70%."
+  },
+  {
+   "id": "specialist-7-4-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Two integrations with initial conditions plus a path description, well beyond the 50% velocity-from-position entry."
+  },
+  {
+   "id": "specialist-7-4-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-4"
+   ],
+   "basis": "Eliminate the parameter and state the domain; the domain restriction is often missed, and the component-equating entry scored 73%."
+  },
+  {
+   "id": "specialist-7-4-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b"
+   ],
+   "basis": "Set v·a to zero and solve; short but needs the perpendicularity condition, and the scalar-product entry scored 75%."
+  },
+  {
+   "id": "specialist-7-4-25",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-4b"
+   ],
+   "basis": "Non-collision argument by separate times plus a distance at t=2; the show-no-collision entry scored 80% on 2 marks."
+  },
+  {
+   "id": "specialist-7-4-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1biii"
+   ],
+   "basis": "MCQ magnitude of acceleration from a circular position vector; the related acceleration-from-position entry scored 55%."
+  },
+  {
+   "id": "specialist-8-1-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Linear expectation of one transformed variable; the related sum-of-normals entry scored 85%."
+  },
+  {
+   "id": "specialist-8-1-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Variance scaling squares the coefficient; the distractor 12 traps students who miss the square; the scaled-sum entry scored 70%."
+  },
+  {
+   "id": "specialist-8-1-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Standard deviation scales by |-2|; sign distractor; the scaled-variance entry scored 70%."
+  },
+  {
+   "id": "specialist-8-1-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Variances add for X-Y; the common error of adding or subtracting SDs is the main trap; the related entry scored 85%."
+  },
+  {
+   "id": "specialist-8-1-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Expectation of a linear combination of two means; simple, related entry scored 85%."
+  },
+  {
+   "id": "specialist-8-1-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Variance of 4X-Y needs squaring and adding; subtraction trap; the scaled-variance entry scored 70%."
+  },
+  {
+   "id": "specialist-8-1-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "SD of a five-term sum is sqrt(20); adding SDs is a common error, flagged in the related entry."
+  },
+  {
+   "id": "specialist-8-1-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Conceptual contrast between Var(X1+X2) and Var(2X1); several plausible distractors."
+  },
+  {
+   "id": "specialist-8-1-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "SD of a six-apple total is 10*sqrt(6), not 60; the related sum-of-normals entry scored 85%."
+  },
+  {
+   "id": "specialist-8-1-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Normal sum with variances added to give N(700, 5^2); adding SDs gives 7; related entry scored 85%."
+  },
+  {
+   "id": "specialist-8-1-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Difference of independent normals then a tail probability; the related probability entry scored 45%."
+  },
+  {
+   "id": "specialist-8-1-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Distribution of a linear combination of normals; the variance must use squared coefficients; related entry 85%."
+  },
+  {
+   "id": "specialist-8-1-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Solve for a negative coefficient from a scaled variance; square root and sign choice; related entry 70%."
+  },
+  {
+   "id": "specialist-8-1-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "SD of a 40-car total needs sqrt(40) scaling; distractors include 200 and 31.6; related entry 85%."
+  },
+  {
+   "id": "specialist-8-1-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Variance of a two-dice sum is doubled, not scaled by 4; the scaled-variance entry scored 70%."
+  },
+  {
+   "id": "specialist-8-1-16",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Sum of two normals then a tail probability; the related probability entry scored 45%."
+  },
+  {
+   "id": "specialist-8-1-17",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Difference of normals with the sign flipped for the probability; the related probability entry scored 45%."
+  },
+  {
+   "id": "specialist-8-1-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Recognising which result needs independence is conceptual; the related sum-of-normals entry is the nearest skill."
+  },
+  {
+   "id": "specialist-8-1-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Mean and SD of a linear transform, where the SD takes the absolute value of the coefficient; related entry 85%."
+  },
+  {
+   "id": "specialist-8-1-20",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a",
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Sum of independent normals then a probability; combines the sum entry (85%) and the probability entry (45%)."
+  },
+  {
+   "id": "specialist-8-1-21",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Written justification that variances add for X-Y; examiner notes flag weak reasoning on variance sign."
+  },
+  {
+   "id": "specialist-8-1-22",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Mean and SD of a sum of independent normals (eight bars plus a box); same skill and format as the related 85% entry."
+  },
+  {
+   "id": "specialist-8-1-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Probability for A-2B after scaling and combining variances; the related probability entry scored 45%."
+  },
+  {
+   "id": "specialist-8-1-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Variance from E(X^2) then scaling by 9; two steps; the scaled-variance entry scored 70%."
+  },
+  {
+   "id": "specialist-8-1-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Total time normal with SD from four variances, then a probability; the related probability entry scored 45%."
+  },
+  {
+   "id": "specialist-8-1-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Probability for a two-variable linear combination to four decimal places; the related probability entry scored 45%."
+  },
+  {
+   "id": "specialist-8-2-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "SD of the sample mean is sigma/sqrt(n); the related entry shows students confusing the sampling distribution."
+  },
+  {
+   "id": "specialist-8-2-2",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "Expected value of the sample mean equals mu; trivial, within the same sampling-distribution area."
+  },
+  {
+   "id": "specialist-8-2-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual CLT statement with close distractors; no pack statistic on CLT wording."
+  },
+  {
+   "id": "specialist-8-2-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Factor-of-four scaling to halve an SD; no pack statistic matches this skill."
+  },
+  {
+   "id": "specialist-8-2-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising exact normality when the population is normal; no pack statistic."
+  },
+  {
+   "id": "specialist-8-2-6",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Upper-tail probability for a sample mean with normal population; same skill as the related entry (45%)."
+  },
+  {
+   "id": "specialist-8-2-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Lower-tail probability for a sample mean; same skill as the related entry (45%)."
+  },
+  {
+   "id": "specialist-8-2-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6d"
+   ],
+   "basis": "Smallest n for a precision target via sigma/sqrt(n); the related sample-size entry scored 37%."
+  },
+  {
+   "id": "specialist-8-2-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual identification of a population parameter; no pack statistic."
+  },
+  {
+   "id": "specialist-8-2-10",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "Variance of the sample mean sigma^2/n; the related sampling-distribution entry shows variance-versus-SD confusion."
+  },
+  {
+   "id": "specialist-8-2-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "Distribution of the sample mean with SD 8/sqrt(16); related sampling-distribution entry 45%."
+  },
+  {
+   "id": "specialist-8-2-12",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Upper-tail probability for a sample mean with SD 2; same skill as the related entry (45%)."
+  },
+  {
+   "id": "specialist-8-2-13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing a sample size for approximate normality with skewed data; no pack statistic."
+  },
+  {
+   "id": "specialist-8-2-14",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual effect of n on the sampling distribution; no pack statistic."
+  },
+  {
+   "id": "specialist-8-2-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Sampling distribution of a sum, SD = sigma*sqrt(n); related entry shows variance-versus-SD errors."
+  },
+  {
+   "id": "specialist-8-2-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "Approximate probability for a non-normal sample mean using the CLT; related sample-mean entry 45%."
+  },
+  {
+   "id": "specialist-8-2-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "SD of a die mean score is sigma/sqrt(n); related sample-mean entry 45%."
+  },
+  {
+   "id": "specialist-8-2-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "Central 95% interval for sample means needs sigma/sqrt(n) then z; related entry 45%."
+  },
+  {
+   "id": "specialist-8-2-19",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written recall of the sampling distribution definition; no pack statistic."
+  },
+  {
+   "id": "specialist-8-2-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Interval probability for a sample mean with SD 1; the related written entry scored 45%."
+  },
+  {
+   "id": "specialist-8-2-21",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written CLT explanation; no pack statistic on explanations."
+  },
+  {
+   "id": "specialist-8-2-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6c",
+    "specialist-2017-e2-6d"
+   ],
+   "basis": "Smallest n for a strict SD bound; related sample-size entries scored 30% and 37%."
+  },
+  {
+   "id": "specialist-8-2-23",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Lower-tail probability for a sample mean; same skill as the related entry (45%)."
+  },
+  {
+   "id": "specialist-8-2-24",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguishing sigma, sigma/sqrt(n) and s; conceptual definitions, no pack statistic."
+  },
+  {
+   "id": "specialist-8-2-25",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inverting sigma/sqrt(n) to find sigma; short algebra, no pack statistic."
+  },
+  {
+   "id": "specialist-8-2-c1",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Upper-tail probability for a sample mean of 25 with sigma 10; same skill as the related entry (45%)."
+  }
+ ]
+}

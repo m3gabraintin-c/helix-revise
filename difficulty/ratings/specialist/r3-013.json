@@ -1,0 +1,1206 @@
+{
+ "batch": "difficulty/batches/specialist/r3-013.json",
+ "items": [
+  {
+   "id": "specialist-8-3-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6g",
+    "specialist-2023-e2-6a"
+   ],
+   "basis": "Two-step known-sigma interval with SE = 10/10 and z = 1.96; CI calculations score about 50-80% in verified written items.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-2",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the 99% z-value; 2.326 is a one-tailed near-miss distractor.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-3",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repeated-sample meaning of confidence; the 'probability' misreading is a common trap.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-4",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Width scales with 1/sqrt(n), so quadrupling n halves it; 'quartered' is a common slip.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-5",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that higher confidence level gives a wider interval.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-6",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6a"
+   ],
+   "basis": "Sample mean is the midpoint (26); 1.8 and 3.6 are half-width and full-width traps.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-4",
+    "specialist-2018-e2-6g"
+   ],
+   "basis": "Back-solving sigma from the margin with z = 1.96 and sqrt(36); 10.80 is a multiplication trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6d",
+    "specialist-2023-e2-6c"
+   ],
+   "basis": "Sample-size calculation with rounding up to 139; 138 is the rounding trap and sample-size parts score low.",
+   "judges": {
+    "a": [
+     35,
+     "high"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6d",
+    "specialist-2019-e2-6e",
+    "specialist-2023-e2-6eii"
+   ],
+   "basis": "Interval excludes 50 so reject the claim at 5%; students often read it as supporting the claim.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-10",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the 90% z-value 1.645; 1.282 is the one-tailed trap.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-11",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-4",
+    "specialist-2023-e2-6a"
+   ],
+   "basis": "Sample-based interval with s/sqrt(225) and z = 1.96; distractors come from using s directly or a 99% z.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-12",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that increasing sample size narrows the interval.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-13",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Expect 19 of 20 intervals to contain mu; 20 is the common error.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-14",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6g",
+    "specialist-2023-e2-6a"
+   ],
+   "basis": "Width 2 x 1.96 x 8/sqrt(64) = 3.92; forgetting the square root gives the 7.84 trap.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-4",
+    "specialist-2023-e2-6a"
+   ],
+   "basis": "Recall of the large-sample interval with s/sqrt(n); s/n and sqrt(s/n) are plausible distractors.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-16",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6g"
+   ],
+   "basis": "Must back out sigma from the 95% interval, then recompute the 99% margin; several multi-step traps.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-17",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Margin of error is half the interval width (0.7); 1.4 is the full-width trap.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-18",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lower confidence gives a narrower interval with the same centre; 'wider' reverses the idea.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-19",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-6a"
+   ],
+   "basis": "Tie-break: judge a upheld. Same skill (calculate a CI), same format, 1 mark, as 2023 Q6a at 80% (mean 0.8/1). Judge b's 62 relies on a 50% 2017 item that is not among its cited eids, and the 2017 Exam 2 item in the pack scores 30%. Small discount for the s/sqrt(n) step and the two-decimal rounding.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-8-3-20",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interpreting an interval in context needs precise wording; examiners often note loose conclusions.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-21",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e2-6d",
+    "specialist-2023-e2-6c"
+   ],
+   "basis": "Sample size for 99% margin 0.5 with sigma = 4 requires z = 2.576, rounding up to 425; sample-size parts score 30-37%.",
+   "judges": {
+    "a": [
+     30,
+     "high"
+    ],
+    "b": [
+     30,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-22",
+   "p": 46,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain that mu is fixed and the interval is random; a conceptual written answer with no close verified match.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     48,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-4",
+    "specialist-2018-e2-6g"
+   ],
+   "basis": "Mean is the midpoint (14.0) and sigma must be backed out from the margin with z = 1.96 and n = 100.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6e",
+    "specialist-2019-e2-6e",
+    "specialist-2023-e2-6eii"
+   ],
+   "basis": "The 99% interval excludes 500, so comment on the claim at 1%; conclusions not tied to the test often lose marks.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-25",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three factors (confidence level, sigma, n) and the halving effect of quadrupling n; no close verified match.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-3-c1",
+   "p": 32,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e2-6d",
+    "specialist-2023-e2-6c"
+   ],
+   "basis": "Same sample-size calculation as 8-3-8 in written form (n >= 138.3, so 139).",
+   "judges": {
+    "a": [
+     30,
+     "high"
+    ],
+    "b": [
+     35,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6a",
+    "specialist-2019-e2-6c",
+    "specialist-2023-e2-6d"
+   ],
+   "basis": "One-tailed lower alternative for underfilling; the verified one-tailed hypothesis items score about 70%.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that a Type I error rejects a true H0.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-3",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that a Type II error fails to reject a false H0; easily confused with Type I.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-4",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6c",
+    "specialist-2023-e2-6ei"
+   ],
+   "basis": "Definition of the p-value as a conditional probability; 'probability H0 is true' is a common misconception.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6eii"
+   ],
+   "basis": "p = 0.03 < 0.05 so reject H0; a direct comparison.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-6",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6ei",
+    "specialist-2023-e2-6eii"
+   ],
+   "basis": "Only alpha = 0.05 exceeds p = 0.03; 0.025 is the near-miss trap.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6e",
+    "specialist-2019-e2-6d",
+    "specialist-2023-e2-6ei"
+   ],
+   "basis": "z = (83 - 80)/(12/6) = 1.5; a short calculation, with 9 as the sqrt(n) slip.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6ei"
+   ],
+   "basis": "Tie-break: closer to judge b. Single-step upper-tail p-value with the normal CDF; 2023 Q6ei (find a p-value, written) scored 80%. Medium only because the format is MCQ, not written. The 0.9332 and 0.1336 distractors pull it down, so not higher.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-8-4-9",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6ei"
+   ],
+   "basis": "Two-tailed p-value 2 x 0.0228 = 0.0455; the one-tailed 0.0228 is the trap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-10",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Probability of a Type I error equals the significance level, 0.05.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-11",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lower alpha reduces Type I but raises Type II; 'both decrease' is the common error.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-12",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6f"
+   ],
+   "basis": "Tie-break: between the judges, leaning a. Direct recall of the upper-tail 5% critical z of 1.645, MCQ. 2023 Q6f (critical value of a sample mean, written, multi-step) scored 60%, which is a harder skill than this recall. Pulled down by the salient 1.96 two-tailed trap and 0.05 distractor.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-8-4-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6e",
+    "specialist-2023-e2-6f"
+   ],
+   "basis": "Critical sample mean 40 + 1.645 x 1 = 41.645, a multi-step calculation; 1.96 gives the distractor.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-14",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6c",
+    "specialist-2023-e2-6d"
+   ],
+   "basis": "'Differs from' gives a two-tailed alternative; one-tailed hypotheses are a common error.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6e",
+    "specialist-2018-e2-6d"
+   ],
+   "basis": "Failing to reject means insufficient evidence for H1; 'H0 proven true' is the common error.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-16",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6g"
+   ],
+   "basis": "Type II error in context means concluding the bottles are correctly filled when they are underfilled.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6d",
+    "specialist-2023-e2-6ei"
+   ],
+   "basis": "z = (496 - 500)/(10/5) = -2 with lower-tailed p = 0.0228; the two-tailed 0.0455 is the trap.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-18",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Larger n reduces Type II error at fixed alpha; the Type I part is a distractor.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-19",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6e",
+    "specialist-2023-e2-6ei",
+    "specialist-2023-e2-6eii"
+   ],
+   "basis": "z = -2 gives p = 0.0228 < 0.05, so reject H0; full test needs hypotheses, statistic and conclusion.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-20",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e2-6d",
+    "specialist-2019-e2-6e",
+    "specialist-2023-e2-6ei",
+    "specialist-2023-e2-6eii"
+   ],
+   "basis": "Two-tailed p-value with z = 2 gives 0.0455; conclusions at 5% and 1% need correct wording.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-21",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of the p-value as a probability assuming H0; loose definitions are common.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6g"
+   ],
+   "basis": "Context-specific Type I and II descriptions; wording is often generic.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-23",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-6e",
+    "specialist-2023-e2-6f"
+   ],
+   "basis": "Left-tailed critical value 60 - 1.645 x 1 = 58.36; same skill as verified critical-value items at 50-60%.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-24",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain that rejecting H0 at 5% is equivalent to mu0 lying outside the 95% interval; a conceptual link.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-25",
+   "p": 32,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-6g"
+   ],
+   "basis": "Critical x-bar 53.29 then P(Xbar < 53.29 | mu = 55) = 0.196; a multi-step Type II calculation like the verified item at 40%.",
+   "judges": {
+    "a": [
+     28,
+     "high"
+    ],
+    "b": [
+     35,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-4-c1",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Type II definition, a near-duplicate of 8-4-3.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-challenge-1",
+   "p": 21,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4b",
+    "specialist-2017-e2-4f",
+    "specialist-2019-e2-2d",
+    "specialist-2023-e2-2b"
+   ],
+   "basis": "Solving conj(z) = z^2 needs z = 0 and the cube roots of unity; the complete solution set is rarely found, similar to verified complex-root items at 30-60%.",
+   "judges": {
+    "a": [
+     20,
+     "medium"
+    ],
+    "b": [
+     22,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-challenge-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-2",
+    "specialist-2017-e2-2dii",
+    "specialist-2023-e1-5"
+   ],
+   "basis": "Tie-break: midpoint of the judges. Definite integral of sin^3 needs a reduction (sin^2 = 1 - cos^2) and a substitution, two steps. No close verified match: 2017 partial fractions 47.5%, 2017 mechanics time integral 30%, 2023 by-parts integral 67%. Calculus base rate for MCQ is 56.8 to 61.0. Judge a's 45 and judge b's 60 both sit on evidence for different skills.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-challenge-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2e",
+    "specialist-2020-e2-1d"
+   ],
+   "basis": "Distance needs the integral of |v| with roots at t = 1 and 3, giving 8; the net-displacement trap gives 0.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-challenge-4",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-4b",
+    "specialist-2019-e1-4"
+   ],
+   "basis": "Non-parallel direction vectors, then solve and check the third component to conclude skew; unchecked solutions give a false intersection.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-challenge-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a",
+    "specialist-2018-e1-2b",
+    "specialist-2023-e2-2b",
+    "specialist-2023-e2-2c"
+   ],
+   "basis": "Sixth roots of unity with one (60 degrees) in the open first quadrant; plotting them gives the count.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-challenge-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b",
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Separate variables, apply y(0) = 1 to get y = 1/(1 - x), then state the interval (-inf, 1); the interval step is often missed.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-challenge-7",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6c",
+    "specialist-2023-e2-6ei"
+   ],
+   "basis": "Two-tailed p = 2 x (1 - Phi(1.8)) = 0.072; the one-tailed 0.036 is the trap.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-challenge-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Tie-break: judge b upheld. Needs tan^2 = sec^2 - 1 and then integration, two steps with a sign trap (1 + pi/4 and pi/4 are distractors). 2020 Q7b (routine definite integrals incl. inverse tangent, 3 marks) scored 70%, the closest same-area match. Judge a's 35 leans on 2017 items for different skills (partial fractions, mechanics time integral).",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

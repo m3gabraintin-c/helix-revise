@@ -1,0 +1,536 @@
+{
+ "items": [
+  {
+   "id": "bio34a1-edm-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10b"
+   ],
+   "basis": "Explain-why on restriction enzyme defence and methylation is an unfamiliar mechanism; the related genetic-technology explain item averaged 15 percent."
+  },
+  {
+   "id": "bio34a1-edm-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Two-step probability calculation plus explanation; the one-step data calculation in the pack averaged 80 percent."
+  },
+  {
+   "id": "vce-bio34-edm-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q6"
+   ],
+   "basis": "Directional cloning with two enzymes; the restriction-enzyme cutting MCQ averaged 79 percent and the sticky-end distractor lowers it."
+  },
+  {
+   "id": "bio34a1-cas-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Recall of CRISPR's bacterial defence role; a defence-function MCQ averaged 79 percent."
+  },
+  {
+   "id": "bio34a1-cas-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "sgRNA base-pairing role; the written CRISPR item averaged about 43 percent of marks, while this MCQ has clear distractors."
+  },
+  {
+   "id": "bio34a1-cas-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "PAM term recall in the same CRISPR topic; the distractors are obviously off-topic."
+  },
+  {
+   "id": "bio34a1-cas-4",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "NHEJ outcome needs frameshift reasoning; the CRISPR topic averaged about 43 percent on written items."
+  },
+  {
+   "id": "bio34a1-cas-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "Scenario that requires applying the PAM requirement to a novel case, with a plausible 'cannot repair' distractor."
+  },
+  {
+   "id": "bio34a1-cas-6",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Describing the multi-step spacer-acquisition process for 3 marks; the outline-steps item averaged 40 percent."
+  },
+  {
+   "id": "bio34a1-cas-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "Explaining template-directed repair to insert a corrected sequence; the CRISPR item averaged about 43 percent."
+  },
+  {
+   "id": "bio34a1-cas-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "One advantage and one ethical concern are two single points; the 4-mark GM social item averaged 50 percent."
+  },
+  {
+   "id": "vce-bio34-cr-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "Missing PAM as the cause of no cutting; three distractors are clearly weak, and the CRISPR topic averaged about 43 percent on written items."
+  },
+  {
+   "id": "bio34a1-pcr-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q28",
+    "biology-2021-mc-q30"
+   ],
+   "basis": "Matching PCR temperatures from memory; the related amplification and PCR-step MCQs averaged 72 and 46 percent."
+  },
+  {
+   "id": "bio34a1-pcr-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q28"
+   ],
+   "basis": "Taq polymerase heat stability is recall; the related amplification-enzyme MCQ averaged 72 percent."
+  },
+  {
+   "id": "bio34a1-pcr-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Doubling calculation 5 x 2^10; distractors come from common errors. One-step calculations in the pack averaged 80 percent."
+  },
+  {
+   "id": "bio34a1-pcr-4",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q10"
+   ],
+   "basis": "Charge of DNA phosphates driving migration; the gel-electrophoresis purpose MCQ averaged 78 percent."
+  },
+  {
+   "id": "bio34a1-pcr-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q11a"
+   ],
+   "basis": "Band-size interpolation between 100 and 300 bp by elimination; the gel-interpretation item averaged 50 percent of 5 marks."
+  },
+  {
+   "id": "bio34a1-pcr-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2b"
+   ],
+   "basis": "Two-mark role description of primers, including why two are needed; the 2-mark role item averaged 45 percent."
+  },
+  {
+   "id": "bio34a1-pcr-7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q10c",
+    "biology-2020-e1-q11a"
+   ],
+   "basis": "Multi-step application of PCR and gel to STR comparison; related PCR-role item 70 percent, gel-interpretation item 50 percent."
+  },
+  {
+   "id": "bio34a1-pcr-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11a"
+   ],
+   "basis": "Controls in a gel and PCR design; the controlled-variables item averaged 70 percent but this needs two distinct controls."
+  },
+  {
+   "id": "vce-bio34-pcr-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "3 x 2^10 with a 3^10 distractor (59 049) that catches students who triple each cycle; one-step calculations averaged 80 percent."
+  },
+  {
+   "id": "bio34a1-rpt-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of plasmid properties as vectors; no matching statistic in the pack, and the distractors are clearly wrong."
+  },
+  {
+   "id": "bio34a1-rpt-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of calcium chloride and heat-shock transformation; no matching statistic, and the other options are plainly wrong."
+  },
+  {
+   "id": "bio34a1-rpt-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ampicillin selection shows plasmid uptake, not insert presence; the subtle wording is a known trap. No matching statistic."
+  },
+  {
+   "id": "bio34a1-rpt-4",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Blue-white screening by X-gal; the functional beta-galactosidase distractor is a common confusion. No matching statistic."
+  },
+  {
+   "id": "bio34a1-rpt-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10b"
+   ],
+   "basis": "Introns make genomic insulin unexpressible in bacteria; the related insulin-sequence item averaged 15 percent, but this MCQ is recall."
+  },
+  {
+   "id": "bio34a1-rpt-6",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Outline the steps to clone a human gene into bacteria, 3 marks: same skill and format; that item averaged 40 percent."
+  },
+  {
+   "id": "bio34a1-rpt-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6a",
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Explain low transformation efficiency and identification of transformants; related recombinant-plasmid items averaged 48 and 40 percent."
+  },
+  {
+   "id": "bio34a1-rpt-8",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10b"
+   ],
+   "basis": "Open reasoning for two causes of no protein (promoter, reading frame, introns, ribosome binding); the related item averaged 15 percent."
+  },
+  {
+   "id": "vce-bio34-rp-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insert disrupting lacZ gives white colonies on X-gal with ampicillin; the 'blue' distractors are the main trap. No matching statistic."
+  },
+  {
+   "id": "bio34a1-gmo-1",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q9"
+   ],
+   "basis": "Classifying a transgenic organism is the same MCQ skill; the transgenic-plant item averaged 82 percent."
+  },
+  {
+   "id": "bio34a1-gmo-2",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q7"
+   ],
+   "basis": "Identifying the trait introduced into a GM crop is the same MCQ skill; that item averaged 86 percent."
+  },
+  {
+   "id": "bio34a1-gmo-3",
+   "p": 84,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q7"
+   ],
+   "basis": "Identifying the trait in Golden Rice is the same MCQ skill; that item averaged 86 percent."
+  },
+  {
+   "id": "bio34a1-gmo-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Agrobacterium Ti plasmid transfer is a specialised fact; the wrong options are obviously off, but no matching statistic is in the pack."
+  },
+  {
+   "id": "bio34a1-gmo-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Herbicide resistance by selection; the selection MCQ averaged 90 percent, but the Lamarckian and transgene-spread distractors lower it."
+  },
+  {
+   "id": "bio34a1-gmo-6",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Describe steps to make a transgenic plant, 3 marks: same skill and format as the cloning-outline item, which averaged 40 percent."
+  },
+  {
+   "id": "bio34a1-gmo-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "One biological benefit and one risk of Bt crops; the GM item averaged 50 percent of 4 marks, but these two points are common in class."
+  },
+  {
+   "id": "bio34a1-gmo-8",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "One social or economic argument each way is easier than the 4-mark GM item, which averaged 50 percent."
+  },
+  {
+   "id": "vce-bio34-gmo-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q9"
+   ],
+   "basis": "Set-inclusion statement about GMO and transgenic; the classification MCQ averaged 82 percent, and the distractors are close."
+  },
+  {
+   "id": "bio34a2-enz-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q17"
+   ],
+   "basis": "Induced fit recall; the enzyme-action statement item averaged 54 percent, but the induced fit distinction is standard."
+  },
+  {
+   "id": "bio34a2-enz-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q17"
+   ],
+   "basis": "Enzymes lower activation energy is basic recall; the related enzyme-action item averaged 54 percent."
+  },
+  {
+   "id": "bio34a2-enz-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q5",
+    "biology-2023-mc-q15"
+   ],
+   "basis": "Matching a coenzyme's loaded form to its pathway needs two linked facts; related photosynthesis MCQs averaged 69 and 74 percent."
+  },
+  {
+   "id": "bio34a2-enz-4",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q17"
+   ],
+   "basis": "Correcting a coenzyme definition; the related 'enzymes are proteins' item averaged 68 percent."
+  },
+  {
+   "id": "bio34a2-enz-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q17"
+   ],
+   "basis": "Tracing a blocked pathway step to find the accumulating molecule; the related enzyme-action item averaged 54 percent."
+  },
+  {
+   "id": "bio34a2-enz-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6cii"
+   ],
+   "basis": "Explain specificity with reference to protein structure, 3 marks; the related structure-function item averaged 30 percent."
+  },
+  {
+   "id": "bio34a2-enz-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4a"
+   ],
+   "basis": "ATP coupling explanation, 3 marks; the related energy-carrier item averaged 43 percent."
+  },
+  {
+   "id": "bio34a2-enz-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4a"
+   ],
+   "basis": "Loaded versus unloaded NADH and NAD+ in respiration, 2 marks; the related coenzyme item averaged 43 percent."
+  },
+  {
+   "id": "vce-bio34-ec-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q5"
+   ],
+   "basis": "NADP role in the light-dependent stage versus the Calvin cycle; the related photosynthesis MCQ averaged 69 percent, and the long options lower it."
+  },
+  {
+   "id": "bio34a2-inh-1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q11"
+   ],
+   "basis": "Non-competitive inhibition by an allosteric site; the inhibitor-effect MCQ averaged 66 percent."
+  },
+  {
+   "id": "bio34a2-inh-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20"
+   ],
+   "basis": "Permanent denaturation at high temperature; the related denaturation MCQ averaged 91 percent, but the temporary-inactivity distractor lowers it."
+  },
+  {
+   "id": "bio34a2-inh-3",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q11"
+   ],
+   "basis": "Identifying the factor that limits a maximum rate; same skill, and the related MCQ averaged 74 percent."
+  },
+  {
+   "id": "bio34a2-inh-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q11"
+   ],
+   "basis": "Competitive inhibition overcome by more substrate is canonical; the inhibitor-effect MCQ averaged 66 percent."
+  },
+  {
+   "id": "bio34a2-inh-5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20"
+   ],
+   "basis": "pH disrupting R-group charges and the active site; the 'digested by alkaline solution' distractor is plausible."
+  },
+  {
+   "id": "bio34a2-inh-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b"
+   ],
+   "basis": "Explain irreversible versus reversible inhibition and why it works as a pesticide, 3 marks; the related 3-mark explain item averaged 33 percent."
+  },
+  {
+   "id": "bio34a2-inh-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20"
+   ],
+   "basis": "Explain results at 10 C and 60 C from a practical, 3 marks; denaturation is familiar, but both results must be explained."
+  },
+  {
+   "id": "bio34a2-inh-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4a"
+   ],
+   "basis": "Describe end-product inhibition and one benefit, 2 marks; the related 3-mark enzyme item averaged 43 percent."
+  },
+  {
+   "id": "vce-bio34-fe-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q11"
+   ],
+   "basis": "Substrate reversal implies competitive inhibition; this is a reasoning step, and the inhibitor MCQ averaged 66 percent."
+  },
+  {
+   "id": "bio34a2-ps-1",
+   "p": 86,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q16"
+   ],
+   "basis": "Site of the light-dependent reactions, same skill and format; the related site MCQ averaged 82 percent with a harder micrograph."
+  },
+  {
+   "id": "bio34a2-ps-2",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q15"
+   ],
+   "basis": "Calvin cycle inputs, same skill and format; the related item averaged 74 percent, and this row also needs the outputs."
+  },
+  {
+   "id": "bio34a2-ps-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q10"
+   ],
+   "basis": "Tracing oxygen-18 from water to O2; the photosystem MCQ averaged 52 percent."
+  }
+ ]
+}

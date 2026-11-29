@@ -1,0 +1,825 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-6-1-24",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "written",
+   "prompt": "A particle moves in a straight line with velocity v(t) = 3t² − 12 m/s. Its initial position is x(0) = 4 m. Find x(t) and the position at t = 2.",
+   "model_answer": "x(t) = t³ − 12t + 4; x(2) = −12 m",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-25",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "written",
+   "prompt": "Show that log_{e}(x² + 1) is an antiderivative of 2x/(x² + 1), and hence find ∫ x/(x² + 1) dx.",
+   "model_answer": "d/dx log_{e}(x² + 1) = 2x/(x² + 1) by the chain rule, so ∫x/(x² + 1) dx = (1/2)log_{e}(x² + 1) + c",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-c1",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "An antiderivative of \\(\\dfrac{1}{(2x + 1)^3}\\) is:",
+   "options": [
+    "\\(-\\dfrac{1}{2(2x + 1)^2}\\)",
+    "\\(-\\dfrac{1}{4(2x + 1)^2}\\)",
+    "\\(\\dfrac{1}{8(2x + 1)^4}\\)",
+    "\\(-\\dfrac{2}{(2x + 1)^2}\\)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-1",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Evaluate ∫₀² 3x² dx.",
+   "options": [
+    "12",
+    "6",
+    "8",
+    "16"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-2",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Evaluate ∫₁³ (2x + 1) dx.",
+   "options": [
+    "12",
+    "8",
+    "7",
+    "10"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-3",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Evaluate ∫₀¹ e^(2x) dx.",
+   "options": [
+    "(e² − 1)/2",
+    "e² − 1",
+    "e²/2",
+    "2(e² − 1)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-4",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Evaluate ∫₀^(π/2) cos(x) dx.",
+   "options": [
+    "0",
+    "1",
+    "−1",
+    "π/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-5",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Evaluate ∫₁^e (1/x) dx.",
+   "options": [
+    "e",
+    "e − 1",
+    "1",
+    "0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-6",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "If ∫₁⁴ f(x) dx = 6, then ∫₁⁴ (2f(x) + 1) dx equals",
+   "options": [
+    "13",
+    "12",
+    "16",
+    "15"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-7",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "If ∫₂⁵ f(x) dx = 7, then ∫₅² f(x) dx equals",
+   "options": [
+    "−7",
+    "7",
+    "0",
+    "1/7"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-8",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "If ∫₀³ f(x) dx = 4 and ∫₃⁶ f(x) dx = −1, then ∫₀⁶ f(x) dx equals",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "−1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-9",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Evaluate ∫₀^π sin(x) dx.",
+   "options": [
+    "0",
+    "−2",
+    "2",
+    "1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-10",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Let F(x) = ∫₁ˣ (t² + 1) dt. Then F′(x) is",
+   "options": [
+    "x³/3 + x",
+    "2x",
+    "x³/3 + x − 4/3",
+    "x² + 1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-11",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "If ∫₀ᵃ 2x dx = 9 and a > 0, then a equals",
+   "options": [
+    "3",
+    "9",
+    "4.5",
+    "81"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-12",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "If ∫₀ᵏ eˣ dx = 1, then k equals",
+   "options": [
+    "1",
+    "log_{e}(2)",
+    "e − 1",
+    "2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-13",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Evaluate ∫₋₁¹ x³ dx.",
+   "options": [
+    "1/2",
+    "1/4",
+    "0",
+    "2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-14",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Evaluate ∫₀^(π/4) sin(2x) dx.",
+   "options": [
+    "1",
+    "−1/2",
+    "2",
+    "1/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-15",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Evaluate ∫₁² (1/x²) dx.",
+   "options": [
+    "1/2",
+    "−1/2",
+    "7/4",
+    "1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-16",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "If ∫₀² f(x) dx = 5, then ∫₀² (f(x) − 3x) dx equals",
+   "options": [
+    "2",
+    "−1",
+    "11",
+    "−7"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-17",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Evaluate ∫₀⁴ √x dx.",
+   "options": [
+    "8",
+    "2",
+    "16/3",
+    "32/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-18",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Given that d/dx log_{e}(x² + 1) = 2x/(x² + 1), evaluate ∫₀¹ x/(x² + 1) dx.",
+   "options": [
+    "log_{e}(2)",
+    "2log_{e}(2)",
+    "1/2",
+    "(1/2)log_{e}(2)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-19",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "written",
+   "prompt": "Evaluate ∫₁² (x³ − 2x) dx.",
+   "model_answer": "3/4",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-20",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "written",
+   "prompt": "Evaluate ∫₀^(log_{e} 3) eˣ dx.",
+   "model_answer": "2",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-21",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "written",
+   "prompt": "Evaluate ∫₀^(π/6) cos(3x) dx.",
+   "model_answer": "1/3",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-22",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "written",
+   "prompt": "Find the value of k > 1 such that ∫₁ᵏ (1/x) dx = 2.",
+   "model_answer": "k = e²",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-23",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "written",
+   "prompt": "Given ∫₁⁵ g(x) dx = 8, find (a) ∫₁⁵ (3 − g(x)) dx and (b) ∫₅¹ 2g(x) dx.",
+   "model_answer": "(a) 4  (b) −16",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-24",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "written",
+   "prompt": "Evaluate ∫₀¹ (2x + 1)³ dx.",
+   "model_answer": "10",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-25",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "written",
+   "prompt": "Find d/dx ∫₂ˣ √(t³ + 1) dt, and evaluate this derivative at x = 2.",
+   "model_answer": "√(x³ + 1); at x = 2 the value is √9 = 3",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-2-c1",
+   "topic": "Integration",
+   "subtopic": "Definite integrals and fundamental theorem",
+   "type": "mcq",
+   "prompt": "Given \\(\\displaystyle\\int_1^3 f(x)\\,dx = 5\\), the value of \\(\\displaystyle\\int_3^1 \\big(2f(x) - 3\\big)\\,dx\\) is:",
+   "options": [
+    "\\(4\\)",
+    "\\(-4\\)",
+    "\\(7\\)",
+    "\\(-7\\)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-1",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the area between y = x² and the x-axis from x = 0 to x = 3.",
+   "options": [
+    "9",
+    "27",
+    "6",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-2",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the area of the region enclosed by y = x² − 3x and the x-axis.",
+   "options": [
+    "−9/2 square units",
+    "9/2 square units",
+    "9 square units",
+    "3/2 square units"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-3",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the total area between y = sin(x) and the x-axis for 0 ≤ x ≤ 2π.",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "2π"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-4",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the area enclosed between y = x and y = x².",
+   "options": [
+    "1/3",
+    "1/2",
+    "5/6",
+    "1/6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-5",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the area enclosed by y = 4 − x² and the x-axis.",
+   "options": [
+    "32/3",
+    "16/3",
+    "8",
+    "64/3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-6",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the area bounded by y = eˣ, the x-axis, x = 0 and x = 2.",
+   "options": [
+    "e²",
+    "e² − 1",
+    "e² + 1",
+    "2e²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-7",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the area bounded by y = 1/x, the x-axis, x = 1 and x = 4.",
+   "options": [
+    "log_{e}(3)",
+    "3/4",
+    "2log_{e}(2)",
+    "4log_{e}(2)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-8",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the total area bounded by y = x³, the x-axis, x = −1 and x = 2.",
+   "options": [
+    "15/4",
+    "4",
+    "17/2",
+    "17/4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-9",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Which integral gives the area enclosed by y = x² and y = 2x?",
+   "options": [
+    "∫₀² (2x − x²) dx",
+    "∫₀² (x² − 2x) dx",
+    "∫₀⁴ (2x − x²) dx",
+    "∫₀² (2x + x²) dx"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-10",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the area enclosed by y = x² and y = 2x.",
+   "options": [
+    "−4/3",
+    "4/3",
+    "8/3",
+    "4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-11",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the total area between y = cos(x) and the x-axis for 0 ≤ x ≤ π.",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "π"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-12",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the area bounded by y = √x, the x-axis and the line x = 9.",
+   "options": [
+    "27",
+    "6",
+    "9",
+    "18"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-13",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the area enclosed by y = x + 2 and y = x².",
+   "options": [
+    "9/2",
+    "9",
+    "10/3",
+    "5/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-14",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "f(x) ≥ 0 for a ≤ x ≤ b and f(x) ≤ 0 for b ≤ x ≤ c. The total area between y = f(x) and the x-axis from x = a to x = c is",
+   "options": [
+    "∫ from a to c of f(x) dx",
+    "(∫ from a to b of f(x) dx) − (∫ from b to c of f(x) dx)",
+    "(∫ from b to c of f(x) dx) − (∫ from a to b of f(x) dx)",
+    "|∫ from a to c of f(x) dx|"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-15",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the area between y = eˣ and y = e^(−x) from x = 0 to x = 1.",
+   "options": [
+    "e − 1/e",
+    "e + 1/e",
+    "e + 1/e − 2",
+    "2 − e − 1/e"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-16",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "The region bounded by y = 2x, the x-axis and the line x = k (k > 0) has area 16. The value of k is",
+   "options": [
+    "8",
+    "4√2",
+    "16",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-17",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the total area enclosed between y = x³ and y = x.",
+   "options": [
+    "1/2",
+    "0",
+    "1/4",
+    "1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-18",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "mcq",
+   "prompt": "Find the area between y = cos(x) and y = sin(x) from x = 0 to x = π/4.",
+   "options": [
+    "√2",
+    "√2 − 1",
+    "1 − √2/2",
+    "√2 + 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-19",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "written",
+   "prompt": "Find the area enclosed by y = x² − 1 and the x-axis.",
+   "model_answer": "4/3 square units",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-20",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "written",
+   "prompt": "Find the area enclosed between y = x² and y = 8 − x².",
+   "model_answer": "64/3 square units",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-21",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "written",
+   "prompt": "Find the area bounded by y = 1/x, the x-axis and the lines x = 1 and x = e².",
+   "model_answer": "2 square units",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-22",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "written",
+   "prompt": "Find the total area between y = sin(2x) and the x-axis for 0 ≤ x ≤ π.",
+   "model_answer": "2 square units",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-23",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "written",
+   "prompt": "Find the total area enclosed by y = x(x − 2)(x + 1) and the x-axis.",
+   "model_answer": "37/12 square units",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-24",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "written",
+   "prompt": "Find k > 0 such that the area bounded by y = eˣ, the x-axis, x = 0 and x = k is 2.",
+   "model_answer": "k = log_{e}(3)",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-25",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "written",
+   "prompt": "Explain why ∫₀^(2π) sin(x) dx does not give the area between y = sin(x) and the x-axis over that interval, and state the area.",
+   "model_answer": "The integral equals 0 because the region above the axis (0 to π) and the region below (π to 2π) give integrals of +2 and −2 that cancel. The area is 4 square units.",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-3-m1",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "multipart",
+   "title": "Area between a parabola and a line",
+   "stem": "The graphs of \\(f(x) = 4x - x^2\\) and \\(g(x) = x\\) intersect at two points.",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Find the coordinates of the two points of intersection.",
+     "marks": 1,
+     "answer": "\\((0, 0)\\) and \\((3, 3)\\)"
+    },
+    {
+     "label": "b",
+     "question": "Write down a definite integral whose value is the area of the region enclosed by the two graphs.",
+     "marks": 1,
+     "answer": "\\(\\displaystyle\\int_0^3 (3x - x^2)\\,dx\\)"
+    },
+    {
+     "label": "c",
+     "question": "Hence find the area of the region.",
+     "marks": 2,
+     "answer": "\\(\\frac{9}{2}\\) square units"
+    },
+    {
+     "label": "d",
+     "question": "Explain why the line \\(x = \\frac{3}{2}\\) divides the region into two parts of equal area.",
+     "marks": 1,
+     "answer": "The height of the region, \\(3x - x^2\\), is symmetric about \\(x = \\frac{3}{2}\\), so the two parts have the same height at equal distances from that line and each has area \\(\\frac{9}{4}\\)."
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "id": "methods-6-3-c1",
+   "topic": "Integration",
+   "subtopic": "Area under and between curves",
+   "type": "written",
+   "prompt": "Find the exact area enclosed between the graphs of \\(y = \\sin x\\) and \\(y = \\cos x\\) for \\(\\frac{\\pi}{4} \\le x \\le \\frac{5\\pi}{4}\\).",
+   "model_answer": "\\(2\\sqrt{2}\\) square units",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-1",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "Using the trapezium rule with strips of width 1, an approximation to ∫₀² x² dx is",
+   "options": [
+    "8/3",
+    "5",
+    "3",
+    "6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-2",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "Using the trapezium rule with two strips of equal width, an approximation to ∫₀⁴ √x dx is",
+   "options": [
+    "16/3",
+    "√2 + 1",
+    "4√2 + 4",
+    "2√2 + 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-3",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "If f″(x) > 0 for all x in [a, b], the trapezium rule approximation to ∫ₐᵇ f(x) dx will be",
+   "options": [
+    "an overestimate",
+    "an underestimate",
+    "exactly equal to the integral",
+    "impossible to classify"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-4",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "Using the trapezium rule with two strips of equal width, an approximation to ∫₁³ (1/x) dx is",
+   "options": [
+    "log_{e}(3)",
+    "7/6",
+    "5/6",
+    "3/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

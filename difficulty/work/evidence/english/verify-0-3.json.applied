@@ -1,0 +1,14 @@
+{
+  "patches": {
+    "english-2021-english-A": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Report prints no overall Section A average; only per-text % Average Score Section A. Student-weighted average of that table is about 57.4% (5.7/10), not the entry mean_mark 5.8 (58%). Not confirmed."
+    },
+    "english-2021-english-B": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Report prints no overall Section B average; only per-text % Average Score Section B. Student-weighted average of that table is about 54.5% (5.4/10), not the entry mean_mark 5.5 (55%). Not confirmed."
+    }
+  }
+}

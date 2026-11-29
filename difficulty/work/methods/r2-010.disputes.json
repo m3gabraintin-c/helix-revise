@@ -1,0 +1,90 @@
+{
+ "batch": "difficulty/batches/methods/r2-010.json",
+ "disputes": [
+  {
+   "id": "methods-7-2-17",
+   "a": {
+    "id": "methods-7-2-17",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q14"
+    ],
+    "basis": "Standard deviation of 2X+4 must be scaled by 2, not the variance; distractors 36 and 12 catch the slip."
+   },
+   "b": {
+    "id": "methods-7-2-17",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-3aiv"
+    ],
+    "basis": "Standard deviation scales by |a|; variance-for-sd confusion is the main trap."
+   }
+  },
+  {
+   "id": "methods-7-3-8",
+   "a": {
+    "id": "methods-7-3-8",
+    "p": 42,
+    "confidence": "high",
+    "evidence": [
+     "methods-2017-mc-q18"
+    ],
+    "basis": "From E=6 and Var=4.2 get 1-p=0.7 then n=20; same MCQ skill of finding n from mean and variance, two linked steps."
+   },
+   "b": {
+    "id": "methods-7-3-8",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "methods-2017-mc-q18"
+    ],
+    "basis": "Solve np=6 and np(1-p)=4.2 for n and p; two-equation MCQ."
+   }
+  },
+  {
+   "id": "methods-7-3-24",
+   "a": {
+    "id": "methods-7-3-24",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "methods-2022-e2-3aiii"
+    ],
+    "basis": "Conditional binomial probability with numerator and denominator over the event X>=3; same written skill and demand."
+   },
+   "b": {
+    "id": "methods-7-3-24",
+    "p": 60,
+    "confidence": "high",
+    "evidence": [
+     "methods-2022-e2-3aiii"
+    ],
+    "basis": "Conditional binomial as a ratio of two terms; small numbers."
+   }
+  },
+  {
+   "id": "methods-7-4-9",
+   "a": {
+    "id": "methods-7-4-9",
+    "p": 78,
+    "confidence": "high",
+    "evidence": [
+     "methods-2017-mc-q3"
+    ],
+    "basis": "Two draws without replacement for the same colour, same MCQ skill as 2017 Q3; distractor 25/64 uses replacement."
+   },
+   "b": {
+    "id": "methods-7-4-9",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "methods-2017-mc-q3",
+     "methods-2019-mc-q17"
+    ],
+    "basis": "Two reds without replacement, 5/8 times 4/7; the with-replacement distractor 25/64 tempts."
+   }
+  }
+ ]
+}

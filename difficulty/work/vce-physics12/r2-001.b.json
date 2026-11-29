@@ -1,0 +1,496 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-shc-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Three chained steps (Pt, mc, then add to start temperature) with time unit conversion."
+  },
+  {
+   "id": "physics12a1-shc-28",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open experimental description needs apparatus, measurements and calculation; no close statistic."
+  },
+  {
+   "id": "physics12a1-shc-29",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Calorimetry energy balance across two substances with a shared final temperature over 4 marks."
+  },
+  {
+   "id": "physics12a1-shc-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Two steps, Q=mcΔT then t=Q/P, with clear data and no phase change."
+  },
+  {
+   "id": "vce-physics12-sh-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Mass-weighted mixing temperature; simple-average distractor is tempting."
+  },
+  {
+   "id": "physics12a1-lat-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step Q=mL substitution with clearly given data."
+  },
+  {
+   "id": "physics12a1-lat-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Conceptual kinetic-particle reasoning about energy used in boiling."
+  },
+  {
+   "id": "physics12a1-lat-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Conceptual steam-versus-water comparison based on latent energy release on condensing."
+  },
+  {
+   "id": "physics12a1-lat-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Compares five energy stages and needs the largest energy at constant power."
+  },
+  {
+   "id": "physics12a1-lat-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Two-stage energy total (fusion plus heating) with a unit-scale distractor set."
+  },
+  {
+   "id": "physics12a1-lat-6",
+   "p": 22,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Five-stage ice-to-steam energy total over 4 marks is a long multi-step calculation."
+  },
+  {
+   "id": "physics12a1-lat-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Must check whether all ice melts before a final temperature energy balance."
+  },
+  {
+   "id": "physics12a1-lat-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Explain constant temperature during melting using the particle model, 3 marks."
+  },
+  {
+   "id": "physics12a1-lat-9",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a standard definition."
+  },
+  {
+   "id": "physics12a1-lat-10",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of an SI unit with close distractors."
+  },
+  {
+   "id": "physics12a1-lat-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step Q=mL calculation with unit-based substitution."
+  },
+  {
+   "id": "physics12a1-lat-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Inverse one-step calculation: mass from energy and latent heat."
+  },
+  {
+   "id": "physics12a1-lat-13",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reading a temperature-energy graph for horizontal sections."
+  },
+  {
+   "id": "physics12a1-lat-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explains large latent heat of vaporisation in terms of intermolecular bonds."
+  },
+  {
+   "id": "physics12a1-lat-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step Q=mL calculation with a sign-free energy release."
+  },
+  {
+   "id": "physics12a1-lat-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Conceptual reasoning about internal energy when water freezes at constant temperature."
+  },
+  {
+   "id": "physics12a1-lat-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Rearranged one-step Q=mL calculation for mass."
+  },
+  {
+   "id": "physics12a1-lat-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step Q=mL calculation for energy released by steam condensing."
+  },
+  {
+   "id": "physics12a1-lat-19",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Freezing-stage energy released with temperature constant; common confusion about internal energy."
+  },
+  {
+   "id": "physics12a1-lat-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q7"
+   ],
+   "basis": "Solid-versus-liquid heating rate needs specific heat reasoning; common misconception."
+  },
+  {
+   "id": "physics12a1-lat-21",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the definition of sublimation."
+  },
+  {
+   "id": "physics12a1-lat-22",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reasoning: ice absorbs latent heat as it melts."
+  },
+  {
+   "id": "physics12a1-lat-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Rearranged one-step Q=mL calculation for mass."
+  },
+  {
+   "id": "physics12a1-lat-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Two-stage energy total: latent release plus cooling of condensed water."
+  },
+  {
+   "id": "physics12a1-lat-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a definition and its unit, 2 marks."
+  },
+  {
+   "id": "physics12a1-lat-26",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Steam condensing and cooling of water is a 4-mark energy balance with latent heat."
+  },
+  {
+   "id": "physics12a1-lat-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Describe a heating curve with stage-wise reasoning over 4 marks."
+  },
+  {
+   "id": "physics12a1-lat-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Energy balance to find mass melted, with a 3-mark working requirement."
+  },
+  {
+   "id": "physics12a1-lat-29",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Two-phase energy total (cooling plus freezing) divided by constant power."
+  },
+  {
+   "id": "physics12a1-lat-30",
+   "p": 22,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Ice warming, melting and water cooling in one energy balance over 4 marks."
+  },
+  {
+   "id": "vce-physics12-lh-c1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Single-mark multi-stage energy total from ice at -10 °C to water at 20 °C."
+  },
+  {
+   "id": "physics12a1-ccr-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that radiation needs no medium."
+  },
+  {
+   "id": "physics12a1-ccr-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reasoning on free electrons in metals."
+  },
+  {
+   "id": "physics12a1-ccr-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q1"
+   ],
+   "basis": "Convection current explanation from a common everyday context."
+  },
+  {
+   "id": "physics12a1-ccr-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Proportional reasoning: doubling thickness halves conduction rate."
+  },
+  {
+   "id": "physics12a1-ccr-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reasoning on trapped air and conduction in glazing."
+  },
+  {
+   "id": "physics12a1-ccr-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Explain a perceived temperature difference via conduction, 3 marks."
+  },
+  {
+   "id": "physics12a1-ccr-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Describe two-stage energy transfer (conduction then convection), 3 marks."
+  },
+  {
+   "id": "physics12a1-ccr-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Match three flask features to transfer modes over 3 marks."
+  },
+  {
+   "id": "physics12a1-ccr-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that convection requires a fluid."
+  },
+  {
+   "id": "physics12a1-ccr-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of conduction mechanism in non-metals."
+  },
+  {
+   "id": "physics12a1-ccr-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that dark matte surfaces absorb best."
+  },
+  {
+   "id": "physics12a1-ccr-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Proportional reasoning: doubling area doubles conduction rate."
+  },
+  {
+   "id": "physics12a1-ccr-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Proportional reasoning: doubling temperature difference doubles rate."
+  },
+  {
+   "id": "physics12a1-ccr-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Single substitution into P=kAΔT/L with powers-of-ten handling."
+  },
+  {
+   "id": "physics12a1-ccr-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reasoning on density change from heating."
+  },
+  {
+   "id": "physics12a1-ccr-16",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reasoning on convection current placement."
+  },
+  {
+   "id": "physics12a1-ccr-17",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reasoning on cold air sinking."
+  },
+  {
+   "id": "physics12a1-ccr-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of SI unit for thermal conductivity."
+  },
+  {
+   "id": "physics12a1-ccr-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognise convection in an everyday example."
+  },
+  {
+   "id": "physics12a1-ccr-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reasoning on trapped air in insulation."
+  },
+  {
+   "id": "physics12a1-ccr-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that radiation travels through vacuum."
+  },
+  {
+   "id": "physics12a1-ccr-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Equilibrium reasoning: emission equals absorption, which is non-obvious."
+  },
+  {
+   "id": "physics12a1-ccr-23",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that emission rate rises with temperature."
+  },
+  {
+   "id": "physics12a1-ccr-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reasoning on free electrons in metal conduction."
+  }
+ ]
+}

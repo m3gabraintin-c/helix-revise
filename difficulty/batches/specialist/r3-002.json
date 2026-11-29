@@ -1,0 +1,805 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-2-1-17",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "For any complex number z, z + z̄ equals",
+   "options": [
+    "2Re(z)",
+    "2Im(z)",
+    "2i Im(z)",
+    "|z|²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-18",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "The complex number z satisfying z + 2z̄ = 6 − i is",
+   "options": [
+    "2 − i",
+    "2 + i",
+    "6 − i",
+    "3 + i"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-19",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "The polar form of −2i is",
+   "options": [
+    "2cis(π/2)",
+    "2cis(π)",
+    "2cis(−π/2)",
+    "4cis(−π/2)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-20",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "written",
+   "prompt": "Express 4cis(−5π/6) in Cartesian form.",
+   "model_answer": "−2√3 − 2i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-21",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "What is Re(1/(1 + i))?",
+   "options": [
+    "1",
+    "−1/2",
+    "1/√2",
+    "1/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-22",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "If Arg(z) = π/3, then Arg(−z) is",
+   "options": [
+    "−2π/3",
+    "2π/3",
+    "−π/3",
+    "π"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-23",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "If z₁ = 1 + i and z₂ = √3 − i, then |z₁z₂| equals",
+   "options": [
+    "4",
+    "2√2",
+    "√2 + 2",
+    "2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-24",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "written",
+   "prompt": "Given z = 2cis(π/6) and w = cis(π/4), express z²w in polar form.",
+   "model_answer": "z²w = 4cis(7π/12)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-25",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "written",
+   "prompt": "Express z = (1 + i)⁴/(1 − i)² in Cartesian form.",
+   "model_answer": "z = −2i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-c1",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "\\(\\text{Arg}\\left(\\dfrac{1 - i}{\\sqrt{3} + i}\\right)\\) equals:",
+   "options": [
+    "\\(-\\dfrac{5\\pi}{12}\\)",
+    "\\(-\\dfrac{\\pi}{12}\\)",
+    "\\(\\dfrac{5\\pi}{12}\\)",
+    "\\(-\\dfrac{7\\pi}{12}\\)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-1",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "Simplify (1 + i)⁸.",
+   "options": [
+    "16i",
+    "−16",
+    "16",
+    "256"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-2",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "Simplify (√3 + i)⁶.",
+   "options": [
+    "64",
+    "64i",
+    "−64i",
+    "−64"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-3",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "Using De Moivre's theorem, (cis(π/12))⁴ equals",
+   "options": [
+    "1/2 + (√3/2)i",
+    "√3/2 + (1/2)i",
+    "−1/2 + (√3/2)i",
+    "1/2 − (√3/2)i"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-4",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "written",
+   "prompt": "Solve z³ = −8 over C, giving answers in Cartesian form.",
+   "model_answer": "z = −2, 1 + √3 i, 1 − √3 i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-5",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "The smallest positive integer n for which (1 + i)ⁿ is real is",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-6",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "The smallest positive integer n for which (√3 + i)ⁿ is purely imaginary is",
+   "options": [
+    "6",
+    "2",
+    "3",
+    "12"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-7",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "How many distinct solutions does z⁵ = 1 + i have over C?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-8",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "written",
+   "prompt": "Solve z⁴ = −8 − 8√3 i, giving answers in Cartesian form.",
+   "model_answer": "z = √3 − i, 1 + √3 i, −√3 + i, −1 − √3 i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-9",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "Which of the following is a cube root of 8i?",
+   "options": [
+    "−2i",
+    "2i",
+    "2cis(π/3)",
+    "8cis(π/6)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-10",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "For n ≥ 2, the sum of the n distinct nth roots of unity is",
+   "options": [
+    "1",
+    "0",
+    "n",
+    "−1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-11",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "The angle between adjacent roots of z⁸ = 256 on an Argand diagram is",
+   "options": [
+    "π/8",
+    "π/2",
+    "π/4",
+    "π/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-12",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "written",
+   "prompt": "Express (1 − √3 i)¹⁰ in Cartesian form.",
+   "model_answer": "−512 + 512√3 i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-13",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "Which of the following is a fourth root of −16?",
+   "options": [
+    "2 + 2i",
+    "2i",
+    "−2",
+    "√2 + √2 i"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-14",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "If z = cis θ and n is a positive integer, then zⁿ + z⁻ⁿ equals",
+   "options": [
+    "2cos(nθ)",
+    "2i sin(nθ)",
+    "2cosⁿθ",
+    "2n cos θ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-15",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "Using De Moivre's theorem, cos(3θ) can be written as",
+   "options": [
+    "3cos θ − 4cos³θ",
+    "4cos³θ − 3cos θ",
+    "4cos³θ + 3cos θ",
+    "3cos³θ − 4cos θ"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-16",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "written",
+   "prompt": "Use De Moivre's theorem to express cos(4θ) in terms of cos θ only.",
+   "model_answer": "cos(4θ) = 8cos⁴θ − 8cos²θ + 1",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-17",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "Simplify (2cis(π/8))⁴.",
+   "options": [
+    "8i",
+    "16",
+    "16i",
+    "−16i"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-18",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "If z = 1 − i, then z⁻⁴ equals",
+   "options": [
+    "1/4",
+    "−4",
+    "i/4",
+    "−1/4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-19",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "Simplify (−1 + √3 i)³.",
+   "options": [
+    "8",
+    "−8",
+    "8i",
+    "−8i"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-20",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "written",
+   "prompt": "Solve z² = −2 + 2√3 i, giving answers in Cartesian form.",
+   "model_answer": "z = 1 + √3 i or z = −1 − √3 i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-21",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT a solution of z⁴ = 81?",
+   "options": [
+    "3i",
+    "3 + 3i",
+    "−3",
+    "−3i"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-22",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "If ω is a non-real cube root of unity, then 1 + ω + ω² equals",
+   "options": [
+    "1",
+    "3",
+    "0",
+    "−1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-23",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT an argument of a solution of z⁵ = 32cis(π/2)?",
+   "options": [
+    "π/10",
+    "π/2",
+    "−3π/10",
+    "−π/10"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-24",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "written",
+   "prompt": "If z = cis(π/5), find the exact value of z⁵ + z⁻⁵.",
+   "model_answer": "−2",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-25",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "written",
+   "prompt": "Find the smallest positive integer n such that (1 − i)ⁿ is a positive real number, and state its value.",
+   "model_answer": "n = 8, giving (1 − i)⁸ = 16",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-2-c1",
+   "topic": "Complex numbers",
+   "subtopic": "De Moivre's theorem and roots",
+   "type": "written",
+   "prompt": "Solve \\(z^4 = -16\\), giving the solutions in Cartesian form.",
+   "model_answer": "\\(z = \\pm\\sqrt{2} \\pm \\sqrt{2}\\,i\\) (all four sign combinations)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-1",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "A polynomial P(z) with real coefficients has 3 + 2i as a root. Which of the following must also be a root?",
+   "options": [
+    "3 − 2i",
+    "−3 + 2i",
+    "−3 − 2i",
+    "2 + 3i"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-2",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "Which monic quadratic with real coefficients has roots 1 ± 2i?",
+   "options": [
+    "z² + 2z + 5",
+    "z² − 2z + 5",
+    "z² − 2z − 3",
+    "z² − 2z + 3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-3",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "The solutions of z² + 4z + 13 = 0 are",
+   "options": [
+    "2 ± 3i",
+    "−4 ± 6i",
+    "−2 ± 3i",
+    "−2 ± √13 i"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-4",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "written",
+   "prompt": "Solve z² + 2z + 5 = 0 over C.",
+   "model_answer": "z = −1 ± 2i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-5",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "Over C, z² + 9 factorises as",
+   "options": [
+    "(z + 3)(z − 3)",
+    "(z + 3i)²",
+    "(z − 3i)(z + 3)",
+    "(z + 3i)(z − 3i)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-6",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "The remainder when P(z) = z³ + 2z² − z + 1 is divided by (z − i) is",
+   "options": [
+    "−1 − 2i",
+    "−1 + 2i",
+    "1 − 2i",
+    "−3 − 2i"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-7",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "A cubic polynomial with real coefficients must have",
+   "options": [
+    "exactly one real root",
+    "at least one real root",
+    "three real roots",
+    "at most one real root"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-8",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "written",
+   "prompt": "Given 1 − 2i is a root of z³ − z² + 3z + 5 = 0, find the other roots.",
+   "model_answer": "z = 1 + 2i and z = −1",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-9",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "The roots of z³ − z² + 4z − 4 = 0 are",
+   "options": [
+    "−1, 2i, −2i",
+    "1, 4i, −4i",
+    "1, 2i, −2i",
+    "1, 2, −2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-10",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "Given 2i is a root of z³ + az² + 4z + 8 = 0 where a ∈ R, the value of a is",
+   "options": [
+    "−2",
+    "4",
+    "−4",
+    "2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-11",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "Given z = 1 is a root of z³ − 5z² + 9z − 5 = 0, the other roots are",
+   "options": [
+    "2 ± i",
+    "−2 ± i",
+    "1 ± 2i",
+    "2 ± 2i"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-12",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "written",
+   "prompt": "Solve z² − 4iz − 5 = 0 over C.",
+   "model_answer": "z = 1 + 2i or z = −1 + 2i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-13",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "The solution(s) of z² − 2iz − 1 = 0 are",
+   "options": [
+    "z = −i only",
+    "z = i only (repeated root)",
+    "z = ±i",
+    "z = 1 + i"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-14",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "If 1 + i is a root of z² + bz + c = 0 where b, c ∈ R, then (b, c) equals",
+   "options": [
+    "(2, 2)",
+    "(−2, −2)",
+    "(−2, 2)",
+    "(2, −2)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-15",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "Over C, a polynomial of degree 4 has",
+   "options": [
+    "at most 2 roots",
+    "exactly 2 roots",
+    "between 1 and 4 roots depending on its coefficients",
+    "exactly 4 roots, counted with multiplicity"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-16",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "written",
+   "prompt": "Factorise z⁴ − 16 into linear factors over C.",
+   "model_answer": "(z − 2)(z + 2)(z − 2i)(z + 2i)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-17",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "The solutions of z² = −16 are",
+   "options": [
+    "±4i",
+    "±4",
+    "4i only",
+    "±16i"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-18",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "The solutions of z² − (3 + i)z + (2 + i) = 0 are",
+   "options": [
+    "−1 and −2 − i",
+    "1 and 2 + i",
+    "1 and 2 − i",
+    "1 + i and 2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-19",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "Which is the factorisation of z³ + 8 into a real linear factor and a real quadratic factor?",
+   "options": [
+    "(z + 2)(z² + 2z + 4)",
+    "(z − 2)(z² + 2z + 4)",
+    "(z + 2)(z² − 2z + 4)",
+    "(z + 2)(z² − 4z + 4)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-20",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "written",
+   "prompt": "P(z) = z³ + az² + bz + 10 has real coefficients and 1 + 2i is a root. Find a, b and the third root.",
+   "model_answer": "a = 0, b = 1, third root z = −2",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-21",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "If z − (1 − i) is a factor of a polynomial with real coefficients, which quadratic must also be a factor?",
+   "options": [
+    "z² + 2z + 2",
+    "z² − 2z − 2",
+    "z² + 2",
+    "z² − 2z + 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-22",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "A monic quartic with real coefficients has roots i and 1 + i. The quartic is",
+   "options": [
+    "z⁴ − 2z³ + 3z² − 2z + 2",
+    "z⁴ − 2z³ + 3z² − 2z − 2",
+    "z⁴ + 2z³ + 3z² + 2z + 2",
+    "z⁴ − 2z³ + z² − 2z + 2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-23",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "mcq",
+   "prompt": "A degree-5 polynomial with real coefficients has 2i and 3 − i as roots. The minimum number of real roots it has is",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-24",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "written",
+   "prompt": "Solve z² + 2iz + 3 = 0 over C.",
+   "model_answer": "z = i or z = −3i",
+   "marks": 1
+  }
+ ]
+}

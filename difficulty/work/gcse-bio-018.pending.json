@@ -1,0 +1,1080 @@
+{
+ "batch": "difficulty/batches/gcse-bio/018.json",
+ "agreed": [
+  {
+   "id": "g21-food-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall of Benedict's colour sequence; distractors are clearly wrong.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-food-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four marks needing reagent, heating, water bath and colour change; students often omit heating.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-food-7",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of iodine and biuret results; some may confuse colours.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-food-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two separate explanations; the water bath reason is often vague and the ethanol flammability point is easy to miss.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpc-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple energy per gram definition with clear distractors.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpc-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious correct option about insulation.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpc-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step calculation using a given formula; arithmetic slips and unit errors are common.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-cal-1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Formula recall for energy transferred.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-cal-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Calculation of 20 x 4.2 x 25; distractors from using the final temperature or omitting a term.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-cal-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Well-known heat loss reason for low values.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-cal-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear correct improvement; others are implausible.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-cal-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Packet units kJ per 100 g are familiar, though the wording says per gram.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-cal-7",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common control variables; students sometimes give vague answers such as 'same amount' of food.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-cal-8",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repeat and mean is well known, but the second mark for anomalies is often missed.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpb-1",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reason for 25 degrees is known, but option D (speed up growth) tempts some.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpb-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very straightforward interpretation of the clear zone.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpb-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area of a circle given the radius; some will double or use the diameter wrongly.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpb-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Prompt asks for two techniques but is worth 1 mark; recall of aseptic technique is moderate.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-abx-1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Anaerobic pathogen reason is less well known.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-abx-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard interpretation of the clear zone.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-abx-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Control concept; students need to see the disc itself has no effect.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-abx-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must halve the diameter to get the radius; the 452 distractor catches those who do not.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-abx-5",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common knowledge about sterilisation preventing contamination.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-abx-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sequence of aseptic steps; detail on cooling and minimal lid opening is often omitted.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-abx-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students know the pathogen point but often fail to link 37 degrees to body temperature.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpl-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard pondweed measurement.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpl-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Control of temperature; odd phrasing 'water or LED lamp' and the 'increase light' distractor reduce accuracy.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpl-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple light distance reasoning.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpl-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Evaluative reason needed; answers are often vague such as 'human error'.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-lip-1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify the independent variable; the distance distractors are fairly clear.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-lip-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Oxygen from photosynthesis is basic knowledge.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-lip-3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Known practical detail, though some choose oxygen for respiration.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-lip-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Limiting factors concept is well taught.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-lip-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark method needing several elements: gas syringe, distances, controls, and a time interval.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-lip-7",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple rate division.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-lip-8",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires explaining acclimatisation; students give vague answers.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpr-1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Soda lime absorbs CO2 is familiar to most.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpr-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direction of liquid movement needs reasoning; 'away' is a tempting distractor.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpr-3",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Control concept with inert beads is familiar.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-rrs-2",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires the CO2 absorption reasoning; CO2 released is a tempting distractor.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-rrs-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple division.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-rrs-4",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious correct choice.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-rrs-5",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Normalising to mass is reasonable but a little more abstract.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-rrs-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Control explanations tend to be weak, with two marks needed.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-rrs-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires the caustic-harm reasoning plus the CO2 absorption point; students often only state one.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-rrs-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard temperature and enzyme explanation; the kinetic energy and collisions detail is often missing.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpq-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Random sampling method is well taught.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpq-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of percentage cover.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-sq-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Representativeness is a standard idea.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-sq-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Transect definition.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-sq-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Random numbers are the clearly correct option.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-sq-5",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trivial percentage.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-sq-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs random placement, counting and a conversion factor of 4; the conversion is often missed.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "disputes": [
+  {
+   "id": "g21-cal-6",
+   "haiku": {
+    "id": "g21-cal-6",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three-mark two-step calculation plus unit conversion to J/g; many students drop the 0.8 g division or units."
+   },
+   "sonnet": {
+    "id": "g21-cal-6",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Standard two-step calculation, 3 marks with method credit available."
+   }
+  },
+  {
+   "id": "g21-abx-7",
+   "haiku": {
+    "id": "g21-abx-7",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three marks combine a comparison, reasoning and an area calculation (radius 7 mm, squared); the squaring is a common error."
+   },
+   "sonnet": {
+    "id": "g21-abx-7",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Comparison is easy; the area calculation needs the radius and is error-prone."
+   }
+  },
+  {
+   "id": "g22-lip-4",
+   "haiku": {
+    "id": "g22-lip-4",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Inverse-square reasoning gives one quarter; many students wrongly choose one half."
+   },
+   "sonnet": {
+    "id": "g22-lip-4",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Inverse square reasoning with doubling distance; some answer one half."
+   }
+  },
+  {
+   "id": "cpr-4",
+   "haiku": {
+    "id": "cpr-4",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-mark ethical open answer with many valid responses; most students can name a welfare point."
+   },
+   "sonnet": {
+    "id": "cpr-4",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Open ethical point; the mark scheme is lenient but students may be vague."
+   }
+  },
+  {
+   "id": "g22-rrs-1",
+   "haiku": {
+    "id": "g22-rrs-1",
+    "p": 90,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Germinating seeds and woodlice respire; the other options are clearly unsuitable."
+   },
+   "sonnet": {
+    "id": "g22-rrs-1",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Familiar organisms for the respirometer."
+   }
+  },
+  {
+   "id": "cpq-3",
+   "haiku": {
+    "id": "cpq-3",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One mark for a transect-based description; students usually name a transect and quadrats at intervals but miss measuring abiotic factors."
+   },
+   "sonnet": {
+    "id": "cpq-3",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Prompt asks for a full transect method, probably several marks; students omit some elements."
+   }
+  },
+  {
+   "id": "g22-sq-3",
+   "haiku": {
+    "id": "g22-sq-3",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Mean of 5 per m² scaled to 800 m² gives 4000; the 40 and 800 distractors catch skipped scaling steps."
+   },
+   "sonnet": {
+    "id": "g22-sq-3",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Mean of 5 multiplied by 800; some stop at the mean or the total."
+   }
+  }
+ ]
+}

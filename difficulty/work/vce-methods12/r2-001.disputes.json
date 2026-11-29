@@ -1,0 +1,112 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-001.json",
+ "disputes": [
+  {
+   "id": "methods12a1-fdr-28",
+   "a": {
+    "id": "methods12a1-fdr-28",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q10"
+    ],
+    "basis": "Interval notation with a complement; the open/closed endpoint handling is the main source of error."
+   },
+   "b": {
+    "id": "methods12a1-fdr-28",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4bii"
+    ],
+    "basis": "Interval notation and complement of a set; same area, short written item."
+   }
+  },
+  {
+   "id": "methods12a1-fdr-30",
+   "a": {
+    "id": "methods12a1-fdr-30",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4a"
+    ],
+    "basis": "Show-that on a square-root relation plus its domain and range; the show-that step is usually fine."
+   },
+   "b": {
+    "id": "methods12a1-fdr-30",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-5b"
+    ],
+    "basis": "Vertical line test argument and domain and range of a root function."
+   }
+  },
+  {
+   "id": "methods12a1-fdr-31",
+   "a": {
+    "id": "methods12a1-fdr-31",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q6"
+    ],
+    "basis": "Area function from a perimeter constraint, then open-interval domain and range; endpoints are often wrong."
+   },
+   "b": {
+    "id": "methods12a1-fdr-31",
+    "p": 42,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q6",
+     "methods-2020-mc-q16"
+    ],
+    "basis": "Modelling area as a function with physical domain; common domain errors."
+   }
+  },
+  {
+   "id": "methods12a1-quad-5",
+   "a": {
+    "id": "methods12a1-quad-5",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-1a"
+    ],
+    "basis": "Maximum of a downward parabola by vertex; a single short calculation."
+   },
+   "b": {
+    "id": "methods12a1-quad-5",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q16",
+     "methods-2024-mc-q18"
+    ],
+    "basis": "Maximum of a downward quadratic; vertex value."
+   }
+  },
+  {
+   "id": "methods12a1-cq-3",
+   "a": {
+    "id": "methods12a1-cq-3",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q2"
+    ],
+    "basis": "Maximum turning points of a quartic is degree minus one; the degree-as-answer slip is common."
+   },
+   "b": {
+    "id": "methods12a1-cq-3",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1b"
+    ],
+    "basis": "Maximum turning points of a quartic from its degree."
+   }
+  }
+ ]
+}

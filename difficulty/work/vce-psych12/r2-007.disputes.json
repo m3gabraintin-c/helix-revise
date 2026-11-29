@@ -1,0 +1,194 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-007.json",
+ "disputes": [
+  {
+   "id": "psych12a2-pp-26",
+   "a": {
+    "id": "psych12a2-pp-26",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q3"
+    ],
+    "basis": "Scenario-to-concept MCQ where every distractor is a real heuristic; the closest pack item (appraisal scenario) is 49%."
+   },
+   "b": {
+    "id": "psych12a2-pp-26",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q3"
+    ],
+    "basis": "Scenario-to-heuristic matching: the librarian option carries explicit prototype wording, but the coin-flip option (gambler's fallacy) is a close competitor that students often confuse."
+   }
+  },
+  {
+   "id": "psych12a2-pp-30",
+   "a": {
+    "id": "psych12a2-pp-30",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-2b"
+    ],
+    "basis": "Two-mark explanation chaining anxiety to lower performance; the pack's two-mark stress explanation scored 65%, but stereotype threat is less familiar."
+   },
+   "b": {
+    "id": "psych12a2-pp-30",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-2b"
+    ],
+    "basis": "Two marks for the mechanism (anxiety or cognitive load from the stereotype) and its effect on test performance; a comparable 2-mark stress-response explanation averaged 65 percent."
+   }
+  },
+  {
+   "id": "psych12a2-pp-31",
+   "a": {
+    "id": "psych12a2-pp-31",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-7a"
+    ],
+    "basis": "Two-mark explanation of a belief-protection motive, where the comparable two-mark explanation of a perpetuating process scored only 35%."
+   },
+   "b": {
+    "id": "psych12a2-pp-31",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-2b"
+    ],
+    "basis": "Needs the belief that the world is fair turned into blame for the victim; the concept is familiar but the two-mark causal link is easy to leave implicit."
+   }
+  },
+  {
+   "id": "psych12a2-pp-36",
+   "a": {
+    "id": "psych12a2-pp-36",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q3"
+    ],
+    "basis": "Scenario MCQ with four named psychological terms, where the pattern must be recognised rather than the term defined; analogous scenario MCQ scored 49%."
+   },
+   "b": {
+    "id": "psych12a2-pp-36",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q3"
+    ],
+    "basis": "Scenario gives a memory-based error (equal error rates, but one group's mistakes are recalled more easily), which points to illusory correlation; the other options are different named biases, so this is mostly recognition."
+   }
+  },
+  {
+   "id": "psych12a2-ad-5",
+   "a": {
+    "id": "psych12a2-ad-5",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q33"
+    ],
+    "basis": "Counterintuitive experimental result where the 'external justification' option tempts the wrong group; the closest misuse-of-terms MCQ scored 44%."
+   },
+   "b": {
+    "id": "psych12a2-ad-5",
+    "p": 48,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q35"
+    ],
+    "basis": "Requires applying insufficient-justification logic to the payment experiment; option D is a near-miss because external justification is greater in the large-payment group, reversing the direction."
+   }
+  },
+  {
+   "id": "psych12a2-ad-8",
+   "a": {
+    "id": "psych12a2-ad-8",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-5c"
+    ],
+    "basis": "Explain why attitudes do not always predict behaviour; several valid reasons exist, but the comparable explain-why item scored only 27%."
+   },
+   "b": {
+    "id": "psych12a2-ad-8",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-2b"
+    ],
+    "basis": "Open-ended two-mark explanation with several accepted reasons (social pressure, cost, habit, weak attitude); any two valid reasons score, so most students gain both."
+   }
+  },
+  {
+   "id": "psych12a2-ad-14",
+   "a": {
+    "id": "psych12a2-ad-14",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q15"
+    ],
+    "basis": "Scenario asking which process explains a severe-initiation effect; the conformity and halo distractors are plausible, and the closest scenario-reasoning MCQ scored 55%."
+   },
+   "b": {
+    "id": "psych12a2-ad-14",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12"
+    ],
+    "basis": "Effort-justification scenario, a classic dissonance case; self-serving bias is the main distractor because both credit the self, and the 'value the club more' clue separates them."
+   }
+  },
+  {
+   "id": "psych12a2-ad-15",
+   "a": {
+    "id": "psych12a2-ad-15",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q15"
+    ],
+    "basis": "Post-decision re-evaluation scenario; the foot-in-the-door distractor is attractive, and the closest scenario-reasoning MCQ scored 55%."
+   },
+   "b": {
+    "id": "psych12a2-ad-15",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q3"
+    ],
+    "basis": "Shifting how two equally attractive options are evaluated after a choice is a standard dissonance case; the other options name unrelated techniques or biases."
+   }
+  },
+  {
+   "id": "psych12a2-sp-3",
+   "a": {
+    "id": "psych12a2-sp-3",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q19"
+    ],
+    "basis": "Match three terms to tri-component categories; each option pairs them differently, and the term-matching MCQ scored 28%."
+   },
+   "b": {
+    "id": "psych12a2-sp-3",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q18"
+    ],
+    "basis": "Matching three constructs to three components; the swapped options check whether students know prejudice is affective and discrimination is behavioural, and option B is the only full match."
+   }
+  }
+ ]
+}

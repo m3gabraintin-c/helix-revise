@@ -1,0 +1,46 @@
+{
+ "items": [
+  {
+   "id": "chem-6-1-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": ["chem-2018-wr-Q3bi"],
+   "basis": "Judge B holds up better. One mark, a standard recall idea (the molecular ion is unstable and fragments). Judge A's partial-answer penalty does not fit a 1-mark item. The 2018 Q3bi evidence (70% on a 2-mark spectrum interpretation) is a different skill, so it only anchors the area."
+  },
+  {
+   "id": "chem-6-2-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": ["chem-2020-wr-Q10b"],
+   "basis": "Recognition MCQ with easy distractors (O-H, molar mass and H-environments are clearly wrong), and the fingerprint-for-identity idea is standard. Judge A is closer. The 2020 Q10b evidence (25% on a 4-mark IR principle description) is a different format, so it pulls the estimate down only a little from 80."
+  },
+  {
+   "id": "chem-6-2-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": ["chem-2022-wr-Q8e", "chem-2020-wr-Q8b"],
+   "basis": "Judge B's concern is supported. 2022 Q8e (identifying the oxidation product of a primary alcohol) is the nearest skill match and scored 20%, so students often miss that excess dichromate gives the acid. The MCQ still makes the IR recognition step recognition-only with an easy N-H distractor, and 2020 Q8b (spectral features) scored 65%. The midpoint of the two judges is 59, pulled down to 55 for the product-identity risk."
+  },
+  {
+   "id": "chem-6-2-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": ["chem-2020-wr-Q8a", "chem-2021-wr-Q7b"],
+   "basis": "The correct option is the only one that states both C=O and the specific broad O-H, so elimination helps. The distractors B and D are clearly wrong. The 2020 Q8a examiner note (C-H misread as O-H) and the 2021 Q7b note (failure to tie a spectral feature to the bond) show the explicit comparison is the trap, so the estimate sits between the two judges."
+  },
+  {
+   "id": "chem-6-2-16",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": ["chem-2020-wr-Q10b", "chem-2020-wr-Q8c"],
+   "basis": "Judge A holds up. The stem already cues that the two spectra are similar above 1500, and the other three options describe features both isomers share or are clearly absent, so the fingerprint answer is the one left. Judge B's 2020 Q8c evidence (43% on a 3-mark data-reading item) is a weaker match than the stem cue suggests. The 'measure O-H band height' distractor keeps it below 75."
+  },
+  {
+   "id": "chem34a3-ir-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": ["chem-2020-wr-Q8c", "chem-2022-wr-Q8e"],
+   "basis": "Judge B holds up better. The item needs a partial-oxidation mixture to be read as two features at once (aldehyde C=O near 1730 and a residual broad O-H). The complete-oxidation distractor A is a real trap. 2022 Q8e (20%, oxidation-product identification) is the closest verified skill match, and 2020 Q8c (43%, forced fitting to the data) supports a rating in the 4-star band. Judge A's 55 overrates a 4-option item that requires the mixture reasoning."
+  }
+ ]
+}

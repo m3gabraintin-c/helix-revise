@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": "physics-challenge-9",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": ["physics-2020-e1-Q6b"],
+      "basis": "Written 1-mark explanation chaining Lenz's law to eddy-current braking and energy transfer; the closest verified Lenz item (induced current direction, 1.3 of 3 marks, about 43%) shows students often misapply the rule, but the conceptual prompt is more familiar than a multi-step calculation."
+    },
+    {
+      "id": "physics-challenge-10",
+      "p": 25,
+      "confidence": "high",
+      "evidence": ["physics-2020-e1-Q4d"],
+      "basis": "Energy to lift a probe to 2R needs a non-constant g integral, not mgh; the verified item on energy from a field-strength graph (0.9 of 3 marks, about 30%) has the same trap of assuming g is constant, and the answer is a multi-step calculation plus a conceptual justification."
+    }
+  ]
+}

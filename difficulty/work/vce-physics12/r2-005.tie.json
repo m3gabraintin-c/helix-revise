@@ -1,0 +1,48 @@
+{
+ "items": [
+  {
+   "id": "physics12a2-nsi-3",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Strong-force recall is the core idea; the weak force, gravity and electron screening distractors each need a misconception, but the weak-force option is close enough to pull some students away. Judge a (75) and judge b (60) averaged to 68."
+  },
+  {
+   "id": "physics12a2-nsi-4",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that heavy stable nuclei have more neutrons than protons; the less-than-one trap is common. No verified nuclear-stability entry in the physics pack. Judge a (75) and judge b (50) averaged to 62."
+  },
+  {
+   "id": "vce-physics12-ns-c1",
+   "p": 73,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three distractors are clearly false (neutrons repel protons, neutrons carry positive charge, protons are heavier), so elimination helps. The answer still needs the strong-force idea. Judge a (80) and judge b (65) averaged to 73."
+  },
+  {
+   "id": "physics12a2-abg-12",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alpha decay must reduce A by 4 and Z by 2 together. Common errors are forgetting the mass change (Th-238) or using a beta-type Z change (Pa-234). No verified alpha-decay entry. Judge a (60) and judge b (45) averaged to 53, nudged up slightly for a standard textbook item."
+  },
+  {
+   "id": "physics12a2-abg-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Gamma is uncharged, so it is not deflected by a magnetic field; this is standard recall. The cited verified MCQ (63 percent) covers magnetic forces on charged particles, the same area but a harder skill, so medium confidence applies. Set at 75, between judge a (80, low) and judge b (65, medium)."
+  },
+  {
+   "id": "physics12a2-abg-24",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step decay chain needs one alpha (A-4, Z-2) and two beta-minus (Z+1 each), with A unchanged by beta. The Z=88 and A=230 distractors catch partial tracking. No verified multi-step decay entry. Judge a (55) and judge b (40) averaged to 47, lowered slightly for the multi-step tracking demand."
+  }
+ ]
+}

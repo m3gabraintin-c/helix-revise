@@ -1,0 +1,118 @@
+{
+ "batch": "difficulty/batches/methods/r2-005.json",
+ "disputes": [
+  {
+   "id": "methods-4-2-25",
+   "a": {
+    "id": "methods-4-2-25",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-5e",
+     "methods-2024-mc-q16"
+    ],
+    "basis": "Product and chain rule with heavy factorisation for one mark; multi-step calculus written items sit around 30-36%."
+   },
+   "b": {
+    "id": "methods-4-2-25",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q7",
+     "methods-2024-mc-q16"
+    ],
+    "basis": "Chain plus product rule with factorising; multi-step algebra but a standard technique."
+   }
+  },
+  {
+   "id": "methods-4-3-22",
+   "a": {
+    "id": "methods-4-3-22",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-3b"
+    ],
+    "basis": "Derivatives of an exponential then a quadratic in k; the algebra is short but the setup is unfamiliar."
+   },
+   "b": {
+    "id": "methods-4-3-22",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q16",
+     "methods-2023-e2-3b"
+    ],
+    "basis": "Substitution into a second-order ODE then solving a quadratic in k; multi-step."
+   }
+  },
+  {
+   "id": "methods-4-3-25",
+   "a": {
+    "id": "methods-4-3-25",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q7",
+     "methods-2023-e2-3b"
+    ],
+    "basis": "Exponential of sine chain rule, then evaluation at 0 where e^0 = 1."
+   },
+   "b": {
+    "id": "methods-4-3-25",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q7"
+    ],
+    "basis": "Chain rule on e to the sin x, evaluated at 0 gives 1."
+   }
+  },
+  {
+   "id": "methods-4-4-17",
+   "a": {
+    "id": "methods-4-4-17",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q3",
+     "methods-2024-mc-q16"
+    ],
+    "basis": "Chain rule with a negative exponent and evaluation at t = 10; the sign and -0.1 factor catch slips."
+   },
+   "b": {
+    "id": "methods-4-4-17",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-3b",
+     "methods-2020-mc-q7"
+    ],
+    "basis": "Chain rule with exponential decay; sign and constant factor are the traps."
+   }
+  },
+  {
+   "id": "methods-4-4-23",
+   "a": {
+    "id": "methods-4-4-23",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-5c",
+     "methods-2023-e2-3cii"
+    ],
+    "basis": "Perpendicular tangent: negative reciprocal gradient 5, solve 2x+3=5, then find y."
+   },
+   "b": {
+    "id": "methods-4-4-23",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-1e",
+     "methods-2022-e2-1di"
+    ],
+    "basis": "Perpendicular condition gives gradient 5; solve for x then find y."
+   }
+  }
+ ]
+}

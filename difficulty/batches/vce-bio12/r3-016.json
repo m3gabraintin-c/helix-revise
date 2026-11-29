@@ -1,0 +1,61 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "vce-bio12-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Cancer cells typically keep dividing because they:",
+   "options": [
+    "Divide only by meiosis, which has no checkpoints",
+    "Lack DNA, so no signals can stop them dividing",
+    "Have extra mitochondria that drive constant division",
+    "Ignore cell-cycle checkpoints and avoid apoptosis"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A colour-blind man (X-linked recessive) and a woman who is a carrier have a child. What is the probability that the child is a colour-blind daughter?",
+   "options": [
+    "1/2",
+    "1/4",
+    "0",
+    "1/8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Which statement about a keystone species is correct?",
+   "options": [
+    "It is always the most common species, so removing it leaves the most empty space",
+    "Removing it causes large changes in the ecosystem, even if it is not the most abundant",
+    "It is always a producer, because every food web depends on its energy",
+    "Removing it has little effect, because other species quickly take its place"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain the difference between negative and positive feedback, with one example of each.",
+   "model_answer": "Negative feedback reverses a change to restore a set point (for example, insulin lowering high blood glucose). Positive feedback amplifies a change (for example, oxytocin increasing contractions in childbirth).",
+   "marks": 1
+  }
+ ]
+}

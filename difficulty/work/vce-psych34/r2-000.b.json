@@ -1,0 +1,552 @@
+{
+ "items": [
+  {
+   "id": "psych34a1-div-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Basic CNS/PNS recall, near the nervous-system MCQ base rate of about 72-89%."
+  },
+  {
+   "id": "psych34a1-div-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q2"
+   ],
+   "basis": "Single-definition recall of somatic function with plausible autonomic distractors."
+  },
+  {
+   "id": "psych34a1-div-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q5"
+   ],
+   "basis": "Scenario requires recognising sympathetic arousal from several cues, above the base rate."
+  },
+  {
+   "id": "psych34a1-div-4",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-mc-q2"
+   ],
+   "basis": "Parasympathetic role in digestion scored only 45% in 2022, so the slowed heart and digestion item is moderate."
+  },
+  {
+   "id": "psych34a1-div-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "Afferent versus efferent reasoning on a spinal nerve injury, a two-step inference."
+  },
+  {
+   "id": "psych34a1-div-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2024-e2-4b"
+   ],
+   "basis": "Three-mark distinction with an example of each; somatic and spinal-cord items averaged well below full marks."
+  },
+  {
+   "id": "psych34a1-div-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7a",
+    "psychology-2020-e2-2b"
+   ],
+   "basis": "Three marks linking each subdivision to heart rate; sympathetic-heart-rate items averaged about 65-70%."
+  },
+  {
+   "id": "psych34a1-div-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1c",
+    "psychology-2021-e2-2b"
+   ],
+   "basis": "Four marks across two divisions with justification, and stress-response annotation items averaged about 50%."
+  },
+  {
+   "id": "vce-psych34-dns-c1",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q5"
+   ],
+   "basis": "Negative-form stem; the digestion distractor is plausible but sympathetic activation clearly does not increase it."
+  },
+  {
+   "id": "psych34a1-con-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q1"
+   ],
+   "basis": "Single everyday example of an unconscious response, though the conscious/unconscious MCQ base rate is 40%."
+  },
+  {
+   "id": "psych34a1-con-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Contrasts a spinal reflex with conscious control; sympathetic-versus-reflex items averaged about 58%."
+  },
+  {
+   "id": "psych34a1-con-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2021-e2-2b"
+   ],
+   "basis": "Sequencing the four reflex components, with interneuron placement the main trap."
+  },
+  {
+   "id": "psych34a1-con-4",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2b"
+   ],
+   "basis": "Adaptive reasoning is conceptually simple, with the harm-reduction answer clearly the best option."
+  },
+  {
+   "id": "psych34a1-con-5",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-mc-q1"
+   ],
+   "basis": "Telling a deliberate decision from a startle response matches the 40% conscious/unconscious item."
+  },
+  {
+   "id": "psych34a1-con-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-mark definition plus explanation of pathway bypassing the brain, around the 58% sympathetic-versus-reflex mean."
+  },
+  {
+   "id": "psych34a1-con-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q1",
+    "psychology-2021-e2-2b"
+   ],
+   "basis": "Four-mark comparison of speed and brain involvement with two examples needed."
+  },
+  {
+   "id": "psych34a1-con-8",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-e2-2b"
+   ],
+   "basis": "Identifying a spinal reflex in a knee-jerk scenario matches the 60% spinal-reflex item; four marks lower it slightly."
+  },
+  {
+   "id": "vce-psych34-cu-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2b"
+   ],
+   "basis": "Interneuron-based explanation of pain-after-withdrawal; distractors reward the spinal-cord pathway knowledge."
+  },
+  {
+   "id": "psych34a1-ntm-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4a"
+   ],
+   "basis": "Excitatory role is basic, and naming the excitatory neurotransmitter averaged 80%."
+  },
+  {
+   "id": "psych34a1-ntm-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4a"
+   ],
+   "basis": "Recall of GABA as the main CNS inhibitor, with glutamate as an obvious excitatory distractor."
+  },
+  {
+   "id": "psych34a1-ntm-3",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Characteristics of neuromodulators scored only 45%; the plausible distractors make the choice harder."
+  },
+  {
+   "id": "psych34a1-ntm-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Basic synaptic sequence, though binding-site items scored only 39%."
+  },
+  {
+   "id": "psych34a1-ntm-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7d"
+   ],
+   "basis": "Two-step reasoning that blocking an inhibitory transmitter increases firing, linked to GABA dysfunction items."
+  },
+  {
+   "id": "psych34a1-ntm-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4a"
+   ],
+   "basis": "Three marks distinguishing excitatory and inhibitory with examples, close to the naming-excitatory mean of 80%."
+  },
+  {
+   "id": "psych34a1-ntm-7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Four-mark ordered outline of synaptic transmission requiring full sequence, where binding items averaged 39%."
+  },
+  {
+   "id": "psych34a1-ntm-8",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Neuromodulator-versus-neurotransmitter comparison with a specific example; the matching item averaged 45%."
+  },
+  {
+   "id": "vce-psych34-nt-c1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7d"
+   ],
+   "basis": "Same GABA-blocking reasoning, with the anxiety or seizures option giving a clearer clue."
+  },
+  {
+   "id": "psych34a1-ltp-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q15"
+   ],
+   "basis": "Definition of synaptic plasticity; learning key-knowledge MCQs average about 75-80%."
+  },
+  {
+   "id": "psych34a1-ltp-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Definition of LTP with clear distractors; the LTD definition item averaged 47%, so the LTP form is moderate."
+  },
+  {
+   "id": "psych34a1-ltp-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3b"
+   ],
+   "basis": "Recall that glutamate is key to LTP, the most familiar neurotransmitter link."
+  },
+  {
+   "id": "psych34a1-ltp-4",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "LTD result MCQ matches the LTD definition item, which averaged 47% on the written form."
+  },
+  {
+   "id": "psych34a1-ltp-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3b"
+   ],
+   "basis": "Applying LTP to a spaced-repetition learning scenario, requiring a link from practice to synaptic strengthening."
+  },
+  {
+   "id": "psych34a1-ltp-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Three-mark definition plus relevance to learning; the LTD define item averaged 47%."
+  },
+  {
+   "id": "psych34a1-ltp-7",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-3b"
+   ],
+   "basis": "Explaining glutamate's role in LTP matches the glutamate item, which averaged 58% over four marks."
+  },
+  {
+   "id": "psych34a1-ltp-8",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a",
+    "psychology-2020-e2-3b"
+   ],
+   "basis": "Four-mark contrast of LTP and LTD with explanation of why both matter, a multi-part extended demand."
+  },
+  {
+   "id": "vce-psych34-sp-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-4a"
+   ],
+   "basis": "Practice-driven strengthening versus decline over months, requiring plasticity reasoning beyond recall."
+  },
+  {
+   "id": "psych34a1-gas-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q10"
+   ],
+   "basis": "Definition of stress, a basic key-knowledge item where stress MCQs commonly exceed 80%."
+  },
+  {
+   "id": "psych34a1-gas-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q14"
+   ],
+   "basis": "Distinguishing eustress from distress requires understanding of positive versus negative appraisal."
+  },
+  {
+   "id": "psych34a1-gas-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q5"
+   ],
+   "basis": "Adrenaline versus cortisol effects on heart rate and blood glucose from the adrenal medulla."
+  },
+  {
+   "id": "psych34a1-gas-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1aii"
+   ],
+   "basis": "Identifying the GAS resistance stage, where stage naming averaged 70%."
+  },
+  {
+   "id": "psych34a1-gas-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1b"
+   ],
+   "basis": "Describing resistance-stage physiology, which the justification item scored about 47% on."
+  },
+  {
+   "id": "psych34a1-gas-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1ai"
+   ],
+   "basis": "Three marks on the two phases of alarm reaction, where the stage-sketch item averaged 40%."
+  },
+  {
+   "id": "psych34a1-gas-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2a"
+   ],
+   "basis": "Three-mark contrast of cortisol and adrenaline roles, requiring duration-based distinction."
+  },
+  {
+   "id": "psych34a1-gas-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-e2-1c"
+   ],
+   "basis": "Four-mark scenario identifying exhaustion and justifying with depleted resources, matching a 57% item."
+  },
+  {
+   "id": "vce-psych34-gas-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1b"
+   ],
+   "basis": "Explaining immune suppression in resistance stage via sustained cortisol, close to the 47% resistance item."
+  },
+  {
+   "id": "psych34a1-tmc-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3d"
+   ],
+   "basis": "Recall of Lazarus and Folkman as developers, a basic attribution item."
+  },
+  {
+   "id": "psych34a1-tmc-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7b"
+   ],
+   "basis": "Transactional view of stress as person-environment interaction, a conceptual point with clear distractors."
+  },
+  {
+   "id": "psych34a1-tmc-3",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-e2-3d"
+   ],
+   "basis": "Primary appraisal definition matches the primary-appraisal application item, which averaged 56%."
+  },
+  {
+   "id": "psych34a1-tmc-4",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-2c"
+   ],
+   "basis": "Secondary appraisal definition; the secondary-appraisal item averaged 42% on six marks."
+  },
+  {
+   "id": "psych34a1-tmc-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3d"
+   ],
+   "basis": "Identical news appraised differently, requiring recognition of challenge versus threat appraisal."
+  },
+  {
+   "id": "psych34a1-tmc-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-2c"
+   ],
+   "basis": "Three-mark distinction of primary and secondary appraisal, where the appraisal item averaged 42%."
+  },
+  {
+   "id": "psych34a1-tmc-7",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3d",
+    "psychology-2024-e2-5c"
+   ],
+   "basis": "Four-mark application to a presentation scenario, requiring both appraisal types with justification."
+  },
+  {
+   "id": "psych34a1-tmc-8",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-7b"
+   ],
+   "basis": "Evaluation of the transactional model scored 25%, the closest match to a strength and limitation item."
+  },
+  {
+   "id": "vce-psych34-tm-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Context-specific coping and appraisal reasoning, matching the 55% context-effectiveness MCQ."
+  },
+  {
+   "id": "psych34a1-gba-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Definition of the gut-brain axis as a bidirectional communication pathway, a key-knowledge recall item."
+  },
+  {
+   "id": "psych34a1-gba-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q2"
+   ],
+   "basis": "Identifying the enteric nervous system among nervous-system components; the component MCQ averaged 27%."
+  },
+  {
+   "id": "psych34a1-gba-3",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Vagus nerve roles matched the vagus item, which averaged 43% on four marks."
+  },
+  {
+   "id": "psych34a1-gba-4",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Best-supported claim about microbiota and mental health, matching the microbiota item at 40%."
+  },
+  {
+   "id": "psych34a1-gba-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q7"
+   ],
+   "basis": "Correlation-versus-causation reasoning about stress and digestive discomfort, a moderate-demand inference."
+  },
+  {
+   "id": "psych34a1-gba-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2b",
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Two marks explaining two-way communication; related gut-brain items scored 40-45%."
+  }
+ ]
+}

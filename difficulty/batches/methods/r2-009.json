@@ -1,0 +1,817 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-6-4-5",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "Using left-endpoint rectangles of width 1, an approximation to ∫₀³ (x² + 1) dx is",
+   "options": [
+    "17",
+    "12",
+    "8",
+    "12.5"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-6",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "The average value of f(x) = x² over [0, 3] is",
+   "options": [
+    "9",
+    "4.5",
+    "1.5",
+    "3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-7",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "The average value of f(x) = sin(x) over [0, π] is",
+   "options": [
+    "2/π",
+    "0",
+    "2",
+    "π/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-8",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "The average value of f(x) = eˣ over [0, 1] is",
+   "options": [
+    "e",
+    "e − 1",
+    "(e − 1)/2",
+    "(e + 1)/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-9",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "The average value of a continuous function f over [a, b] is given by",
+   "options": [
+    "(1/2)(f(a) + f(b))",
+    "(f(b) − f(a))/(b − a)",
+    "(1/(b − a)) ∫ₐᵇ f(x) dx",
+    "(b − a) ∫ₐᵇ f(x) dx"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-10",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "The temperature in Melbourne on a spring day is modelled by T(t) = 15 + 5sin(πt/12) °C, where t is hours after 6 am. The average temperature over 0 ≤ t ≤ 24 is",
+   "options": [
+    "20 °C",
+    "17.5 °C",
+    "10 °C",
+    "15 °C"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-11",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "The average value of f(x) = 1/x over [1, e] is",
+   "options": [
+    "1/(e − 1)",
+    "1",
+    "(1 + 1/e)/2",
+    "e − 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-12",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "The average value of f(x) = 2x + 1 over [1, 5] is",
+   "options": [
+    "28",
+    "7",
+    "6",
+    "11"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-13",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "If the average value of f over [0, 4] is 5, then ∫₀⁴ f(x) dx equals",
+   "options": [
+    "5/4",
+    "9",
+    "20",
+    "10"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-14",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "For n strips of equal width h with endpoints x₀, x₁, …, xₙ, the trapezium rule approximation is",
+   "options": [
+    "h[f(x₀) + f(x₁) + … + f(xₙ)]",
+    "(h/2)[f(x₀) + f(x₁) + … + f(xₙ)]",
+    "2h[f(x₀) + 2f(x₁) + … + 2f(xₙ₋₁) + f(xₙ)]",
+    "(h/2)[f(x₀) + 2f(x₁) + … + 2f(xₙ₋₁) + f(xₙ)]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-15",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "Using the trapezium rule with two strips of equal width, an approximation to ∫₀^π sin(x) dx is",
+   "options": [
+    "π/2",
+    "2",
+    "π",
+    "π/4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-16",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "A car's speed is recorded at t = 0, 10, 20 and 30 seconds as 0, 12, 18 and 20 m/s respectively. Using the trapezium rule, the distance travelled in the 30 seconds is approximately",
+   "options": [
+    "500 m",
+    "400 m",
+    "300 m",
+    "800 m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-17",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "The average value of f(x) = 3x² over [0, k], where k > 0, is 12. The value of k is",
+   "options": [
+    "12",
+    "4",
+    "2√3",
+    "144"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-18",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "When the number of equal-width trapezia used to approximate a definite integral of a smooth function is increased, the approximation",
+   "options": [
+    "always becomes an underestimate",
+    "always becomes less accurate",
+    "does not change",
+    "generally becomes more accurate"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-19",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "written",
+   "prompt": "Use the trapezium rule with strips of width 1 to approximate ∫₀⁴ x² dx. Is this an over- or under-estimate?",
+   "model_answer": "22; an overestimate (exact value 64/3 ≈ 21.33)",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-20",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "written",
+   "prompt": "Find the average value of f(x) = cos(x) over [0, π/2].",
+   "model_answer": "2/π",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-21",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "written",
+   "prompt": "Find the average value of f(x) = x³ over [0, 2], and the value of c in [0, 2] where f(c) equals this average.",
+   "model_answer": "Average value 2; c = ∛2",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-22",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "written",
+   "prompt": "Use the trapezium rule with two strips of equal width to approximate ∫₁² (1/x) dx, and compare with the exact value.",
+   "model_answer": "17/24 ≈ 0.708; exact value log_{e} 2 ≈ 0.693, so it is an overestimate",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-23",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "written",
+   "prompt": "Water flows from a rainwater tank at r(t) = 6 − t litres per minute for 0 ≤ t ≤ 4. Find the average flow rate over this time.",
+   "model_answer": "4 L/min",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-24",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "written",
+   "prompt": "Use right-endpoint rectangles of width 0.5 to approximate ∫₀² (4 − x²) dx. State whether this is an over- or under-estimate.",
+   "model_answer": "4.25; an underestimate (exact value 16/3 ≈ 5.33)",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-25",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "written",
+   "prompt": "Find the average value of f(x) = √x over [0, 9].",
+   "model_answer": "2",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-4-c1",
+   "topic": "Integration",
+   "subtopic": "Trapezium approximation and average value",
+   "type": "mcq",
+   "prompt": "The average value of \\(f(x) = \\sin x\\) over \\([0, \\pi]\\) is:",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(0\\)",
+    "\\(\\dfrac{2}{\\pi}\\)",
+    "\\(\\dfrac{\\pi}{2}\\)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-1",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "A discrete random variable X has Pr(X = x) = kx for x = 1, 2, 3, 4. What is the value of k?",
+   "options": [
+    "0.1",
+    "0.25",
+    "0.01",
+    "0.2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-2",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "A discrete random variable X has Pr(X = x) = k(x + 1) for x = 0, 1, 2. What is the value of k?",
+   "options": [
+    "1/3",
+    "1/6",
+    "1/5",
+    "1/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-3",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "Which of the following sets of probabilities could form the probability distribution of a discrete random variable with three possible values?",
+   "options": [
+    "0.4, 0.4, 0.3",
+    "0.5, −0.1, 0.6",
+    "0.2, 0.3, 0.5",
+    "0.3, 0.3, 0.3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-4",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively. Find Pr(X ≥ 2).",
+   "options": [
+    "0.4",
+    "0.9",
+    "0.2",
+    "0.6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-5",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively. What is the mode of X?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "1.5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-6",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "X takes the values 1, 2, 3, 4 with probabilities 0.3, 0.15, 0.25 and 0.3 respectively. What is the median of X?",
+   "options": [
+    "2",
+    "3",
+    "2.5",
+    "4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-7",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "X has Pr(X = x) = x²/30 for x = 1, 2, 3, 4. Find Pr(X = 3).",
+   "options": [
+    "1/10",
+    "2/15",
+    "3/10",
+    "8/15"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-8",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "Two fair coins are tossed and X is the number of heads. Find Pr(X = 1).",
+   "options": [
+    "1/4",
+    "1/3",
+    "3/4",
+    "1/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-9",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "Two fair six-sided dice are rolled and X is the sum of the numbers shown. Find Pr(X = 7).",
+   "options": [
+    "1/6",
+    "7/36",
+    "1/12",
+    "5/36"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-10",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "Two fair six-sided dice are rolled and X is the larger of the two numbers shown. Find Pr(X = 3).",
+   "options": [
+    "1/4",
+    "5/36",
+    "1/12",
+    "7/36"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-11",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "A bag contains 3 red and 2 blue marbles. Two marbles are drawn without replacement and X is the number of red marbles drawn. Find Pr(X = 1).",
+   "options": [
+    "3/10",
+    "12/25",
+    "3/5",
+    "2/5"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-12",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "A random variable X takes the values 0, 1, 2 with probabilities 0.2, a and 2a respectively. Find a.",
+   "options": [
+    "2/5",
+    "1/3",
+    "4/5",
+    "4/15"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-13",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "X takes the values 1, 2, 3 and its cumulative probabilities are Pr(X ≤ 1) = 0.3, Pr(X ≤ 2) = 0.7 and Pr(X ≤ 3) = 1. Find Pr(X = 2).",
+   "options": [
+    "0.4",
+    "0.7",
+    "0.3",
+    "0.35"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-14",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "Which of the following is a continuous random variable rather than a discrete one?",
+   "options": [
+    "The number of passengers boarding a tram at Flinders Street",
+    "The time taken for a Melbourne tram to travel between two stops",
+    "The number of red lights a driver stops at on the way to school",
+    "The number of late trams on Route 96 in a week"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-15",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "X has Pr(X = x) = k/x for x = 1, 2, 3. Find k.",
+   "options": [
+    "1/3",
+    "11/6",
+    "6/11",
+    "3/11"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-16",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "X takes the values −1, 0, 2 with probabilities p, 2p and 0.4 respectively. Find Pr(X ≤ 0).",
+   "options": [
+    "0.2",
+    "0.4",
+    "0.8",
+    "0.6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-17",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "Three fair coins are tossed. What is the probability of getting at least one head?",
+   "options": [
+    "7/8",
+    "1/8",
+    "3/8",
+    "1/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-18",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "mcq",
+   "prompt": "X has Pr(X = x) = (5 − x)/10 for x = 1, 2, 3, 4. Find Pr(X > 2).",
+   "options": [
+    "0.7",
+    "0.3",
+    "0.2",
+    "0.5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-19",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "written",
+   "prompt": "X has Pr(X = x) = c(x² + 1) for x = 0, 1, 2. Find the value of c.",
+   "model_answer": "c = 1/8",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-20",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "written",
+   "prompt": "State the two conditions that a function p(x) must satisfy to be the probability function of a discrete random variable.",
+   "model_answer": "0 ≤ p(x) ≤ 1 for every value x, and the sum of p(x) over all possible values equals 1.",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-21",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "written",
+   "prompt": "X takes the values 1, 2, 3, 4 with probabilities 0.1, 0.2, 0.3 and 0.4 respectively. Find Pr(1 < X ≤ 3).",
+   "model_answer": "0.5",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-22",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "written",
+   "prompt": "Two fair six-sided dice are rolled and X is the absolute difference of the two numbers. Find Pr(X = 0) and Pr(X = 1).",
+   "model_answer": "Pr(X = 0) = 6/36 = 1/6; Pr(X = 1) = 10/36 = 5/18.",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-23",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "written",
+   "prompt": "A box contains 4 white and 6 black counters. Two counters are drawn without replacement and X is the number of white counters drawn. Write the probability distribution of X.",
+   "model_answer": "Pr(X = 0) = 1/3, Pr(X = 1) = 8/15, Pr(X = 2) = 2/15.",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-24",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "written",
+   "prompt": "X takes the values 1, 2, 3, 4 with Pr(X = 1) = Pr(X = 2) = a and Pr(X = 3) = Pr(X = 4) = b. Given Pr(X ≤ 2) = 0.3, find a and b.",
+   "model_answer": "a = 0.15 and b = 0.35",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-25",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "written",
+   "prompt": "X takes the values 0, 1, 2, 3 with probabilities 0.35, 0.25, 0.3 and 0.1 respectively. Find the mode and the median of X.",
+   "model_answer": "Mode = 0; median = 1",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-1-c1",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Discrete random variables and distributions",
+   "type": "written",
+   "prompt": "\\(\\Pr(X = x) = kx\\) for \\(x \\in \\{1, 2, 3, 4\\}\\). Find \\(k\\) and \\(\\Pr(X \\ge 3 \\mid X \\ge 2)\\).",
+   "model_answer": "\\(k = \\frac{1}{10}\\); \\(\\Pr(X \\ge 3 \\mid X \\ge 2) = \\frac{7}{9}\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-1",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively. Find E(X).",
+   "options": [
+    "1.5",
+    "2.0",
+    "1.7",
+    "1.2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-2",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "X takes the values 0, 1, 2, 3 with probabilities 0.1, 0.3, 0.4 and 0.2 respectively, and E(X) = 1.7. Find Var(X).",
+   "options": [
+    "3.7",
+    "0.9",
+    "1.01",
+    "0.81"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-3",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "E(X) = 4 and Var(X) = 2. Find E(3X − 1).",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-4",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "E(X) = 4 and Var(X) = 2. Find Var(3X − 1).",
+   "options": [
+    "6",
+    "18",
+    "17",
+    "5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-5",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "A random variable X has E(X) = 2 and Var(X) = 5. Find E(X²).",
+   "options": [
+    "7",
+    "3",
+    "9",
+    "1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-6",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "X is the number shown when a fair six-sided die is rolled. Find E(X).",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "3.5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-7",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "X is the number shown when a fair six-sided die is rolled. Find Var(X).",
+   "options": [
+    "35/12",
+    "91/6",
+    "7/2",
+    "35/6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-8",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "At a school fete, it costs $5 to roll a fair die once. A player receives $12 if a six is rolled and nothing otherwise. What is the player's expected profit per game?",
+   "options": [
+    "$2",
+    "−$3",
+    "−$1",
+    "$7"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-9",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "A random variable has Var(X) = 0.64. What is the standard deviation of X?",
+   "options": [
+    "0.4096",
+    "0.32",
+    "0.8",
+    "0.08"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-10",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "Var(X) = 3. Find Var(5 − 2X).",
+   "options": [
+    "−6",
+    "6",
+    "17",
+    "12"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-11",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "X takes the values 1, 2, 3 with probabilities 0.2, 0.5 and 0.3 respectively. Find E(X).",
+   "options": [
+    "2.1",
+    "2.0",
+    "1.9",
+    "2.3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-12",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "X has Pr(X = x) = x/10 for x = 1, 2, 3, 4. Find E(X).",
+   "options": [
+    "2.5",
+    "3",
+    "2",
+    "3.5"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

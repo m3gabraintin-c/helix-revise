@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "bio12a1-pt-1",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "biology-2021-mc-q12"
+      ],
+      "basis": "Tie-break: A (85) overstates it. Closest verified stat is MCQ mc-q12 at 71% (same area, MCQ format). Pack MCQ mean is 70.1. Facilitated vs simple diffusion is basic recall with one easy reject (ATP). The gradient and water distractors are plausible for Year 11 students, so p sits a little above the 70 mean. B (70) cites a 2-mark written item on describing an example, which is a different skill and format, so it does not support the figure."
+    },
+    {
+      "id": "bio12a1-pt-6",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "biology-2021-e1-q5a"
+      ],
+      "basis": "Tie-break: B (65) is not supported by its own citation. e1-q1a is a describe-an-example item where the mean was 0.7/2 (35%), and its note says osmosis alone scored nothing. A (50) cites e1-q5a, a 2-mark written definition at 0.8/2 (40%), which matches this format and demand. Osmosis is more familiar than cell signalling, so 55 sits between the two. The two-mark definition has several required elements, and students often drop the partially permeable membrane or the gradient."
+    },
+    {
+      "id": "bio12a1-at-2",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "biology-2021-mc-q15"
+      ],
+      "basis": "Tie-break: A (90) is too high. The cited MCQ mc-q15 (same area, neutrophil function) is at 69%. This is term identification, which is standard recall, but the exocytosis and pinocytosis distractors are both vesicle-transport terms that Year 11 students often confuse. facilitated diffusion is easy to reject. B (75) is the better fit and is the value kept."
+    }
+  ]
+}

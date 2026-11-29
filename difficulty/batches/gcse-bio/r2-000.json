@@ -1,0 +1,871 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "gcse-bio-animal-and-plant-cells-c1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "mcq",
+   "prompt": "A cell has a cell wall, ribosomes and a large permanent vacuole, but no chloroplasts. It is most likely:",
+   "options": [
+    "A palisade cell",
+    "A bacterial cell",
+    "A sperm cell",
+    "A root hair cell"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-bacterial-cells-c1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "mcq",
+   "prompt": "Which pair of structures may be found in bacterial cells but never in animal cells?",
+   "options": [
+    "Plasmids and a cell wall",
+    "Ribosomes and cytoplasm",
+    "A nucleus and mitochondria",
+    "A cell membrane and ribosomes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-microscopes-and-magnification-c1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "written",
+   "prompt": "A bacterium is 2 µm long. In a micrograph its image is 10 mm long. Calculate the magnification.",
+   "model_answer": "× 5000",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-enzymes-and-the-active-site-c1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "mcq",
+   "prompt": "Amylase cannot break down proteins because:",
+   "options": [
+    "Protein molecules are too large to enter any enzyme's active site",
+    "Amylase works only at the low pH found in the stomach",
+    "Proteins denature amylase as soon as they bind to it",
+    "Its active site is not complementary in shape to protein molecules"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-factors-affecting-enzyme-activity-c1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "written",
+   "prompt": "Starch was fully broken down by amylase in 120 s at pH 7 and in 300 s at pH 4. Calculate the rate (1/time) at each pH and explain the difference.",
+   "model_answer": "pH 7: 0.0083 s⁻¹; pH 4: 0.0033 s⁻¹. pH 4 is further from the optimum, so the active site's shape is altered and fewer enzyme–substrate complexes form.",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-enzymes-in-synthesis-and-breakdown-c1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "mcq",
+   "prompt": "Which pairing of enzyme and reaction is correct?",
+   "options": [
+    "Lipase: lipids → fatty acids and glycerol",
+    "Protease: starch → simple sugars",
+    "Carbohydrase: proteins → amino acids",
+    "Lipase: amino acids → proteins"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-testing-for-biological-molecules-c1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "mcq",
+   "prompt": "A food sample turns lilac with biuret reagent and stays blue when heated with Benedict's reagent. It contains:",
+   "options": [
+    "Reducing sugar but no protein",
+    "Protein but no reducing sugar",
+    "Starch and protein",
+    "Lipid only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-calorimetry-c1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Calorimetry",
+   "type": "written",
+   "prompt": "Burning 1.0 g of a crisp raises the temperature of 25 g of water by 12 °C. Calculate the energy released per gram (c = 4.2 J/g/°C), and give one reason it is lower than the true value.",
+   "model_answer": "1260 J/g; heat is lost to the surroundings (or the crisp does not burn completely).",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-diffusion-c1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "mcq",
+   "prompt": "Which change would double the rate of diffusion across an exchange surface?",
+   "options": [
+    "Doubling the thickness of the membrane",
+    "Halving the surface area",
+    "Halving the thickness of the membrane",
+    "Halving the concentration difference"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-osmosis-c1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "written",
+   "prompt": "A potato cylinder's mass falls from 2.50 g to 2.20 g in a sugar solution. Calculate the percentage change in mass and explain it.",
+   "model_answer": "−12%; the solution was more concentrated than the cell sap, so water left the cells by osmosis.",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-active-transport-c1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Active transport",
+   "type": "mcq",
+   "prompt": "Root hair cells in waterlogged soil absorb fewer mineral ions. The best explanation is that:",
+   "options": [
+    "The extra water dilutes the minerals, so they diffuse out of the root hair cells instead",
+    "Waterlogged soil contains no mineral ions at all for the roots to absorb",
+    "Less oxygen reaches the roots, so less respiration provides less energy for active transport",
+    "Osmosis stops, so mineral ions can no longer be carried into the root hair cells"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-mitosis-and-the-cell-cycle-c1",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "mcq",
+   "prompt": "A cell cycle lasts 20 hours. In a sample, 5% of cells are in mitosis. About how long does mitosis take?",
+   "options": [
+    "5 hours",
+    "4 hours",
+    "19 hours",
+    "1 hour"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-growth-and-percentile-charts-c1",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "mcq",
+   "prompt": "A baby's mass is on the 25th percentile. This means:",
+   "options": [
+    "The baby is 25% below the mass it should be for its age",
+    "The baby is heavier than 75% of babies of the same age",
+    "The baby's mass has increased by 25% since it was born",
+    "25% of babies of the same age are lighter and 75% are heavier"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-stem-cells-c1",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "mcq",
+   "prompt": "Why might adult stem cells from a patient's own bone marrow be used instead of embryonic stem cells?",
+   "options": [
+    "They will not be rejected, although they can form fewer cell types",
+    "They can form any type of cell, so they are more versatile",
+    "They divide faster than embryonic cells, so treatment is quicker",
+    "They carry no risk of infection or of forming tumours"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-neurones-and-the-nervous-system-c1",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "mcq",
+   "prompt": "In multiple sclerosis, the myelin sheath around some neurones is damaged. The main effect is that:",
+   "options": [
+    "Nerve impulses travel more slowly or are disrupted",
+    "Impulses travel faster",
+    "Neurones stop releasing neurotransmitters",
+    "Neurones become longer"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-synapses-and-reflex-arcs-c1",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "mcq",
+   "prompt": "Nerve impulses can cross a synapse in only one direction because:",
+   "options": [
+    "The synaptic gap is too wide for impulses to travel back towards the first neurone",
+    "Neurotransmitter is released only from the first neurone and receptors are only on the next one",
+    "Electrical impulses jump the gap, and the myelin sheath blocks them from returning",
+    "Neurotransmitter is destroyed as soon as it reaches the first neurone's membrane"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-structure-of-the-brain-c1",
+   "topic": "Cells and Control",
+   "subtopic": "Structure of the brain",
+   "type": "mcq",
+   "prompt": "After a head injury, a patient's heart rate and breathing are irregular. The region most likely damaged is the:",
+   "options": [
+    "Cerebellum",
+    "Cerebral cortex",
+    "Pituitary gland",
+    "Medulla oblongata"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-the-eye-and-its-defects-c1",
+   "topic": "Cells and Control",
+   "subtopic": "The eye and its defects",
+   "type": "mcq",
+   "prompt": "In short-sightedness (myopia), light from distant objects focuses:",
+   "options": [
+    "Behind the retina, so a convex (converging) lens is used to correct it",
+    "On the retina but blurred, so a convex lens is used to sharpen the image",
+    "In front of the retina, so a concave (diverging) lens is used to correct it",
+    "In front of the retina, so a convex (converging) lens is used to correct it"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-sexual-and-asexual-reproduction-c1",
+   "topic": "Genetics",
+   "subtopic": "Sexual and asexual reproduction",
+   "type": "mcq",
+   "prompt": "Aphids reproduce asexually in summer and sexually in autumn. The best explanation is:",
+   "options": [
+    "Sexual reproduction is faster in autumn, so it builds up numbers quickly before winter arrives",
+    "Asexual reproduction gives more variation, which is most useful in warm summer conditions",
+    "Sexual reproduction makes identical offspring that are already well adapted to the cold",
+    "Asexual reproduction builds numbers fast in good conditions; sexual reproduction gives variation for change"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-meiosis-c1",
+   "topic": "Genetics",
+   "subtopic": "Meiosis",
+   "type": "mcq",
+   "prompt": "A species has 16 chromosomes in its body cells. One cell divides by meiosis. The result is:",
+   "options": [
+    "Four genetically different cells, each with 8 chromosomes",
+    "Two identical cells with 16 chromosomes",
+    "Four identical cells with 16 chromosomes",
+    "Two different cells with 8 chromosomes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-structure-of-dna-c1",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "mcq",
+   "prompt": "In a DNA molecule, 20% of the bases are adenine. What percentage are cytosine?",
+   "options": [
+    "20%",
+    "30%",
+    "40%",
+    "60%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-protein-synthesis-c1",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "mcq",
+   "prompt": "A DNA template strand triplet is TAC. The mRNA codon and the tRNA anticodon are:",
+   "options": [
+    "mRNA UAC; tRNA anticodon AUG",
+    "mRNA ATG; tRNA anticodon TAC",
+    "mRNA AUG; tRNA anticodon UAC",
+    "mRNA AUG; tRNA anticodon ATG"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-mutations-and-protein-function-c1",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "mcq",
+   "prompt": "A mutation occurs in a non-coding region of DNA just before a gene. It could still change the phenotype because it may:",
+   "options": [
+    "Change the amino acid sequence of the protein",
+    "Change how well RNA polymerase binds, altering how much of the protein is made",
+    "Remove the gene from the chromosome",
+    "Have no possible effect, because the region is non-coding"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-mendel-s-work-c1",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "mcq",
+   "prompt": "Why was Mendel's work not widely accepted during his lifetime?",
+   "options": [
+    "His experiments were carried out on humans, so other scientists could not repeat them",
+    "He never published his results, so very few scientists ever learned about his work",
+    "His results contradicted Darwin's theory, which most scientists had already accepted",
+    "Genes and chromosomes had not been discovered, so there was no mechanism for his results"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-genetic-terms-c1",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "mcq",
+   "prompt": "A plant has the genotype Rr, where R (red) is dominant to r (white). Which description is correct?",
+   "options": [
+    "Homozygous dominant, with a red phenotype",
+    "Heterozygous, with a pink phenotype",
+    "Homozygous recessive, with a white phenotype",
+    "Heterozygous, with a red phenotype"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-monohybrid-crosses-c1",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "mcq",
+   "prompt": "Two parents are both heterozygous for a recessive condition. What is the probability that their first two children both have the condition?",
+   "options": [
+    "1/16",
+    "1/4",
+    "1/2",
+    "1/8"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-sex-determination-c1",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "mcq",
+   "prompt": "A couple has three daughters. What is the probability that their next child is a son?",
+   "options": [
+    "0.75",
+    "0.25",
+    "1",
+    "0.5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-codominance-and-blood-groups-c1",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "mcq",
+   "prompt": "Which pair of parents could have children with blood group O and with blood group AB?",
+   "options": [
+    "IᴬIᴼ × IᴮIᴼ",
+    "IᴬIᴬ × IᴮIᴮ",
+    "IᴬIᴮ × IᴼIᴼ",
+    "IᴬIᴼ × IᴬIᴼ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-sex-linked-inheritance-c1",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "mcq",
+   "prompt": "A woman who carries haemophilia (XᴴXʰ) and an unaffected man have a son. The probability that he has haemophilia is:",
+   "options": [
+    "1/4",
+    "0",
+    "1/2",
+    "1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-variation-c1",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "mcq",
+   "prompt": "Human height shows continuous variation mainly because it is:",
+   "options": [
+    "Controlled by a single gene that has just two alleles",
+    "Controlled by many genes and also affected by the environment",
+    "Determined only by diet and not by any of a person's genes",
+    "Inherited only from the mother, through the egg cell"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-the-human-genome-project-c1",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "mcq",
+   "prompt": "Which is a possible drawback of genome sequencing for individuals?",
+   "options": [
+    "It will make every genetic disease curable, so medical research is no longer needed",
+    "Sequencing a person's genome permanently changes some of the genes in their cells",
+    "People could be discriminated against by insurers or employers because of genetic risks",
+    "It cannot identify any alleles that are linked to an increased risk of disease"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-darwin-and-natural-selection-c1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "mcq",
+   "prompt": "Which sequence correctly describes how antibiotic resistance becomes common in bacteria?",
+   "options": [
+    "Mutation gives variation → antibiotic kills non-resistant bacteria → resistant ones survive and reproduce → resistance allele becomes more common",
+    "Antibiotic causes resistance mutations → mutated bacteria survive → they reproduce → resistance allele becomes more common",
+    "Bacteria are exposed to antibiotic → they adapt during their lifetime → they pass on the acquired resistance → all become resistant",
+    "Antibiotic is used → bacteria choose to change their genes → resistant bacteria divide → the whole population becomes resistant"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-evidence-for-human-evolution-c1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "mcq",
+   "prompt": "Which order places these hominid fossils from oldest to youngest?",
+   "options": [
+    "Ardi, Lucy, Turkana Boy",
+    "Lucy, Ardi, Turkana Boy",
+    "Turkana Boy, Lucy, Ardi",
+    "Ardi, Turkana Boy, Lucy"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-classification-c1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "mcq",
+   "prompt": "The three-domain system was proposed because:",
+   "options": [
+    "Genetic analysis (RNA sequencing) showed that archaea are very different from bacteria",
+    "Electron microscopes showed that all prokaryotic cells have the same internal structure",
+    "Genetic analysis showed that plants and animals really belong to the same kingdom",
+    "Fungi were found to be bacteria, so two of the five kingdoms had to be merged"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-selective-breeding-c1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "mcq",
+   "prompt": "A risk of intensive selective breeding in dogs is that:",
+   "options": [
+    "Genes from other species are added, which can cause unexpected new diseases in the breed",
+    "Offspring of closely related parents are always sterile, so the breed soon dies out",
+    "It increases genetic variation, so the breed's appearance becomes unpredictable",
+    "Inbreeding reduces the gene pool, so harmful recessive alleles are more likely to be expressed"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-genetic-engineering-c1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "mcq",
+   "prompt": "In making bacteria that produce human insulin, which enzymes are used?",
+   "options": [
+    "Ligase to cut DNA leaving sticky ends, and restriction enzymes to join the gene into the plasmid",
+    "Amylase to cut the plasmid open, and lipase to join the insulin gene into the plasmid",
+    "Proteases to cut out the insulin gene, and ligase to make the insulin protein from it",
+    "Restriction enzymes to cut DNA leaving sticky ends, and ligase to join the gene into the plasmid"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-plant-tissue-culture-c1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "mcq",
+   "prompt": "Why must aseptic technique be used in plant tissue culture?",
+   "options": [
+    "Microorganisms would grow on the nutrient medium and kill or outcompete the plant tissue",
+    "Plant tissue needs completely sterile soil before it can grow any roots",
+    "Contamination makes the clones genetically different from the parent plant",
+    "Microorganisms on the tissue would stop it photosynthesising in the light"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-biological-control-and-gm-crops-c1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "mcq",
+   "prompt": "A risk of growing Bt maize (which produces an insect toxin) over large areas is that:",
+   "options": [
+    "The maize will stop photosynthesising",
+    "Humans will become resistant to insects",
+    "Insect pests may evolve resistance to the Bt toxin",
+    "The toxin will make the maize grow too fast"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-health-and-types-of-disease-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "mcq",
+   "prompt": "People with HIV are more likely to develop tuberculosis because:",
+   "options": [
+    "HIV destroys white blood cells, weakening the immune system",
+    "HIV and TB are the same pathogen at different stages of infection",
+    "TB is a non-communicable disease that HIV triggers in the lungs",
+    "HIV damages lung tissue directly, letting TB bacteria grow there"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-pathogens-and-communicable-diseases-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "mcq",
+   "prompt": "Which correctly matches the disease with its pathogen type and how it spreads?",
+   "options": [
+    "Cholera: virus, spread by droplets",
+    "Chalara ash dieback: bacterium, spread by water",
+    "Tuberculosis: fungus, spread by insects",
+    "Malaria: protist, spread by mosquitoes"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-how-pathogens-spread-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "mcq",
+   "prompt": "Which measure best reduces the spread of malaria?",
+   "options": [
+    "Washing hands with soap before meals and after using the toilet",
+    "Boiling all drinking water and cooking food thoroughly before eating it",
+    "Using insecticide-treated nets and draining standing water where mosquitoes breed",
+    "Wearing face masks in crowded places and covering coughs and sneezes"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-plant-diseases-and-defences-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "mcq",
+   "prompt": "Which is a chemical defence of plants against pathogens?",
+   "options": [
+    "A thick waxy cuticle on the surface of the leaves",
+    "Strong cellulose cell walls around every cell",
+    "Producing antiseptic or antibacterial substances",
+    "Layers of dead cells forming bark on the stems"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-physical-and-chemical-barriers-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Lysozyme in tears protects against infection by:",
+   "options": [
+    "Trapping dust",
+    "Producing antibodies",
+    "Breaking down bacterial cell walls",
+    "Killing viruses inside cells"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-the-immune-response-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "mcq",
+   "prompt": "People rarely get chickenpox twice but can catch flu many times. The main reason is that:",
+   "options": [
+    "Flu viruses change their antigens often, so memory lymphocytes no longer recognise them",
+    "Chickenpox is caused by bacteria, which the body can remember, but flu is caused by a virus",
+    "Flu viruses have no antigens, so lymphocytes cannot make antibodies against them",
+    "Memory lymphocytes form only after chickenpox, never after an infection with flu"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-vaccination-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "mcq",
+   "prompt": "Herd immunity protects unvaccinated people because:",
+   "options": [
+    "Unvaccinated people receive antibodies passed on by vaccinated people",
+    "The pathogen dies out immediately once a few people are vaccinated",
+    "When most people are immune, the pathogen has few hosts to spread through",
+    "The vaccine spreads from vaccinated people to others by touch"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-antibiotics-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "mcq",
+   "prompt": "Why are antibiotics not prescribed for colds?",
+   "options": [
+    "Colds are caused by bacteria that are too small",
+    "Colds are caused by viruses, and antibiotics only act on bacteria",
+    "Antibiotics make viruses stronger",
+    "Colds are non-communicable"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-developing-new-medicines-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "mcq",
+   "prompt": "Why are clinical trials often double-blind?",
+   "options": [
+    "So the drug can be tested on animals and on human cells at the same time",
+    "So the drug is given only to healthy volunteers before any patients",
+    "So neither patients nor doctors know who receives the drug, removing bias",
+    "So the trial costs less, because fewer patients are needed for results"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-monoclonal-antibodies-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "mcq",
+   "prompt": "To make monoclonal antibodies, mouse lymphocytes are fused with tumour (myeloma) cells. This is done because:",
+   "options": [
+    "Tumour cells already make antibodies, so the lymphocytes simply speed this up",
+    "Lymphocytes divide too quickly, so fusing slows them to a controllable rate",
+    "The fused cells make many different antibodies against many antigens at once",
+    "The resulting hybridoma cells divide rapidly and make one specific antibody"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-non-communicable-diseases-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "written",
+   "prompt": "A man is 1.75 m tall and has a mass of 80 kg. Calculate his BMI and state what it suggests (18.5–24.9 healthy, 25–29.9 overweight).",
+   "model_answer": "BMI ≈ 26.1; overweight",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-treating-cardiovascular-disease-c1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "mcq",
+   "prompt": "Which is a disadvantage of statins compared with stents?",
+   "options": [
+    "They must be taken long-term and can have side effects such as muscle pain",
+    "They require major surgery under a general anaesthetic and a long recovery",
+    "They are often rejected by the immune system soon after they are given",
+    "They only work in children, so most adult patients cannot use them"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-photosynthesis-c1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "Photosynthesis is described as endothermic because:",
+   "options": [
+    "Energy is transferred from the environment (light) to the chloroplasts",
+    "It releases heat energy to the surroundings as glucose is made",
+    "It can only happen when the temperature of the leaf is high",
+    "It produces oxygen, which carries energy away from the leaf"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-limiting-factors-c1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "mcq",
+   "prompt": "A lamp is moved from 10 cm to 20 cm away from a plant. The light intensity at the plant becomes:",
+   "options": [
+    "Half of the original",
+    "One quarter of the original",
+    "Twice the original",
+    "Unchanged"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-xylem-phloem-and-root-hair-cells-c1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "mcq",
+   "prompt": "Which statement correctly compares xylem and phloem?",
+   "options": [
+    "Xylem vessels are living, with companion cells; phloem sieve tubes are dead and strengthened with lignin",
+    "Both are made of living cells, but only xylem has companion cells to supply it with energy",
+    "Xylem carries sucrose in both directions; phloem carries water upwards from the roots",
+    "Xylem vessels are dead and strengthened with lignin; phloem sieve tubes are living, with companion cells"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-transpiration-c1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "written",
+   "prompt": "In a potometer, a bubble moves 15 mm in 5 minutes along a capillary tube of radius 0.5 mm. Calculate the rate of water uptake in mm³ per minute.",
+   "model_answer": "About 2.4 mm³/min",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-translocation-c1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "mcq",
+   "prompt": "Which statement about translocation is correct?",
+   "options": [
+    "Water is moved upwards in the phloem by transpiration, and the process needs no energy",
+    "Sucrose moves only upwards, in the xylem, pulled by water evaporating from the leaves",
+    "Sucrose is moved in the phloem from the roots to the leaves only, and needs no energy",
+    "Sucrose is moved in the phloem, both up and down the plant, and the process needs energy"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-plant-hormones-c1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "mcq",
+   "prompt": "A shoot is lit from one side. Auxin:",
+   "options": [
+    "Accumulates on the lit side, causing more cell elongation there, so the shoot bends away from the light",
+    "Accumulates on the shaded side, causing more cell elongation there, so the shoot bends towards the light",
+    "Is destroyed by light on both sides, so the shoot stops growing until it is lit evenly",
+    "Accumulates on the shaded side, slowing cell elongation there, so the shoot bends away from the light"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-plant-adaptations-c1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "mcq",
+   "prompt": "Marram grass has rolled leaves, sunken stomata and hairs. These reduce water loss because they:",
+   "options": [
+    "Increase the surface area of the leaf, so water vapour diffuses out more slowly",
+    "Help the leaves absorb water vapour from the air to replace the water that is lost",
+    "Trap humid air near the stomata, reducing the concentration gradient for water vapour",
+    "Increase the rate of photosynthesis, so the plant needs less water overall"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-hormones-and-endocrine-glands-c1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "mcq",
+   "prompt": "The pituitary gland is often called the 'master gland' because it:",
+   "options": [
+    "Releases hormones that control other endocrine glands, such as TSH and FSH",
+    "Produces insulin and glucagon, which control all the other glands",
+    "Controls all reflex actions by sending nerve impulses to the glands",
+    "Makes adrenaline, which switches every other gland on and off"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-adrenaline-and-thyroxine-c1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "mcq",
+   "prompt": "When the level of thyroxine in the blood is high:",
+   "options": [
+    "More TSH is released by the pituitary, so thyroxine levels rise further",
+    "Adrenaline release is inhibited, so the metabolic rate falls",
+    "TSH release from the pituitary is inhibited, so thyroxine levels fall",
+    "The thyroid makes more thyroxine, so the metabolic rate rises further"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-the-menstrual-cycle-c1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "mcq",
+   "prompt": "Which event directly triggers ovulation?",
+   "options": [
+    "A fall in oestrogen",
+    "A rise in progesterone",
+    "A fall in FSH",
+    "A surge in LH from the pituitary"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

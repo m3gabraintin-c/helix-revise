@@ -1,0 +1,799 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a1-appr-1",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Roger Sperry's split-brain research involved participants whose corpus callosum had been surgically cut. When an object was flashed to the left visual field only, these participants typically could not",
+   "options": [
+    "point to the object with their left hand",
+    "verbally name the object",
+    "see anything in the left visual field",
+    "recognise the object by touch with the left hand"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-2",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Which neuroimaging technique detects changes in blood oxygen levels to show which brain regions are active during a task, and has relatively good spatial resolution?",
+   "options": [
+    "Computed tomography (CT)",
+    "Lesion analysis",
+    "Electroencephalography (EEG)",
+    "Functional magnetic resonance imaging (fMRI)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-3",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "A researcher records electrical activity at the scalp while participants listen to tones, looking at changes over milliseconds. The main strength of this technique is its",
+   "options": [
+    "high spatial resolution of deep brain structures",
+    "ability to show the brain's anatomy in detail",
+    "high temporal resolution",
+    "use of a radioactive tracer"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-4",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Phineas Gage survived an accident in which an iron rod passed through his frontal lobe. Reports of personality change after the accident are best described as",
+   "options": [
+    "a longitudinal study using fMRI",
+    "an experiment with a control group",
+    "a case study that suggested a link between the frontal lobe and personality",
+    "a double-blind trial of a brain stimulation technique"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-5",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Which of the following is a limitation of using case studies of brain damage to understand brain function?",
+   "options": [
+    "They can never be ethically conducted",
+    "Findings may not generalise because the damage is unique to each individual",
+    "They always use large random samples",
+    "They cannot provide detailed information"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-6",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "Explain one similarity and one difference between fMRI and EEG as techniques used to study the brain. (3 marks)",
+   "model_answer": "Similarity: both are non-invasive (do not require surgery) and can be used with healthy participants to study brain activity during tasks (1); Difference: fMRI has high spatial resolution because it detects blood oxygen changes in specific regions, whereas EEG has poor spatial resolution (1); EEG has high temporal resolution (milliseconds) whereas fMRI has lower temporal resolution because blood flow changes are slower (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-appr-7",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "In a study, a participant with a surgically severed corpus callosum is shown the word KEY in their right visual field and the word RING in their left visual field. (a) State what the participant would say they saw. (b) Explain why. (3 marks)",
+   "model_answer": "(a) The participant would say they saw 'key' (1); (b) The right visual field is processed by the left hemisphere, which controls speech, so the word 'key' can be named (1); the left visual field is processed by the right hemisphere, which lacks language production, and the corpus callosum cannot transfer the information so 'ring' cannot be verbalised (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-appr-8",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "A researcher wants to find which brain areas are most active when a person solves a maths problem. Identify an appropriate technique, and justify your choice with reference to one strength and one limitation. (3 marks)",
+   "model_answer": "Technique: fMRI (or PET) (1); Strength: shows which specific regions have increased blood flow/oxygen use during the task, with good spatial resolution (1); Limitation: expensive, participant must lie still in a scanner, and poor temporal resolution so it cannot show rapid changes (1). Accept a justified alternative such as EEG if its strength and limitation are correct.",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-appr-9",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Paul Broca's patient 'Tan' could understand speech well but could produce only the one word 'tan'. After the patient's death, post-mortem examination found damage to which region?",
+   "options": [
+    "the left frontal lobe",
+    "the right temporal lobe",
+    "the left occipital lobe",
+    "the cerebellum"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-10",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "A limitation of lesion analysis in human patients with brain damage is that",
+   "options": [
+    "the damage cannot be seen on any scan",
+    "the results always contradict those from animal studies",
+    "researchers cannot control the location or extent of the damage",
+    "participants cannot give informed consent"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-11",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "A patient arrives at an emergency department with a sudden severe headache and possible bleeding in the brain. Which technique is most appropriate for a quick check of the bleed?",
+   "options": [
+    "electroencephalography (EEG)",
+    "functional magnetic resonance imaging (fMRI)",
+    "positron emission tomography (PET)",
+    "computed tomography (CT)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-12",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Positron emission tomography (PET) produces images by detecting",
+   "options": [
+    "changes in blood oxygen levels in the brain",
+    "the uptake of a radioactive tracer that indicates metabolic activity",
+    "electrical signals from the scalp",
+    "the absorption of X-rays passing through the head"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-13",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Compared with CT, structural MRI has the advantage that it",
+   "options": [
+    "gives more detailed soft-tissue images without ionising radiation",
+    "is cheaper and faster to perform",
+    "measures electrical activity in neurons",
+    "uses a radioactive tracer to show blood flow"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-14",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "In fMRI studies, researchers often subtract the brain activity recorded during a control task from that recorded during an experimental task. The purpose of this is to",
+   "options": [
+    "remove the need for a control group",
+    "increase the temporal resolution of the scan",
+    "isolate activity linked to the cognitive process of interest",
+    "measure electrical activity that the BOLD signal cannot show"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-15",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "A split-brain participant holds a familiar object in their right hand, out of sight, and can usually say what it is. This is because",
+   "options": [
+    "the corpus callosum carries touch information from the right hand to the right hemisphere",
+    "touch is processed equally by both hemispheres",
+    "the right hand is controlled by the right hemisphere, which can name objects",
+    "touch from the right hand is processed by the left hemisphere, which controls speech"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-16",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Lateralisation of brain function refers to the idea that",
+   "options": [
+    "each hemisphere performs identical functions",
+    "some functions are mainly controlled by one hemisphere rather than the other",
+    "functions are spread evenly across the whole cortex",
+    "the lateral (outer) areas of the brain control all sensory input"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-17",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "A researcher lesions the hippocampus of some rats and leaves others intact, then compares maze performance between the two groups. This is best described as",
+   "options": [
+    "a correlational study, because brain structure and behaviour are measured",
+    "a case study, because individual rats are studied in depth",
+    "an experiment, because the researcher manipulates the lesion (the independent variable)",
+    "a longitudinal study, because the rats are observed over time"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-18",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Before an MRI scan, people with metal implants (such as some surgical devices) are screened because the strong magnetic field can",
+   "options": [
+    "absorb X-rays and hide the brain's structure",
+    "move or heat metal objects in the body",
+    "block the radio waves needed to make an image",
+    "expose the person to ionising radiation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-19",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "The electrical signals recorded by EEG mainly reflect",
+   "options": [
+    "the firing of single neurons in the brainstem",
+    "changes in blood flow to deep brain structures",
+    "the synchronised activity of large groups of cortical neurons",
+    "the decay of a radioactive tracer"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-20",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "A key limitation of animal lesion studies is that",
+   "options": [
+    "results may not generalise to humans because of species differences in brain structure and function",
+    "the lesions can never be precisely placed",
+    "they cannot provide any information about brain function",
+    "they are always conducted without ethical approval"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-21",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of a naturally occurring lesion used in case study research?",
+   "options": [
+    "an electrode placed deliberately in the visual cortex of a rat",
+    "a surgeon's removal of the hippocampus to test memory",
+    "a deliberate electrical lesion made in a rat's cortex",
+    "a stroke that damages the left frontal lobe"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-22",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "The BOLD signal measured in fMRI is best described as",
+   "options": [
+    "a direct record of electrical firing from individual neurons",
+    "an indirect measure of neural activity, based on changes in oxygenated blood flow",
+    "a measure of the amount of radioactive glucose used by cells",
+    "an image of the brain's structure showing fibre pathways"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-23",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Many fMRI studies use small samples. The main practical reason for this is that",
+   "options": [
+    "the BOLD signal can only be detected in very small numbers of people",
+    "ethics committees set a standard limit of ten participants",
+    "scanning is expensive and time-consuming, which limits the number of participants",
+    "participants cannot be scanned more than once"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-24",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "In a healthy brain, the main role of the corpus callosum is to",
+   "options": [
+    "transfer information between the two cerebral hemispheres",
+    "control the body's voluntary movements directly",
+    "store long-term memories in the frontal lobe",
+    "send visual information from the eyes to the occipital lobe"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-25",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "Describe the difference between a case study and an experiment as approaches to understanding the brain. (2 marks)",
+   "model_answer": "Case study: an in-depth investigation of one person or a small group with naturally occurring brain damage or a condition, in which the researcher does not manipulate variables [1]; Experiment: the researcher manipulates an independent variable under controlled conditions, usually with a control group, to establish cause and effect [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-appr-26",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "Identify one ethical consideration when researching people with brain damage, and explain why it is important. (2 marks)",
+   "model_answer": "Informed consent: participants, or a legally recognised substitute if their capacity is impaired, must understand and agree to take part [1]; this is important because people with brain injuries may have reduced ability to make decisions, so their rights must be protected [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-appr-27",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "A researcher wants to (a) find which brain areas are active while participants complete a memory task, and (b) check participants for structural abnormalities before the study. For each purpose, recommend a suitable technique and justify your choice. (4 marks)",
+   "model_answer": "(a) fMRI [1], as it detects changes in blood oxygenation that indicate which regions are active during the task, with good spatial resolution [1]; (b) MRI (or CT) [1], as it shows the brain's structure in detail so abnormalities can be identified, and MRI does not use ionising radiation [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-appr-28",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "Name the neuroimaging technique that builds cross-sectional images of the brain from X-rays taken at many angles. (1 mark)",
+   "model_answer": "Computed tomography (CT) [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-29",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "Penfield used electrical stimulation of the cortex during surgery. Outline how this technique was used to identify brain function, and state one limitation of the approach. (2 marks)",
+   "model_answer": "Stimulating a specific area and recording the movement or sensation the patient reported links that area to a function [1]; limitation: it is only possible in the small number of patients undergoing surgery, so the sample is limited and may not be representative [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-appr-30",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "A neuroimaging study finds that a region is more active when participants perform a task. Explain why this finding does not, on its own, show that the region is necessary for the task. (2 marks)",
+   "model_answer": "The finding is correlational: it shows an association between activity and the task, not cause and effect [1]; the activity could be incidental or a consequence of the task, so evidence such as lesions or stimulation is needed to show necessity [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-appr-31",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "State one advantage of fMRI over PET for researching the same participant on several occasions. (1 mark)",
+   "model_answer": "fMRI does not use a radioactive tracer, so the participant is not exposed to radiation and can be scanned repeatedly [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-32",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "The case of patient H.M., who had his hippocampus removed, suggested a role for the hippocampus in memory. Describe what this case showed, and state one limitation of drawing this conclusion. (2 marks)",
+   "model_answer": "After removal of the hippocampus, H.M. could not form new long-term (declarative) memories, suggesting the hippocampus is needed for memory formation [1]; limitation: this is a single case, and the surgical damage extended beyond the hippocampus, so the conclusion may not generalise [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-appr-33",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "Explain the difference between structural and functional brain imaging techniques, giving one example of each. (3 marks)",
+   "model_answer": "Structural techniques show the anatomy of the brain, such as CT or MRI [1]; functional techniques show activity or processes in the brain, such as fMRI or PET [1]; functional techniques are used to link regions to tasks, whereas structural techniques are used to identify damage or abnormalities [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-appr-34",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "Evaluate the use of case studies of brain damage as an approach to understanding brain function. In your answer, refer to one strength and one limitation. (4 marks)",
+   "model_answer": "Strength: case studies provide detailed, in-depth information about the effects of specific injuries, which may be rare and cannot be deliberately produced in humans [1]; they can suggest hypotheses about the role of particular regions [1]; limitation: each injury differs in location, extent and the person's prior functioning, so findings may not generalise [1]; the researcher cannot control the damage, so cause and effect cannot be firmly established [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-appr-35",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "A researcher chooses EEG rather than fMRI to study brain activity in children in a school classroom, because the equipment is portable and does not require a scanner. Which limitation of EEG must the researcher accept?",
+   "options": [
+    "It cannot record any electrical activity from the cortex",
+    "It has poor spatial resolution, so the source of activity is hard to locate precisely",
+    "It requires the injection of a radioactive tracer",
+    "It needs the participant to lie inside a large magnet for each recording"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-36",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "A researcher proposes to create small lesions in the memory areas of healthy adult volunteers to see how their memory changes. Which is the most important reason an ethics committee would reject this proposal?",
+   "options": [
+    "The sample of volunteers would be too small to generalise",
+    "Lesions cannot be seen on any scan",
+    "The lesions would cause permanent, unnecessary harm to people who gain no benefit from the study",
+    "Memory cannot be measured accurately in adults"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-37",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "Researchers report that an fMRI finding about a memory task came from only 12 participants. Why would other researchers want the study repeated with a larger, independent sample?",
+   "options": [
+    "To check whether the finding is reliable and can be reproduced, rather than a chance result from a small sample",
+    "To prove that the memory task caused the brain activity",
+    "To allow the use of a radioactive tracer in the next study",
+    "Because larger samples always show a larger brain"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-appr-38",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "Compare the spatial and temporal resolution of CT and EEG. (3 marks)",
+   "model_answer": "CT has good spatial resolution and shows the brain's structure in detail [1]; CT produces a static image and has poor temporal resolution, so it cannot track changes over time [1]; EEG has good temporal resolution, recording changes within milliseconds, but poor spatial resolution [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-appr-39",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "written",
+   "prompt": "Outline the purpose of a control group in a study that lesions the hippocampus of some rats. (2 marks)",
+   "model_answer": "The control group receives no lesion (or a sham operation) and shows normal performance, providing a baseline for comparison [1]; any difference between the groups can then be attributed to the lesion rather than to other factors [1]",
+   "marks": 2
+  },
+  {
+   "id": "vce-psych12-ab-c1",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Approaches to understanding the brain",
+   "type": "mcq",
+   "prompt": "A researcher wants to see which brain areas become most active while participants solve a memory task. The best technique is:",
+   "options": [
+    "CT, because it shows bone and tissue structure",
+    "Structural MRI, because it gives detailed images of brain anatomy",
+    "fMRI, because it detects changes in blood oxygen linked to neural activity",
+    "Phrenology, because it measures bumps on the skull"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-1",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "After a stroke, a man can understand speech but his speech is slow, effortful and poorly formed. Damage is most likely to the",
+   "options": [
+    "Broca's area",
+    "cerebellum",
+    "Wernicke's area",
+    "occipital lobe"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-2",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Which structure of the limbic system is mainly involved in forming new explicit memories?",
+   "options": [
+    "Amygdala",
+    "Hippocampus",
+    "Hypothalamus",
+    "Thalamus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-3",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "The primary somatosensory cortex is located in the",
+   "options": [
+    "temporal lobe",
+    "parietal lobe",
+    "frontal lobe",
+    "occipital lobe"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-4",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "A cyclist has a head injury and afterwards has difficulty with balance and coordinating smooth movements, although her thinking and memory are normal. Which structure is most likely damaged?",
+   "options": [
+    "Prefrontal cortex",
+    "Hippocampus",
+    "Corpus callosum",
+    "Cerebellum"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-5",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Which statement about the two cerebral hemispheres is correct?",
+   "options": [
+    "Only the right hemisphere is involved in language in most people",
+    "The left hemisphere controls the left side of the body",
+    "The hemispheres cannot communicate with each other",
+    "The corpus callosum is a bundle of fibres that connects the hemispheres"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-6",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "A person is injured in an accident and afterwards cannot recognise familiar faces although their vision is intact, and they feel less fear in dangerous situations. Identify two brain structures that may have been affected and the function of each. (4 marks)",
+   "model_answer": "Accept two well-justified structures, e.g. temporal lobe (involved in recognising faces/auditory and object recognition) (1+1); amygdala (processes fear and emotional responses, so reduced fear suggests damage) (1+1). Each structure named (1) and linked to its function (1).",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-stru-7",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "Describe the role of the frontal lobe, and give one example of how damage to the prefrontal cortex could change a person's behaviour. (3 marks)",
+   "model_answer": "Frontal lobe: involved in voluntary movement (motor cortex), planning, decision-making, reasoning, judgement and personality (1-2); Example: damage to the prefrontal cortex may lead to impulsive behaviour, poor judgement or changes in personality/emotional regulation (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-stru-8",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "Distinguish between the hippocampus and the amygdala in terms of their functions. (2 marks)",
+   "model_answer": "Hippocampus: forms new explicit/declarative memories and is involved in spatial memory (1); Amygdala: processes emotions, especially fear and aggression, and adds emotional significance to memories (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-stru-9",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "The primary visual cortex, which receives information from the eyes, is located in the",
+   "options": [
+    "occipital lobe",
+    "temporal lobe",
+    "parietal lobe",
+    "frontal lobe"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-10",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "The primary auditory cortex, which processes sound information from the ears, is located in the",
+   "options": [
+    "parietal lobe",
+    "temporal lobe",
+    "occipital lobe",
+    "frontal lobe"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-11",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Which brain structure, at the base of the brainstem, controls automatic functions such as heart rate and breathing?",
+   "options": [
+    "Cerebellum",
+    "Thalamus",
+    "Medulla oblongata",
+    "Hippocampus"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-12",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Sensory information from the eyes, ears, skin and body (other than smell) is relayed to the cerebral cortex by which structure?",
+   "options": [
+    "Hypothalamus",
+    "Amygdala",
+    "Hippocampus",
+    "Thalamus"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-13",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Which structure, located below the thalamus, regulates body temperature, hunger and thirst?",
+   "options": [
+    "Hypothalamus",
+    "Corpus callosum",
+    "Amygdala",
+    "Cerebellum"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-14",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "A woman with damage to the right parietal lobe tends to ignore objects on her left side, even though her vision is normal. Which function is most affected?",
+   "options": [
+    "Recognition of the meaning of spoken words",
+    "Awareness of space and of the positions of objects around the body",
+    "Forming new explicit memories",
+    "Control of heart rate and breathing"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-15",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Why is the surface of the cerebral cortex folded into ridges and grooves?",
+   "options": [
+    "It makes the brain lighter",
+    "It separates the brain into the four lobes",
+    "It increases the number of cerebral hemispheres",
+    "It increases the surface area available for neurons"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-16",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Which hemisphere is generally more involved in visual-spatial processing, such as judging the layout of a room?",
+   "options": [
+    "Right hemisphere",
+    "Left hemisphere",
+    "Both hemispheres equally in all people",
+    "The cerebellum"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-17",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT part of the limbic system?",
+   "options": [
+    "Amygdala",
+    "Medulla oblongata",
+    "Hippocampus",
+    "Hypothalamus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-18",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Which structure, although only about a tenth of the brain's volume, contains the majority of the brain's neurons?",
+   "options": [
+    "Cerebral cortex",
+    "Thalamus",
+    "Cerebellum",
+    "Corpus callosum"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-19",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Which structure controls the pituitary gland, which releases hormones into the bloodstream?",
+   "options": [
+    "Hippocampus",
+    "Amygdala",
+    "Medulla oblongata",
+    "Hypothalamus"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-20",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "After a stroke, a woman loses vision in the right half of her visual field in both eyes. Which area is most likely damaged?",
+   "options": [
+    "Left occipital lobe",
+    "Right occipital lobe",
+    "Left frontal lobe",
+    "Right temporal lobe"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,1223 @@
+{
+ "batch": "difficulty/batches/physics/r2-004.json",
+ "items": [
+  {
+   "id": "physics-3-2-7",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10",
+    "physics-2021-mc-Q9"
+   ],
+   "basis": "Recall that 45 degrees gives maximum range on level ground; same projectile area, no close skill match.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q9"
+   ],
+   "basis": "Complementary-angle pair needs reasoning beyond recall of the 45 degree rule.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Constant horizontal velocity is a known misconception, but the answer is conceptual and direct.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-10",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10",
+    "physics-2023-mc-Q8"
+   ],
+   "basis": "Independence of horizontal and vertical motion is a classic trap that splits students between two answers.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10",
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "One-step vertical kinematics with g given; the distractors are mostly arithmetic slips.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q9b",
+    "physics-2023-e1-Q9c"
+   ],
+   "basis": "Must combine a horizontal 8.0 m/s with a vertical 5.9 m/s; the verified evidence on combining components is near 50 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-13",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q9"
+   ],
+   "basis": "Two steps: fall time from horizontal speed, then vertical drop; the MCQ format is familiar.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-14",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4",
+    "physics-2021-mc-Q9"
+   ],
+   "basis": "Range scales with speed squared; the doubling-gives-two misconception is common.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7ai"
+   ],
+   "basis": "Single cosine resolution; the 13 m/s distractor catches students who use sine.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q9b"
+   ],
+   "basis": "Vector sum of 15 m/s and a vertical component after 1 s; the evidence on combining components is near 50 percent.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-17",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual comparison of real and ideal cricket-ball paths; no verified statistic in the pack matches it.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-18",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q9b",
+    "physics-2023-e1-Q9a",
+    "physics-2023-e1-Q9c"
+   ],
+   "basis": "Fall time from height then horizontal speed; two steps, with the evidence on time of flight and impact speed around 50 to 70 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-19",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Range from v squared sin 2 theta over g, with angle handling; the one-mark written format is strict.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q9c"
+   ],
+   "basis": "Vertical component then h equals uy squared over 2g; two steps with a trig resolve first.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-21",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Time of flight from a fall height and horizontal distance, matching the time-of-flight evidence skill.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9d",
+    "physics-2023-e1-Q8c"
+   ],
+   "basis": "Short written explanation of independent components; explanation items score low in the reports.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-23",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q9c"
+   ],
+   "basis": "Height of a projectile at a set horizontal distance, same skill and written format as the evidence item.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-24",
+   "p": 51,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q9b"
+   ],
+   "basis": "Impact speed from horizontal and vertical velocity, the same skill as the evidence item.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-2-25",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Judge B's high confidence overstates the match: the cited item tests only the time-of-flight step (2 marks, 70 percent). The question adds a horizontal-distance step and a conceptual plane-position part, so medium confidence and an estimate of 62, below the sub-skill mean.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-3-2-c1",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Time in air and horizontal landing distance from a cliff, same skill as the time-of-flight evidence.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8a"
+   ],
+   "basis": "One-step F equals mv squared over r; same skill as the written centripetal force evidence, but MCQ format.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-2",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q8"
+   ],
+   "basis": "Judge A's high confidence is too strong: the cited 2020 item (56 percent, key unconfirmed) tests identifying all forces on a ball, not the direction of net force. The examiner note on adding an extra centripetal force supports a weakness in this concept, so a 4-option recall item lands at 66, between the two judges.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     83,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-3-3-3",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b"
+   ],
+   "basis": "Frequency to speed via 2 pi r f, two steps with a unit-free setup; evidence on circular motion is near 50 percent.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-4",
+   "p": 74,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q9"
+   ],
+   "basis": "Banking angle from tan theta equals v squared over rg, the same MCQ skill as the evidence item.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q8"
+   ],
+   "basis": "Conceptual: only gravity and normal force act on a frictionless banked car; the evidence shows the extra-centripetal-force trap.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-6",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8a"
+   ],
+   "basis": "Centripetal force scales with v squared; the doubling-gives-two error is common.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-7",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9b"
+   ],
+   "basis": "Minimum top speed sqrt(gr) with normal force zero; same concept as the written evidence item, MCQ format.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b",
+    "physics-2021-e1-Q9b"
+   ],
+   "basis": "Tension at the bottom adds weight to the centripetal term; a two-part force sum with a common additive slip.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8a"
+   ],
+   "basis": "Normal force at a hump subtracts the centripetal term from weight; the wrong-sign and additive errors are common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-10",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9b"
+   ],
+   "basis": "Same N = 0 condition at the top of a curve as the cited 2021 loop item (2 marks, 50 percent, examiner note on not setting normal force to zero). It is an MCQ, so the answer can be reached from the options, but the 22.1 m/s distractor (sqrt(2gr)) is a likely trap. 56 sits near Judge B.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-3-3-11",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8b",
+    "physics-2022-e1-Q8c"
+   ],
+   "basis": "Friction direction when too fast on a banked curve; a conceptual trap around the bank's slope.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8c"
+   ],
+   "basis": "Same skill as the cited 2022 item, where a written explanation of the horizontal force reached 45 percent and examiners noted students did not link tyre friction to net force. Recognising the answer in an MCQ is easier than writing it, and the centrifugal distractor is a real trap, so 70 is the estimate, closer to Judge B.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-3-3-13",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "The cited 2020 item (31 percent, key unconfirmed) tests kinetic energy with constant speed, a different skill, but it shows widespread confusion in this area. Judge A's 55 and Judge B's 78 both understate or ignore that. Medium confidence and 62 reflect the same-area evidence.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-3-3-14",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q9"
+   ],
+   "basis": "Design speed from tan theta with inverse rearrangement; same banking skill, two steps.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-15",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8a"
+   ],
+   "basis": "Centripetal acceleration 4 pi squared r over T squared, period given; formula recall and unit care.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-16",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8b",
+    "physics-2023-mc-Q9"
+   ],
+   "basis": "Normal force exceeds weight on a frictionless bank; students often say it equals weight.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-17",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q8"
+   ],
+   "basis": "Both judges' bases overstate the cited item: the 2020 note is about adding an extra centripetal force, not a radially outward path. The item is a classic Newton's first law recall with a plausible radial distractor, so the same-area evidence supports a middle estimate of 68.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-3-3-18",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b",
+    "physics-2022-e1-Q8a"
+   ],
+   "basis": "Period to speed, then tension mv squared over r; two steps with a fair chance of a sign or conversion slip.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q9a",
+    "physics-2021-e1-Q3"
+   ],
+   "basis": "Show-that derivation from resolved forces; examiners note that bare working is often weak.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q9",
+    "physics-2020-e1-Q5b"
+   ],
+   "basis": "The banking MCQ (84 percent) is the same skill but in a multiple-choice format, so this written calculation starts lower. The km/h to m/s conversion is a known trap, shown by the verified 2020 unit-conversion item at 60 percent. Judge A's 50 is too low for a routine tan-inverse step; Judge B's 65 ignores the conversion risk. 60.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-3-3-21",
+   "p": 51,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q9b"
+   ],
+   "basis": "Minimum speed at the top of a loop, same skill and written format; the explanation adds some demand.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-22",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9b",
+    "physics-2022-e1-Q8a"
+   ],
+   "basis": "Normal force at the bottom of a loop is m(g + v squared over r); two terms with a sign slip risk.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-23",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8a"
+   ],
+   "basis": "Rearranging the centripetal force relation for maximum speed from a friction limit.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8c"
+   ],
+   "basis": "Explaining that no real outward force acts; the centrifugal-force misconception is very common.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8a"
+   ],
+   "basis": "Net force magnitude mv squared over r plus direction; same centripetal skill, direction needs care.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-3-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q9"
+   ],
+   "basis": "Banking angle for a 50 m curve at 20 m/s; same banking skill as the MCQ evidence, written format.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q4"
+   ],
+   "basis": "Same area and format as the cited impulse MCQ (49 percent), but that item is about reading area under a force-time graph. The main risk here is the sign: the 4.8 N s distractor is 0.16 x 30, which ignores the reversal. Estimate 55, between the two judges.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-3-4-2",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10ci"
+   ],
+   "basis": "Average force from impulse over 5.0 ms; the evidence item on collision force scored 57 percent with unit slips.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10a",
+    "physics-2022-e1-Q7bi"
+   ],
+   "basis": "One-step conservation of momentum for a perfectly inelastic collision; same principle as the evidence item.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-4",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10b",
+    "physics-2022-e1-Q7bii"
+   ],
+   "basis": "Kinetic energy before minus after needs two squared-speed calculations; evidence on KE comparison is 63 and 70 percent.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-5",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7bii"
+   ],
+   "basis": "Recall that an elastic collision conserves both momentum and kinetic energy.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-6",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8c"
+   ],
+   "basis": "The cited 2023 item (pole vault, 25 percent) is a different and harder momentum-energy transfer question, so it is only same-area evidence. The airbag concept is standard, and the correct option is the only one that mentions both time and average force, so Judge B's 75 is close; 74.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-3-4-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8c"
+   ],
+   "basis": "Work as F d cos theta with the force 20 degrees below horizontal; the cos-versus-sin slip is common.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-8",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q12",
+    "physics-2023-mc-Q11"
+   ],
+   "basis": "Spring energy as half k x squared in one step, same MCQ skill as the evidence items.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Speed from energy conservation, v equals sqrt(2gh), one step; the written evidence is about 65 percent.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-10",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10a",
+    "physics-2022-e1-Q7bi"
+   ],
+   "basis": "Recoil from momentum conservation with the bullet mass in grams; a unit trap.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-11",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q4"
+   ],
+   "basis": "Definitional recall that impulse equals change in momentum. The cited item (49 percent) tests graph area, a different skill, so it gives only same-area evidence. The F/t distractor is plausible, so the estimate is 80, slightly below Judge B's 88.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-3-4-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Minimum power from mgh over time; the evidence item on power as energy per second scored 56 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-13",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q11",
+    "physics-2023-mc-Q10"
+   ],
+   "basis": "Spring constant from force over extension in one step, same MCQ skill as the evidence items.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-3-4-14",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Height from energy conservation, h equals v squared over 2g; the v squared over g slip is a common distractor.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "batch": "difficulty/batches/specialist/r3-011.json",
+ "disputes": [
+  {
+   "id": "specialist-7-2-13",
+   "a": {
+    "id": "specialist-7-2-13",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2020-e1-5b"
+    ],
+    "basis": "Parallel vectors give the zero vector; the distractors 6 and 6i tempt students who forget the cross product."
+   },
+   "b": {
+    "id": "specialist-7-2-13",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Parallel vectors give a zero cross product; a short conceptual item with tempting non-zero options."
+   }
+  },
+  {
+   "id": "specialist-7-3-11",
+   "a": {
+    "id": "specialist-7-3-11",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-9c"
+    ],
+    "basis": "Distance formula |d|/|n| needs the normal's magnitude; distractors 9 and 9/sqrt5 catch missed normalisation."
+   },
+   "b": {
+    "id": "specialist-7-3-11",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-5b"
+    ],
+    "basis": "Point-to-plane distance formula, one substitution; the bare 9 option is the trap."
+   }
+  },
+  {
+   "id": "specialist-7-3-13",
+   "a": {
+    "id": "specialist-7-3-13",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2018-e2-4a"
+    ],
+    "basis": "Symmetric Cartesian form from point and direction; sign flips in the point coordinates."
+   },
+   "b": {
+    "id": "specialist-7-3-13",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-5d"
+    ],
+    "basis": "Symmetric Cartesian form from a vector equation; the sign of the base point is the trap."
+   }
+  },
+  {
+   "id": "specialist-7-3-15",
+   "a": {
+    "id": "specialist-7-3-15",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2019-e1-4",
+     "specialist-2019-e1-6"
+    ],
+    "basis": "Three simultaneous equations from two line parameters, then a consistency check."
+   },
+   "b": {
+    "id": "specialist-7-3-15",
+    "p": 60,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2019-e1-4"
+    ],
+    "basis": "Same skill: equate components of two position vectors to find an intersection and check the third component; the 2019 version was 73% at three marks."
+   }
+  },
+  {
+   "id": "specialist-7-3-19",
+   "a": {
+    "id": "specialist-7-3-19",
+    "p": 80,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2018-e2-4a"
+    ],
+    "basis": "Direction from two points then a vector equation; same skill as writing line equations, one mark."
+   },
+   "b": {
+    "id": "specialist-7-3-19",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2023-e2-5d"
+    ],
+    "basis": "Same skill: vector equation of a line from two points, one mark; the 2023 version was 50%."
+   }
+  },
+  {
+   "id": "specialist-7-4-6",
+   "a": {
+    "id": "specialist-7-4-6",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2020-e2-1bii",
+     "specialist-2020-e2-1c"
+    ],
+    "basis": "Integrate velocity twice with two constants fixed by r(0); sign of the constants is the trap."
+   },
+   "b": {
+    "id": "specialist-7-4-6",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2019-e1-1"
+    ],
+    "basis": "Integrate both velocity components with initial conditions; the constant of integration per component is the trap."
+   }
+  }
+ ]
+}

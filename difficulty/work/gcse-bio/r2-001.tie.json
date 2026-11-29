@@ -1,0 +1,46 @@
+{
+ "items": [
+  {
+   "id": "gcse-bio-aerobic-and-anaerobic-respiration-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge a's 60 holds. Oxygen debt is a standard GCSE Higher idea and the distractors are distinguishable (A confuses anaerobic respiration with needing oxygen; D is implausible). Judge b's 'lactic acid distractor is close' does not hold: the lactic acid wording sits in the correct option, not a distractor."
+  },
+  {
+   "id": "gcse-bio-conservation-and-biodiversity-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: between the two, 75. The answer restates the stated purpose of seed banks and the other three options are weak, but recall of seed-bank purpose is not universal, so judge a's 80 is slightly high. Judge b's 65 underweights how direct the correct option is."
+  },
+  {
+   "id": "gcse-bio-cp-osmosis-in-potato-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: 70. Blotting to remove surface solution is taught directly in the practical, but distractor D (removing water from inside the cells) is a plausible misconception and A (stopping osmosis) is tempting. Sits between judge a's 75 and judge b's 60."
+  },
+  {
+   "id": "gcse-bio-cp-calorimetry-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: 60. Insulating the tube and reducing heat loss are standard answers that many students give, but a 1-mark question asking for two improvements produces partial credit, and fewer students name a second valid improvement. Between judge a's 65 and judge b's 50."
+  },
+  {
+   "id": "gcse-bio-cp-sampling-with-quadrats-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: 70. A transect with regular quadrats for a gradient is standard practical design, and the other options are weak. Random placement is a classic misconception, so judge a's 60 is too low; judge b's 75 slightly overstates it."
+  },
+  {
+   "id": "gcse-bio-challenge-9",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: 55. Limiting factor is core GCSE content, but a 1-mark explanation needs the idea that another factor (CO2 or temperature) is limiting, and common answers only say light is saturated. Judge a's 55 holds; judge b's 40 contradicts its own 'standard reasoning' basis."
+  }
+ ]
+}

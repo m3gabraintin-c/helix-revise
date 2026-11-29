@@ -1,0 +1,775 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-5-3-21",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "written",
+   "prompt": "Explain why alkenes undergo addition reactions but alkanes do not.",
+   "model_answer": "Alkenes are unsaturated, containing a C=C double bond that can open to bond to added atoms; alkanes are saturated with only single bonds, so they can only undergo substitution.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-22",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "written",
+   "prompt": "Explain how the conditions of oxidising ethanol with acidified dichromate determine whether ethanal or ethanoic acid is the main product.",
+   "model_answer": "Distilling the ethanal off as it forms (limited oxidant) stops further oxidation, giving ethanal; heating under reflux with excess oxidant oxidises it fully to ethanoic acid.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-23",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "written",
+   "prompt": "What is the atom economy for producing ethanol by the hydration of ethene? Explain.",
+   "model_answer": "100%, because it is an addition reaction in which all reactant atoms end up in the single desired product.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-24",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "written",
+   "prompt": "Calculate the atom economy for producing ethanol from chloroethane and sodium hydroxide: C₂H₅Cl + NaOH → C₂H₅OH + NaCl. (M: C₂H₅Cl 64.5, NaOH 40.0, C₂H₅OH 46.0 g/mol)",
+   "model_answer": "Atom economy = 46.0 ÷ (64.5 + 40.0) × 100 = 46.0 ÷ 104.5 × 100 ≈ 44.0%.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-25",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "written",
+   "prompt": "Describe a simple chemical test to distinguish hexene from hexane.",
+   "model_answer": "Add bromine water: hexene rapidly decolourises it (orange/brown to colourless) by addition across the C=C; hexane does not decolourise it quickly.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-rxn-1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Ethene reacts with steam at about 300 °C with a phosphoric acid catalyst. What is the product and type of reaction?",
+   "options": [
+    "Ethanoic acid; oxidation",
+    "Ethane; addition",
+    "Ethanol; addition",
+    "Ethanol; substitution"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-rxn-2",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Which reaction is a substitution reaction?",
+   "options": [
+    "CH₃CH₂Cl(l) + OH⁻(aq) → CH₃CH₂OH(aq) + Cl⁻(aq)",
+    "CH₂=CH₂(g) + H₂(g) → CH₃CH₃(g)",
+    "CH₂=CH₂(g) + Br₂(aq) → CH₂BrCH₂Br(l)",
+    "CH₃CH₂OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(g)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-rxn-3",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Propan-1-ol is heated with excess acidified potassium dichromate solution. Which observation and product are correct?",
+   "options": [
+    "The solution changes from green to orange; propanoic acid forms.",
+    "The solution changes from orange to green; propanoic acid forms.",
+    "The solution changes from purple to colourless; propene forms.",
+    "No colour change; propyl propanoate forms."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-rxn-4",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Which statement about the formation of an ester from a carboxylic acid and an alcohol is correct?",
+   "options": [
+    "It is an addition reaction that needs UV light.",
+    "Hydrogen gas is a by-product.",
+    "It requires a strong base such as NaOH as a catalyst.",
+    "It is a condensation reaction catalysed by concentrated H₂SO₄, and water is a by-product."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-rxn-5",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Ethane is mixed with chlorine gas and exposed to UV light. Which equation shows the first product formed?",
+   "options": [
+    "C₂H₆(g) + Cl₂(g) → C₂H₅Cl(g) + HCl(g)",
+    "C₂H₆(g) + Cl₂(g) → C₂H₆Cl₂(g)",
+    "C₂H₆(g) + Cl₂(g) → C₂H₄(g) + 2HCl(g)",
+    "C₂H₆(g) + Cl₂(g) → 2CH₃Cl(g)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-rxn-6",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "written",
+   "prompt": "Write a balanced equation, using semi-structural formulas, for the reaction between ethanoic acid and methanol. Name the organic product and state the conditions required. (3 marks)",
+   "model_answer": "CH₃COOH(l) + CH₃OH(l) ⇌ CH₃COOCH₃(l) + H₂O(l); product is methyl ethanoate; conditions: a few drops of concentrated H₂SO₄ as a catalyst and heating under reflux.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-rxn-7",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "written",
+   "prompt": "Chloroethane reacts with ammonia to form an amine. Write the balanced equation, name the organic product and identify the type of reaction. (3 marks)",
+   "model_answer": "CH₃CH₂Cl + NH₃ → CH₃CH₂NH₂ + HCl; the product is ethanamine; this is a substitution reaction (the Cl atom is replaced by –NH₂).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-rxn-8",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "written",
+   "prompt": "Bromine water is added to propene and to propane in separate test tubes. Describe and explain the observations, including an equation for any reaction. (3 marks)",
+   "model_answer": "Propene decolourises the orange/brown bromine water quickly; Br₂ adds across the C=C double bond: CH₂=CHCH₃ + Br₂ → CH₂BrCHBrCH₃ (1,2-dibromopropane); propane is saturated and does not react (without UV light), so the orange colour remains.",
+   "marks": 3
+  },
+  {
+   "id": "chem-5-3-c1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Which alkene gives only one product when it reacts with HCl?",
+   "options": [
+    "But-1-ene",
+    "Propene",
+    "But-2-ene",
+    "2-methylpropene"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Which two-step pathway converts ethene into ethanoic acid?",
+   "options": [
+    "react with HCl, then heat with NaOH(aq)",
+    "react with H₂ (Ni catalyst), then heat with acidified K₂Cr₂O₇",
+    "react with steam (H₃PO₄ catalyst), then heat under reflux with acidified K₂Cr₂O₇",
+    "react with steam (H₃PO₄ catalyst), then heat with concentrated H₂SO₄ and methanol"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-2",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Which pair of reactants produces ethyl propanoate?",
+   "options": [
+    "propan-1-ol and ethanoic acid",
+    "ethanol and ethanoic acid",
+    "propan-1-ol and propanoic acid",
+    "ethanol and propanoic acid"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-3",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "What is the name of the ester formed from methanol and butanoic acid?",
+   "options": [
+    "methyl butanoate",
+    "butyl methanoate",
+    "methyl propanoate",
+    "propyl methanoate"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-4",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Propyl ethanoate, CH₃COOCH₂CH₂CH₃, is formed from which reactants?",
+   "options": [
+    "ethanol and propanoic acid",
+    "propan-1-ol and ethanoic acid",
+    "propan-2-ol and ethanoic acid",
+    "propanoic acid and propan-1-ol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-5",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "What is the molecular formula of ethyl ethanoate?",
+   "options": [
+    "C₄H₁₀O₂",
+    "C₃H₆O₂",
+    "C₄H₈O₂",
+    "C₄H₈O"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-6",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Which pathway converts chloroethane into ethanoic acid?",
+   "options": [
+    "heat with NH₃, then heat with acidified KMnO₄",
+    "react with H₂O and H₃PO₄, then react with H₂ and Ni",
+    "heat with acidified KMnO₄, then heat with NaOH(aq)",
+    "heat with NaOH(aq), then heat under reflux with acidified KMnO₄"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-7",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Which two-step pathway produces ethanamine from ethene?",
+   "options": [
+    "add HCl, then react the chloroethane with NH₃",
+    "add H₂O, then react the ethanol with NH₃",
+    "add H₂, then react the ethane with NH₃",
+    "add HCl, then react the chloroethane with NaOH(aq)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-8",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Why does ethyl ethanoate (77 °C) have a lower boiling point than butanoic acid (164 °C), even though they are isomers?",
+   "options": [
+    "ethyl ethanoate has a smaller molar mass",
+    "ester molecules cannot form hydrogen bonds with each other, whereas carboxylic acid molecules can",
+    "ethyl ethanoate has stronger dispersion forces",
+    "esters are ionic compounds"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-9",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "A student reacted 12.0 g of ethanoic acid (M = 60.0 g/mol) with excess ethanol and obtained 14.1 g of ethyl ethanoate (M = 88.0 g/mol). What is the percentage yield?",
+   "options": [
+    "117.5%",
+    "85.1%",
+    "80.1%",
+    "68.2%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-10",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "A two-step synthesis has a yield of 80% for step 1 and 75% for step 2. What is the overall percentage yield?",
+   "options": [
+    "155%",
+    "77.5%",
+    "5%",
+    "60%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-11",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Biodiesel is made by reacting a triglyceride (vegetable oil) with methanol using a KOH catalyst. The products are",
+   "options": [
+    "fatty acid methyl esters and glycerol",
+    "fatty acids and methanol",
+    "glycerol and water",
+    "methyl ethanoate and fatty acids"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-12",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Which reagents convert ethanol directly into ethyl ethanoate in one step?",
+   "options": [
+    "acidified K₂Cr₂O₇ under reflux",
+    "ethanoic acid with a concentrated H₂SO₄ catalyst",
+    "NaOH(aq)",
+    "steam with an H₃PO₄ catalyst"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-13",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Methyl propanoate is hydrolysed in dilute acid. What are the products?",
+   "options": [
+    "propan-1-ol and methanoic acid",
+    "methanol and propanal",
+    "methanol and propanoic acid",
+    "ethanol and ethanoic acid"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-14",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Which group of atoms is characteristic of an ester?",
+   "options": [
+    "–COOH",
+    "–CONH–",
+    "–OH",
+    "–COO– (ester linkage)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-15",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂COOCH₂CH₂CH₃?",
+   "options": [
+    "propyl propanoate",
+    "ethyl propanoate",
+    "propyl ethanoate",
+    "propyl butanoate"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-16",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "2-Chloropropane is heated with NaOH(aq), and the organic product is then heated with acidified K₂Cr₂O₇. What is the final organic product?",
+   "options": [
+    "propanal",
+    "propanone",
+    "propanoic acid",
+    "propan-1-ol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-17",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Calculate the atom economy for making ethyl ethanoate: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. (M: CH₃COOH 60.0, C₂H₅OH 46.0, CH₃COOC₂H₅ 88.0 g/mol)",
+   "options": [
+    "100%",
+    "17.0%",
+    "83.0%",
+    "120.5%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-18",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Pentyl ethanoate has a banana-like odour. Which reactants form it?",
+   "options": [
+    "ethanol and pentanoic acid",
+    "pentan-1-ol and methanoic acid",
+    "butan-1-ol and ethanoic acid",
+    "pentan-1-ol and ethanoic acid"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-19",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "written",
+   "prompt": "Outline a reaction pathway to make ethyl ethanoate using ethene as the only organic starting material. Give reagents for each step.",
+   "model_answer": "1) Ethene + steam with H₃PO₄ catalyst → ethanol. 2) Oxidise some ethanol with acidified K₂Cr₂O₇ (or KMnO₄) under reflux → ethanoic acid. 3) React ethanol with ethanoic acid using concentrated H₂SO₄ catalyst → ethyl ethanoate + water.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-20",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "written",
+   "prompt": "Write a balanced equation for the formation of methyl ethanoate.",
+   "model_answer": "CH₃COOH + CH₃OH ⇌ CH₃COOCH₃ + H₂O (concentrated H₂SO₄ catalyst).",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-21",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "written",
+   "prompt": "23.0 g of ethanol (M = 46.0 g/mol) reacts with excess ethanoic acid. If the yield is 65.0%, what mass of ethyl ethanoate (M = 88.0 g/mol) is obtained?",
+   "model_answer": "n(ethanol) = 23.0 ÷ 46.0 = 0.500 mol; theoretical mass = 0.500 × 88.0 = 44.0 g; actual = 0.650 × 44.0 = 28.6 g.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-22",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "written",
+   "prompt": "Name CH₃CH₂COOCH₂CH₃ and the products of its acid hydrolysis.",
+   "model_answer": "Ethyl propanoate; hydrolysis gives propanoic acid and ethanol.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-23",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "written",
+   "prompt": "Give a two-step pathway, with reagents, to convert chloroethane into ethanoic acid.",
+   "model_answer": "1) Heat with NaOH(aq) (substitution) → ethanol. 2) Heat under reflux with acidified K₂Cr₂O₇ or KMnO₄ (oxidation) → ethanoic acid.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-24",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "written",
+   "prompt": "Name the ester formed from ethanol and methanoic acid and give its condensed formula.",
+   "model_answer": "Ethyl methanoate, HCOOCH₂CH₃.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-4-25",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "written",
+   "prompt": "A three-step synthesis has yields of 90%, 80% and 75%. Calculate the overall percentage yield.",
+   "model_answer": "Overall yield = 0.90 × 0.80 × 0.75 × 100 = 54%.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-syn-1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Which reagents would convert ethene into ethanoic acid in two steps?",
+   "options": [
+    "Step 1: H₂/Ni; Step 2: Cl₂/UV light",
+    "Step 1: H₂O(g)/H₃PO₄; Step 2: H⁺/Cr₂O₇²⁻",
+    "Step 1: HCl; Step 2: NaOH(aq)",
+    "Step 1: H⁺/Cr₂O₇²⁻; Step 2: H₂O(g)/H₃PO₄"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-syn-2",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "What is the atom economy for the production of ethanol by the reaction CH₂=CH₂(g) + H₂O(g) → CH₃CH₂OH(g)?",
+   "options": [
+    "50%",
+    "61%",
+    "100%",
+    "Cannot be determined without the percentage yield"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-syn-3",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "Ethanol can also be made by CH₃CH₂Cl + NaOH → CH₃CH₂OH + NaCl. What is the atom economy for ethanol? (M: C₂H₅Cl = 64.5, NaOH = 40.0, C₂H₅OH = 46.0 g mol⁻¹)",
+   "options": [
+    "44.0%",
+    "71.3%",
+    "56.0%",
+    "100%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-syn-4",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "A three-step synthesis has step yields of 80%, 70% and 90%. What is the overall percentage yield?",
+   "options": [
+    "80%",
+    "70%",
+    "240%",
+    "50%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-syn-5",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "mcq",
+   "prompt": "A reaction has a percentage yield of 95% but an atom economy of 30%. Which statement is correct?",
+   "options": [
+    "Most of the reactant atoms end up in the desired product.",
+    "The reaction is close to completion, but most of the reactant atoms end up in by-products.",
+    "The yield must be wrong because it cannot be higher than the atom economy.",
+    "The reaction produces no waste."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-syn-6",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "written",
+   "prompt": "12.0 g of ethanoic acid was heated under reflux with excess ethanol and concentrated H₂SO₄. 11.0 g of ethyl ethanoate was obtained. Calculate the percentage yield. (3 marks)",
+   "model_answer": "n(CH₃COOH) = 12.0/60.0 = 0.200 mol; 1 : 1 ratio, so theoretical n(CH₃COOCH₂CH₃) = 0.200 mol, mass = 0.200 × 88.0 = 17.6 g; percentage yield = 11.0/17.6 × 100 = 62.5%.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-syn-7",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "written",
+   "prompt": "Outline a synthetic pathway to produce ethyl ethanoate using ethene as the only organic starting material. Include the reagents and conditions for each step. (3 marks)",
+   "model_answer": "Step 1: ethene + steam with H₃PO₄ catalyst (about 300 °C) → ethanol; step 2: oxidise part of the ethanol with acidified K₂Cr₂O₇ (or KMnO₄), heated, → ethanoic acid; step 3: react ethanoic acid with the remaining ethanol, heated under reflux with concentrated H₂SO₄ as a catalyst → ethyl ethanoate + water.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-syn-8",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "written",
+   "prompt": "Calculate the atom economy for producing ethyl ethanoate by CH₃COOH + CH₃CH₂OH ⇌ CH₃COOCH₂CH₃ + H₂O, and suggest one way the percentage yield of this equilibrium reaction could be increased. (3 marks)",
+   "model_answer": "Molar masses: CH₃COOH 60.0, C₂H₅OH 46.0, ester 88.0 g mol⁻¹; atom economy = 88.0/(60.0 + 46.0) × 100 = 83.0%; yield could be increased by using an excess of one reactant (e.g. ethanol) or by removing the ester or water as it forms, shifting the equilibrium to the right.",
+   "marks": 3
+  },
+  {
+   "id": "chem-5-4-c1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Reaction pathways, esters and yield",
+   "type": "written",
+   "prompt": "10.0 g of ethanol reacts with excess propanoic acid. The yield of ethyl propanoate (M = 102.0 g/mol) is 65%. What mass of ester is obtained?",
+   "model_answer": "14.4 g",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-phys-1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Physical properties of organic compounds",
+   "type": "mcq",
+   "prompt": "Which compound has the highest boiling point?",
+   "options": [
+    "Butane, C₄H₁₀",
+    "Methyl methanoate, HCOOCH₃",
+    "Propan-1-ol, C₃H₇OH",
+    "Ethanoic acid, CH₃COOH"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-phys-2",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Physical properties of organic compounds",
+   "type": "mcq",
+   "prompt": "Why do boiling points increase from methane to octane in the alkane homologous series?",
+   "options": [
+    "Hydrogen bonding increases with chain length.",
+    "Longer molecules have more electrons and greater surface area, so dispersion forces are stronger.",
+    "The C–C covalent bonds become stronger.",
+    "Longer alkanes are more polar."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-phys-3",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Physical properties of organic compounds",
+   "type": "mcq",
+   "prompt": "Pentane boils at 36 °C and its isomer 2,2-dimethylpropane boils at 10 °C. What is the best explanation?",
+   "options": [
+    "2,2-dimethylpropane has a lower molar mass.",
+    "Pentane can form hydrogen bonds.",
+    "The compact, branched shape of 2,2-dimethylpropane gives less surface contact, so its dispersion forces are weaker.",
+    "Branching makes the C–H bonds weaker."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-phys-4",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Physical properties of organic compounds",
+   "type": "mcq",
+   "prompt": "Which statement explains why the solubility of alcohols in water decreases from methanol to hexan-1-ol?",
+   "options": [
+    "The longer non-polar hydrocarbon chain disrupts hydrogen bonding with water and cannot itself interact strongly with water.",
+    "The –OH group becomes less polar as the chain gets longer.",
+    "Larger alcohols react with water.",
+    "Larger alcohols have fewer hydrogen atoms."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-phys-5",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Physical properties of organic compounds",
+   "type": "mcq",
+   "prompt": "Moving from hexane to decane in the alkane series, how do viscosity and flash point change?",
+   "options": [
+    "Viscosity decreases; flash point decreases.",
+    "Viscosity increases; flash point decreases.",
+    "Viscosity decreases; flash point increases.",
+    "Viscosity increases; flash point increases."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-phys-6",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Physical properties of organic compounds",
+   "type": "written",
+   "prompt": "Ethanol (M = 46 g mol⁻¹) boils at 78 °C, while propane (M = 44 g mol⁻¹) boils at −42 °C. Explain this difference with reference to intermolecular forces. (3 marks)",
+   "model_answer": "The two molecules have similar molar masses, so their dispersion forces are of similar strength; ethanol has an –OH group (H bonded to highly electronegative O), so hydrogen bonds form between ethanol molecules; propane is non-polar with only dispersion forces, so much less energy is needed to separate its molecules, giving a much lower boiling point.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-phys-7",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Physical properties of organic compounds",
+   "type": "written",
+   "prompt": "Methyl ethanoate (CH₃COOCH₃) and propanoic acid (CH₃CH₂COOH) are isomers. Explain why methyl ethanoate has a much lower boiling point. (2 marks)",
+   "model_answer": "Propanoic acid has an O–H group, so it can form hydrogen bonds between its molecules (including dimers); methyl ethanoate has no H atom bonded to O, so it cannot form hydrogen bonds between its own molecules and has only weaker dipole–dipole and dispersion forces, which need less energy to overcome.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a2-phys-8",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Physical properties of organic compounds",
+   "type": "written",
+   "prompt": "Propan-1-amine (CH₃CH₂CH₂NH₂) boils at 48 °C and propan-1-ol boils at 97 °C. Explain why both have higher boiling points than butane (−1 °C), but the amine boils at a lower temperature than the alcohol. (3 marks)",
+   "model_answer": "Both the amine (N–H) and the alcohol (O–H) can form hydrogen bonds between molecules, whereas butane has only dispersion forces, so they boil higher; N is less electronegative than O, so the N–H bond is less polar and the hydrogen bonds in the amine are weaker; therefore less energy is needed to separate amine molecules than alcohol molecules.",
+   "marks": 3
+  },
+  {
+   "id": "chem-5-5-c1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Physical properties of organic compounds",
+   "type": "mcq",
+   "prompt": "Propan-1-ol (M = 60), propanal (M = 58) and butane (M = 58) have similar molar masses. Their boiling points in decreasing order are:",
+   "options": [
+    "Propan-1-ol > propanal > butane",
+    "Butane > propanal > propan-1-ol",
+    "Propanal > propan-1-ol > butane",
+    "All about the same, because their molar masses are similar"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-1",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "In a mass spectrum, the molecular ion peak (M⁺) corresponds to:",
+   "options": [
+    "the ion formed when a whole molecule loses one electron",
+    "the most abundant ion detected in the spectrum",
+    "the smallest fragment ion produced",
+    "the ion formed when a molecule gains one electron"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-2",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "The base peak in a mass spectrum is best described as the peak:",
+   "options": [
+    "with the highest m/z value",
+    "produced by the most abundant ion, assigned a relative intensity of 100%",
+    "due to the molecular ion",
+    "with the lowest m/z value"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-1-3",
+   "topic": "Instrumental analysis",
+   "subtopic": "Mass spectrometry",
+   "type": "mcq",
+   "prompt": "The mass spectrum of chloromethane shows peaks at m/z 50 and 52 with relative heights of about 3:1. This is because:",
+   "options": [
+    "carbon exists as ¹²C and ¹³C in about a 3:1 ratio",
+    "the molecule loses either one or three hydrogen atoms",
+    "chlorine exists naturally as ³⁵Cl and ³⁷Cl in about a 3:1 ratio",
+    "the m/z 52 peak is a fragment containing two hydrogen atoms more"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

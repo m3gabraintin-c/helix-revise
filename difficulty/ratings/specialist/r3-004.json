@@ -1,0 +1,1140 @@
+{
+ "batch": "difficulty/batches/specialist/r3-004.json",
+ "items": [
+  {
+   "id": "specialist-3-2-7",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the cosec range; distractors are close, but the item is routine.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-8",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7",
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Two exact reciprocal values need the quadrant sign and a hypotenuse from cot; several steps.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-9",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of cot asymptotes at multiples of pi; common slip to pi/2 multiples.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-10",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Period of sec(2x) is a one-step scaling, but 2pi is a tempting distractor.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-11",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard Pythagorean identity recall.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-12",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Needs tan^2 to sec^2 substitution, a quadratic in sec and all solutions on [0,2pi].",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-13",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sign of sec in quadrant III is the main trap; otherwise one reciprocal step.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-14",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs cos from Pythagoras, quadrant sign and a ratio; sign trap in options.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-15",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "One-step identity cosec^2 - cot^2 = 1. Distractors sec^2x and -1 are plausible slips. Trig identity simplification scored 80% on the same skill type (written, 1 mark), so 80 sits between the two judges.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-3-2-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-1ai"
+   ],
+   "basis": "Turning points of sec on a stated interval plus one asymptote; asymptote recall is weak in evidence.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-17",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Period of 3cosec(x/2) needs the scaling step; 2pi is a common error.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-18",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Solve sec x = 2 on [0,2pi] via cos x = 1/2; distractors are plausible but routine.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-19",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Range after vertical stretch and shift; the excluded interval is a common error.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-20",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Simplification with identities over several steps; squaring-type slips are common.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-21",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "cot(3pi/4) = -1 needs the reference angle and quadrant II sign. The sign slip gives distractor 1; no matching statistic, so judge B (65) holds over judge A (50) for a 4-option MCQ.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-3-2-22",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "sec(7pi/6) needs reference angle and the negative sign; close distractors.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-23",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "sin x sec x = tan x is a direct two-step quotient identity. Distractor 1 (confusing sec with cosec) is the main trap. Same skill type scored 80% (1 mark), so judge B (82) is closer than judge A (65).",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-3-2-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-3a",
+    "specialist-2017-e2-3b"
+   ],
+   "basis": "Two parameters from period and a point; transformation of a reciprocal-trig graph.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two solutions on [0,2pi] for cot x = 1; single answer 1 is a common slip.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-c1",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Requires sec^2 = 1 + tan^2 and factoring, then x in [0,pi); a multi-step trig equation.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exact inverse sine at 1/2; routine recall.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-2",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7",
+    "specialist-2023-e1-10b"
+   ],
+   "basis": "Double angle applied to an inverse sine value; two-step with exact arithmetic.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Principal value of inverse cosine at -1/2; pi/3 and 4pi/3 are tempting distractors.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-4",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-10b",
+    "specialist-2017-e1-6",
+    "specialist-2018-e2-1a"
+   ],
+   "basis": "Domain and range of a transformed inverse cosine; same skill as the 2017 inverse-trig domain item (40%).",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-5",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Principal value of inverse tangent at -1; routine.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-6",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Range of inverse cosine is standard recall; distractors include (-pi/2, pi/2).",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Domain of sin^-1(2x-1) needs solving -1 <= 2x-1 <= 1; [-1,1] is a common distractor.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-6",
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Inverse tangent equation then rationalise to exact form; related to the 2017 inverse-trig item.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-9",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Range of a scaled and shifted inverse tangent; several interval steps and plausible distractors.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-10",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "cos(sin^-1(3/5)) via Pythagoras with positive cosine; routine but sign-sensitive.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-11",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "sin(cos^-1(-5/13)) needs Pythagoras and the positive range of cos^-1; sign trap.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-10a"
+   ],
+   "basis": "Proof of a given identity; the 2017 show-that item scored 90% but examiners noted insufficient working.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-13",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classic sin^-1(sin x) trap: result must lie in [-pi/2, pi/2]; 5pi/6 is the tempting answer.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-14",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "cos^-1(cos(-pi/3)) needs even symmetry and the principal range; -pi/3 is a tempting distractor.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-15",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "tan(cos^-1 x) needs a right-triangle or Pythagoras step and the 1/x form.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-16",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-6",
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Compound tangent sum then a range argument to pick 3pi/4; the range step is the difficulty.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-17",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Domain of cos^-1(x/3) needs scaling the standard domain; [-1/3,1/3] is a distractor.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-18",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Range of 2sin^-1 x; the scaling step is the trap.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-6"
+   ],
+   "basis": "Two exact inverse-tan values (pi/3 - pi/4 = pi/12) plus subtraction. Addition error gives 5pi/12, a plausible distractor. The inverse-trig evidence (40%, 3 marks) is a weaker match, so the rating lands between the judges at 50 (3 stars).",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-3-3-20",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-6"
+   ],
+   "basis": "Evaluating sin^-1(sin) outside principal range plus a written explanation; the 2017 item shows confusion of inverse functions.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-21",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard identity sin^-1 x + cos^-1 x = pi/2.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-22",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "sec(tan^-1 2) needs a right triangle with hypotenuse sqrt5, then reciprocal.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-23",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inverse sine equation with pi/3 at a standard value; routine.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-24",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-10b",
+    "specialist-2017-e1-6",
+    "specialist-2018-e2-1a"
+   ],
+   "basis": "Domain of sin^-1(x^2-1) needs solving the squared constraint and the range; same skill as the 2017 inverse-trig domain item.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-25",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Horizontal asymptotes of tan^-1 x; the distractor uses x= form for asymptotes.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-3-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same item as 3-3-7 in LaTeX form; domain of sin^-1(2x-1).",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exact sin 75 via angle sum; the cos 75 form is a close distractor.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-2",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-10a",
+    "specialist-2018-e1-9a"
+   ],
+   "basis": "Expand two sine sums and add; a short standard identity proof.",
+   "judges": {
+    "a": [
+     80,
+     "high"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-3",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "cos 105 needs cos(a+b) with negative cos 45 term; sign and order distractors are close.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-4",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Double-angle quadratic in cos x with four solutions on [0,2pi]; multi-step.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-5",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exact tan(pi/12) needs half of pi/6 or a difference formula; four close options.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-6",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall of sin 2x identity.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negated 'NOT equal' item; 1 - 2cos^2 x is the wrong form and must be recognised.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-8",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Factor sin 2x - sin x then solve on [0,2pi] for several solutions.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-9",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "sin 2x with x in quadrant II needs cos = -4/5; sign trap is the main error.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10b"
+   ],
+   "basis": "Needs Pythagoras for cos x = -4/5, then cos 2x = 7/25. cos 2x does not depend on the sign of cos x. Double-angle use scored 70% on 2 marks; the one-step MCQ with a fraction calculation puts it slightly below that. Judge B (65) holds over judge A (50).",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-3-4-11",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "tan 2x from tan x = 2; the sign and 4/3 distractor catch errors.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-12",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7",
+    "specialist-2023-e1-10b"
+   ],
+   "basis": "Half-angle style exact value of cos(pi/8) with positive root choice; multi-step.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-4-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10b"
+   ],
+   "basis": "Direct recognition of cos^2 - sin^2 as cos 2 theta with theta = 3x. Distractors cos 9x and 1 catch angle-addition and identity-mix-up errors. Double-angle use scored 70% on 2 marks, and this is a simpler single-step form, so judge B (75) holds over judge A (60).",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-3-4-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "sin(x + pi/2) = cos x; common sign error to -cos x.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

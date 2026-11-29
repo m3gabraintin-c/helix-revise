@@ -1,0 +1,304 @@
+{
+ "course": "vce-physics12",
+ "course_name": "Physics (VCE · Units 1 & 2)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics12a3-wep-6",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Work, energy and power",
+   "type": "written",
+   "prompt": "A spring with spring constant 200 N m⁻¹ is compressed by 0.10 m and used to launch a 0.050 kg mass along a frictionless horizontal surface. Calculate (a) the elastic potential energy stored and (b) the speed of the mass as it leaves the spring. (3 marks)",
+   "model_answer": "(a) E = ½kx² = ½ × 200 × 0.10² = 1.0 J; (b) all the elastic energy becomes kinetic: ½mv² = 1.0, so v = √(2 × 1.0/0.050) = √40 = 6.3 m s⁻¹.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a3-wep-7",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Work, energy and power",
+   "type": "written",
+   "prompt": "A 2.0 kg block slides from rest down a 5.0 m long ramp from a height of 3.0 m, reaching the bottom at 6.0 m s⁻¹. Take g = 9.8 m s⁻². (a) Calculate the energy transformed to thermal energy by friction. (b) Calculate the average friction force on the block. (4 marks)",
+   "model_answer": "(a) Loss of gravitational PE = mgh = 2.0 × 9.8 × 3.0 = 58.8 J; KE at bottom = ½ × 2.0 × 6.0² = 36 J; energy lost = 58.8 − 36 = 22.8 J ≈ 23 J; (b) work done by friction = Fs, so F = 22.8/5.0 = 4.6 N.",
+   "marks": 4
+  },
+  {
+   "id": "physics12a3-wep-8",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Work, energy and power",
+   "type": "written",
+   "prompt": "A 70 kg person climbs stairs with a vertical height of 12 m in 30 s at a steady pace. Take g = 9.8 m s⁻². (a) Calculate the gain in gravitational potential energy. (b) Calculate the average useful power output. (c) If the person's body is 25% efficient, calculate the chemical energy used. (4 marks)",
+   "model_answer": "(a) ΔE = mgh = 70 × 9.8 × 12 = 8232 J ≈ 8.2 × 10³ J; (b) P = E/t = 8232/30 = 274 W ≈ 2.7 × 10² W; (c) chemical energy = useful energy/efficiency = 8232/0.25 = 32 928 J ≈ 3.3 × 10⁴ J.",
+   "marks": 4
+  },
+  {
+   "id": "vce-physics12-we-c1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Work, energy and power",
+   "type": "mcq",
+   "prompt": "A 70 kg student runs up stairs 3.0 m high in 4.0 s. Their useful power output is about:",
+   "options": [
+    "2.1 kW",
+    "510 W",
+    "53 W",
+    "840 W"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-te-1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Torque and equilibrium",
+   "type": "mcq",
+   "prompt": "A 40 N force is applied perpendicular to a spanner at a distance of 0.30 m from the nut. What is the torque about the nut?",
+   "options": [
+    "40.3 N m",
+    "12 N m",
+    "133 N m",
+    "0.0075 N m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-te-2",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Torque and equilibrium",
+   "type": "mcq",
+   "prompt": "For an extended object to be in static equilibrium, which conditions must be satisfied?",
+   "options": [
+    "The net torque must be zero only.",
+    "The net force and the net torque must both be zero.",
+    "The net force must equal the weight of the object.",
+    "The net force must be zero only."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-te-3",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Torque and equilibrium",
+   "type": "mcq",
+   "prompt": "A 30 kg child sits 2.0 m from the pivot of a light, balanced seesaw. A 40 kg child sits on the other side. How far from the pivot must the 40 kg child sit to balance it?",
+   "options": [
+    "2.0 m",
+    "2.7 m",
+    "1.5 m",
+    "1.0 m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-te-4",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Torque and equilibrium",
+   "type": "mcq",
+   "prompt": "A 60 N force is applied to the end of a 0.25 m spanner at an angle of 30° to the spanner's length. What is the torque about the nut?",
+   "options": [
+    "15 N m",
+    "13 N m",
+    "30 N m",
+    "7.5 N m"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-te-5",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Torque and equilibrium",
+   "type": "mcq",
+   "prompt": "Why is it easier to loosen a tight nut with a longer spanner?",
+   "options": [
+    "A longer spanner gives a larger lever arm, so more torque is produced by the same force.",
+    "A longer spanner reduces the weight of the spanner.",
+    "A longer spanner increases the force the person applies.",
+    "A longer spanner reduces the torque needed to loosen the nut."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-te-6",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Torque and equilibrium",
+   "type": "written",
+   "prompt": "A uniform horizontal beam of length 4.0 m and mass 20 kg rests on supports at its two ends, A (left) and B (right). A 30 kg load sits 1.0 m from A. Taking g = 9.8 m s⁻², calculate the upward force exerted by each support. (4 marks)",
+   "model_answer": "Take torques about A: B × 4.0 = (30 × 9.8) × 1.0 + (20 × 9.8) × 2.0 = 294 + 392 = 686 N m, so B = 171.5 N ≈ 1.7 × 10² N; vertical forces balance: A + B = (30 + 20) × 9.8 = 490 N, so A = 490 − 171.5 = 318.5 N ≈ 3.2 × 10² N.",
+   "marks": 4
+  },
+  {
+   "id": "physics12a3-te-7",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Torque and equilibrium",
+   "type": "written",
+   "prompt": "A uniform horizontal beam of length 2.0 m and mass 10 kg is hinged to a wall at one end. A 4.0 kg mass hangs from its free end, and a vertical cable attached to the free end holds the beam horizontal. Taking g = 9.8 m s⁻², calculate (a) the tension in the cable and (b) the vertical force exerted by the hinge. (4 marks)",
+   "model_answer": "(a) Torques about the hinge: T × 2.0 = (10 × 9.8) × 1.0 + (4.0 × 9.8) × 2.0 = 98 + 78.4 = 176.4, so T = 88.2 N ≈ 88 N; (b) vertical forces: hinge force + T = total weight = 14 × 9.8 = 137.2 N, so hinge force = 137.2 − 88.2 = 49 N upward.",
+   "marks": 4
+  },
+  {
+   "id": "physics12a3-te-8",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Torque and equilibrium",
+   "type": "written",
+   "prompt": "A tall, narrow cupboard is tilted slowly about one bottom edge. Explain, using centre of mass and torque, why it topples at a smaller tilt angle than a short, wide cupboard of the same mass. (3 marks)",
+   "model_answer": "While tilting, the weight acts at the centre of mass and produces a torque about the pivot edge; the cupboard returns to its original position while the vertical line through the centre of mass still falls inside the base (restoring torque); it topples when this line passes beyond the pivot edge; a tall, narrow cupboard has a high centre of mass and a narrow base, so this happens at a smaller tilt angle than for a short, wide one.",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-te-c1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Torque and equilibrium",
+   "type": "mcq",
+   "prompt": "A 30 kg child sits 2.0 m from the pivot of a seesaw. Where must a 40 kg child sit on the other side to balance it?",
+   "options": [
+    "2.7 m from the pivot",
+    "2.0 m from the pivot",
+    "1.0 m from the pivot",
+    "1.5 m from the pivot"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-physics12-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "How much energy is needed to turn 0.20 kg of water at 100 °C completely into steam (L = 2.26 × 10⁶ J/kg)?",
+   "options": [
+    "4.5 × 10⁵ J",
+    "8.4 × 10⁴ J",
+    "4.5 × 10⁷ J",
+    "2.3 × 10⁶ J"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-physics12-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Star X's emission peaks at 300 nm and star Y's at 900 nm. Which statement is correct?",
+   "options": [
+    "Y is about three times hotter than X",
+    "They have the same temperature",
+    "X is nine times hotter than Y",
+    "X is about three times hotter than Y"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-physics12-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "The speed of light in glass with a refractive index of 1.50 is:",
+   "options": [
+    "4.5 × 10⁸ m/s",
+    "2.0 × 10⁸ m/s",
+    "3.0 × 10⁸ m/s",
+    "1.5 × 10⁸ m/s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-physics12-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "What is the minimum number of half-lives needed for a sample's activity to fall below 1% of its starting value?",
+   "options": [
+    "7",
+    "10",
+    "100",
+    "5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-physics12-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Identical bulbs are connected in parallel across an ideal battery. Adding another identical bulb in parallel:",
+   "options": [
+    "Makes every bulb dimmer, because the current is shared more ways",
+    "Decreases the total current, because there are more bulbs to pass through",
+    "Increases the total resistance, because another resistor has been added",
+    "Increases the total current, and each bulb stays equally bright"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-physics12-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "1 kWh is equal to:",
+   "options": [
+    "3.6 × 10⁶ J",
+    "1000 J",
+    "3600 J",
+    "3.6 × 10³ kJ per second"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-physics12-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A car accelerates uniformly from rest at 3.0 m/s² for 5.0 s. Find its final speed and the distance travelled.",
+   "model_answer": "15 m/s; 37.5 m",
+   "marks": 1
+  },
+  {
+   "id": "vce-physics12-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Two carts of mass 2.0 kg and 3.0 kg are at rest, then pushed apart by a spring. The 2.0 kg cart moves at 6.0 m/s. The 3.0 kg cart moves at:",
+   "options": [
+    "6.0 m/s in the opposite direction",
+    "4.0 m/s in the opposite direction",
+    "9.0 m/s in the same direction",
+    "4.0 m/s in the same direction"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-physics12-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A motor that is 75% efficient lifts a 50 kg load through 10 m. How much electrical energy does it use?",
+   "model_answer": "About 6.5 × 10³ J",
+   "marks": 1
+  },
+  {
+   "id": "vce-physics12-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A 20 N force is applied 0.30 m from a hinge. The torque is 6.0 N m when the force is perpendicular to the door. If the force acts at 30° to the door instead, the torque is:",
+   "options": [
+    "6.0 N m",
+    "5.2 N m",
+    "3.0 N m",
+    "12 N m"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

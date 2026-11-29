@@ -1,0 +1,769 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a2-bl-13",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "Which species can act as both a Brønsted–Lowry acid and a Brønsted–Lowry base?",
+   "options": [
+    "H₂O",
+    "NO₃⁻",
+    "SO₄²⁻",
+    "Na⁺"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-14",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "In the reaction HSO₄⁻(aq) + H₂O(l) ⇌ SO₄²⁻(aq) + H₃O⁺(aq), which is a conjugate acid–base pair?",
+   "options": [
+    "HSO₄⁻ and H₃O⁺",
+    "HSO₄⁻ and SO₄²⁻",
+    "H₂O and SO₄²⁻",
+    "H₃O⁺ and SO₄²⁻"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-15",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "What is the formula of the hydronium ion?",
+   "options": [
+    "OH⁻",
+    "H₂O⁺",
+    "H₃O⁺",
+    "H⁻"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-16",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "Nitric acid is added to solid calcium carbonate. Which products form?",
+   "options": [
+    "Ca(NO₃)₂ and H₂",
+    "Ca(NO₃)₂ and H₂O only",
+    "CaO, NO₂ and H₂O",
+    "Ca(NO₃)₂, H₂O and CO₂"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-17",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "A gas released when an acid is added to a carbonate turns limewater milky. What is the gas?",
+   "options": [
+    "H₂",
+    "CO₂",
+    "O₂",
+    "SO₂"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-18",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "A strong acid is best described as one that:",
+   "options": [
+    "contains many hydrogen atoms per molecule",
+    "is present at high concentration",
+    "ionises almost completely in water",
+    "reacts only with metals"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-19",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "The conjugate base of a strong acid is:",
+   "options": [
+    "a strong base",
+    "a weak acid",
+    "amphiprotic",
+    "a very weak base"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-20",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "In H₂S(aq) + H₂O(l) ⇌ HS⁻(aq) + H₃O⁺(aq), which species is the conjugate base of H₂S?",
+   "options": [
+    "HS⁻",
+    "H₃O⁺",
+    "H₂O",
+    "S²⁻"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-21",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "In H₂PO₄⁻(aq) + OH⁻(aq) → HPO₄²⁻(aq) + H₂O(l), H₂PO₄⁻ acts as:",
+   "options": [
+    "a base, because it gains a proton",
+    "an acid, because it donates a proton",
+    "a spectator ion",
+    "an amphiprotic species that gains a proton"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-22",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "2.50 g of CaCO₃ (M = 100.1 g mol⁻¹) reacts with excess hydrochloric acid. How many moles of CO₂ form?",
+   "options": [
+    "0.0125 mol",
+    "0.0500 mol",
+    "0.0250 mol",
+    "0.250 mol"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-23",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "Define a Brønsted–Lowry base. Write an equation, with states, for the reaction of carbonate ions with water and identify the conjugate acid formed. (3 marks)",
+   "model_answer": "A Brønsted–Lowry base is a proton (H⁺) acceptor [1]. CO₃²⁻(aq) + H₂O(l) ⇌ HCO₃⁻(aq) + OH⁻(aq) [1]. The conjugate acid formed is HCO₃⁻ [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-bl-24",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "Write an equation, with states, for the reaction of nitric acid with water and state why it is classified as a strong acid. (2 marks)",
+   "model_answer": "HNO₃(aq) + H₂O(l) → H₃O⁺(aq) + NO₃⁻(aq) [1]. It is a strong acid because it ionises (donates protons to water) essentially completely, so the equation has a single arrow [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-bl-25",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "Ethanoic acid is a weak acid. Write the equation for its reaction with water and explain why a reversible arrow is used. (2 marks)",
+   "model_answer": "CH₃COOH(aq) + H₂O(l) ⇌ CH₃COO⁻(aq) + H₃O⁺(aq) [1]. Only a small fraction of molecules ionise, so the reaction does not go to completion and an equilibrium with mostly unionised CH₃COOH is established [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-bl-26",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "Write balanced equations, with states, for the reaction of sulfuric acid with (a) sodium hydroxide solution and (b) solid copper(II) oxide. State one observation for (b). (3 marks)",
+   "model_answer": "(a) H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l) [1]; (b) H₂SO₄(aq) + CuO(s) → CuSO₄(aq) + H₂O(l) [1]; the black solid dissolves and the solution turns blue [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-bl-27",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "Write the net ionic equation for the reaction of ethanoic acid with sodium carbonate solution and identify the proton donor and proton acceptor. (2 marks)",
+   "model_answer": "2CH₃COOH(aq) + CO₃²⁻(aq) → 2CH₃COO⁻(aq) + H₂O(l) + CO₂(g) [1]; CH₃COOH is the proton donor (acid) and CO₃²⁻ is the proton acceptor (base) [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-bl-28",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "Sulfuric acid is diprotic. Write equations, with states, for each stage of its ionisation in water. (2 marks)",
+   "model_answer": "H₂SO₄(aq) + H₂O(l) → HSO₄⁻(aq) + H₃O⁺(aq) [1]; HSO₄⁻(aq) + H₂O(l) ⇌ SO₄²⁻(aq) + H₃O⁺(aq) [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-bl-29",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "A 25.0 mL sample of hydrochloric acid is neutralised by 18.5 mL of 0.100 M NaOH. Write the balanced equation and calculate the concentration of the acid. (4 marks)",
+   "model_answer": "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l) [1]; n(NaOH) = 0.100 × 0.0185 = 1.85 × 10⁻³ mol [1]; n(HCl) = 1.85 × 10⁻³ mol (1:1 ratio) [1]; c(HCl) = 1.85 × 10⁻³ ÷ 0.0250 = 0.0740 M [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-bl-30",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "Water is amphiprotic. Write the equation for the self-ionisation of water and explain how it shows amphiprotic behaviour. (2 marks)",
+   "model_answer": "2H₂O(l) ⇌ H₃O⁺(aq) + OH⁻(aq) [1]; one water molecule donates a proton (acts as an acid) while the other accepts it (acts as a base) [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-bl-31",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "Explain why 0.1 M hydrochloric acid conducts electricity better than 0.1 M ethanoic acid. (2 marks)",
+   "model_answer": "HCl is a strong acid and ionises completely, giving a high concentration of ions [1]; ethanoic acid is weak and only partly ionises, so fewer mobile ions are present to carry charge [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-bl-32",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "In the reaction HCO₃⁻(aq) + H₃O⁺(aq) → H₂CO₃(aq) + H₂O(l), which statement is correct?",
+   "options": [
+    "HCO₃⁻ acts as an acid and H₂CO₃ is its conjugate base",
+    "HCO₃⁻ acts as a base and H₂CO₃ is its conjugate acid",
+    "H₃O⁺ acts as a base and H₂O is its conjugate acid",
+    "HCO₃⁻ acts as a base and H₂O is its conjugate acid"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-bl-c1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "Which statement about H₂PO₄⁻ is correct?",
+   "options": [
+    "It is amphiprotic: its conjugate base is H₃PO₄ and its conjugate acid is HPO₄²⁻",
+    "It is amphiprotic: its conjugate base is HPO₄²⁻ and its conjugate acid is H₃PO₄",
+    "It can only act as an acid, because it still has two hydrogens it can donate",
+    "It can only act as a base, because it already carries a negative charge"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "What is the pH of 0.010 mol L⁻¹ hydrochloric acid at 25 °C?",
+   "options": [
+    "1.0",
+    "2.0",
+    "0.010",
+    "12.0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-2",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "A sample of rainwater has a pH of 4.0 at 25 °C. What is its hydronium ion concentration?",
+   "options": [
+    "4.0 mol L⁻¹",
+    "1.0 × 10⁻¹⁰ mol L⁻¹",
+    "0.60 mol L⁻¹",
+    "1.0 × 10⁻⁴ mol L⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-3",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "Solutions of 0.10 mol L⁻¹ HCl and 0.10 mol L⁻¹ CH₃COOH are compared at 25 °C. Which statement is correct?",
+   "options": [
+    "The HCl solution has the lower pH because HCl ionises completely in water, whereas CH₃COOH only partially ionises",
+    "Both solutions have the same pH because they have the same concentration",
+    "The CH₃COOH solution has the lower pH because each molecule contains four hydrogen atoms",
+    "The CH₃COOH solution is more concentrated than the HCl solution"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-4",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "10.0 mL of hydrochloric acid with pH 1.0 is diluted with water to a final volume of 1.00 L. What is the pH of the diluted solution?",
+   "options": [
+    "1.0",
+    "2.0",
+    "3.0",
+    "10.0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-5",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "What is the pH of a 0.0050 mol L⁻¹ solution of barium hydroxide, Ba(OH)₂, at 25 °C? (Kw = 1.0 × 10⁻¹⁴)",
+   "options": [
+    "11.7",
+    "2.0",
+    "2.3",
+    "12.0"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-6",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "written",
+   "prompt": "Using examples, explain the difference between the terms 'strong' and 'concentrated' when describing an acid. (3 marks)",
+   "model_answer": "Strength describes the extent to which an acid ionises (donates protons) in water: a strong acid such as HCl ionises completely, while a weak acid such as CH₃COOH ionises only partially; concentration describes the amount of acid dissolved per litre of solution (mol L⁻¹); so an acid can be strong but dilute (e.g. 0.001 mol L⁻¹ HCl) or weak but concentrated (e.g. 10 mol L⁻¹ CH₃COOH).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-ph-7",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "written",
+   "prompt": "20.0 mL of 0.100 mol L⁻¹ HCl is mixed with 15.0 mL of 0.100 mol L⁻¹ NaOH at 25 °C. Calculate the pH of the resulting solution. (3 marks)",
+   "model_answer": "n(HCl) = 0.100 × 0.0200 = 2.00 × 10⁻³ mol and n(NaOH) = 0.100 × 0.0150 = 1.50 × 10⁻³ mol, so H₃O⁺ is in excess by 5.0 × 10⁻⁴ mol; total volume = 35.0 mL, so [H₃O⁺] = 5.0 × 10⁻⁴ ÷ 0.0350 = 1.43 × 10⁻² mol L⁻¹; pH = −log₁₀(1.43 × 10⁻²) = 1.85.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-ph-8",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "written",
+   "prompt": "Calculate the pH of a 0.025 mol L⁻¹ sodium hydroxide solution at 25 °C. (Kw = 1.0 × 10⁻¹⁴) (2 marks)",
+   "model_answer": "[OH⁻] = 0.025 mol L⁻¹, so [H₃O⁺] = 1.0 × 10⁻¹⁴ ÷ 0.025 = 4.0 × 10⁻¹³ mol L⁻¹; pH = −log₁₀(4.0 × 10⁻¹³) = 12.40 (12.4).",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-ph-9",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "Which statement best defines a strong acid?",
+   "options": [
+    "An acid with a high concentration in solution",
+    "An acid that contains many hydrogen atoms per molecule",
+    "An acid that ionises completely (donates its protons almost entirely) in water",
+    "An acid that reacts quickly with metals"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-10",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "What is the pH of 0.0010 mol L⁻¹ nitric acid, HNO₃, at 25 °C?",
+   "options": [
+    "3.0",
+    "11.0",
+    "1.0",
+    "0.0010"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-11",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "A solution has a pH of 9.0 at 25 °C. What is its hydroxide ion concentration? (Kw = 1.0 × 10⁻¹⁴)",
+   "options": [
+    "1.0 × 10⁻⁹ mol L⁻¹",
+    "1.0 × 10⁻⁵ mol L⁻¹",
+    "9.0 mol L⁻¹",
+    "5.0 mol L⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-12",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "Which of the following is a weak acid?",
+   "options": [
+    "HNO₃",
+    "HCl",
+    "HBr",
+    "CH₃COOH"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-13",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "The pH of a solution is raised from 3 to 5 by dilution. How does [H₃O⁺] change?",
+   "options": [
+    "It decreases by a factor of 2",
+    "It decreases by a factor of 100",
+    "It increases by a factor of 100",
+    "It decreases by a factor of 5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-14",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "Equal volumes of 0.10 mol L⁻¹ HCl and 0.10 mol L⁻¹ HF are tested with a conductivity meter. Which result is expected?",
+   "options": [
+    "HCl has the higher conductivity because it forms more ions",
+    "HF has the higher conductivity because it is more concentrated",
+    "Both have the same conductivity because the concentrations are equal",
+    "Neither conducts because acids are molecular"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-15",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "What is the pH of 0.0020 mol L⁻¹ calcium hydroxide, Ca(OH)₂, at 25 °C? (Kw = 1.0 × 10⁻¹⁴)",
+   "options": [
+    "2.40",
+    "2.70",
+    "11.30",
+    "11.60"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-16",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "Solution X has a pH of 3 and solution Y has a pH of 6. How does [H₃O⁺] in X compare with Y?",
+   "options": [
+    "3 times greater",
+    "30 times greater",
+    "1000 times greater",
+    "3 times smaller"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-17",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "Which equation correctly represents the ionisation of the weak acid HF in water?",
+   "options": [
+    "HF + H₂O → H₃O⁺ + F⁻",
+    "HF + H₂O ⇌ H₃O⁺ + F⁻",
+    "HF + H₂O ⇌ H₂F⁺ + OH⁻",
+    "HF → H⁺ + F⁻ (complete)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-18",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "50.0 mL of 0.10 mol L⁻¹ HCl is mixed with 50.0 mL of water. What is the pH of the resulting solution at 25 °C?",
+   "options": [
+    "1.30",
+    "1.00",
+    "2.00",
+    "0.70"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-19",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "Equal volumes of 0.10 mol L⁻¹ HCl and 0.10 mol L⁻¹ CH₃COOH are each titrated with 0.10 mol L⁻¹ NaOH. Which statement is correct?",
+   "options": [
+    "The HCl solution needs more NaOH because it is stronger",
+    "The CH₃COOH solution needs more NaOH because it is weaker",
+    "Neither can be neutralised completely",
+    "Both need the same volume of NaOH"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-20",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "Pure water at 50 °C has a pH of 6.6. Which statement is correct?",
+   "options": [
+    "The water is acidic because its pH is below 7",
+    "The water is basic because Kw has increased",
+    "The water is neutral because [H₃O⁺] = [OH⁻]",
+    "The water contains no hydroxide ions"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-21",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "Which statement correctly compares 0.10 mol L⁻¹ NH₃ (a weak base) with 0.10 mol L⁻¹ NaOH at 25 °C?",
+   "options": [
+    "NH₃ has a lower pH because it only partially ionises, giving a lower [OH⁻]",
+    "NH₃ has a higher pH because it is a molecule",
+    "They have the same pH because concentrations are equal",
+    "NH₃ has a lower pH because it is acidic"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-22",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "mcq",
+   "prompt": "Which species is present in the highest concentration in a 0.10 mol L⁻¹ solution of the weak acid HA (apart from water)?",
+   "options": [
+    "H₃O⁺",
+    "A⁻",
+    "HA",
+    "OH⁻"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ph-23",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "written",
+   "prompt": "Define the term 'strong acid' and write an equation for the ionisation of nitric acid, HNO₃, in water. (2 marks)",
+   "model_answer": "A strong acid is one that ionises (donates protons to water) completely in aqueous solution [1]; HNO₃ + H₂O → H₃O⁺ + NO₃⁻ (single forward arrow) [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-ph-24",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "written",
+   "prompt": "10.0 mL of 0.50 mol L⁻¹ HCl is diluted with water to a final volume of 250 mL. Calculate the pH of the diluted solution at 25 °C. (3 marks)",
+   "model_answer": "n(HCl) = 0.50 × 0.0100 = 5.0 × 10⁻³ mol [1]; c = 5.0 × 10⁻³ ÷ 0.250 = 0.020 mol L⁻¹, so [H₃O⁺] = 0.020 mol L⁻¹ as HCl is strong [1]; pH = −log₁₀(0.020) = 1.70 [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-ph-25",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "written",
+   "prompt": "A sample of orange juice has a pH of 3.40 at 25 °C. Calculate its hydronium ion concentration. (2 marks)",
+   "model_answer": "[H₃O⁺] = 10⁻ᵖᴴ = 10⁻³·⁴⁰ [1]; = 4.0 × 10⁻⁴ mol L⁻¹ [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-ph-26",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "written",
+   "prompt": "Write an equation for the ionisation of ethanoic acid in water, and explain why a 0.10 mol L⁻¹ ethanoic acid solution is classed as a weak acid. (3 marks)",
+   "model_answer": "CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺ [1]; the reversible arrow shows ionisation is incomplete, with the equilibrium lying well to the left [1]; so most ethanoic acid remains as molecules and [H₃O⁺] is much lower than the acid concentration [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-ph-27",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "written",
+   "prompt": "25.0 mL of 0.100 mol L⁻¹ NaOH is mixed with 20.0 mL of 0.100 mol L⁻¹ HCl at 25 °C. Calculate the pH of the resulting solution. (Kw = 1.0 × 10⁻¹⁴) (4 marks)",
+   "model_answer": "n(NaOH) = 2.50 × 10⁻³ mol and n(HCl) = 2.00 × 10⁻³ mol [1]; OH⁻ is in excess by 5.0 × 10⁻⁴ mol [1]; total volume = 45.0 mL, so [OH⁻] = 5.0 × 10⁻⁴ ÷ 0.0450 = 1.11 × 10⁻² mol L⁻¹ [1]; [H₃O⁺] = 1.0 × 10⁻¹⁴ ÷ 1.11 × 10⁻² = 9.0 × 10⁻¹³ mol L⁻¹, pH = 12.05 [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-ph-28",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "written",
+   "prompt": "A 0.15 mol L⁻¹ solution of ethanoic acid has a pH of 2.78 at 25 °C. Calculate [H₃O⁺] and the percentage of the acid that has ionised. (3 marks)",
+   "model_answer": "[H₃O⁺] = 10⁻²·⁷⁸ = 1.66 × 10⁻³ mol L⁻¹ [1]; fraction ionised = 1.66 × 10⁻³ ÷ 0.15 = 0.0111 [1]; so about 1.1% ionised, confirming it is a weak acid [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-ph-29",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "written",
+   "prompt": "1.26 g of nitric acid, HNO₃ (M = 63.0 g mol⁻¹), is dissolved in water to make 250 mL of solution. Calculate the pH at 25 °C. (3 marks)",
+   "model_answer": "n(HNO₃) = 1.26 ÷ 63.0 = 0.0200 mol [1]; c = 0.0200 ÷ 0.250 = 0.0800 mol L⁻¹, so [H₃O⁺] = 0.0800 mol L⁻¹ as HNO₃ is strong [1]; pH = −log₁₀(0.0800) = 1.10 [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-chem12-ph-c1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "pH and strong vs weak acids",
+   "type": "written",
+   "prompt": "Calculate the pH of 0.0050 M Ba(OH)₂ solution at 25 °C.",
+   "model_answer": "pH = 12.0",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "In the reaction Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s), the oxidising agent is:",
+   "options": [
+    "Zn(s)",
+    "Cu²⁺(aq)",
+    "Zn²⁺(aq)",
+    "Cu(s)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-2",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "What is the oxidation number of manganese in the permanganate ion, MnO₄⁻?",
+   "options": [
+    "+2",
+    "+4",
+    "+6",
+    "+7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-3",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "Which is the correctly balanced half-equation for the reduction of dichromate ions to chromium(III) ions in acidic solution?",
+   "options": [
+    "Cr₂O₇²⁻(aq) + 7H⁺(aq) + 3e⁻ → 2Cr³⁺(aq) + 7H₂O(l)",
+    "Cr₂O₇²⁻(aq) + 14H⁺(aq) → 2Cr³⁺(aq) + 7H₂O(l) + 6e⁻",
+    "Cr₂O₇²⁻(aq) + 14H⁺(aq) + 6e⁻ → 2Cr³⁺(aq) + 7H₂O(l)",
+    "Cr₂O₇²⁻(aq) + 14H⁺(aq) + 8e⁻ → 2Cr³⁺(aq) + 7H₂O(l)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-4",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT a redox reaction?",
+   "options": [
+    "2Mg(s) + O₂(g) → 2MgO(s)",
+    "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)",
+    "Cl₂(aq) + 2KBr(aq) → 2KCl(aq) + Br₂(aq)",
+    "Fe₂O₃(s) + 3CO(g) → 2Fe(s) + 3CO₂(g)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-5",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "When sulfur dioxide, SO₂, is converted to sulfate ions, SO₄²⁻, the sulfur:",
+   "options": [
+    "is reduced, from +4 to +6",
+    "is reduced, from +6 to +4",
+    "is oxidised, from +2 to +6",
+    "is oxidised, from +4 to +6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-6",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "written",
+   "prompt": "A strip of aluminium is placed in copper(II) sulfate solution and a brown solid forms. Write the oxidation half-equation, the reduction half-equation and the balanced overall ionic equation, including states. (3 marks)",
+   "model_answer": "Oxidation: Al(s) → Al³⁺(aq) + 3e⁻; Reduction: Cu²⁺(aq) + 2e⁻ → Cu(s); Overall (electrons balanced at 6): 2Al(s) + 3Cu²⁺(aq) → 2Al³⁺(aq) + 3Cu(s).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-rr-7",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "written",
+   "prompt": "Acidified potassium permanganate oxidises iron(II) ions to iron(III) ions and is itself reduced to Mn²⁺(aq). Write balanced half-equations for each process and combine them to give the overall equation, including states. (4 marks)",
+   "model_answer": "Reduction: MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l); Oxidation: Fe²⁺(aq) → Fe³⁺(aq) + e⁻; Multiply the oxidation by 5 so electrons cancel; Overall: MnO₄⁻(aq) + 8H⁺(aq) + 5Fe²⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l).",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-rr-8",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "written",
+   "prompt": "Chlorine reacts with cold dilute sodium hydroxide: Cl₂(aq) + 2OH⁻(aq) → Cl⁻(aq) + OCl⁻(aq) + H₂O(l). Use oxidation numbers to explain why this is a redox reaction and what is unusual about it. (3 marks)",
+   "model_answer": "Cl in Cl₂ has oxidation number 0; in Cl⁻ it is −1, so some chlorine is reduced; in OCl⁻ it is +1, so some chlorine is oxidised; the same species is both oxidised and reduced (disproportionation), and H, O and Na oxidation numbers do not change.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-rr-9",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "In terms of electron transfer, oxidation is defined as:",
+   "options": [
+    "gain of electrons",
+    "loss of electrons",
+    "gain of hydrogen ions",
+    "a decrease in oxidation number"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

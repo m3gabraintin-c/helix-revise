@@ -1,0 +1,171 @@
+{
+ "batch": "difficulty/batches/chem/r3-015.json",
+ "disputes": [
+  {
+   "id": "chem-8-1-25",
+   "a": {
+    "id": "chem-8-1-25",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q1a"
+    ],
+    "basis": "Explanation contrasting fossil and renewable feedstock; comparable energy-source item scored 70%."
+   },
+   "b": {
+    "id": "chem-8-1-25",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q6d"
+    ],
+    "basis": "Explanation contrasting fossil feedstock and high-temperature steps with renewable electrolysis; examiners report contrasting is often missed."
+   }
+  },
+  {
+   "id": "chem-8-2-2",
+   "a": {
+    "id": "chem-8-2-2",
+    "p": 40,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-mc-Q27"
+    ],
+    "basis": "Needs coefficient 2 on ethanol; distractor 25.6% catches students who omit it."
+   },
+   "b": {
+    "id": "chem-8-2-2",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-mc-Q27"
+    ],
+    "basis": "Single-step atom economy calculation with given molar masses and a multiplied product coefficient."
+   }
+  },
+  {
+   "id": "chem-8-2-3",
+   "a": {
+    "id": "chem-8-2-3",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q27"
+    ],
+    "basis": "Single-step calculation giving 100%; addition-reaction concept is simple, distractor is reversed."
+   },
+   "b": {
+    "id": "chem-8-2-3",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-mc-Q27"
+    ],
+    "basis": "Atom economy calculation for an addition reaction; the 100% result needs a check that all atoms end in the product."
+   }
+  },
+  {
+   "id": "chem-8-2-6",
+   "a": {
+    "id": "chem-8-2-6",
+    "p": 35,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-mc-Q27"
+    ],
+    "basis": "Coefficient 3 on H2 and CO by-product; distractors 5.9% (no coefficient) and 82.4% trap students."
+   },
+   "b": {
+    "id": "chem-8-2-6",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-mc-Q27"
+    ],
+    "basis": "Atom economy calculation needing a stoichiometric factor of 3 for hydrogen, with a 17.6% distractor for a common slip."
+   }
+  },
+  {
+   "id": "chem-8-2-13",
+   "a": {
+    "id": "chem-8-2-13",
+    "p": 30,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-mc-Q27"
+    ],
+    "basis": "Multi-species calculation with a two-product numerator; distractor 52.3% is NaOH alone."
+   },
+   "b": {
+    "id": "chem-8-2-13",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-mc-Q27"
+    ],
+    "basis": "Calculation needing both NaOH and Cl2 summed as useful products over a multi-part reactant mass."
+   }
+  },
+  {
+   "id": "chem-8-2-16",
+   "a": {
+    "id": "chem-8-2-16",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q7"
+    ],
+    "basis": "Written link to effective AE; the answer must state both the 51.1% and the 100% figures."
+   },
+   "b": {
+    "id": "chem-8-2-16",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q6d"
+    ],
+    "basis": "Explanation of how by-product sale changes effective atom economy, which requires a careful distinction from the theoretical value."
+   }
+  },
+  {
+   "id": "chem-8-2-22",
+   "a": {
+    "id": "chem-8-2-22",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q7"
+    ],
+    "basis": "Judging a green claim using AE and feedstock reasoning; trade-off evaluation scored 73%."
+   },
+   "b": {
+    "id": "chem-8-2-22",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q7"
+    ],
+    "basis": "Judging that a 100% atom economy does not make a reaction fully green needs an understanding of wider green principles."
+   }
+  },
+  {
+   "id": "chem-8-3-10",
+   "a": {
+    "id": "chem-8-3-10",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Negatively phrased NOT stem over four conceptual options; no close verified statistic."
+   },
+   "b": {
+    "id": "chem-8-3-10",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q4"
+    ],
+    "basis": "Negative-phrased MCQ on causes of yield below 100%; the answer is the factor that inflates mass."
+   }
+  }
+ ]
+}

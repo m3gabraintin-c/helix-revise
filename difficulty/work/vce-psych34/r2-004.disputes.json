@@ -1,0 +1,216 @@
+{
+ "batch": "difficulty/batches/vce-psych34/r2-004.json",
+ "disputes": [
+  {
+   "id": "psych34a3-sp-7",
+   "a": {
+    "id": "psych34a3-sp-7",
+    "p": 38,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2024-e2-6b",
+     "psychology-2020-e2-4a"
+    ],
+    "basis": "Four-part UCS/UCR/CS/CR identification; same skill items scored 55% and 33%."
+   },
+   "b": {
+    "id": "psych34a3-sp-7",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2023-e2-3",
+     "psychology-2022-e2-1a"
+    ],
+    "basis": "Classical conditioning applied to a lift phobia with four named terms; matched written items scored 58% and 53%."
+   }
+  },
+  {
+   "id": "psych34a3-spi-3",
+   "a": {
+    "id": "psych34a3-spi-3",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-7c"
+    ],
+    "basis": "Recognising a psychological intervention among options; related phobia intervention item was weak at 33%, but the MCQ format is easier."
+   },
+   "b": {
+    "id": "psych34a3-spi-3",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "CBT is a well-known psychological intervention and the distractors are clearly non-psychological."
+   }
+  },
+  {
+   "id": "psych34a3-pf-4",
+   "a": {
+    "id": "psych34a3-pf-4",
+    "p": 66,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2023-mc-q35"
+    ],
+    "basis": "Scenario-based social vs psychological protective factor classification; same skill scored 66%."
+   },
+   "b": {
+    "id": "psych34a3-pf-4",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q35"
+    ],
+    "basis": "Family contact and a sports club clearly indicate a social protective factor; the related classification item scored 66%."
+   }
+  },
+  {
+   "id": "psych34a3-pf-5",
+   "a": {
+    "id": "psych34a3-pf-5",
+    "p": 52,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2024-mc-q37"
+    ],
+    "basis": "Correlation-based conclusion that avoids causal claims; related correlational-study MCQ scored 61%, with causal overreach a common error."
+   },
+   "b": {
+    "id": "psych34a3-pf-5",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q37"
+    ],
+    "basis": "Correlation-versus-causation conclusion; related correlational MCQs scored 42-61%."
+   }
+  },
+  {
+   "id": "psych34a3-ed-5",
+   "a": {
+    "id": "psych34a3-ed-5",
+    "p": 48,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2023-e2-8di",
+     "psychology-2022-e2-3c"
+    ],
+    "basis": "Describing a confounding variable versus an extraneous one; related items scored 45-50% with frequent term confusion."
+   },
+   "b": {
+    "id": "psych34a3-ed-5",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-3c"
+    ],
+    "basis": "Defining a confounding variable; the written confounding identification item averaged 45%, but this MCQ gives a clear definition option."
+   }
+  },
+  {
+   "id": "psych34a3-ds-4",
+   "a": {
+    "id": "psych34a3-ds-4",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q37"
+    ],
+    "basis": "Valid interpretation of a strong negative correlation without causal claims; related correlational MCQ scored 61%."
+   },
+   "b": {
+    "id": "psych34a3-ds-4",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q37"
+    ],
+    "basis": "Reading a correlation coefficient for strength and direction without implying causation; a related correlational item scored 61%."
+   }
+  },
+  {
+   "id": "psych34a3-ds-5",
+   "a": {
+    "id": "psych34a3-ds-5",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q23",
+     "psychology-2024-e2-4d"
+    ],
+    "basis": "Criticising a small-sample significant result; related single-case and sample-size items scored 42% and 17%."
+   },
+   "b": {
+    "id": "psych34a3-ds-5",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q23"
+    ],
+    "basis": "Small-sample limitation to generalisation; a related evidence-judging MCQ scored 42%, but this criticism is recognisable."
+   }
+  },
+  {
+   "id": "psych34a3-ds-6",
+   "a": {
+    "id": "psych34a3-ds-6",
+    "p": 52,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q34",
+     "psychology-2023-e2-8b"
+    ],
+    "basis": "Two calculations plus a justified choice of central measure; related outlier and table-interpretation items scored 46% and 63%."
+   },
+   "b": {
+    "id": "psych34a3-ds-6",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q27"
+    ],
+    "basis": "Calculating mean and median is simple, but the three-mark answer requires justifying the median with the outlier effect."
+   }
+  },
+  {
+   "id": "psych34a3-ev-4",
+   "a": {
+    "id": "psych34a3-ev-4",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q22"
+    ],
+    "basis": "Choosing a change that improves external validity; related reproducibility and validity MCQ scored 55%."
+   },
+   "b": {
+    "id": "psych34a3-ev-4",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Random sampling across schools as the external validity improvement is standard, with no close statistic."
+   }
+  },
+  {
+   "id": "vce-psych34-challenge-3",
+   "a": {
+    "id": "vce-psych34-challenge-3",
+    "p": 52,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2022-mc-q25"
+    ],
+    "basis": "Counterbalancing to control order effects in a within-subjects design; same skill scored 45%."
+   },
+   "b": {
+    "id": "vce-psych34-challenge-3",
+    "p": 70,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2022-mc-q25"
+    ],
+    "basis": "Counterbalancing controls order effects in a within-subjects design; the matched item scored 45%, but this stem names the purpose directly."
+   }
+  }
+ ]
+}

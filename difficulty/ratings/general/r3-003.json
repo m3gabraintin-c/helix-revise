@@ -1,0 +1,1220 @@
+{
+ "batch": "difficulty/batches/general/r3-003.json",
+ "items": [
+  {
+   "id": "general-2-3-25",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3b",
+    "general-2024-e2-3gii"
+   ],
+   "basis": "Written 1-mark explanation of r-squared limits; residual-plot judgement is weak (40%) and no close item exists.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-c1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12",
+    "general-2024-e2-3gii"
+   ],
+   "basis": "U-shaped residual plot read as non-linear; same residual-pattern judgement as 2024 item at 40%, but MCQ and a classic pattern.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-1",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Conceptual MCQ on why transform; reciprocal-transform item shows students handle transformations unevenly.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-2",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Log substitution MCQ; regression-equation prediction is 73%, log base 10 adds a small trap.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Squared-term substitution MCQ, one step; close to regression prediction at 73%, slightly easier.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-4",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Tie-break: B holds. e1-10 (73%) tests the same skill, solving a regression equation for a predicted value, but the reciprocal step lowers the rate. Distractor 260 is a misplaced multiplication. Judge A's 76 ignores that extra step.",
+   "judges": {
+    "a": [
+     76,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-2-4-5",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10",
+    "general-2024-e1-12"
+   ],
+   "basis": "Requires undoing a log base 10 before substituting; multi-step and inverse-log demanding.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Shape-to-transformation choice for concave-down rise; no close match, transformations are a weak area.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-7",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Shape-to-transformation choice for concave-up rise; no close match.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Decreasing concave-up shape to 1/x; reciprocal shape recognition, moderate confusion risk.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Decreasing concave-down shape; four options with similar forms, harder shape reading.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12",
+    "general-2024-e2-3gii"
+   ],
+   "basis": "Identifies residual-plot randomness as success marker; same skill as 40% written item, MCQ format is easier.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-8",
+    "general-2024-e2-3e"
+   ],
+   "basis": "Interpreting a log model as multiplicative change; slope-in-context reasoning is error prone.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-12",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10",
+    "general-2024-e1-12"
+   ],
+   "basis": "Reciprocal model needs inversion before answering; distractor 0.1 is a strong trap.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Tie-break: B's evidence choice holds, A's does not. e1-12 tests comparing fits, not prediction, so it is a poor match. e1-10 is the closest skill match, but the squaring and square-root steps are not covered, so the rate sits between the two judges. Distractor 49 catches students who forget the root.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-2-4-14",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4",
+    "general-2024-e2-3a"
+   ],
+   "basis": "Recall of axis labelling for a transformed plot; plotting skill is strong (90%).",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Recall that log requires positive values; one clearly wrong distractor, rest are easy to reject.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-16",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Tie-break: B's 75 is closer, with a small upward nudge. Same skill as e1-12 (comparing fits by r-squared), but this item only needs the largest r-squared given directly, so demand is much lower than the 48% item. Judge A's 62 underweights that.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-2-4-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Substitution with log(1000) and a minus sign; sign error distractor 86 is common.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Constant percentage growth linearised by log y; concept recall with a plausible alternative.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12",
+    "general-2024-e2-3c"
+   ],
+   "basis": "Requires inverse log and rounding to one decimal place; multi-step written calculation.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-20",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-3e"
+   ],
+   "basis": "Direct substitution with a squared term; prediction from equation scored 80% in written form.",
+   "judges": {
+    "a": [
+     78,
+     "high"
+    ],
+    "b": [
+     86,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gii"
+   ],
+   "basis": "Explain why curved data is transformed; students often give only a partial reason, residual reasoning is weak.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3e"
+   ],
+   "basis": "Prediction with a reciprocal term; one unfamiliar step after a common prediction skill.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-23",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12",
+    "general-2024-e2-3gi"
+   ],
+   "basis": "Open-ended list and justification of transformations; residual-based reasoning scored about 50% or below.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-24",
+   "p": 51,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Interpret r-squared in context with both variables; same skill as 50% written item.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3e"
+   ],
+   "basis": "Square-root step after substitution; students often leave the answer as 25.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-4-c1",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Same concave-down transformation idea as the shape items, with plotting-form options.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-1",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Recognise seasonality as a fixed-period repeating pattern; basic term, MCQ format.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4a",
+    "general-2023-e2-4b"
+   ],
+   "basis": "Distinguish cycles from seasonality by non-fixed period; confusion risk with the period concept.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Identify a sudden permanent jump as a structural change; plausible trend distractor.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-4",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Recognise irregular fluctuation with no pattern; easy elimination.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-5",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Quarterly peaks each year read as seasonality; direct recognition.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-6",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4a",
+    "general-2023-e2-4b"
+   ],
+   "basis": "Eleven-year repeat is a cycle not seasonality; period-length judgement is a known weak point.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-7",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "One-off spike identified as an outlier; distractor structural change is plausible.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-8",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1ci",
+    "general-2024-e2-3a"
+   ],
+   "basis": "Explanatory variable on horizontal axis of a time plot; standard convention, some mix-up risk.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-9",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Must identify both an increasing trend and seasonality together; two features to combine.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-10",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Fit trend only after structural change; requires applying the concept to forecasting.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     66,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-11",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "No trend and no seasonality means irregular only; some risk choosing a trend distractor.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Tie-break: midpoint leaning to B. Two distractors are annual series, which cannot show seasonality by definition, and the AFL series has no periodic pattern. Only the monthly electricity series can show a within-year pattern. e2-4b (time-series feature, 0.7/1) is the closest verified evidence, but it is a written item, so the rate is held below B's 85.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-3-1-13",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Landline decline is a clear decreasing trend; the umbrella-sales distractor is weak.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "No trend means a roughly constant level; the absolute-no-variation distractor is easy to reject.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-15",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4a"
+   ],
+   "basis": "Annual data cannot show seasonality; the rule is simple but needs the period concept.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4b"
+   ],
+   "basis": "Irregular fluctuation present in almost all series; statement needs careful elimination.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-17",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-4a"
+   ],
+   "basis": "Period of quarterly seasonality is one year; the written period item scored 30%, MCQ format is easier.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-18",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Daily ASX closing values are the only time series; easy elimination.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4b"
+   ],
+   "basis": "Define trend as a long-term general increase or decrease; short written definition.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4a",
+    "general-2024-e2-4b"
+   ],
+   "basis": "Explain both seasonality and cycles; many students define seasonality only, as in the 30% period item.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4b"
+   ],
+   "basis": "Describe trend and seasonality in a context; trend and irregular description scored 30%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f",
+    "general-2024-e2-3gii"
+   ],
+   "basis": "Explain outlier effect on least squares slope; reasoning about sensitivity is weak (extrapolation item 40%).",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-23",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Name structural change and explain its effect on the trend fit; two-part written answer.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-24",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-1ci"
+   ],
+   "basis": "Name explanatory and response variables in a time context; explanatory-variable item scored 90%.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-25",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4a",
+    "general-2024-e2-4b"
+   ],
+   "basis": "Explain why seasonality must be identified before a trend line; conceptual written reasoning.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-1-c1",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Seasonality plus increasing trend in a familiar context; combining two features.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-2-1",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Three-point mean at t=3; centred moving mean item scored 70%, the distractor 15.0 is the naive mean.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-2-2",
+   "p": 71,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Five-point mean at week 3 is one sum divided by five; centred moving mean scored 70%.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-2-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-13"
+   ],
+   "basis": "Median of three values after sorting; median of ordered values scored 72%.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-2-4",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Counting smoothed values for a 3-point mean (n minus 2); counting is not in the evidence.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-2-5",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Average of two consecutive 4-point means; centred moving mean item scored 70%, distractor 108 trips some.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-2-6",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Why centring is needed for even-point means; conceptual, distractors are weak but reasoning is needed.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

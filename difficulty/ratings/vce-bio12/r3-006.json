@@ -1,0 +1,1124 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-006.json",
+ "items": [
+  {
+   "id": "bio12a2-endex-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a",
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Recall of three named urine-forming processes; secretion is often missed, and describing a transport process scored about 53% in the analogous item.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Receptor specificity explains target-cell selectivity; a standard concept with a two-part explanation needed.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-8",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4b",
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Two linked ideas about pituitary and hypothalamic control; multi-step logic lowers full-mark rates.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall of islet cell types; distractors are other islet or exocrine cell names.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-10",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall that iodine is needed for thyroxine; few plausible alternatives.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Requires the direction of the negative feedback loop; distractors swap hormone and direction, a common confusion.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs ADH to increase collecting-duct permeability and concentrate urine; distractors reverse one of these links.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-13",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Tie-break between 55 (judge a) and 72 (judge b). The 4 options are all urinary structures, so distractors are plausible for a Year 11 student, but the target of ADH is a standard recall fact. Anchored on the verified 2021 MCQ locating a peptide hormone's receptor (69% correct, same hormone target-location skill), so 69 sits in the 3-star band.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a2-endex-14",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Functional understanding of the loop of Henle; the concentration-gradient option requires more than naming the structure.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-15",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that urea is made in the liver from ammonia; glucose and cholesterol distractors are easy to exclude.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-16",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Concept of a concentration gradient driving waste removal; distractors are clearly different mechanisms.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Well-taught autoimmune cause of type 1 diabetes; the glucagon and kidney distractors are weaker.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-18",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct effects of adrenaline on heart and airways; reversed options are a common confusion with parasympathetic effects.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-19",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adrenal cortex versus medulla is a frequent confusion; the correct gland is recalled.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-20",
+   "p": 59,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Excretion versus egestion distinction; carbon dioxide from the lungs is a common error area.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that the proximal tubule reabsorbs most filtered water; the statistic in the option needs to be known or guessed.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4c"
+   ],
+   "basis": "Steroid hormone mechanism; same skill as classifying a signal molecule by receptor location, where some students mislabel polarity.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-23",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part contrast of pituitary lobes; origin of hormones is often confused.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4b"
+   ],
+   "basis": "Three-step feedback sequence through named hormones; ordering errors are common.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-25",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires linking insulin's protein structure to digestion and loss of function; two marks need both points.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-26",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of two excretory organs and one waste each; both are standard examples.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-27",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain-why reasoning linking kidney filtration to urea build-up; the two linked steps must both be given.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-28",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-term recall; glycogenesis is easily confused with glycogenolysis or glycolysis.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4b",
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "Three-step causal chain from blood solute level to ADH to collecting-duct permeability.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-30",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bii",
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Four marks for a multi-step glucose response naming cells, hormone and feedback; partial credit is common.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-endex-31",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Structure-function link for proximal tubule cells; answers must be specific to the cell, as in the analogous item.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-en-c1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Receptor specificity explains target-cell selectivity; same concept as endex-7 in MCQ form.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-1",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the stimulus-response sequence; order errors are plausible among similar options.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall; the distractors describe positive feedback or non-feedback responses clearly.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4ai"
+   ],
+   "basis": "Tie-break between 65 (judge a) and 50 (judge b). The stem describes the pathway clearly (receive, process, signal the heart), so the modulator role is identifiable. The receptor distractor is a real trap because the medulla receives impulses, which pulls the score below the MCQ base of 70. Verified 2020 Q4ai (receptor identification in a signalling pathway, mean 1.3/2 = 65%) is the closest same-skill-type evidence, so 62 is between the two judges and above the 50 floor of judge b.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a2-srm-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising oxytocin in childbirth as positive feedback; a standard example.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-5",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q18",
+    "biology-2022-mc-q8",
+    "biology-2023-mc-q24"
+   ],
+   "basis": "Valid conclusion from data with an overreaching distractor; similar conclusion-from-graph items scored 49% to 89%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-6",
+   "p": 59,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part distinction between negative and positive feedback; definitional with some wording risk.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4ai",
+    "biology-2020-e1-q4b"
+   ],
+   "basis": "Five-part classification of a reflex pathway; partial credit per correct component.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3a"
+   ],
+   "basis": "Near-identical two-mark explanation of why a process needs narrow temperature limits, where the verified mean was 0.7 of 2 marks.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-9",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Set point is a direct definition; distractors are other model terms.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-10",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Receptor definition; the control-centre distractor is plausible but distinguishable.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classifying sweat glands as effectors; receptor confusion is possible.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-12",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Insulin negative feedback; the positive-feedback distractor is a common error.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-13",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clotting as positive feedback; the distractors are plausible at first reading.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-14",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Numerical range check with only one value outside the range.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-15",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-step ADH effect on kidney and blood; the direction of change in each option must be tracked.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-16",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reason negative feedback dominates homeostasis; distractors are partly true.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-17",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying the stimulus rather than the response; glucagon and uptake distractors are responses.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-18",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising shivering as a response rather than a stimulus.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-19",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Overshoot still counts as negative feedback; the positive-feedback distractors are tempting.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-20",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Purpose of positive feedback, recalled from childbirth and clotting examples.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-21",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying the effector in the cold pathway; the hypothalamus distractor is a modulator.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-22",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break between 65 (judge a) and 85 (judge b). One-line definition with no calculation, so it should sit above the written base of 55. The model answer needs both 'change in environment' and 'detected by a receptor', and students often give a looser 'something that causes a response', which may lose the mark. No Units 3&4 statistic covers stimulus definitions. The midpoint of 75 reflects this, in the 2-star band.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a2-srm-23",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break between 60 (judge a) and 75 (judge b). The model answer needs two elements, receiving information from the receptor and signalling the effector, so a one-word 'control centre' answer may not be enough. Students who mix up the modulator with the receptor or effector lose the mark. No pack statistic covers this, so 66 is weighted toward judge a for the two-part requirement, in the 3-star band.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a2-srm-24",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tolerance range definition; the 'either side of the set point' wording must be recalled.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-25",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain-why classification of sweating with two linked steps.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-26",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify a chemoreceptor stimulus and a breathing response; two correct parts needed.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-27",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Abstract reasoning about the modulator comparing input with the set point.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-28",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reasoning that a slow or weak response allows drift outside the tolerance range; two linked points needed.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-srm-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4b"
+   ],
+   "basis": "Three-part pathway identification (receptor, modulator, effector) for ADH-mediated water reabsorption.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-sr-c1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Positive feedback identified among three negative-feedback distractors; needs the concept of amplification.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-thermo-1",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the hypothalamus as the thermoregulatory centre; the medulla distractor is a common confusion.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-thermo-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break between 85 (judge a) and 72 (judge b). Vasoconstriction to reduce heat loss is a core Unit 1 fact with one clearly correct option. The distractors are plausible for novices: vasodilation (a 'vaso' confusion) and decreased thyroxine (a heat-production confusion), so the score is pulled below 85. No Units 3&4 homeostasis statistic exists in the pack, so the rating is an estimate with low confidence, in the 2-star band.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a2-thermo-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Shivering effectors are skeletal muscles; sweat glands and receptors are clear distractors.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

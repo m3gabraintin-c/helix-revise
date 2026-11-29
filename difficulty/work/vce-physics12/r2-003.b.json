@@ -1,0 +1,495 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-gh-10",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of why CO2 absorbs infrared (molecular vibration match); no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-11",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall of albedo; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "One-step Wien's law substitution with a 10^-3 prefix, close to the pack's wavelength-frequency calculation item (70%)."
+  },
+  {
+   "id": "physics12a1-gh-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Power-law scaling with an unfamiliar T^4 relation; closest is the inverse-square scaling item at 55%."
+  },
+  {
+   "id": "physics12a1-gh-14",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a major methane source; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-15",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of ice-core air bubbles as the CO2 record; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-16",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a positive feedback among plausible distractors; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-17",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Water-vapour feedback needs the amplifying reasoning; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-18",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that dissolved CO2 forms carbonic acid; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-19",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sphere-averaging of solar intensity needs the disc-to-sphere reasoning; common halving and no-halving distractors; no verified analogue."
+  },
+  {
+   "id": "physics12a1-gh-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step absorbed-energy calculation with albedo; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-21",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multi-step thermal expansion of a water column with a 10^-4 fraction; no verified analogue."
+  },
+  {
+   "id": "physics12a1-gh-22",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area-scaled power-to-energy multiplication with powers of ten; no verified analogue."
+  },
+  {
+   "id": "physics12a1-gh-23",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Permafrost positive feedback recognition; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-24",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Volcanic cooling via aerosol albedo versus plausible distractors; no verified analogue."
+  },
+  {
+   "id": "physics12a1-gh-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Meaning of ppm as a ratio of molecules; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-26",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising fresh snow as the highest albedo surface; no verified analogue."
+  },
+  {
+   "id": "physics12a1-gh-27",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Weather versus climate definition; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-28",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark written link from CO2 to absorption and re-emission; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Two-mark wavelength calculation from a temperature via Wien's law plus a spectral region; analogous wavelength calculation at 55%."
+  },
+  {
+   "id": "physics12a1-gh-30",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of ice-core isotopes and gas bubbles; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-31",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark positive feedback explanation using permafrost; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-32",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark energy-balance argument with several linked steps; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-33",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark thermal expansion calculation with a fixed-area depth argument; no verified analogue."
+  },
+  {
+   "id": "physics12a1-gh-34",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark power-times-time calculation with powers of ten; no verified analogue."
+  },
+  {
+   "id": "physics12a1-gh-35",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark ocean acidification and calcification recall; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-36",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark contrast of aerosol cooling and CO2 warming; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-gh-37",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark weather versus climate evaluation of a claim; no verified analogue in the pack."
+  },
+  {
+   "id": "vce-physics12-cg-c1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that greenhouse gases absorb and re-emit infrared; no verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-wave-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Wavelength from frequency with c, a one-step calculation like the pack's frequency-from-wavelength item (70%)."
+  },
+  {
+   "id": "physics12a1-wave-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Diffraction depends on wavelength to gap ratio; same skill as the pack item at 72%."
+  },
+  {
+   "id": "physics12a1-wave-3",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16",
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Polarisation as evidence of transverse waves; same skill as pack items at 80-83%."
+  },
+  {
+   "id": "physics12a1-wave-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Speed, wavelength and frequency change on refraction; analogous refraction item at 71%, with a common confusion."
+  },
+  {
+   "id": "physics12a1-wave-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Path difference of 1.5 wavelengths gives destructive interference; analogous fringe-path item averages 45%."
+  },
+  {
+   "id": "physics12a1-wave-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Three-part frequency, speed and wavelength calculation in glass; analogous wavelength calculation at 55%."
+  },
+  {
+   "id": "physics12a1-wave-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Explain polariser intensity and why sound cannot be polarised; analogous crossed-polariser explanation at 65%."
+  },
+  {
+   "id": "physics12a1-wave-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q16b",
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Compare diffraction of light and sound with magnitudes; analogous window diffraction explanation averages 40%."
+  },
+  {
+   "id": "physics12a1-wave-9",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Describing an EM wave versus longitudinal waves; analogous wave-type item at 85%."
+  },
+  {
+   "id": "physics12a1-wave-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Longest wavelength in the EM spectrum; analogous EM radiation item at 70%, recall-based."
+  },
+  {
+   "id": "physics12a1-wave-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Frequency from a given wavelength with c; analogous item at 70%."
+  },
+  {
+   "id": "physics12a1-wave-12",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Speed in a medium from refractive index; one-step division, with a multiplication distractor; analogous item at 70%."
+  },
+  {
+   "id": "physics12a1-wave-13",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12b"
+   ],
+   "basis": "Double-slit fringes as evidence for the wave model; analogous item averages 65% on a written form, with recall MCQ easier."
+  },
+  {
+   "id": "physics12a1-wave-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Fringe spacing response to a slit change needs the inverse relation; analogous fringe-prediction item at 70%."
+  },
+  {
+   "id": "physics12a1-wave-15",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Shorter wavelength gives narrower fringes; analogous fringe-prediction item at 70%."
+  },
+  {
+   "id": "physics12a1-wave-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13a"
+   ],
+   "basis": "Fringe spacing calculation with mm to m conversion; analogous fringe-spacing item averages 50%."
+  },
+  {
+   "id": "physics12a1-wave-17",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Dark fringe from a trough meeting a crest; analogous path-difference reasoning averages 45% in written form."
+  },
+  {
+   "id": "physics12a1-wave-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Single-slit central maximum shape; same diffraction skill at 72%, with a 'equal fringes' misconception distractor."
+  },
+  {
+   "id": "physics12a1-wave-19",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Narrower slit widens the central maximum; same diffraction skill at 72%, with a misconception distractor."
+  },
+  {
+   "id": "physics12a1-wave-20",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16"
+   ],
+   "basis": "Definition of polarised light; analogous polarisation item at 80%."
+  },
+  {
+   "id": "physics12a1-wave-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Ideal polariser halves unpolarised intensity; analogous polariser item averages 65% in written form."
+  },
+  {
+   "id": "physics12a1-wave-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Three polarisers with a 45 degree middle filter; multi-step reasoning, analogous crossed-polariser item at 65%."
+  },
+  {
+   "id": "physics12a1-wave-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16"
+   ],
+   "basis": "Polarisation of reflected glare with a context twist; analogous polarisation item at 80% but applied reasoning is harder."
+  },
+  {
+   "id": "physics12a1-wave-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1"
+   ],
+   "basis": "Definition of coherence; analogous definitional MCQ at 87%, but coherence is a more abstract term."
+  },
+  {
+   "id": "physics12a1-wave-25",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Why separate globes do not interfere (incoherence); no close verified analogue in the pack."
+  },
+  {
+   "id": "physics12a1-wave-26",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Wavelength in a medium from refractive index; one-step calculation, analogous item at 70%."
+  },
+  {
+   "id": "physics12a1-wave-27",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Diffraction increases with wavelength; same diffraction skill at 72%."
+  },
+  {
+   "id": "physics12a1-wave-28",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Define coherence and justify coherent slits; analogous written model-explanation item at 60%."
+  },
+  {
+   "id": "physics12a1-wave-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13a",
+    "physics-2023-e1-Q13a"
+   ],
+   "basis": "Fringe spacing calculation with a mm conversion over three marks; analogous items at 50% and 45%."
+  },
+  {
+   "id": "physics12a1-wave-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c",
+    "physics-2022-e1-Q12a"
+   ],
+   "basis": "Explaining bright and dark fringes via path difference; analogous items at 63% and 30%."
+  },
+  {
+   "id": "physics12a1-wave-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a",
+    "physics-2020-e1-Q12b"
+   ],
+   "basis": "Path difference in wavelengths to decide bright or dark; examiner notes on the four-wavelength reasoning, analogous items at 45% and 40%."
+  }
+ ]
+}

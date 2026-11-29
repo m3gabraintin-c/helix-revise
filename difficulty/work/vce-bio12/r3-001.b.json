@@ -1,0 +1,560 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-pe-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bii",
+    "biology-2020-e1-q7a"
+   ],
+   "basis": "Two-part conceptual explanation of clonal identity versus mutation-based variation; similar reasoning load to a reasons-for-absence item."
+  },
+  {
+   "id": "bio12a1-pe-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bi"
+   ],
+   "basis": "Three-step selection chain for plasmid spread; close to a 3-mark selection explanation, most students need all steps."
+  },
+  {
+   "id": "vce-bio12-pe-c1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2",
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Prokaryote feature recognition; plausible distractor about internal membranes lowers the rate."
+  },
+  {
+   "id": "bio12a1-or-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q13"
+   ],
+   "basis": "Recall of mitochondrion as the site of aerobic respiration ATP production; very familiar."
+  },
+  {
+   "id": "bio12a1-or-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Protein-secretion organelle inference; RER and Golgi are the obvious link for a secretory cell."
+  },
+  {
+   "id": "bio12a1-or-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12",
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Ordering four organelle steps in the secretory pathway; sequence errors are common."
+  },
+  {
+   "id": "bio12a1-or-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Consequence of lysosome rupture; the self-digestion answer is reasoned from function."
+  },
+  {
+   "id": "bio12a1-or-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5",
+    "biology-2022-mc-q14"
+   ],
+   "basis": "Matching one organelle to its function; three distractors are clearly wrong."
+  },
+  {
+   "id": "bio12a1-or-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3c",
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Three-mark structure and function description of the chloroplast; partial credit typical."
+  },
+  {
+   "id": "bio12a1-or-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b",
+    "biology-2023-e1-q5bii"
+   ],
+   "basis": "Two-mark link from high energy demand to ATP yield; many answers stop at 'more energy'."
+  },
+  {
+   "id": "bio12a1-or-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2b",
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Two-mark explanation of nuclear control via gene expression; common answers are vague."
+  },
+  {
+   "id": "bio12a1-or-9",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Turgor explanation for a firm plant cell; the cell-wall-swelling distractor is a common misconception."
+  },
+  {
+   "id": "bio12a1-or-10",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Recognise cell wall as plant-only structure; very familiar."
+  },
+  {
+   "id": "bio12a1-or-11",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Centriole role in spindle organisation; distractors are unrelated processes."
+  },
+  {
+   "id": "bio12a1-or-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Golgi-specific function versus RER; the RER distractor is a deliberate trap."
+  },
+  {
+   "id": "bio12a1-or-13",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Cytoskeleton recognised from shape and movement role; distractors clearly wrong."
+  },
+  {
+   "id": "bio12a1-or-14",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5",
+    "biology-2022-mc-q14"
+   ],
+   "basis": "Distinguishing RER from SER by ribosomes; lipid-synthesis distractor invites confusion."
+  },
+  {
+   "id": "bio12a1-or-15",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Lysosome identified from digestive role in phagocytosis; familiar context."
+  },
+  {
+   "id": "bio12a1-or-16",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q15",
+    "biology-2023-mc-q16"
+   ],
+   "basis": "Cristae surface-area advantage for electron transport; standard respiration concept."
+  },
+  {
+   "id": "bio12a1-or-17",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q13",
+    "biology-2023-mc-q16"
+   ],
+   "basis": "Locating the light-independent stage in the chloroplast; close match to pack item on Calvin cycle location, capped at medium for Units 1 and 2."
+  },
+  {
+   "id": "bio12a1-or-18",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Chromosome composition recall; DNA and histones are the only sensible option."
+  },
+  {
+   "id": "bio12a1-or-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q14"
+   ],
+   "basis": "Shared features of mitochondria and chloroplasts; statement-judging with a tempting oxygen distractor."
+  },
+  {
+   "id": "bio12a1-or-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Lysosome origin from Golgi vesicles; the three distractors are unrelated organelles."
+  },
+  {
+   "id": "bio12a1-or-21",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q3",
+    "biology-2023-mc-q1"
+   ],
+   "basis": "One-mark recall of ribosome function; evidence on the translation role is harder, so kept moderate."
+  },
+  {
+   "id": "bio12a1-or-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q3",
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Nucleolus function (rRNA and ribosome subunit production) is less commonly recalled than ribosome function."
+  },
+  {
+   "id": "bio12a1-or-23",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b"
+   ],
+   "basis": "Two-mark link from no nucleus or mitochondria to space and oxygen transport; same context as a harder pack item on red cell fermentation."
+  },
+  {
+   "id": "bio12a1-or-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1bii"
+   ],
+   "basis": "Two-mark turgor-resistance explanation; students often name the cell wall without the pressure link."
+  },
+  {
+   "id": "bio12a1-or-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a",
+    "biology-2020-e1-q1bi"
+   ],
+   "basis": "Three-part lysosome structure and function; partial credit is typical."
+  },
+  {
+   "id": "bio12a1-or-26",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a",
+    "biology-2021-e1-q7d"
+   ],
+   "basis": "Naming three mitochondrial parts from memory; structure recall is widely taught."
+  },
+  {
+   "id": "bio12a1-or-27",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2b",
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "Four-step chain from nuclear pore block to protein loss; the multi-step reasoning lowers the rate."
+  },
+  {
+   "id": "bio12a1-or-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c",
+    "biology-2021-e1-q7d"
+   ],
+   "basis": "Four-mark comparison of chloroplast and mitochondrion; needs both structure and function for both."
+  },
+  {
+   "id": "bio12a1-or-29",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q8c"
+   ],
+   "basis": "Evaluate the nucleus claim with one example; prokaryote counterexample is common knowledge."
+  },
+  {
+   "id": "vce-bio12-or-c1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5",
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Infer secretory cell from abundant RER and Golgi; the protein-secretion option is the clear match."
+  },
+  {
+   "id": "bio12a1-pm-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Meaning of 'mosaic' in the fluid mosaic model; the lateral-movement distractor is tempting."
+  },
+  {
+   "id": "bio12a1-pm-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Why phospholipids form a bilayer; the correct option is standard, with a tail-hydrophilic error option."
+  },
+  {
+   "id": "bio12a1-pm-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Cholesterol role in fluidity across temperatures; the cellulose distractor is easily excluded."
+  },
+  {
+   "id": "bio12a1-pm-4",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q22"
+   ],
+   "basis": "Glycoprotein as self-recognition marker; related to a pack item on self versus non-self."
+  },
+  {
+   "id": "bio12a1-pm-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Interpreting a cold-adaptation data scenario; the opposite 'pack tightly' distractor is plausible."
+  },
+  {
+   "id": "bio12a1-pm-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a",
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Three-mark model description with several required components; partial credit typical."
+  },
+  {
+   "id": "bio12a1-pm-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a",
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Two-mark explanation of permeability by polarity; the two parts must both be given."
+  },
+  {
+   "id": "bio12a1-pm-8",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Two membrane protein functions from a long list; recall with many acceptable answers."
+  },
+  {
+   "id": "bio12a1-pm-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "Hydrophobic transmembrane segment composition; polar-amino-acid distractor is plausible."
+  },
+  {
+   "id": "bio12a1-pm-10",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Glycolipid versus phospholipid head group; two options are obviously wrong."
+  },
+  {
+   "id": "bio12a1-pm-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Why phospholipids do not flip; correct reasoning is the heads crossing the hydrophobic core."
+  },
+  {
+   "id": "bio12a1-pm-12",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lateral movement evidence from fused-cell experiment; no close pack item on membrane protein movement."
+  },
+  {
+   "id": "bio12a1-pm-13",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Hydrophilic channel lining for ion passage; the hydrophobic-lining distractor is plausible."
+  },
+  {
+   "id": "bio12a1-pm-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Tail length effect on fluidity; the packing-closer distractor reverses the correct reasoning."
+  },
+  {
+   "id": "bio12a1-pm-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Carrier versus channel definitions; one option reverses the two, which lowers the rate."
+  },
+  {
+   "id": "bio12a1-pm-16",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Identify cellulose as not an animal membrane component; very familiar."
+  },
+  {
+   "id": "bio12a1-pm-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Kinetic energy explanation of fluidity; the cholesterol-melts distractor is tempting."
+  },
+  {
+   "id": "bio12a1-pm-18",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Receptor specificity from complementary binding site; the other options are clearly wrong."
+  },
+  {
+   "id": "bio12a1-pm-19",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Cholesterol position in the bilayer; the correct option is wordy and detailed."
+  },
+  {
+   "id": "bio12a1-pm-20",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Membrane fluidity needed for vesicle fusion; the correct option is clear."
+  },
+  {
+   "id": "bio12a1-pm-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Membrane asymmetry of carbohydrates; the 'only' wording and the cholesterol option add difficulty."
+  },
+  {
+   "id": "bio12a1-pm-22",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Main membrane lipid is phospholipid; familiar, with cholesterol as the only close distractor."
+  },
+  {
+   "id": "bio12a1-pm-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13",
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "Three-step peptide hormone signalling explanation; needs polarity, receptor binding and second messenger."
+  },
+  {
+   "id": "bio12a1-pm-24",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Enzyme channelling in membranes is an unusual concept with no close pack evidence; estimate only."
+  },
+  {
+   "id": "bio12a1-pm-25",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hydrophobic-effect explanation of bilayer resealing; no close pack evidence, so estimate only."
+  },
+  {
+   "id": "bio12a1-pm-26",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2023-e1-q9bi"
+   ],
+   "basis": "Simplify a molecule ratio; arithmetic is easy but the simplest form step is a common error."
+  },
+  {
+   "id": "bio12a1-pm-27",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4",
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Multiply residues by rise and judge against core thickness; simple calculation with a comparison."
+  }
+ ]
+}

@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/013.json",
+ "items": [
+  {
+   "id": "dia-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall; option A clearly correct.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dia-3",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very basic recall.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dia-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two ways needed but marks 1; diet and exercise are easy.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-dia-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pancreas is well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-dia-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glucose to glycogen is core knowledge; distractor glycogen breakdown tempting.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-dia-3",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glucagon effect recall; some confuse with insulin.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-dia-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulin resistance concept familiar.",
+   "judges": {
+    "haiku": [
+     72,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-dia-5",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "1-mark MCQ: B is the only option where the response reverses the change, and the other three are visibly wrong (no correction, or the wrong hormone), so most Higher candidates should get it.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g15-dia-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark explanation: insulin and the fall in glucose are usually given, but detection by the pancreas or conversion to glycogen in the liver is often left out, so the expected score is about 2 out of 3.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g15-dia-7",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rises and stays high plus reason; most get both.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-dia-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Suggest question needing hypoglycaemia reasoning and brain link.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "kid-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "ADH recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "kid-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Urea from amino acids standard.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "kid-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall of the filtration site; the loop of Henle is the only distractor that will tempt anyone.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "kid-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glucose fully reabsorbed; salt distractor plausible.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "kid-5",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "ADH chain recall; full chain required.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-kid-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple order recall.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-kid-2",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Proteins not filtered, common knowledge.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-kid-3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Applied but straightforward.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-kid-4",
+   "p": 83,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "ADH recall.",
+   "judges": {
+    "haiku": [
+     78,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-kid-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Selective reabsorption is the key taught phrase, but 'converted into urea' and 'broken down' will draw some weaker candidates.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g15-kid-6",
+   "p": 44,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark describe; Edexcel students often vague on filtration and reabsorption.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     42,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-kid-7",
+   "p": 46,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark negative feedback; ADH logic often reversed or incomplete.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     52,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-kid-8",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2 marks: 'toxic' is nearly always given, but the liver is sometimes confused with the kidney as where urea is made.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "kft-1",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dialysis fluid composition less secure; pure water distractor.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "kft-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rejection obvious.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "kft-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparison needs points for both; 1 mark nominal but model answer broad.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-tkf-1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Diffusion; osmosis distractor.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-tkf-2",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Concentration gradient reasoning familiar.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-tkf-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Applying a concentration gradient to dialysis fluid; 'to feed the patient' is a plausible distractor for weaker students.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g15-tkf-4",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tissue type match clear.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-tkf-5",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Infection risk obvious.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-tkf-6",
+   "p": 59,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark explain; students often give vague answers.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-tkf-7",
+   "p": 69,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two advantages straightforward.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-tkf-8",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Antigens/immune response needs precise wording.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "alv-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious odd one out.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "alv-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very familiar fact: CO2 leaves the blood into the alveoli, and the distractors are weak apart from occasional oxygen-direction slips.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "alv-3",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "SA:V explanation needs accurate wording.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-alv-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One cell thick recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-alv-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The concentration-gradient option matches the taught answer; 'increases the surface area' is a moderately plausible distractor.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g15-alv-3",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ventilation maintains gradient.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-alv-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same idea as alv-2 but with direction wording, and the reverse option catches a few more candidates.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g15-alv-5",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "SA:V conceptual comparison.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-alv-6",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four adaptations well known.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g15-alv-7",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark application: reduced surface area is usually given, but the link to less oxygen diffusing and its effect is often incomplete, giving about 1.5 out of 3.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g15-alv-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires linking to concentration gradients explicitly.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bld-1",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bld-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common knowledge.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bld-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Platelets clotting.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bld-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Any three from a large accepted list earns the mark; some lose it by naming blood cells or giving only two valid items.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g16-bld-1",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Platelet fragments known.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bld-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Biconcave standard.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bld-3",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bld-4",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plasma transports urea.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bld-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Oxyhaemoglobin is very familiar recall; deoxyhaemoglobin will draw a small number of candidates.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g16-bld-6",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fibrin network detail often missed.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bld-7",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Haemoglobin and biconcave easy.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bld-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrast roles; antibody/antigen specificity needed.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bv-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Veins have valves.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bv-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Artery wall function standard.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

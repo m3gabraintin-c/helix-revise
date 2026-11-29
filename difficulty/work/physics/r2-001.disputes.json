@@ -1,0 +1,68 @@
+{
+ "batch": "difficulty/batches/physics/r2-001.json",
+ "disputes": [
+  {
+   "id": "physics-1-4-10",
+   "a": {
+    "id": "physics-1-4-10",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q11"
+    ],
+    "basis": "Energy exchange in a rising projectile is standard, though 2020 kinetic-energy items scored 31%."
+   },
+   "b": {
+    "id": "physics-1-4-10",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q8"
+    ],
+    "basis": "Energy exchange while rising is familiar; the 'mechanical energy decreases' distractor is a common misconception once air resistance is ignored."
+   }
+  },
+  {
+   "id": "physics-1-4-c1",
+   "a": {
+    "id": "physics-1-4-c1",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q4d"
+    ],
+    "basis": "Probe energy needs area times mass; the per-kg distractor 2.0e6 J catches students."
+   },
+   "b": {
+    "id": "physics-1-4-c1",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q4d"
+    ],
+    "basis": "One-step area times mass with the area given in J per kg; the 2.0 MJ distractor catches forgetting the mass."
+   }
+  },
+  {
+   "id": "physics-2-1-16",
+   "a": {
+    "id": "physics-2-1-16",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q2"
+    ],
+    "basis": "Charge sharing on touching spheres then Coulomb force with a sign change; multi-step."
+   },
+   "b": {
+    "id": "physics-2-1-16",
+    "p": 25,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q2"
+    ],
+    "basis": "Charge sharing on contact then force scaling with signs; multi-step reasoning from charge conservation."
+   }
+  }
+ ]
+}

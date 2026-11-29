@@ -1,0 +1,1224 @@
+{
+ "batch": "difficulty/batches/general/r3-012.json",
+ "items": [
+  {
+   "id": "general-7-4-19",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-12bi",
+    "general-2024-e2-9c"
+   ],
+   "basis": "One-step recurrence with three terms and arithmetic, close to a single state calculation.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-4-20",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9c"
+   ],
+   "basis": "Applies S(n+1)=TS(n)+B once with two-row arithmetic, matching the state-update rule.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-4-21",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-8b",
+    "general-2024-e2-9b"
+   ],
+   "basis": "Verification needs a matrix product and an addition; same arithmetic type, different task.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-4-22",
+   "p": 36,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-32"
+   ],
+   "basis": "Working back through earlier states needs the inverse transition matrix, a multi-step task.",
+   "judges": {
+    "a": [
+     35,
+     "high"
+    ],
+    "b": [
+     38,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-4-23",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3d",
+    "general-2024-e2-3e"
+   ],
+   "basis": "Contextual interpretation of a constant term; such interpretation items score low.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-4-24",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9c"
+   ],
+   "basis": "Column-sum insight plus one matrix step and a short explanation.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-4-25",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-12c"
+   ],
+   "basis": "Requires seeing the total grows by the column-sum constant over five steps; projection items score low.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-4-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-26",
+    "general-2023-e1-32",
+    "general-2024-e1-25"
+   ],
+   "basis": "One-step matrix update with four options and simple distractors.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-1",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Handshaking result: degree sum equals twice the edges; a single recall step.",
+   "judges": {
+    "a": [
+     76,
+     "high"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-2",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Applies Euler's formula to count faces of a planar graph.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-3",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Rearranges Euler's formula to find edges from faces and vertices.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Recall of the odd-vertex condition for an Euler trail.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Recall of the even-degree condition for an Euler circuit.",
+   "judges": {
+    "a": [
+     84,
+     "high"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-6",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Counts odd-degree vertices and applies the Euler trail condition.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Needs the idea that each added edge fixes two odd vertices, a multi-step reasoning task.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-8",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-13b",
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Definition recall of a Hamiltonian path.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-9",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Definition recall of a simple graph.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Needs the complete-graph edge formula; distractors are close.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-11",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Loop-degree convention is a common trap for students.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Requires noticing the odd degree sum; the other options look plausible.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-11a",
+    "general-2024-e2-11aii"
+   ],
+   "basis": "Recall of adjacency matrix symmetry; the distractors are weak.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-14",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33",
+    "general-2024-e2-13c"
+   ],
+   "basis": "Recall of a bridge and its effect on connectivity.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-15",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34",
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Recall of the trail definition, distinct from path and cycle.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-16",
+   "p": 51,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Applies Euler's formula to find vertices from edges and faces.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-17",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Context-based recognition of an Euler circuit.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-18",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-38",
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Identifies a Hamiltonian cycle from a short route description.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-19",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Sums the degrees and halves the total; a short written calculation.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-20",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Judge A's anchor is the right skill (odd-degree vertices decide Euler trails) but the 85% item is an MCQ and this one is a written explanation, so high confidence is not earned. Judge B's 50 undervalues the anchor, since the item needs only a short count of four odd vertices. Settled between them at 62.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-8-1-21",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-13a"
+   ],
+   "basis": "Writes an Euler trail, which requires checking degree conditions as well as the route.",
+   "judges": {
+    "a": [
+     66,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-22",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Same evidence as 8-1-20, but this asks for the circuit condition (all degrees even), a simpler check than counting odd vertices. Judge A's 80 is slightly high for a written justification; Judge B's 62 is low for a one-step degree check. Settled at 74, medium because the format differs from the MCQ anchor.",
+   "judges": {
+    "a": [
+     80,
+     "high"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-8-1-23",
+   "p": 51,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Applies Euler's formula with a written answer.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-24",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-13b",
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Constructs a Hamiltonian cycle that starts and ends at a given vertex.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Written contrast of two definitions; students often blur the two.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-1-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Needs the degree parity idea and the minimum number of added edges; distractors are plausible.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-1",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Recall of the tree edge count (vertices minus one).",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-2",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33",
+    "general-2024-e1-36"
+   ],
+   "basis": "Needs the spanning tree edge count and a subtraction.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-3",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33",
+    "general-2024-e1-36"
+   ],
+   "basis": "Recall of the tree properties; the NOT statement needs careful reading.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-4",
+   "p": 67,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Recall of Prim's rule, a common confusion with Kruskal.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-5",
+   "p": 64,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Applies an MST method to a four-vertex graph; several steps with a cycle check.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-6",
+   "p": 56,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Same skill (minimum spanning tree by shortest links) and same MCQ format as the 83% anchor. The graph has seven edges and several cycle checks, and the answer needs a summed total, so it sits well below 83. Judge A's 58 is closer than Judge B's 45, which overstates the difficulty of the distractors (14, 17, 21).",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-8-2-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Recall of Kruskal's rule.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-8",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Finds the shortest path by comparing several routes.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-9",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Compares four routes in a seven-edge network with close lengths.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     35,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-10",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Recall of the non-negative weight condition for Dijkstra.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33",
+    "general-2024-e1-36"
+   ],
+   "basis": "Recognises that a connected graph with n-1 edges is a tree.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-12",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Context recognition that the task is a minimum spanning tree.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-13",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33",
+    "general-2024-e1-36"
+   ],
+   "basis": "Recall that one added edge creates exactly one cycle.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-14",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34",
+    "general-2024-e1-36"
+   ],
+   "basis": "Recall that removing a tree edge disconnects the graph.",
+   "judges": {
+    "a": [
+     76,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-15",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "First step of Prim's: the cheapest edge at A.",
+   "judges": {
+    "a": [
+     78,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-16",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Same graph and same MST method as 8-2-6, same MCQ format and anchor. The student must build the tree and then spot the rejected edge (AB), which is about as demanding as the total. Set between the two judges (58 and 40), a little below 8-2-6 because it needs no arithmetic.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-8-2-17",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Same skill (shortest connecting route) and same MCQ format as the 40% anchor. The shortest route (M-W-G, 75 km) is two edges, not the direct link, and 105 km is a plausible trap. Judge B holds up. Judge A's 55 is inconsistent with its own citation of the 40% anchor.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     42,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-8-2-18",
+   "p": 83,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Recall of the spanning tree edge count.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-19",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33",
+    "general-2024-e1-36"
+   ],
+   "basis": "Written: the spanning tree has n-1 edges, so 5 must be removed from 10.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-20",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Full Kruskal run on a nine-edge graph with a written answer.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-21",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15a"
+   ],
+   "basis": "Written shortest path with length, same format and skill as the 0.7-mark anchor. The network has seven edges but the shortest path (A-B-C-D-E, length 7) is clear once the alternatives (9, 9) are compared. Judge A holds up; Judge B's 50 undervalues the anchor.",
+   "judges": {
+    "a": [
+     66,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-8-2-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-37",
+    "general-2024-e2-15a"
+   ],
+   "basis": "Written explanation of why the MST and the shortest path differ.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-23",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Written tree edge-count with a reason.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-24",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Reverse of the tree edge count, giving vertices from edges.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-8-2-25",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15a"
+   ],
+   "basis": "Same written format and skill as the anchor, but with more edges and several near-tie routes (12 against the correct 11), so harder than 8-2-21. Judge A's 58 ignores the extra near-misses; Judge B's 38 is below the anchor's 70 by more than the extra steps justify. Settled at 52.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     38,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-8-2-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33",
+    "general-2024-e1-36"
+   ],
+   "basis": "Edges to remove equals edges minus (vertices minus one); a two-step count.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

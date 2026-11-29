@@ -1,0 +1,1371 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-008.json",
+ "items": [
+  {
+   "id": "psych12a2-sp-8",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark explanation of a self-perpetuating mechanism; no same-topic evidence, and written two-mark analogs sit near half marks.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-9",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q13",
+    "psychology-2021-mc-q19",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Direct definition recall with one clearly correct option.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-10",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2021-mc-q21",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Plain term recall for in-group favouritism; distractors are less plausible.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-11",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Scenario application of out-group homogeneity; in-group favouritism is a plausible confusion.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q37",
+    "psychology-2024-mc-q37"
+   ],
+   "basis": "Scenario linking two rare behaviours to a group, requiring recognition of illusory correlation. Neither judge's evidence matched: 2022-mc-q3 and 2022-mc-q17 test other skills, and 2023-mc-q35 is a protective-factor item. The closest verified items are 2021-mc-q37 (spotting an uncontrolled between-group variable, 13%) and 2024-mc-q37 (recognising a correlational study, 61%). Judge a's 63 is too high for a four-option item where fundamental attribution error and self-fulfilling prophecy are plausible traps. Judge b's 50 is too low for a recall-level term. Settled at 60.",
+   "judges": {
+    "a": [
+     63,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-sp-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2021-mc-q37",
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q17"
+   ],
+   "basis": "Subtyping is a less familiar term used in scenario reasoning.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-14",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Scenario of expectation-driven decline; distractors are less close.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-15",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Institutional discrimination requires separating intent from outcome, a common confusion with direct discrimination.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-16",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2021-mc-q6",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Clear correct option among obviously absolute distractors.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-17",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q13",
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Requires knowing mere categorisation drives favouritism; the conflict distractor is plausible.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Scapegoating scenario is recognisable from its description.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall of implicit prejudice. No verified entry tests this skill, and the entries both judges cited (2021-mc-q14, 2021-mc-q21, 2022-mc-q13, 2023-mc-q35, 2024-mc-q11) cover other content, so they were dropped. The correct option is the only one describing automatic, non-endorsed associations, and the other distractors are clearly different. Judge a's 58 is too low for that. Judge b's 72 is close but its medium confidence was not supported by its evidence, so the rating is set at 70 with low confidence.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-sp-20",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q46",
+    "psychology-2022-mc-q10",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Links the cognitive component to education; the media-image distractor is plausible.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-21",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Separating prejudice (affective) from discrimination needs component-level reasoning.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-22",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2021-mc-q21",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Social categorisation must be distinguished from identification and comparison, which students often blur.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-23",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Discrimination (behaviour) versus prejudice (attitude) is a core distinction; the answer is an action.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-24",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2021-mc-q6",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Stereotype role in simplifying information is a basic concept with one clearly correct option.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-25",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Equal treatment and feedback follows from the scenario; other options are plausible but flawed.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-26",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Term recall (individuation) in a four-option MCQ. No verified entry matches. Two of the three distractors (social facilitation, reactance) are unrelated, but deindividuation is a close confusable and the stem gives no scenario. Judge a's 52 and judge b's 65 both cited unrelated entries, so neither evidence chain counts. The midpoint of 62 reflects the one close distractor.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-sp-27",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7ei",
+    "psychology-2024-e2-5bi",
+    "psychology-2024-e2-5bii"
+   ],
+   "basis": "One-mark term recall of out-group, with a simple definition.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-6c",
+    "psychology-2023-e2-2d",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark explanation with a mechanism; both points must be linked.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark explanation of out-group homogeneity linked to prejudice; mechanism less intuitive.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-30",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2020-e2-2d",
+    "psychology-2022-e2-4b",
+    "psychology-2022-e2-7c"
+   ],
+   "basis": "Requires two definitions plus examples over three marks; intent-based distinction is often blurred.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-31",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-2d",
+    "psychology-2020-e2-3c",
+    "psychology-2022-e2-4b",
+    "psychology-2022-e2-7c"
+   ],
+   "basis": "Multi-step reasoning about individuating information and generalisation over three marks.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-32",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3c",
+    "psychology-2022-e2-4b",
+    "psychology-2022-e2-7c"
+   ],
+   "basis": "Recategorisation is an uncommon term, and the mechanism needs three linked points.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-33",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2020-e2-3b",
+    "psychology-2022-e2-4b",
+    "psychology-2022-e2-7c"
+   ],
+   "basis": "SIT's three components are taught, but linking all three to favouritism is demanding.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-34",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-4b",
+    "psychology-2020-e2-5c",
+    "psychology-2022-e2-2c",
+    "psychology-2023-e2-6b"
+   ],
+   "basis": "Four marks needing three components and how they interact; a hard integrative explanation.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-35",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-2c",
+    "psychology-2020-e2-5c",
+    "psychology-2022-e2-2c",
+    "psychology-2023-e2-6b"
+   ],
+   "basis": "Four marks combining realistic group conflict theory with an applied strategy.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-36",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-6c",
+    "psychology-2023-e2-2d",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark explanation of just-world reasoning; the concept is abstract.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-sp-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21",
+    "psychology-2022-mc-q10",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Contact hypothesis conditions are taught facts; the shared-goal point needs recall.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2021-mc-q6",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Heuristic definition with one obviously correct option.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Availability heuristic in a vivid-event scenario; affect heuristic is a plausible distractor.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-3",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Representativeness scenario with base-rate neglect; availability is a plausible distractor.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-4",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2021-mc-q21",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Confirmation bias definition is directly recalled.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-5",
+   "p": 83,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Confirmation bias applied to reading habits is a clear scenario.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2020-e2-3a",
+    "psychology-2022-e2-4b",
+    "psychology-2022-e2-7c"
+   ],
+   "basis": "Defining two terms and contrasting them over three marks; students often conflate bias and heuristic.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-7",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2022-e2-3d",
+    "psychology-2022-e2-4b",
+    "psychology-2022-e2-7c"
+   ],
+   "basis": "Identify the heuristic and explain why it misleads, with statistical reasoning.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-8",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark advantage and disadvantage recall is familiar and generic.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-9",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q13",
+    "psychology-2021-mc-q14",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Anchoring from a fake reference price is a standard example; distractors are less related.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-10",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Representativeness heuristic applied to a coin-sequence example, which is a standard textbook case. No verified entry tests heuristics, and the cited entries were unrelated. The other three options are different heuristics that a student who has learned the term can rule out. Judge b's 45 underrates a directly taught example. Judge a's 58 is close, so the rating is set at 66 with low confidence.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-hc-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Affect heuristic from disliking a company is direct, but the recognition distractor is close.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-12",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2021-mc-q21",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Hindsight bias in a sports context; distractors are less apt.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-13",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "False consensus effect is a less familiar term; optimism bias is a plausible distractor.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-14",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Belief perseverance after discredited evidence; hindsight bias is a plausible distractor.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21",
+    "psychology-2022-mc-q10",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Illusory superiority is a common example; distractors are unrelated.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-16",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2021-mc-q6",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Framing effect is a classic example with a clear keyword in the stem.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying base-rate neglect from a screening-test scenario. The stem says Maya ignores how rare the condition is, which points straight to the answer, and the calculation is not required. No verified entry tests base-rate reasoning, and the cited entries were unrelated. Judge b's 40 relies on a calculation the question does not ask for, so it is rejected. Judge a's 65 is close but also too low for a near-direct hint. Settled at 75.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-hc-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q13",
+    "psychology-2021-mc-q6",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Illusion of control with dice; gambler's fallacy is a close distractor.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-19",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Gambler's fallacy after a streak, matched by the 'due' wording.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-20",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Sunk cost fallacy with a clear scenario.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-21",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Optimism bias applied to smoking; self-serving bias is a plausible distractor.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Recognition heuristic is a specific term; availability and anchoring distractors are plausible.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-23",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2021-mc-q6",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Cognitive biases are systematic and can be unconscious; the other options are clearly wrong.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-24",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2021-mc-q21",
+    "psychology-2022-mc-q13",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Halo effect applied to essays is recognisable; confirmation bias is a close distractor.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11",
+    "psychology-2024-mc-q25"
+   ],
+   "basis": "Conjunction fallacy is a demanding term, and base rate neglect is a close distractor.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2023-e2-2d",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark anchoring explanation; the mechanism is straightforward but needs both points.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-27",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7ei",
+    "psychology-2024-e2-5bi",
+    "psychology-2024-e2-5bii"
+   ],
+   "basis": "One-mark recall of hindsight bias.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-28",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2022-e2-3d",
+    "psychology-2022-e2-4b",
+    "psychology-2022-e2-7c"
+   ],
+   "basis": "Three marks naming the heuristic and explaining base-rate neglect in a clinical scenario.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-2c",
+    "psychology-2020-e2-5c",
+    "psychology-2022-e2-2c",
+    "psychology-2023-e2-6b"
+   ],
+   "basis": "Four marks naming, explaining and suggesting a strategy for sunk cost.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-30",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3c",
+    "psychology-2020-e2-6c",
+    "psychology-2022-e2-4b",
+    "psychology-2022-e2-7c"
+   ],
+   "basis": "Three marks requiring a correct example of failure; the recognition heuristic is less familiar.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

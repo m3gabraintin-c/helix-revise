@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-bf-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that daughters are identical because each gets a copy of the replicated chromosome; crossing over and meiosis distractors are easy to reject, though a Year 11 student may hesitate between meiosis and mitosis-style reasoning. Midpoint of the two judges leaning slightly toward the higher view. No comparable verified item."
+  },
+  {
+   "id": "bio12a1-bf-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4a",
+    "biology-2020-e1-q5bii"
+   ],
+   "basis": "Three marks for ordered steps (replication, segregation to opposite ends, septum and splitting). Analogous describe-a-sequence items scored 58% (5-mark immune response) and 50% (4-mark events). Binary fission is simpler content than either, so a little above 50%. The cloning-steps item (40%) is a weaker match: it is a technology outline, not a process description."
+  },
+  {
+   "id": "bio12a1-cc-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bii"
+   ],
+   "basis": "Three marks across two stages (chromosome condensation, nuclear envelope breakdown and spindle formation in prophase; alignment at the equator in metaphase). Closest verified describe-events item scored 50%. Mitosis is familiar from earlier years, so placed slightly above that. The cloning-steps item is a less analogous match and is not used."
+  },
+  {
+   "id": "bio12a1-cc-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of tubulin as the spindle protein. Actin is a tempting cytoskeletal distractor, and Year 11 students may not have studied the protein in detail. Keratin and collagen are easy to reject. No comparable verified item."
+  },
+  {
+   "id": "bio12a1-cc-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the mitotic index definition (cells in mitosis over total cells). The inverted ratio in option B and the interphase-over-mitosis ratio in option C are formula-like and plausible for students who have not learnt the term well. No comparable verified item."
+  }
+ ]
+}

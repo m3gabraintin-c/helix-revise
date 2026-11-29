@@ -1,0 +1,112 @@
+{
+ "batch": "difficulty/batches/specialist/r3-013.json",
+ "disputes": [
+  {
+   "id": "specialist-8-3-19",
+   "a": {
+    "id": "specialist-8-3-19",
+    "p": 75,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2023-e2-6a"
+    ],
+    "basis": "One-mark CI from s and n with rounding; the same skill scored 80% in the 2023 written paper."
+   },
+   "b": {
+    "id": "specialist-8-3-19",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2023-e2-6a"
+    ],
+    "basis": "One-mark sample-based 95% interval with s/sqrt(50); the population-sd slip scores 50% in the verified 2017 item."
+   }
+  },
+  {
+   "id": "specialist-8-4-8",
+   "a": {
+    "id": "specialist-8-4-8",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-6ei"
+    ],
+    "basis": "Upper-tail p-value from z = 1.5; cdf-versus-tail confusion gives 0.9332."
+   },
+   "b": {
+    "id": "specialist-8-4-8",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-6ei"
+    ],
+    "basis": "Upper-tail p-value for z = 1.5 is 0.0668 from the normal CDF; 0.1336 is the two-tailed trap."
+   }
+  },
+  {
+   "id": "specialist-8-4-12",
+   "a": {
+    "id": "specialist-8-4-12",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-6f"
+    ],
+    "basis": "Recall of the 5% upper-tail critical z of 1.645; 1.96 is the two-tailed trap."
+   },
+   "b": {
+    "id": "specialist-8-4-12",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-6f"
+    ],
+    "basis": "Upper critical value for 5% is 1.645; 1.96 is the two-tailed trap."
+   }
+  },
+  {
+   "id": "specialist-challenge-2",
+   "a": {
+    "id": "specialist-challenge-2",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-2",
+     "specialist-2017-e2-2dii"
+    ],
+    "basis": "Trig definite integral needing reduction; integration items scored 48% and 30%."
+   },
+   "b": {
+    "id": "specialist-challenge-2",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-5"
+    ],
+    "basis": "Standard reduction of sin^3 via substitution to 2/3; routine integration with a CAS-checkable answer."
+   }
+  },
+  {
+   "id": "specialist-challenge-8",
+   "a": {
+    "id": "specialist-challenge-8",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-2",
+     "specialist-2017-e2-2dii"
+    ],
+    "basis": "Integral of tan^2 needs the sec^2 identity and sign care; integration items scored 48% and 30%."
+   },
+   "b": {
+    "id": "specialist-challenge-8",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2020-e1-7b"
+    ],
+    "basis": "Use tan^2 = sec^2 - 1 to get 1 - pi/4; forgetting the identity leads students astray."
+   }
+  }
+ ]
+}

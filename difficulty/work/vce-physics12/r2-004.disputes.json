@@ -1,0 +1,225 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-004.json",
+ "disputes": [
+  {
+   "id": "physics12a1-em-10",
+   "a": {
+    "id": "physics12a1-em-10",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q19",
+     "physics-2022-e1-Q17a"
+    ],
+    "basis": "Needs a nm-to-m conversion and c/f, where the wavelength-to-frequency MCQ scored 70% and the multi-step item 42%."
+   },
+   "b": {
+    "id": "physics12a1-em-10",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q19"
+    ],
+    "basis": "Frequency from wavelength with a nanometre conversion; the 10^6 and 10^2 distractors catch prefix errors."
+   }
+  },
+  {
+   "id": "physics12a1-em-21",
+   "a": {
+    "id": "physics12a1-em-21",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q14"
+    ],
+    "basis": "Needs a micrometre conversion and band boundaries, with a wrong-region slip common."
+   },
+   "b": {
+    "id": "physics12a1-em-21",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q19",
+     "physics-2020-e1-Q5b"
+    ],
+    "basis": "Identify 10 micrometres as infrared, which needs a unit conversion and band recall."
+   }
+  },
+  {
+   "id": "physics12a1-em-24",
+   "a": {
+    "id": "physics12a1-em-24",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q14"
+    ],
+    "basis": "Recognising 10 GHz as microwave needs band boundaries, and 'radio' is a likely slip."
+   },
+   "b": {
+    "id": "physics12a1-em-24",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q19"
+    ],
+    "basis": "Band recognition from 1.0 x 10^10 Hz, which needs the radio/microwave boundary."
+   }
+  },
+  {
+   "id": "physics12a1-em-25",
+   "a": {
+    "id": "physics12a1-em-25",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-mc-Q11",
+     "physics-2023-mc-Q13"
+    ],
+    "basis": "Two shared properties plus one differing property, where the analogous wave-type items scored 77-85% but three marks needs more."
+   },
+   "b": {
+    "id": "physics12a1-em-25",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q11",
+     "physics-2022-mc-Q11"
+    ],
+    "basis": "Two shared properties and one differing property; generic answers are common."
+   }
+  },
+  {
+   "id": "physics12a1-em-26",
+   "a": {
+    "id": "physics12a1-em-26",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q14"
+    ],
+    "basis": "Explaining thermal emission is needed, not just naming an application."
+   },
+   "b": {
+    "id": "physics12a1-em-26",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q11",
+     "physics-2021-mc-Q14"
+    ],
+    "basis": "Infrared emission by warm objects and one application; short recall."
+   }
+  },
+  {
+   "id": "physics12a1-em-34",
+   "a": {
+    "id": "physics12a1-em-34",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q17a",
+     "physics-2023-mc-Q19"
+    ],
+    "basis": "Two GHz and MHz wavelength calculations, and the analogous multi-step item scored 42%."
+   },
+   "b": {
+    "id": "physics12a1-em-34",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q12c",
+     "physics-2020-e1-Q17b"
+    ],
+    "basis": "Two wavelength calculations with GHz and MHz prefixes."
+   }
+  },
+  {
+   "id": "physics12a1-ref-2",
+   "a": {
+    "id": "physics12a1-ref-2",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q12a",
+     "physics-2023-e1-Q12a"
+    ],
+    "basis": "A one-step n = c/v rearrangement, where the 2.25 distractor catches the inverted ratio."
+   },
+   "b": {
+    "id": "physics12a1-ref-2",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q12a"
+    ],
+    "basis": "n = c/v with one rearrangement and a clean speed value."
+   }
+  },
+  {
+   "id": "physics12a1-ref-10",
+   "a": {
+    "id": "physics12a1-ref-10",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q12d"
+    ],
+    "basis": "Frequency is unchanged across a boundary, a misconception that frequency changes, and the analogous refractive-index item scored 45%."
+   },
+   "b": {
+    "id": "physics12a1-ref-10",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q19",
+     "physics-2023-mc-Q12"
+    ],
+    "basis": "Frequency is unchanged on refraction; speed and wavelength changes are the common confusions."
+   }
+  },
+  {
+   "id": "physics12a1-ref-20",
+   "a": {
+    "id": "physics12a1-ref-20",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q12a"
+    ],
+    "basis": "Normal incidence gives no deviation but a lower speed, and 'no change in speed' is a common error."
+   },
+   "b": {
+    "id": "physics12a1-ref-20",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q12"
+    ],
+    "basis": "Normal incidence gives no change in direction but a change in speed; the no-speed-change distractor is the trap."
+   }
+  },
+  {
+   "id": "physics12a1-ref-21",
+   "a": {
+    "id": "physics12a1-ref-21",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q12b",
+     "physics-2023-e1-Q12b"
+    ],
+    "basis": "The critical angle from n1/n2 needs care, and the 41.8 and 48.8 distractors are other critical angles."
+   },
+   "b": {
+    "id": "physics12a1-ref-21",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q12b"
+    ],
+    "basis": "Critical angle from glass to water via inverse sine of 1.33/1.50."
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "patches": {
+  "specialist-2019-mc-7": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "specialist-2019-mc-8": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "specialist-2019-mc-9": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "specialist-2019-mc-10": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "specialist-2019-mc-11": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "specialist-2019-mc-12": {
+   "verified": false,
+   "verified_by": "haiku",
+   "verify_note": "Report row 12 shows 62% chose A, but the report comment says option A is incorrect (its equations give no valid solution for m, n, p). The 62% is the wrong-option share, so pct_correct 62 does not match the keyed answer."
+  },
+  "specialist-2019-mc-13": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "specialist-2019-mc-14": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "specialist-2019-mc-15": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "specialist-2019-mc-16": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2019-mc-17": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "specialist-2019-mc-18": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "specialist-2019-mc-19": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "specialist-2019-mc-20": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  }
+ }
+}

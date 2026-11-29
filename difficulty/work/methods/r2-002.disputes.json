@@ -1,0 +1,69 @@
+{
+ "batch": "difficulty/batches/methods/r2-002.json",
+ "disputes": [
+  {
+   "id": "methods-3-1-6",
+   "a": {
+    "id": "methods-3-1-6",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q15"
+    ],
+    "basis": "Maximal domain of a reciprocal quadratic excludes two points; standard set notation."
+   },
+   "b": {
+    "id": "methods-3-1-6",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q15"
+    ],
+    "basis": "Maximal domain of a reciprocal of a quadratic excludes two points; set notation needed."
+   }
+  },
+  {
+   "id": "methods-3-1-21",
+   "a": {
+    "id": "methods-3-1-21",
+    "p": 76,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q1"
+    ],
+    "basis": "Self-composition of a linear function; common error of adding rather than composing."
+   },
+   "b": {
+    "id": "methods-3-1-21",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q4"
+    ],
+    "basis": "Self-composition of a linear function; expansion gives 9x-8 and the distractor 9x-4 is a common slip."
+   }
+  },
+  {
+   "id": "methods-3-2-3",
+   "a": {
+    "id": "methods-3-2-3",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q7",
+     "methods-2024-mc-q6"
+    ],
+    "basis": "Inverse of a log with a scale factor; the 1/2 inside the exponential is the trap."
+   },
+   "b": {
+    "id": "methods-3-2-3",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q6"
+    ],
+    "basis": "Inverse of a log of a scaled argument; exponentiation and division by two both needed."
+   }
+  }
+ ]
+}

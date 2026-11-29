@@ -1,0 +1,1179 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-004.json",
+ "items": [
+  {
+   "id": "methods12a3-pc-37",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repeated-letter arrangement (6!/(2!2!)) with no verified counting analogue in the pack; 720 and 360 are common errors.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-pc-38",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Restricted-position permutation needing two steps with a written answer; no verified counting analogue in the pack.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-pc-c1",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Selecting a committee from a mixed group with an at-least condition; the cited selection-from-a-group MCQ is at similar demand.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Tie-break. Both judges agree on a one-step average-rate calculation with a sign-free distractor set. Judge B's 82 leaned on the 78 item (2017-mc-q9), which solves for an endpoint and is harder than a direct substitution. The cited 80 percent items (2019-mc-q3, 2021-mc-q13) are the closer analogues, so 80. Units 1&2 Year 11 cohort, medium cap applies.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-rc-2",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Average velocity from a displacement polynomial: two evaluations and a division, on the same average-rate skill as the cited items.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Tie-break. Judge B (78) overstates: the 'minutes per litre' distractor is an inverted quotient that catches students who have not connected rate with 'per'. Judge A (60) overstates the difficulty since the other distractors are obviously not rates. Midpoint-leaning 70. Evidence is same area (average rate) with no close units item, so medium.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-rc-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Tie-break. Two-point gradient with the sign trap (distractors -30 from skipping the division, 30 and 3 from sign and division errors). Judge A's 62 under-weights a two-step calculation that most Year 11 students can do; Judge B's 75 ignores that the sign is a known error. 70 is the midpoint; the cited 80 percent average-rate item is a slightly easier analogue.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-rc-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Secant gradient for x squared with symbolic h needs expansion and cancelling h, harder than the numeric average-rate items.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-6",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2022-e2-2f",
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Three-mark average rate for a cubic plus a geometric interpretation; the cited written average-rate item is a close analogue.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-7",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Two average rates from a quadratic model plus a comment; multi-part with an interpretation step.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-8",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f",
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Two average cooling rates with sign and interpretation; the cited written average-rate item is the closest analogue.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-9",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9",
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Average rate of a quadratic over an interval: direct evaluation and division, with a sign trap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-10",
+   "p": 87,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Average speed from distance over time is a single division, far simpler than the cited average-rate items.",
+   "judges": {
+    "a": [
+     86,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-11",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Instantaneous rate of x squared at a point; the cited derivative-at-a-point written item is a close analogue.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-12",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Tie-break. Judge A is better grounded: methods-2022-mc-q17 (39 percent, examiner note says the average versus instantaneous rate reasoning was misjudged) is the closest verified evidence on the same average-versus-instantaneous concept. Judge B's 78 has no statistic (low confidence, evidence []) and ignores that distractor C is the average rate itself. Set to 66, medium, slightly above Judge A because the item is a recognition of a stated definition rather than a deduction.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-rc-13",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Tie-break. Judge B's citation (2022-e2-4bi, derivative then substitute, 90 percent) is the closer skill match; Judge A's 55 is anchored to a harder exponential-gradient MCQ (73 percent). Three traps (21 is displacement, 7 is average velocity, 9 is a common slip) hold this below the simple derivative-and-substitute rate. Set between the two judges, 66, medium.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-rc-14",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Tangent gradient of x cubed at x = 2 needs the power rule or first principles; distractors 8 and 6 catch common errors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Average rate of a cubic from 0 to 2: direct evaluation and division.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Average rate of a linear function over a wide interval; the gradient answer is quick but the arithmetic is error-prone.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-17",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2",
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Negative rate read as decreasing; the cited sign-of-derivative interval item is the closest analogue.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-18",
+   "p": 44,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Secant gradient for x cubed with symbolic h; expanding (1 + h) cubed is the main hurdle.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9"
+   ],
+   "basis": "Tie-break. Judge B is better grounded: methods-2017-mc-q9 (78 percent) is a close analogue, a reverse average-rate problem with the endpoint unknown. Judge A's main citation (2022-mc-q17, 39 percent) tests function-type deduction, a different skill, so Judge A's 52 is too low. Reverse linear algebra here is two steps with several distractors, so 70 rather than 78.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-rc-20",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Tie-break. The gradient of a linear rule is read directly from the formula, one step, with the sign trap and a distractor (400) that picks up the intercept. Judge B's 75 is closer than Judge A's 62, which over-weights the sign trap given the direct reading. Set to 74, medium.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-rc-21",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2g",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Instantaneous velocity from a cubic displacement needs differentiation then evaluation, with a sign trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-22",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Average velocity over a closed flight is zero; a conceptual idea with no verified statistic in the pack.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-23",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Average rate of a linear function equals its gradient m, a conceptual result on the same average-rate skill.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-24",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Average rate of change of 1/x is the hyperbola-type analogue, with fraction arithmetic and a sign trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-25",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9",
+    "methods-2022-e2-2f",
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Two-mark average rate of a quadratic: evaluation and division.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-26",
+   "p": 51,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark secant gradient and limit for t squared; expansion and cancellation come before the limit.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-27",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f",
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Average speeds over unequal intervals with a weighting explanation; the explanation part is the harder step.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-28",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-2f",
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Four-mark question combining an average rate, a first-principles limit and a stationary point; many steps.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-29",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f",
+    "methods-2017-mc-q9"
+   ],
+   "basis": "Tie-break. Judge A's 70 is closer than Judge B's 85. methods-2022-e2-2f is the same skill and format (average rate of population between two times, 2 marks, 45 percent of marks), but the demand is higher in a multi-part model context, and its examiner note flags mixing average rate with average value. The rc-29 item has given numbers and only a subtraction and a division, so 72 rather than 70, medium.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-rc-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-2f",
+    "methods-2022-e2-2g"
+   ],
+   "basis": "Four-mark average and instantaneous velocity for a cubic plus an explanation; multi-step.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-31",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written explanation of average versus instantaneous rate with graph interpretation; no verified statistic matches it.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-32",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Average rate of a quadratic cost plus an instantaneous rate from a given derivative; two linked parts.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-33",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Tie-break. One-mark average growth from two points is a single subtraction and division, with the wrong-interval trap (using 8 or 2 as the time span). Judge B's 90 is slightly high given the trap; Judge A's 75 under-weights a one-step item. The cited 80 percent average-rate item (2019-mc-q3) is the closest analogue; set to 80, medium.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-rc-34",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9",
+    "methods-2022-e2-1c",
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Four-mark: average rate of a quadratic, then solve a derivative equal to it; the cited endpoint item is the closest analogue.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-35",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9",
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Average rate of 2x squared minus x over [1, 3]: direct evaluation and division.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-rc-36",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Tie-break. Three marks requiring expansion of 3(1+h)^2 - 2(1+h), cancellation of h, and a limit. The pack has no verified first-principles item, so the evidence is only the same family (average rate of change, written, 45 percent). Judge A's 40 is slightly low and its 'low' rating is defensible but the average-rate family counts as the same skill type, so medium. Judge B's 55 is slightly high for a multi-step expansion with a limit. Set to 48.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-rc-37",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2022-e2-2f",
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Three-mark average velocities for a rocket height model with a comparison; multi-step with interpretation.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-rc-c1",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9",
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Average rate of x squared minus 3x over [1, 4]; the negative value at x = 1 is the main trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-1",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising the first-principles limit definition; conceptual with no verified statistic in the pack.",
+   "judges": {
+    "a": [
+     78,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-2",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simplifying the difference quotient for x squared; algebra on the same derivative skill as the cited item.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-3",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Expanding (x + h) cubed inside the difference quotient; the cubic expansion is a common error point.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Limit of [(2 + h) squared minus 4]/h needs expansion and cancellation before h tends to 0.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising |x| as non-differentiable at a corner; the cited differentiability item is harder at 35 percent.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-6",
+   "p": 51,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark first-principles derivative of x squared plus 3x: expansion and limit with a clear method.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-7",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark first-principles evaluation at x = 3 for 2x squared minus x; several expansion terms.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-8",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Show-that proof with a full cubic expansion over several lines; the hardest first-principles item here.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Difference quotient for f(x) = x is 1; a short simplification with no verified statistic in the pack.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-10",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Derivative of a constant is zero from first principles; a standard fact with no verified statistic.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-11",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Difference quotient for 3x squared needs the square expanded and the 3h term kept.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-12",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break. Conceptual meaning of h as the horizontal distance between the two secant points. The correct option is stated explicitly and the distractors (tangent gradient, f(x), vertical change) are recognisable as wrong. No verified statistic tests this recognition, so low. Set between the judges (65 and 80), leaning to Judge B because the wording is direct.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a3-fp-13",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Limit at x = -1 for x squared: short expansion, but the sign is error-prone.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-14",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining why 0/0 must be simplified first; conceptual with no verified statistic.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-15",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tangent gradient for 2x squared at x = 3 from first principles: a coefficient and an expansion step.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reading a limit as a tangent gradient at a point; conceptual with no verified statistic.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-17",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Horizontal tangent from derivative 2x - 4; the cited tangent-slope MCQ is the closest analogue.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-18",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Jump discontinuity implies non-differentiability; the cited piecewise differentiability item is the analogue.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a3-fp-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Derivative of a linear function from first principles equals its slope; no verified statistic in the pack.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

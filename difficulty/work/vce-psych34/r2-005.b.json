@@ -1,0 +1,73 @@
+{
+  "items": [
+    {
+      "id": "vce-psych34-challenge-4",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q16",
+        "psychology-2022-e2-1c"
+      ],
+      "basis": "Dissociating amygdala (fear) from hippocampus (explicit memory) in a novel scenario with plausible mixed-up distractors; a 2022 brain-structure MCQ scored 28%."
+    },
+    {
+      "id": "vce-psych34-challenge-5",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q25",
+        "psychology-2020-e2-5c"
+      ],
+      "basis": "Two-part affective versus cognitive comparison of sleep loss, but the 1-mark allocation keeps it brief; the related 4-mark item averaged about 43%."
+    },
+    {
+      "id": "vce-psych34-challenge-6",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-e2-7c"
+      ],
+      "basis": "Neuromodulator characteristic recall; the distractors are clearly wrong, but a 2-mark neuromodulator item averaged 45%."
+    },
+    {
+      "id": "vce-psych34-challenge-7",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q19",
+        "psychology-2021-e2-3e"
+      ],
+      "basis": "Naming a convenience sample and its limitation; distractors are easy to reject, but sampling-type MCQs have scored low (28%)."
+    },
+    {
+      "id": "vce-psych34-challenge-8",
+      "p": 72,
+      "confidence": "high",
+      "evidence": [
+        "psychology-2024-e2-5bi",
+        "psychology-2024-e2-5bii"
+      ],
+      "basis": "Stressor versus stress and transactional appraisal, with 1-mark primary and secondary appraisal items averaging about 80-90%."
+    },
+    {
+      "id": "vce-psych34-challenge-9",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q9",
+        "psychology-2023-e2-8e"
+      ],
+      "basis": "Recognising beneficence among four ethical principles; ethics-guideline MCQs score well but ethics integrity items scored low (20%)."
+    },
+    {
+      "id": "vce-psych34-challenge-10",
+      "p": 40,
+      "confidence": "high",
+      "evidence": [
+        "psychology-2024-mc-q17",
+        "psychology-2023-mc-q21"
+      ],
+      "basis": "Applying zeitgebers to shift-work sleep requires choosing the correct light timing; a closely matched 2024 shift-work zeitgeber MCQ scored 19%."
+    }
+  ]
+}

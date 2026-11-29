@@ -1,0 +1,166 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "g22-sq-7",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "written",
+   "prompt": "Explain why a transect is better than random sampling to investigate the effect of shade on plants. (2 marks)",
+   "model_answer": "A transect samples along a line from sunny to shady areas; so changes in distribution can be linked to the change in light / the gradient, whereas random sampling would not show a pattern with distance from the shade.",
+   "marks": 2
+  },
+  {
+   "id": "g22-sq-8",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "written",
+   "prompt": "Give two abiotic factors that could be measured alongside quadrat counts and name a piece of equipment for one. (3 marks)",
+   "model_answer": "Any two abiotic factors with equipment for one: light intensity (light meter); soil pH (pH probe / indicator); soil moisture (moisture meter); temperature (thermometer).",
+   "marks": 3
+  },
+  {
+   "id": "cpt-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "mcq",
+   "prompt": "Bags of fresh grass clippings are kept at different temperatures. How can rate of decay be measured?",
+   "options": [
+    "Measure the loss in mass over time",
+    "Count the bags",
+    "Measure the colour of the bag",
+    "Measure the light intensity"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpt-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "mcq",
+   "prompt": "Why does decay slow at very high temperatures?",
+   "options": [
+    "Decomposers' enzymes denature",
+    "There is more oxygen",
+    "Water is added",
+    "The grass grows"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpt-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "written",
+   "prompt": "State two variables that must be controlled.",
+   "model_answer": "Starting mass of grass; type/freshness of grass; moisture/water content; oxygen availability (bag type); time period.",
+   "marks": 1
+  },
+  {
+   "id": "g22-td-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "mcq",
+   "prompt": "Slightly alkaline milk containing universal indicator is purple. Which colour change shows that microorganisms are making acid as they decay the milk?",
+   "options": [
+    "No change",
+    "Clear to green",
+    "Purple to yellow",
+    "Yellow to purple"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g22-td-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "mcq",
+   "prompt": "At 0 °C decay is very slow because:",
+   "options": [
+    "There is too much oxygen",
+    "The food is dry",
+    "Decomposers' enzymes work very slowly at low temperature",
+    "Decomposers are denatured"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g22-td-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "mcq",
+   "prompt": "What is the optimum temperature for decay likely to be?",
+   "options": [
+    "Below −10 °C",
+    "0 °C",
+    "Around 30–40 °C",
+    "100 °C"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g22-td-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "mcq",
+   "prompt": "Which variable must be kept the same when comparing decay at different temperatures?",
+   "options": [
+    "The temperature",
+    "The time of day only",
+    "The volume and type of milk",
+    "The colour of the tubes only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g22-td-5",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "mcq",
+   "prompt": "A student's results show decay is fastest at 35 °C and nearly zero at 70 °C. The best explanation for 70 °C is:",
+   "options": [
+    "Oxygen runs out",
+    "Water evaporates only",
+    "Enzymes in decomposers are denatured and the microorganisms die",
+    "Enzymes are too cold to work"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g22-td-6",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "written",
+   "prompt": "Describe a method to investigate the effect of temperature on the decay of milk. (4 marks)",
+   "model_answer": "Put equal volumes of milk (and same amount of indicator, e.g. universal indicator with a little alkali) in several test tubes; add the same amount of lipase / decomposer culture or microorganisms to each; place tubes in water baths at different temperatures (e.g. 10, 20, 30, 40, 50 °C); time how long the indicator takes to change colour (to show acidity); repeat for reliability.",
+   "marks": 4
+  },
+  {
+   "id": "g22-td-7",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "written",
+   "prompt": "Explain why rate of decay can be calculated as 1000 ÷ time taken for colour change. (2 marks)",
+   "model_answer": "Rate is proportional to 1 ÷ time because a shorter time means faster decay; multiplying by 1000 gives convenient whole numbers / allows rates at different temperatures to be compared.",
+   "marks": 2
+  },
+  {
+   "id": "g22-td-8",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "written",
+   "prompt": "Explain why gardeners use compost heaps in summer rather than leaving rubbish in a freezer to rot. (3 marks)",
+   "model_answer": "Warm summer temperatures are closer to the optimum for decomposers' enzymes, so decay is faster; in a freezer the low temperature makes enzymes work very slowly, so little decay happens; compost heaps also have oxygen and moisture, which decomposers need.",
+   "marks": 3
+  }
+ ]
+}

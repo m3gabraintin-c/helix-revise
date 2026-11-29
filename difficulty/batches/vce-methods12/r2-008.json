@@ -1,0 +1,793 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a2-expm-9",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "The solution of 2^x = 32 is",
+   "options": [
+    "x = 5",
+    "x = 16",
+    "x = 6",
+    "x = 2.5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-10",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "The solution of 3^(x+1) = 81 is",
+   "options": [
+    "x = 4",
+    "x = 3",
+    "x = 26",
+    "x = 80"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-11",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "The solution of 9^x = 27 is",
+   "options": [
+    "x = 3",
+    "x = 2/3",
+    "x = 3/2",
+    "x = 18"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-12",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "The solutions of 4^x − 5 × 2^x + 4 = 0 are",
+   "options": [
+    "x = 1 and x = 4",
+    "x = 0 and x = 4",
+    "x = 2 only",
+    "x = 0 and x = 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-13",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "The exact solution of 3 × 2^x = 20 is",
+   "options": [
+    "x = log₂(20/3)",
+    "x = log₂ 17",
+    "x = log₆ 20",
+    "x = log₃(20/2)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-14",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "A population is modelled by P = 800 × 1.05^t, where t is in years. The population after 3 years is closest to",
+   "options": [
+    "920",
+    "926",
+    "800",
+    "1040"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-15",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "A machine's value is V = 50 000 × 0.9^t dollars after t years. Each year its value",
+   "options": [
+    "falls by $10 000",
+    "falls by $5000",
+    "falls by 10% of its value at the start of that year",
+    "falls by 90%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-16",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "A substance has a half-life of 3 hours. The time for 1 g to decay to 1/16 g is",
+   "options": [
+    "48 hours",
+    "9 hours",
+    "24 hours",
+    "12 hours"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-17",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "The exact solution of e^x = 7 is",
+   "options": [
+    "x = log_{e} 7",
+    "x = 7/e",
+    "x = e^7",
+    "x = log₇ e"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-18",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "The number of real solutions of 2^x = −4 is",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "infinitely many"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-19",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "The solution of 4^x = 1/8 is",
+   "options": [
+    "x = −2",
+    "x = 3/2",
+    "x = −3/2",
+    "x = −1/2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-20",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "A population of 100 insects doubles every 4 days, so P = 100 × 2^(t/4). The population after 10 days is closest to",
+   "options": [
+    "500",
+    "1000",
+    "250",
+    "566"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-21",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "To two decimal places, the solution of 10^x = 350 is",
+   "options": [
+    "x = 35.00",
+    "x = 2.54",
+    "x = 5.86",
+    "x = 3.50"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-22",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "$5000 is invested at 3% p.a. compounded annually. The value after 10 years is closest to",
+   "options": [
+    "$6500.00",
+    "$6900.00",
+    "$6719.58",
+    "$5150.00"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-23",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "At 7% p.a. compound interest, the time for an investment to double is closest to",
+   "options": [
+    "14.29 years",
+    "7.00 years",
+    "1.07 years",
+    "10.24 years"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-24",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "A model has the form y = a × b^x with b > 0 and passes through (0, 3) and (2, 48). The values of a and b are",
+   "options": [
+    "a = 3, b = 4",
+    "a = 3, b = 16",
+    "a = 3, b = 8",
+    "a = 48, b = 4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-25",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "The solutions of e^(2x) − 3e^x + 2 = 0 are",
+   "options": [
+    "x = 1 and x = 2",
+    "x = 0 and x = log_{e} 2",
+    "x = log_{e} 1 and x = log_{e} 3",
+    "x = 0 and x = 2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-26",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "A quantity decays as N = 400e^(−0.2t). The value of N when t = 5 is closest to",
+   "options": [
+    "0",
+    "200",
+    "147.2",
+    "400"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-27",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "Solve 2^(x+1) = 3^x. Give the exact answer and then the value to 2 d.p. (3 marks)",
+   "model_answer": "Take logs: (x + 1) log 2 = x log 3 [1]; x(log 3 − log 2) = log 2, so x = log 2 / (log 3 − log 2) [1]; x ≈ 1.71 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-expm-28",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "The concentration of a drug in the blood is C = 80 × 0.8^t mg/L, where t is in hours. (a) Find C after 3 hours. (b) Find when C first falls below 10 mg/L, to 2 d.p. (4 marks)",
+   "model_answer": "(a) C = 80 × 0.8³ = 80 × 0.512 [1] = 40.96 mg/L [1]; (b) solve 0.8^t = 10/80 = 1/8 [1]; t = log(1/8) / log 0.8 ≈ 9.32 hours [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-expm-29",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "Solve 25^x − 6 × 5^x + 5 = 0. (3 marks)",
+   "model_answer": "Let u = 5^x: u² − 6u + 5 = 0 [1]; (u − 1)(u − 5) = 0, so u = 1 or u = 5 (both positive) [1]; 5^x = 1 gives x = 0 and 5^x = 5 gives x = 1 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-expm-30",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "An exponential model has the form y = a × b^x. Its graph passes through (0, 5) and (3, 40). (a) Find a and b. (b) Find y when x = 5. (3 marks)",
+   "model_answer": "(a) y-intercept gives a = 5 [1]; 5b³ = 40, so b³ = 8 and b = 2 [1]; (b) y = 5 × 2⁵ = 160 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-expm-31",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "The population of a town is P = 12 000 × 1.06^t, where t is the number of years from now. Find, to 1 d.p., how many years it takes for the population to reach 20 000. (3 marks)",
+   "model_answer": "Solve 12 000 × 1.06^t = 20 000 [1]; 1.06^t = 5/3 [1]; t = log(5/3) / log 1.06 ≈ 8.8 years [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-expm-32",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "A 240 g sample of a radioactive isotope has half-life 8 days, so m = 240 × (1/2)^(t/8). (a) Find the mass after 20 days, to 1 d.p. (b) Find the time for the mass to fall to 15 g. (4 marks)",
+   "model_answer": "(a) m = 240 × (1/2)^2.5 [1] ≈ 42.4 g [1]; (b) 15/240 = 1/16 = (1/2)⁴ [1]; t/8 = 4, so t = 32 days [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-expm-33",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "Solve 2e^(3x) = 10, giving the exact value and then the value to 3 d.p. (2 marks)",
+   "model_answer": "e^(3x) = 5, so 3x = log_{e} 5 and x = (log_{e} 5)/3 [1]; x ≈ 0.536 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-expm-34",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "$3000 is invested at 6% p.a. Compare the value after 2 years if interest is (a) compounded annually, and (b) compounded monthly at 0.5% per month. (3 marks)",
+   "model_answer": "(a) 3000 × 1.06² = $3370.80 [1]; (b) 24 months: 3000 × 1.005²⁴ [1] ≈ $3381.48, which is about $10.68 more than annual compounding [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-expm-35",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "Solve 3 × 3^(2x) − 28 × 3^x + 9 = 0. (4 marks)",
+   "model_answer": "Let u = 3^x: 3u² − 28u + 9 = 0 [1]; (3u − 1)(u − 9) = 0 [1]; u = 1/3 or u = 9, both positive [1]; so x = −1 or x = 2 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-expm-36",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "A bacterial colony grows according to N = N₀e^(kt), where t is in hours, and doubles in size every 3 hours. (a) Find the exact value of k. (b) By what factor does the colony grow in 9 hours? (3 marks)",
+   "model_answer": "(a) e^(3k) = 2 [1], so k = (log_{e} 2)/3 ≈ 0.231 [1]; (b) 9 hours is three doublings, so the factor is 2³ = 8 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-expm-37",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "mcq",
+   "prompt": "A town of 15 000 people grows at 4% p.a., so P = 15 000 × 1.04^t. After 8 years the population is closest to",
+   "options": [
+    "20 500",
+    "19 800",
+    "15 600",
+    "22 800"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expm-38",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "The temperature of a cup of coffee, in °C, is T = 20 + 70e^(−0.1t), where t is in minutes. Find the initial temperature, and the time taken to cool to 40 °C, correct to one decimal place. (3 marks)",
+   "model_answer": "At t = 0, T = 20 + 70 = 90 °C [1]. 70e^(−0.1t) = 20 so e^(−0.1t) = 2/7 [1]. t = 10 log_{e}(3.5) ≈ 12.5 minutes [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-ee-c1",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential equations and modelling",
+   "type": "written",
+   "prompt": "A town's population is P = 1200 × 1.05ᵗ, where t is in years. After how many whole years does the population first double?",
+   "model_answer": "15 years",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-1",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of cos(5π/6) is",
+   "options": [
+    "−1/2",
+    "√3/2",
+    "1/2",
+    "−√3/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-2",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "7π/9 radians, expressed in degrees, is",
+   "options": [
+    "135°",
+    "150°",
+    "140°",
+    "105°"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-3",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of tan(7π/6) is",
+   "options": [
+    "−√3",
+    "−√3/3",
+    "√3/3",
+    "√3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-4",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "If sin θ = 3/5 and π/2 < θ < π, then tan θ equals",
+   "options": [
+    "−3/4",
+    "3/4",
+    "−4/3",
+    "4/3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-5",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "A sector of a circle of radius 6 cm has angle 2π/3 at the centre. The arc length is",
+   "options": [
+    "4π cm",
+    "12π cm",
+    "2π cm",
+    "8π cm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-6",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "Without a calculator, find the exact values of sin(11π/6), cos(11π/6) and tan(11π/6). (3 marks)",
+   "model_answer": "11π/6 is in quadrant 4 with reference angle π/6; sin = −1/2; cos = √3/2; tan = (−1/2)/(√3/2) = −1/√3 = −√3/3.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-uc-7",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "Given cos θ = −5/13 and π < θ < 3π/2, find sin θ and tan θ. (3 marks)",
+   "model_answer": "Quadrant 3 so sin θ < 0; sin²θ = 1 − 25/169 = 144/169, sin θ = −12/13; tan θ = sin θ / cos θ = (−12/13)/(−5/13) = 12/5.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-uc-8",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "Let sin(π/5) = a. Using symmetry of the unit circle, write sin(6π/5), sin(4π/5) and cos(3π/10) in terms of a. (3 marks)",
+   "model_answer": "sin(6π/5) = sin(π + π/5) = −sin(π/5) = −a; sin(4π/5) = sin(π − π/5) = a; cos(3π/10) = cos(π/2 − π/5) = sin(π/5) = a.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-uc-9",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of sin(π/3) is",
+   "options": [
+    "√3/2",
+    "1/2",
+    "√2/2",
+    "1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-10",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "150° expressed in radians is",
+   "options": [
+    "2π/3",
+    "5π/6",
+    "3π/4",
+    "5π/3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-11",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of sin(3π/2) is",
+   "options": [
+    "1",
+    "0",
+    "−1",
+    "undefined"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-12",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The value of tan(π/2) is",
+   "options": [
+    "0",
+    "1",
+    "−1",
+    "undefined"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-13",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of sin(−π/4) is",
+   "options": [
+    "−√2/2",
+    "√2/2",
+    "−1/2",
+    "1/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-14",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of cos(4π/3) is",
+   "options": [
+    "−√3/2",
+    "−1/2",
+    "1/2",
+    "√3/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-15",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "In which quadrant is cos θ < 0 and tan θ > 0?",
+   "options": [
+    "Quadrant 1",
+    "Quadrant 2",
+    "Quadrant 3",
+    "Quadrant 4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-16",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "225° expressed in radians is",
+   "options": [
+    "3π/4",
+    "7π/6",
+    "4π/3",
+    "5π/4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-17",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of tan(3π/4) is",
+   "options": [
+    "−1",
+    "1",
+    "−√3",
+    "√3/3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-18",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "If cos θ = 12/13 and 3π/2 < θ < 2π, then sin θ equals",
+   "options": [
+    "5/13",
+    "−5/13",
+    "−12/5",
+    "5/12"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-19",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of sin(2π/3) is",
+   "options": [
+    "−√3/2",
+    "1/2",
+    "√3/2",
+    "−1/2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-20",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of sin(−5π/6) is",
+   "options": [
+    "1/2",
+    "−1/2",
+    "−√3/2",
+    "√3/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-21",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "For 0 ≤ θ < 2π, the solutions of sin θ = −1/2 are",
+   "options": [
+    "π/6 and 5π/6",
+    "2π/3 and 4π/3",
+    "7π/6 and 11π/6",
+    "5π/6 and 7π/6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-22",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of cos(π/4) sin(π/6) is",
+   "options": [
+    "√2/2",
+    "√3/4",
+    "1/4",
+    "√2/4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-23",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "Approximately how many degrees is one radian?",
+   "options": [
+    "57.3°",
+    "180°",
+    "3.14°",
+    "90°"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-24",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "A circular arc of length 10 cm lies on a circle of radius 5 cm. The angle it subtends at the centre is",
+   "options": [
+    "50 radians",
+    "2 radians",
+    "1/2 radian",
+    "2π radians"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-25",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "If cos θ = a, then cos(π + θ) equals",
+   "options": [
+    "a",
+    "1 − a",
+    "−a",
+    "−1/a"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-26",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "Convert 210° to radians and 5π/12 to degrees. (2 marks)",
+   "model_answer": "210° × π/180 = 7π/6 [1]. 5π/12 × 180/π = 75° [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-uc-27",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "Find all values of θ in [0, 2π] for which cos θ = −√2/2. (2 marks)",
+   "model_answer": "cos is negative in quadrants 2 and 3, reference angle π/4 [1]. θ = 3π/4 and θ = 5π/4 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-uc-28",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "Given tan θ = −5/12 and π/2 < θ < π, find sin θ and cos θ. (2 marks)",
+   "model_answer": "Quadrant 2: sin > 0, cos < 0; the hypotenuse is √(25 + 144) = 13, so sin θ = 5/13 [1]; cos θ = −12/13 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-uc-29",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "A sector has radius 8 cm and angle 3π/4 at the centre. Find the exact arc length and area of the sector. (2 marks)",
+   "model_answer": "Arc length = rθ = 8 × 3π/4 = 6π cm [1]. Area = ½r²θ = ½ × 64 × 3π/4 = 24π cm² [1].",
+   "marks": 2
+  }
+ ]
+}

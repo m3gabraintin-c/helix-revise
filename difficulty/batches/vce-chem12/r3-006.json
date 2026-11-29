@@ -1,0 +1,781 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a2-rm-2",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "In a mass spectrometer, what is actually detected and used to produce the mass spectrum?",
+   "options": [
+    "Neutral atoms, separated according to their mass",
+    "Positively charged ions, separated according to their mass-to-charge ratio",
+    "Electrons removed from the sample, separated according to their energy",
+    "Negatively charged ions, separated according to their size"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-3",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Relative isotopic mass and relative atomic mass are both measured on a scale relative to:",
+   "options": [
+    "one-twelfth of the mass of an atom of carbon-12",
+    "the mass of one hydrogen-1 atom",
+    "the mass of one proton",
+    "one-sixteenth of the mass of an atom of oxygen-16"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-4",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Gallium consists of ⁶⁹Ga (60.1%) and ⁷¹Ga (39.9%). Taking the relative isotopic masses as 69 and 71, the relative atomic mass of gallium is closest to:",
+   "options": [
+    "69.4",
+    "69.8",
+    "70.0",
+    "70.2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-5",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Bromine exists as ⁷⁹Br and ⁸¹Br in almost equal amounts. The mass spectrum of Br₂ shows molecular-ion peaks at m/z 158, 160 and 162 in a ratio of about 1 : 2 : 1. The best explanation for the tallest peak at 160 is that:",
+   "options": [
+    "160 is the relative molecular mass of the most abundant isotope of bromine",
+    "the ⁸¹Br–⁸¹Br molecule is the most stable",
+    "a ⁷⁹Br–⁸¹Br molecule can form in two ways (⁷⁹Br first or ⁸¹Br first), so it is twice as likely as either ⁷⁹Br–⁷⁹Br or ⁸¹Br–⁸¹Br",
+    "Br₂⁺ ions with m/z 160 are deflected the least"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-6",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "Magnesium has three naturally occurring isotopes: ²⁴Mg (78.99%), ²⁵Mg (10.00%) and ²⁶Mg (11.01%). Taking the relative isotopic masses as 24, 25 and 26, calculate the relative atomic mass of magnesium to four significant figures. (2 marks)",
+   "model_answer": "Ar = (24 × 78.99 + 25 × 10.00 + 26 × 11.01) ÷ 100; = (1895.76 + 250.0 + 286.26) ÷ 100 = 24.32 (no units, as it is a relative value).",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-rm-7",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "Distinguish between relative isotopic mass and relative atomic mass, and explain why the relative atomic mass of most elements is not a whole number. (3 marks)",
+   "model_answer": "Relative isotopic mass is the mass of one atom of a particular isotope relative to one-twelfth of the mass of a ¹²C atom; relative atomic mass is the weighted mean of the relative isotopic masses of all naturally occurring isotopes of the element, taking their abundances into account; because most elements are a mixture of isotopes, the weighted mean lies between the isotopic masses and is usually not a whole number.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-rm-8",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "The mass spectrum of a metallic element X shows only two peaks: m/z 63 with a relative abundance of 69.2% and m/z 65 with a relative abundance of 30.8%. Calculate the relative atomic mass of X and identify the element. (3 marks)",
+   "model_answer": "Ar = (63 × 69.2 + 65 × 30.8) ÷ 100; = (4359.6 + 2002.0) ÷ 100 = 63.6; X is copper (Ar = 63.5 in the data book), the closest match.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-rm-9",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Lithium has two isotopes, ⁶Li (7.59%) and ⁷Li (92.41%). Taking the relative isotopic masses as 6 and 7, the relative atomic mass of lithium is closest to:",
+   "options": [
+    "6.50",
+    "6.92",
+    "6.08",
+    "7.00"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-10",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Boron consists of ¹⁰B (19.9%) and ¹¹B (80.1%). Taking the relative isotopic masses as 10 and 11, the relative atomic mass of boron is closest to:",
+   "options": [
+    "10.2",
+    "10.5",
+    "10.8",
+    "11.0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-11",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Why does relative atomic mass have no units?",
+   "options": [
+    "It is a ratio of masses, compared with one-twelfth of the mass of a carbon-12 atom",
+    "It is measured in atomic mass units, which are left out by convention",
+    "It is the mass of a single atom, which is too small to have units",
+    "It is an average, and averages of masses have no units"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-12",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Singly charged ³⁵Cl⁺ and ³⁷Cl⁺ ions, travelling at the same speed, pass through the same magnetic field in a mass spectrometer. Which statement is correct?",
+   "options": [
+    "³⁵Cl⁺ is deflected less because it has fewer neutrons",
+    "Both ions are deflected equally because they have the same charge",
+    "³⁵Cl⁺ is not deflected because it is lighter",
+    "³⁷Cl⁺ is deflected less because it has the greater mass"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-13",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "In a mass spectrum, the vertical axis (the height of each peak) shows:",
+   "options": [
+    "the charge on each ion",
+    "the energy of the ions as they hit the detector",
+    "the relative abundance of ions of that m/z value",
+    "the time taken for the ions to reach the detector"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-14",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Antimony has two isotopes, ¹²¹Sb and ¹²³Sb, and a relative atomic mass of 121.76. Taking the relative isotopic masses as 121 and 123, the percentage abundance of ¹²¹Sb is:",
+   "options": [
+    "38%",
+    "50%",
+    "62%",
+    "76%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-15",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Chlorine molecules, Cl₂, are analysed in a mass spectrometer. Considering only ³⁵Cl and ³⁷Cl, how many different molecular-ion peaks appear, and where?",
+   "options": [
+    "Three peaks, at m/z 70, 72 and 74",
+    "Two peaks, at m/z 70 and 74",
+    "Two peaks, at m/z 35 and 37",
+    "Four peaks, at m/z 70, 72, 72 and 74"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-16",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Atoms of ¹²C and ¹⁴C differ in their:",
+   "options": [
+    "number of protons",
+    "number of electrons",
+    "chemical properties",
+    "number of neutrons"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-17",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "The mass spectrum of silicon shows peaks at m/z 28 (92.2%), 29 (4.7%) and 30 (3.1%). The relative atomic mass of silicon is closest to:",
+   "options": [
+    "28.0",
+    "28.5",
+    "28.1",
+    "29.0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-18",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "A sample of an element gives two peaks at m/z 107 (51.8%) and 109 (48.2%). Which element is it?",
+   "options": [
+    "Palladium (Ar = 106.4)",
+    "Silver (Ar = 107.9)",
+    "Cadmium (Ar = 112.4)",
+    "Indium (Ar = 114.8)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-19",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "In a mass spectrometer, a ²⁴Mg atom loses two electrons to form a ²⁴Mg²⁺ ion. At what m/z value does this ion appear?",
+   "options": [
+    "12",
+    "24",
+    "26",
+    "48"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-20",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Taking hydrogen as ¹H only, the molecular-ion peaks for HCl (containing ³⁵Cl and ³⁷Cl) appear at m/z:",
+   "options": [
+    "36 only",
+    "35 and 37",
+    "36 and 37",
+    "36 and 38"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-21",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "The mass spectrum of an element shows peaks at m/z 50 (4%), 52 (84%), 53 (10%) and 54 (2%). Which prediction about its relative atomic mass is best?",
+   "options": [
+    "Exactly 52, the mass of the tallest peak",
+    "Slightly above 52, because the heavier isotopes contribute more to the weighted mean than the lighter one",
+    "Well below 52, because the lightest isotope is at 50",
+    "52.25, the simple mean of the four m/z values"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-22",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Which statement about relative atomic mass is correct?",
+   "options": [
+    "It always lies between the lightest and heaviest relative isotopic masses of the element",
+    "It always equals the mass number of the most abundant isotope",
+    "It is always higher than the mass number of the heaviest isotope",
+    "It is a whole number for any element with more than one isotope"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-23",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "Bromine consists of ⁷⁹Br (50.7%) and ⁸¹Br (49.3%). Taking the relative isotopic masses as 79 and 81, calculate the relative atomic mass of bromine to four significant figures. (2 marks)",
+   "model_answer": "Ar = (79 × 50.7 + 81 × 49.3) ÷ 100 [1]; = (4005.3 + 3993.3) ÷ 100 = 79.99 [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-rm-24",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "Describe the main stages by which a mass spectrometer produces a mass spectrum of an element. (4 marks)",
+   "model_answer": "The sample is vaporised [1]; atoms are ionised (by electron bombardment) to form positive ions [1]; the ions are accelerated and deflected by a magnetic (or electric) field, with lighter ions deflected more than heavier ones of the same charge [1]; a detector records the ions at each m/z value, with peak height giving relative abundance [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-rm-25",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "Potassium can be treated as consisting of two isotopes, ³⁹K and ⁴¹K, and has a relative atomic mass of 39.10. Taking the relative isotopic masses as 39 and 41, calculate the percentage abundance of each isotope. (3 marks)",
+   "model_answer": "Let x be the fraction of ⁴¹K: 39(1 − x) + 41x = 39.10 [1]; 39 + 2x = 39.10, so x = 0.05 [1]; ⁴¹K = 5% and ³⁹K = 95% [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-rm-26",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "State what the horizontal axis of a mass spectrum shows, and state its value for a singly charged ion of ⁶³Cu. (2 marks)",
+   "model_answer": "The horizontal axis shows the mass-to-charge ratio (m/z) of the ions [1]; for a ⁶³Cu⁺ ion, m/z = 63 [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-rm-27",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "Neon has three isotopes: ²⁰Ne (90.5%), ²¹Ne (0.3%) and ²²Ne (9.2%). Taking the relative isotopic masses as 20, 21 and 22, calculate the relative atomic mass of neon to four significant figures. (3 marks)",
+   "model_answer": "Ar = (20 × 90.5 + 21 × 0.3 + 22 × 9.2) ÷ 100 [1]; = (1810 + 6.3 + 202.4) ÷ 100 [1]; = 20.19 [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-rm-28",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "³⁵Cl and ³⁷Cl atoms have different masses but behave almost identically in chemical reactions. Explain both observations. (3 marks)",
+   "model_answer": "Both are isotopes of chlorine with 17 protons and 17 electrons [1]; they differ in neutron number (18 and 20), so their masses differ [1]; chemical properties depend on the electron configuration, which is the same for both [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-rm-29",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Rubidium consists of ⁸⁵Rb (72.2%) and ⁸⁷Rb (27.8%). Taking the relative isotopic masses as 85 and 87, the relative atomic mass of rubidium, to two decimal places, is",
+   "options": [
+    "85.56",
+    "86.00",
+    "86.44",
+    "85.00"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-30",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "The mass spectrum of an element shows a single peak at m/z 31 for singly charged ions. Which conclusion is correct?",
+   "options": [
+    "The element has two isotopes of masses 30 and 32.",
+    "The element has only one naturally occurring isotope.",
+    "The ions each contain 31 protons.",
+    "The sample was not ionised."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-31",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "Element Q has two isotopes, ¹⁸⁴Q and ¹⁸⁶Q, and a relative atomic mass of 185.2. Taking the relative isotopic masses as 184 and 186, calculate the percentage abundance of each isotope. (2 marks)",
+   "model_answer": "Let the abundance of ¹⁸⁴Q be x%: 185.2 = (184x + 186(100 − x)) ÷ 100 [1]; 18 520 = 18 600 − 2x, so x = 40.0, giving ¹⁸⁴Q 40.0% and ¹⁸⁶Q 60.0% [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-rm-32",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "Explain why the sample in a mass spectrometer must be ionised and why the inside of the instrument is kept under a vacuum. (2 marks)",
+   "model_answer": "Only charged particles can be accelerated, deflected by the magnetic field and detected, so the atoms must be ionised [1]; a vacuum prevents the ions colliding with air particles, which would deflect them or neutralise them before they reach the detector [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-chem12-rm-c1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "written",
+   "prompt": "Boron is 19.9% ¹⁰B (isotopic mass 10.0) and 80.1% ¹¹B (isotopic mass 11.0). Calculate the relative atomic mass of boron.",
+   "model_answer": "10.8",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "How many molecules are present in 0.250 mol of carbon dioxide? (NA = 6.02 × 10²³ mol⁻¹)",
+   "options": [
+    "6.02 × 10²³",
+    "1.51 × 10²³",
+    "2.41 × 10²⁴",
+    "4.15 × 10⁻²⁵"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-2",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What is the molar mass of calcium nitrate, Ca(NO₃)₂?",
+   "options": [
+    "102.1 g mol⁻¹",
+    "164.1 g mol⁻¹",
+    "150.1 g mol⁻¹",
+    "204.1 g mol⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-3",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "Which sample contains the greatest total number of atoms?",
+   "options": [
+    "18.0 g of H₂O",
+    "44.0 g of CO₂",
+    "1.0 g of H₂",
+    "16.0 g of CH₄"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-4",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What is the mass of 0.0450 mol of sodium carbonate, Na₂CO₃?",
+   "options": [
+    "4.77 g",
+    "2.36 g",
+    "4.25 × 10⁻⁴ g",
+    "47.7 g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-5",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "How many oxygen atoms are present in 0.10 mol of aluminium sulfate, Al₂(SO₄)₃?",
+   "options": [
+    "6.0 × 10²²",
+    "2.4 × 10²³",
+    "7.2 × 10²³",
+    "1.8 × 10²³"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-6",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "A sports drink contains 9.00 g of glucose, C₆H₁₂O₆. Calculate (a) the amount, in mol, of glucose and (b) the number of glucose molecules. (3 marks)",
+   "model_answer": "M(C₆H₁₂O₆) = 6(12.0) + 12(1.0) + 6(16.0) = 180.0 g mol⁻¹; n = 9.00 ÷ 180.0 = 0.0500 mol; N = 0.0500 × 6.02 × 10²³ = 3.01 × 10²² molecules.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-mol-7",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "A sample of ethanol, C₂H₅OH, contains 1.20 × 10²⁴ hydrogen atoms. Calculate the mass of the ethanol sample. (3 marks)",
+   "model_answer": "n(H) = 1.20 × 10²⁴ ÷ 6.02 × 10²³ = 1.99 mol; each ethanol molecule has 6 H atoms, so n(C₂H₅OH) = 1.99 ÷ 6 = 0.332 mol; M(C₂H₅OH) = 46.0 g mol⁻¹, so m = 0.332 × 46.0 = 15.3 g.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-mol-8",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "Define the mole, and explain why 1 mol of carbon has a mass of 12.0 g while 1 mol of magnesium has a mass of 24.3 g. (2 marks)",
+   "model_answer": "One mole is the amount of substance containing 6.02 × 10²³ (Avogadro's number of) specified particles; both samples contain the same number of atoms, but each magnesium atom on average has about twice the mass of a carbon atom, so the molar mass (numerically equal to Ar in grams) is larger for magnesium.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-mol-9",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What amount, in mol, of carbon dioxide is present in 4.40 g of CO₂?",
+   "options": [
+    "0.0100 mol",
+    "0.100 mol",
+    "10.0 mol",
+    "194 mol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-10",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What is the molar mass of ammonium nitrate, NH₄NO₃?",
+   "options": [
+    "76.0 g mol⁻¹",
+    "66.0 g mol⁻¹",
+    "80.0 g mol⁻¹",
+    "62.0 g mol⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-11",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "How many atoms are present in 0.500 mol of iron? (NA = 6.02 × 10²³ mol⁻¹)",
+   "options": [
+    "1.20 × 10²⁴",
+    "6.02 × 10²³",
+    "3.01 × 10²⁴",
+    "3.01 × 10²³"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-12",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What is the mass of 1.20 × 10²³ molecules of oxygen, O₂? (NA = 6.02 × 10²³ mol⁻¹)",
+   "options": [
+    "6.38 g",
+    "3.19 g",
+    "0.199 g",
+    "3.84 × 10²⁴ g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-13",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "How many hydrogen atoms are present in 0.20 mol of ammonia, NH₃? (NA = 6.02 × 10²³ mol⁻¹)",
+   "options": [
+    "1.2 × 10²³",
+    "3.6 × 10²³",
+    "4.8 × 10²³",
+    "6.0 × 10²²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-14",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "Which sample has the greatest mass?",
+   "options": [
+    "1.0 mol of H₂O",
+    "2.0 mol of CH₄",
+    "0.50 mol of Fe₂O₃",
+    "0.25 mol of CaCO₃"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-15",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What amount of chlorine atoms is present in 0.30 mol of magnesium chloride, MgCl₂?",
+   "options": [
+    "0.30 mol",
+    "0.90 mol",
+    "0.15 mol",
+    "0.60 mol"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-16",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What is the molar mass of hydrated copper(II) sulfate, CuSO₄·5H₂O?",
+   "options": [
+    "249.6 g mol⁻¹",
+    "159.6 g mol⁻¹",
+    "177.6 g mol⁻¹",
+    "195.6 g mol⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-17",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What is the mass of 0.0250 mol of aluminium hydroxide, Al(OH)₃?",
+   "options": [
+    "3.21 × 10⁻⁴ g",
+    "1.95 g",
+    "3.12 × 10³ g",
+    "0.675 g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-18",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What is the total amount of atoms, in mol, in 9.0 g of water, H₂O?",
+   "options": [
+    "0.50 mol",
+    "1.0 mol",
+    "1.5 mol",
+    "0.17 mol"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-19",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "Which statement about 1.00 mol of sodium and 1.00 mol of potassium is correct?",
+   "options": [
+    "They have the same mass but different numbers of atoms.",
+    "They contain the same number of protons.",
+    "They contain different numbers of atoms because potassium atoms are heavier.",
+    "They contain the same number of atoms but have different masses."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-20",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "How many ions are present in 0.10 mol of sodium sulfate, Na₂SO₄? (NA = 6.02 × 10²³ mol⁻¹)",
+   "options": [
+    "1.8 × 10²³",
+    "6.0 × 10²²",
+    "1.2 × 10²³",
+    "4.2 × 10²³"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-21",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What is the approximate mass of a single water molecule? (NA = 6.02 × 10²³ mol⁻¹)",
+   "options": [
+    "1.08 × 10²⁵ g",
+    "2.99 × 10⁻²³ g",
+    "3.34 × 10²² g",
+    "18.0 g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-22",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What mass of nitrogen is present in 0.250 mol of ammonium sulfate, (NH₄)₂SO₄?",
+   "options": [
+    "3.50 g",
+    "14.0 g",
+    "7.00 g",
+    "33.0 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-mol-23",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "Calculate the mass of 0.350 mol of ammonium sulfate, (NH₄)₂SO₄. (2 marks)",
+   "model_answer": "M((NH₄)₂SO₄) = 2(14.0) + 8(1.0) + 32.1 + 4(16.0) = 132.1 g mol⁻¹ [1]; m = n × M = 0.350 × 132.1 = 46.2 g [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-mol-24",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "Calculate the total number of atoms in 5.00 g of methane, CH₄. (3 marks)",
+   "model_answer": "M(CH₄) = 12.0 + 4(1.0) = 16.0 g mol⁻¹, so n = 5.00 ÷ 16.0 = 0.313 mol [1]; each molecule contains 5 atoms, so n(atoms) = 5 × 0.3125 = 1.56 mol [1]; N = 1.56 × 6.02 × 10²³ = 9.41 × 10²³ atoms [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-mol-25",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "Distinguish between relative molecular mass and molar mass. (2 marks)",
+   "model_answer": "Relative molecular mass is the mass of a molecule relative to 1/12 of a carbon-12 atom, so it is a ratio with no units [1]; molar mass is the mass of one mole of the substance, in g mol⁻¹, and is numerically equal to the relative molecular mass [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-mol-26",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "Calculate the mass of copper(II) nitrate, Cu(NO₃)₂, that contains 0.600 mol of oxygen atoms. (3 marks)",
+   "model_answer": "Each formula unit contains 6 O atoms, so n(Cu(NO₃)₂) = 0.600 ÷ 6 = 0.100 mol [1]; M = 63.5 + 2(14.0) + 6(16.0) = 187.5 g mol⁻¹ [1]; m = 0.100 × 187.5 = 18.8 g [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-mol-27",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "Compare the number of molecules in 10.0 g of water, H₂O, with the number in 10.0 g of carbon dioxide, CO₂. Show your calculations and state which sample contains more molecules. (4 marks)",
+   "model_answer": "n(H₂O) = 10.0 ÷ 18.0 = 0.556 mol [1]; N(H₂O) = 0.556 × 6.02 × 10²³ = 3.34 × 10²³ [1]; n(CO₂) = 10.0 ÷ 44.0 = 0.227 mol, so N(CO₂) = 0.227 × 6.02 × 10²³ = 1.37 × 10²³ [1]; the water sample contains more molecules because its molar mass is smaller [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-mol-28",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "A 3.20 g sample of a pure gas contains 3.01 × 10²² molecules. Calculate the molar mass of the gas and state whether it is O₂, N₂ or SO₂. (3 marks)",
+   "model_answer": "n = 3.01 × 10²² ÷ 6.02 × 10²³ = 0.0500 mol [1]; M = m ÷ n = 3.20 ÷ 0.0500 = 64.0 g mol⁻¹ [1]; this matches SO₂ (64.1 g mol⁻¹), not O₂ (32.0) or N₂ (28.0) [1].",
+   "marks": 3
+  }
+ ]
+}

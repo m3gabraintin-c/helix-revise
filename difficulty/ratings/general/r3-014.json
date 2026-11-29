@@ -1,0 +1,49 @@
+{
+ "batch": "difficulty/batches/general/r3-014.json",
+ "items": [
+  {
+   "id": "general-challenge-9",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3c",
+    "general-2024-e2-1e",
+    "general-2024-e2-3gi"
+   ],
+   "basis": "Written 1-mark conceptual explanation linking a large residual to an outlier despite high r; same area as residual and r-interpretation items (about 50-60% on those) but a reasoning step that students often miss.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-challenge-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17",
+    "general-2023-e2-6d",
+    "general-2024-e1-17"
+   ],
+   "basis": "MCQ asking which financial model a recurrence V(n+1)=1.02V(n)-300 represents; recurrence-recognition items sit at 36-43% and the loan distractor is the only fully correct option, with the investment and perpetuity distractors plausible.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

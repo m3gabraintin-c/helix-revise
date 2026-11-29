@@ -1,0 +1,515 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-000.json",
+ "disputes": [
+  {
+   "id": "psych12a1-appr-1",
+   "a": {
+    "id": "psych12a1-appr-1",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q5",
+     "psychology-2022-mc-q7"
+    ],
+    "basis": "Split-brain naming basics are taught, but the distractor about left-hand pointing is plausible; same-area MCQs sit near 62-70."
+   },
+   "b": {
+    "id": "psych12a1-appr-1",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2023-mc-q1",
+     "psychology-2024-mc-q4"
+    ],
+    "basis": "Split-brain recall with a plausible left-hand distractor; Nervous system MCQ band."
+   }
+  },
+  {
+   "id": "psych12a1-appr-3",
+   "a": {
+    "id": "psych12a1-appr-3",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q2"
+    ],
+    "basis": "EEG temporal resolution is a well-known strength; other options are plainly off."
+   },
+   "b": {
+    "id": "psych12a1-appr-3",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2023-mc-q1"
+    ],
+    "basis": "EEG temporal resolution is a standard strength; recall with a mild application twist."
+   }
+  },
+  {
+   "id": "psych12a1-appr-4",
+   "a": {
+    "id": "psych12a1-appr-4",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q23"
+    ],
+    "basis": "Recognising a case study is familiar, though the single-case evidence item shows some difficulty with single-case reasoning."
+   },
+   "b": {
+    "id": "psych12a1-appr-4",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q23",
+     "psychology-2024-e2-2a"
+    ],
+    "basis": "Single-case interpretation of Gage's personality change needs applied reasoning about case evidence."
+   }
+  },
+  {
+   "id": "psych12a1-appr-5",
+   "a": {
+    "id": "psych12a1-appr-5",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q23"
+    ],
+    "basis": "Generalisability limit of single cases is standard; the other options are obviously false."
+   },
+   "b": {
+    "id": "psych12a1-appr-5",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q23",
+     "psychology-2024-e2-2a"
+    ],
+    "basis": "Case-study limitation recall; the correct option must be separated from near-true distractors."
+   }
+  },
+  {
+   "id": "psych12a1-appr-7",
+   "a": {
+    "id": "psych12a1-appr-7",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-2a"
+    ],
+    "basis": "Explaining why the right visual field word is named but the left is not requires linking hemispheres and the corpus callosum over three marks."
+   },
+   "b": {
+    "id": "psych12a1-appr-7",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2023-mc-q1",
+     "psychology-2023-e2-1c"
+    ],
+    "basis": "Multi-step split-brain reasoning across two visual fields and two responses, 3 marks."
+   }
+  },
+  {
+   "id": "psych12a1-appr-10",
+   "a": {
+    "id": "psych12a1-appr-10",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q3"
+    ],
+    "basis": "Lack of control over lesion location is a standard limitation and the other options are clearly wrong."
+   },
+   "b": {
+    "id": "psych12a1-appr-10",
+    "p": 52,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q23",
+     "psychology-2024-e2-2a"
+    ],
+    "basis": "Lesion-analysis limitation recall; correlational and variable-damage issues are commonly confused."
+   }
+  },
+  {
+   "id": "psych12a1-appr-12",
+   "a": {
+    "id": "psych12a1-appr-12",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2"
+    ],
+    "basis": "PET tracer uptake is known, but confusion with fMRI blood-oxygen measures keeps it below the easy band."
+   },
+   "b": {
+    "id": "psych12a1-appr-12",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2023-mc-q1"
+    ],
+    "basis": "PET detection principle (tracer gamma emission) is detailed and often confused with MRI or CT."
+   }
+  },
+  {
+   "id": "psych12a1-appr-15",
+   "a": {
+    "id": "psych12a1-appr-15",
+    "p": 48,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q7"
+    ],
+    "basis": "Requires tracing right-hand touch to the left hemisphere via contralateral wiring, a multi-step reasoning chain."
+   },
+   "b": {
+    "id": "psych12a1-appr-15",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2023-mc-q1"
+    ],
+    "basis": "Counter-intuitive hemisphere reasoning for an object in the right hand; common misconception."
+   }
+  },
+  {
+   "id": "psych12a1-appr-19",
+   "a": {
+    "id": "psych12a1-appr-19",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q27"
+    ],
+    "basis": "EEG reflecting synchronised cortical activity is subtle, with the single-neuron distractor attractive."
+   },
+   "b": {
+    "id": "psych12a1-appr-19",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2023-mc-q1"
+    ],
+    "basis": "EEG signal origin (summed cortical postsynaptic activity) is abstract and easily confused."
+   }
+  },
+  {
+   "id": "psych12a1-appr-20",
+   "a": {
+    "id": "psych12a1-appr-20",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q23"
+    ],
+    "basis": "Animal-to-human generalisation limit is a standard evaluation point with weak distractors."
+   },
+   "b": {
+    "id": "psych12a1-appr-20",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q23",
+     "psychology-2024-e2-2a"
+    ],
+    "basis": "Animal lesion limitation recall; generalisability distractor is plausible."
+   }
+  },
+  {
+   "id": "psych12a1-appr-22",
+   "a": {
+    "id": "psych12a1-appr-22",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q5"
+    ],
+    "basis": "BOLD as an indirect blood-flow measure is a key fact, with PET and structural distractors that are reasonably tempting."
+   },
+   "b": {
+    "id": "psych12a1-appr-22",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2023-mc-q1"
+    ],
+    "basis": "BOLD signal as an indirect blood-oxygen measure is conceptually demanding."
+   }
+  },
+  {
+   "id": "psych12a1-appr-23",
+   "a": {
+    "id": "psych12a1-appr-23",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-e2-3e"
+    ],
+    "basis": "Practical cost and time limits on sample size are intuitive for students, though generalisation items on samples score low."
+   },
+   "b": {
+    "id": "psych12a1-appr-23",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q22",
+     "psychology-2024-mc-q37"
+    ],
+    "basis": "Practical cost reasoning for small fMRI samples; two plausible distractors."
+   }
+  },
+  {
+   "id": "psych12a1-appr-24",
+   "a": {
+    "id": "psych12a1-appr-24",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q6"
+    ],
+    "basis": "Corpus callosum as the inter-hemisphere bridge is a core fact with clearly wrong distractors."
+   },
+   "b": {
+    "id": "psych12a1-appr-24",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q3",
+     "psychology-2024-mc-q4"
+    ],
+    "basis": "Corpus callosum role (interhemispheric communication) is a standard recall item."
+   }
+  },
+  {
+   "id": "psych12a1-appr-25",
+   "a": {
+    "id": "psych12a1-appr-25",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-2c"
+    ],
+    "basis": "Two-part definitional answer; students often describe the method without the key feature of manipulation."
+   },
+   "b": {
+    "id": "psych12a1-appr-25",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q23",
+     "psychology-2024-e2-2a",
+     "psychology-2024-mc-q37"
+    ],
+    "basis": "Written contrast of case study and experiment needs precise method definitions, 2 marks."
+   }
+  },
+  {
+   "id": "psych12a1-appr-35",
+   "a": {
+    "id": "psych12a1-appr-35",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q27"
+    ],
+    "basis": "EEG's poor spatial resolution is the standard limitation; the other options are clearly wrong."
+   },
+   "b": {
+    "id": "psych12a1-appr-35",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2023-mc-q1"
+    ],
+    "basis": "Portability scenario requires identifying EEG's spatial limitation; a plausible distractor is present."
+   }
+  },
+  {
+   "id": "vce-psych12-ab-c1",
+   "a": {
+    "id": "vce-psych12-ab-c1",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q7"
+    ],
+    "basis": "fMRI for task-linked activity is a core technique; the phrenology distractor is trivially wrong."
+   },
+   "b": {
+    "id": "vce-psych12-ab-c1",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q20",
+     "psychology-2023-mc-q14"
+    ],
+    "basis": "Choosing a neuroimaging technique for memory-task activity; direct application of the fMRI concept."
+   }
+  },
+  {
+   "id": "psych12a1-stru-1",
+   "a": {
+    "id": "psych12a1-stru-1",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q2"
+    ],
+    "basis": "Broca's area for slow effortful speech is standard; Wernicke's is a plausible distractor."
+   },
+   "b": {
+    "id": "psych12a1-stru-1",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q4",
+     "psychology-2024-mc-q1"
+    ],
+    "basis": "Expressive speech impairment with intact comprehension points to Broca's area; a clear scenario."
+   }
+  },
+  {
+   "id": "psych12a1-stru-2",
+   "a": {
+    "id": "psych12a1-stru-2",
+    "p": 83,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q7"
+    ],
+    "basis": "Hippocampus and explicit memory is a core fact; amygdala is a plausible but wrong distractor."
+   },
+   "b": {
+    "id": "psych12a1-stru-2",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q20",
+     "psychology-2023-mc-q14"
+    ],
+    "basis": "Hippocampus and explicit memory formation is a standard recall item."
+   }
+  },
+  {
+   "id": "psych12a1-stru-5",
+   "a": {
+    "id": "psych12a1-stru-5",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q4"
+    ],
+    "basis": "Corpus callosum as the connecting bundle is basic, with the other statements clearly false."
+   },
+   "b": {
+    "id": "psych12a1-stru-5",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q3",
+     "psychology-2024-mc-q4"
+    ],
+    "basis": "Statement about hemispheres requires checking several claims; one option is correct."
+   }
+  },
+  {
+   "id": "psych12a1-stru-9",
+   "a": {
+    "id": "psych12a1-stru-9",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q6"
+    ],
+    "basis": "Primary visual cortex in the occipital lobe is basic content with clear distractors."
+   },
+   "b": {
+    "id": "psych12a1-stru-9",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q1",
+     "psychology-2024-mc-q4"
+    ],
+    "basis": "Primary visual cortex (occipital) location is a standard recall item."
+   }
+  },
+  {
+   "id": "psych12a1-stru-14",
+   "a": {
+    "id": "psych12a1-stru-14",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q9"
+    ],
+    "basis": "Right parietal spatial neglect is taught, but the spoken-word distractor is a plausible confusion."
+   },
+   "b": {
+    "id": "psych12a1-stru-14",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2023-mc-q1"
+    ],
+    "basis": "Right parietal neglect requires applying function to a clinical scenario."
+   }
+  },
+  {
+   "id": "psych12a1-stru-15",
+   "a": {
+    "id": "psych12a1-stru-15",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q1"
+    ],
+    "basis": "Cortical folding for surface area is a common fact; the other options are obviously wrong."
+   },
+   "b": {
+    "id": "psych12a1-stru-15",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2023-mc-q1"
+    ],
+    "basis": "Cortical folding for surface area is a standard conceptual point."
+   }
+  },
+  {
+   "id": "psych12a1-stru-17",
+   "a": {
+    "id": "psych12a1-stru-17",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q7"
+    ],
+    "basis": "NOT-format item; the medulla is a brainstem structure students may not associate with limbic structures."
+   },
+   "b": {
+    "id": "psych12a1-stru-17",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q16",
+     "psychology-2024-mc-q3"
+    ],
+    "basis": "Negatively worded limbic-system item; reversal lowers accuracy."
+   }
+  }
+ ]
+}

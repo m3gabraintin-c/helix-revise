@@ -1,0 +1,556 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-fdr-22",
+   "p": 95,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Vocabulary recall of the term range; nearest same-type statistic is the sine range item."
+  },
+  {
+   "id": "methods12a1-fdr-23",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Classifying y = x² as many-to-one is standard, with some risk from the one-to-many distractor."
+  },
+  {
+   "id": "methods12a1-fdr-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q15",
+    "methods-2018-mc-q2"
+   ],
+   "basis": "Maximal domain of a square root of a quadratic; the symmetric-interval distractor is a common error."
+  },
+  {
+   "id": "methods12a1-fdr-25",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q9"
+   ],
+   "basis": "Range of a restricted-domain quadratic needs the vertex and both endpoints; several distractors are close."
+  },
+  {
+   "id": "methods12a1-fdr-26",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3"
+   ],
+   "basis": "Range of a reflected square root needs the sign of the reflection; the [3, ∞) distractor catches many."
+  },
+  {
+   "id": "methods12a1-fdr-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2022-mc-q2"
+   ],
+   "basis": "Three-part domain, range and asymptote question on a shifted reciprocal function, 4 marks."
+  },
+  {
+   "id": "methods12a1-fdr-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q10"
+   ],
+   "basis": "Interval notation with a complement; the open/closed endpoint handling is the main source of error."
+  },
+  {
+   "id": "methods12a1-fdr-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q18"
+   ],
+   "basis": "Quadratic range over R then over a restricted domain; the second part is typically lost."
+  },
+  {
+   "id": "methods12a1-fdr-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Show-that on a square-root relation plus its domain and range; the show-that step is usually fine."
+  },
+  {
+   "id": "methods12a1-fdr-31",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Area function from a perimeter constraint, then open-interval domain and range; endpoints are often wrong."
+  },
+  {
+   "id": "methods12a1-fdr-32",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2diii"
+   ],
+   "basis": "Piecewise form of an absolute value and its range; the piecewise written form is the main skill tested."
+  },
+  {
+   "id": "methods12a1-fdr-33",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5b"
+   ],
+   "basis": "Range of a decreasing linear function on a half-open domain; reversing the endpoints is a frequent slip."
+  },
+  {
+   "id": "methods12a1-fdr-34",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Show not one-to-one by a pair of equal outputs, then a valid restricted domain; two steps."
+  },
+  {
+   "id": "methods12a1-fdr-35",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q9"
+   ],
+   "basis": "Range of an inverted quadratic on a closed interval; the vertex is outside the endpoints' ordering trap."
+  },
+  {
+   "id": "methods12a1-fdr-36",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q18"
+   ],
+   "basis": "Range over a half-open interval with the vertex inside the domain, requiring careful endpoint handling."
+  },
+  {
+   "id": "vce-methods12-fd-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q10",
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Maximal domain combining a square-root restriction with a denominator exclusion; both must be found."
+  },
+  {
+   "id": "methods12a1-quad-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Turning point by completing the square or vertex formula; the sign of x-coordinate is the trap."
+  },
+  {
+   "id": "methods12a1-quad-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Discriminant condition for no real roots with a parameter; the inequality direction is error-prone."
+  },
+  {
+   "id": "methods12a1-quad-3",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9"
+   ],
+   "basis": "Factorising a monic quadratic with integer roots; routine for this level."
+  },
+  {
+   "id": "methods12a1-quad-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Turning-point form then one substitution for the dilation factor; two linked steps."
+  },
+  {
+   "id": "methods12a1-quad-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Maximum of a downward parabola by vertex; a single short calculation."
+  },
+  {
+   "id": "methods12a1-quad-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q2"
+   ],
+   "basis": "Quadratic formula with a non-monic coefficient, giving exact surd answers."
+  },
+  {
+   "id": "methods12a1-quad-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a",
+    "methods-2023-e2-2diii"
+   ],
+   "basis": "Sketch with intercepts and turning point, 4 marks; the intercept reading is routine, the sketch quality less so."
+  },
+  {
+   "id": "methods12a1-quad-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Tangency by zero discriminant, then the intersection condition; two parts, 3 marks."
+  },
+  {
+   "id": "methods12a1-quad-9",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a",
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Axis of symmetry of a numeric quadratic; the sign of the constant is the main slip."
+  },
+  {
+   "id": "methods12a1-quad-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Substitute x = 0 into a vertex form; the trap is reading the vertex y-value instead."
+  },
+  {
+   "id": "methods12a1-quad-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9"
+   ],
+   "basis": "Factorising a quadratic with leading coefficient 2; slightly harder than a monic form."
+  },
+  {
+   "id": "methods12a1-quad-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Discriminant of a given quadratic; sign handling of the negative result is the trap."
+  },
+  {
+   "id": "methods12a1-quad-13",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Perfect square gives a repeated root; the count of solutions is a routine read-off."
+  },
+  {
+   "id": "methods12a1-quad-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Range of a quadratic by completing the square; the endpoint inequality is the main error."
+  },
+  {
+   "id": "methods12a1-quad-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10"
+   ],
+   "basis": "Sequential reflection, dilation and translation of y = x²; order and sign conventions are error-prone."
+  },
+  {
+   "id": "methods12a1-quad-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q12"
+   ],
+   "basis": "Sum of roots from coefficients, or by solving; the sign convention of -b/a is the trap."
+  },
+  {
+   "id": "methods12a1-quad-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Factored form from intercepts, then a y-intercept to find the dilation; multi-step with close distractors."
+  },
+  {
+   "id": "methods12a1-quad-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Repeated root gives m squared equal to 36; the negative root is commonly dropped."
+  },
+  {
+   "id": "methods12a1-quad-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Maximum height by vertex of a projectile model; the constant term must be added back."
+  },
+  {
+   "id": "methods12a1-quad-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Count intersections of a parabola and a horizontal line via discriminant; the sign of the discriminant is key."
+  },
+  {
+   "id": "methods12a1-quad-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9"
+   ],
+   "basis": "Solving x squared equals 5x; dividing by x loses the zero root, a classic slip."
+  },
+  {
+   "id": "methods12a1-quad-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9"
+   ],
+   "basis": "Quadratic inequality by factorising and sign analysis; the wrong-sign distractor catches many."
+  },
+  {
+   "id": "methods12a1-quad-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Turning point of a downward parabola with a leading coefficient of minus 2; a short calculation."
+  },
+  {
+   "id": "methods12a1-quad-24",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Direction of translation for a shifted quadratic; the reversed-sign distractors are common."
+  },
+  {
+   "id": "methods12a1-quad-25",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Maximum area with fixed perimeter, a standard result that the square maximises area."
+  },
+  {
+   "id": "methods12a1-quad-26",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Recall of the axis of symmetry formula for the general quadratic."
+  },
+  {
+   "id": "methods12a1-quad-27",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9"
+   ],
+   "basis": "Factorising a quadratic with leading coefficient 2, two roots needed, 2 marks."
+  },
+  {
+   "id": "methods12a1-quad-28",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Completing the square and stating the turning point; the sign of h is the usual slip."
+  },
+  {
+   "id": "methods12a1-quad-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Factored form from two intercepts, then a dilation from a given point; three steps with algebra."
+  },
+  {
+   "id": "methods12a1-quad-30",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q19",
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Two distinct real roots for a parametric quadratic needs a discriminant inequality solved for k."
+  },
+  {
+   "id": "methods12a1-quad-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Ground return time from a factored model and maximum height via vertex; both standard."
+  },
+  {
+   "id": "methods12a1-quad-32",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a",
+    "methods-2023-e2-2diii"
+   ],
+   "basis": "Sketch of a downward parabola with intercepts and turning point, 4 marks."
+  },
+  {
+   "id": "methods12a1-quad-33",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Intersection of a parabola and a line by equating and solving a quadratic; both points needed."
+  },
+  {
+   "id": "methods12a1-quad-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q16",
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Modelling a three-sided enclosure, then maximising; the constraint setup is the main error source."
+  },
+  {
+   "id": "methods12a1-quad-35",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9"
+   ],
+   "basis": "Completing the square with a non-square constant, exact surd answers, 2 marks."
+  },
+  {
+   "id": "methods12a1-quad-36",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a",
+    "methods-2017-mc-q10"
+   ],
+   "basis": "Sequence of transformations including reflection and dilation, then a y-intercept; 4 marks."
+  },
+  {
+   "id": "methods12a1-quad-37",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Show no x-intercepts via discriminant, then minimum value by completing the square; 3 marks."
+  },
+  {
+   "id": "methods12a1-quad-38",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Axis of symmetry from factored form as the mean of the roots; the sign is the common slip."
+  },
+  {
+   "id": "vce-methods12-qf-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Tangency condition for a line to a parabola via zero discriminant; the value of c is the key step."
+  },
+  {
+   "id": "methods12a1-cq-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Behaviour at a repeated root of a cubic, conceptual reading of multiplicity."
+  },
+  {
+   "id": "methods12a1-cq-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Y-intercept of a factored cubic by substitution; the sign of the product is the trap."
+  },
+  {
+   "id": "methods12a1-cq-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Maximum turning points of a quartic is degree minus one; the degree-as-answer slip is common."
+  },
+  {
+   "id": "methods12a1-cq-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Dilation factor from a factored cubic and one point; a single substitution with sign care."
+  },
+  {
+   "id": "methods12a1-cq-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q14"
+   ],
+   "basis": "X-intercepts of a biquadratic by factoring in x squared; counting all four roots is the trap."
+  }
+ ]
+}

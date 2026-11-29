@@ -1,0 +1,78 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-ct-15",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of typical animal cell diameter; no matching statistic in the pack. Two distractors (1 mm, 10 cm) are clearly wrong, but 100 nm is a plausible bacterial-scale confusion, so 85 (judge a) overstates and 70 (judge b) understates."
+  },
+  {
+   "id": "bio12a1-ct-18",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Recall of which microscope resolves membranes and ribosomes. biology-2021-mc-q12 (71%) is in the same area (cell structure) but is not a close skill match, so medium only. The compound light microscope distractor is plausible for novices, so the rating sits between the two judges."
+  },
+  {
+   "id": "bio12a1-ct-20",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the pair of scientists who proposed cell theory; no verified statistic. Hooke and van Leeuwenhoek and Redi and Pasteur are plausible distractors, and the 1838/1839 dates are the only cue. Judge b (40) is closer than judge a (55)."
+  },
+  {
+   "id": "bio12a1-ct-22",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q29"
+   ],
+   "basis": "Identify the calibration tool for an eyepiece graticule. Three distractors are clearly unrelated (thermometer, pH meter, balance), so students need only recall the stage micrometer. biology-2021-mc-q29 (79%) is the nearest verified analogue on measurement and methods, a loose match. Judge a (82) is the better fit."
+  },
+  {
+   "id": "bio12a1-ct-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Requires SA and volume for a cube (SA 24, V 8, ratio 3:1) and a 1x2x4 box (SA 28, V 8, ratio 3.5:1), then a comparison. Near-miss distractor (3:1 vs 2.9:1) and the equal-volume trap. biology-2022-mc-q4 (77%) is a one-step calculation MCQ, a weak analogue for a two-shape comparison, so this sits well below its 77%."
+  },
+  {
+   "id": "bio12a1-pe-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Classify a single cell from features. The stem clearly gives circular DNA, plasmids and no membrane-bound organelles, so reasoning is short. The cell wall pulls some students to plant or fungal cell. biology-2021-mc-q12 is in the same area (cell structure) but is not a close match. Judge a (60) underweights the explicit prokaryote features; judge b (85) ignores the cell-wall distractor."
+  },
+  {
+   "id": "bio12a1-pe-11",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of plasmid function; no verified statistic. Option A (main chromosome) is a strong distractor because it is a true feature of prokaryotes, while C (glycogen) and D (aerobic respiration) are clearly off. Between judge a (70) and judge b (50)."
+  },
+  {
+   "id": "bio12a1-pe-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain why the electron microscope resolves ribosomes, via wavelength. No verified statistic. Options C and D are clearly wrong, but B (stains) is a plausible misconception, and the wavelength reasoning is abstract for Year 11. Judge a (55) is the better fit."
+  },
+  {
+   "id": "bio12a1-pe-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "Three-mark multi-step calculation: total magnification 10 x 40 = 400, convert 8 mm to 8000 um, divide to get 20 um. Common errors are mm to um conversion and multiplying where dividing is needed. biology-2020-e1-q10ci (a numeric calculation from data, 0.8/1) is the same skill type; biology-2020-e1-q2c (1.9/4, multi-mark written) is an anchor for multi-part written scores, not a close match. Judge a (30) is slightly low for a single-operation chain, and judge b (45) is slightly high for the conversion step."
+  }
+ ]
+}

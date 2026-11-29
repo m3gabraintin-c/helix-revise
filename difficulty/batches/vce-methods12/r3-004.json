@@ -1,0 +1,793 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a3-pc-37",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "How many different arrangements are there of the letters of the word LETTER?",
+   "options": [
+    "720",
+    "360",
+    "180",
+    "90"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-38",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "Seven people stand in a line. In how many ways can they stand if Chen must not be at either end? (2 marks)",
+   "model_answer": "Chen can take any of the 5 middle positions. [1] The other 6 people can be arranged in 6! = 720 ways, so the total is 5 × 720 = 3600. [1]",
+   "marks": 2
+  },
+  {
+   "id": "vce-methods12-pc-c1",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "A committee of 3 is chosen from 5 boys and 4 girls. How many committees include at least one girl?",
+   "options": [
+    "84",
+    "80",
+    "74",
+    "40"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-1",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The average rate of change of f(x) = x² from x = 1 to x = 4 is",
+   "options": [
+    "15",
+    "3",
+    "8",
+    "5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-2",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "A particle's displacement is s(t) = 3t² + 2t metres, t in seconds. Its average velocity from t = 0 to t = 2 is",
+   "options": [
+    "8 m s⁻¹",
+    "14 m s⁻¹",
+    "7 m s⁻¹",
+    "16 m s⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-3",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The volume V (in litres) of water in a tank is modelled over time t (in minutes). The average rate of change of V with respect to t has units",
+   "options": [
+    "minutes per litre",
+    "litres per minute",
+    "litres",
+    "minutes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-4",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The graph of the volume of water in a tank against time is a straight line from (0, 50) to (10, 20), with volume in litres and time in minutes. The rate of change of volume is",
+   "options": [
+    "−30 L min⁻¹",
+    "30 L min⁻¹",
+    "3 L min⁻¹",
+    "−3 L min⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-5",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "For f(x) = x², the gradient of the secant through (1, f(1)) and (1 + h, f(1 + h)) is",
+   "options": [
+    "1 + h",
+    "2",
+    "2h",
+    "2 + h"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-6",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "Let f(x) = x³ − 2x. (a) Find the average rate of change of f from x = 1 to x = 3. (b) What does this value represent geometrically? (3 marks)",
+   "model_answer": "(a) f(3) = 27 − 6 = 21 and f(1) = 1 − 2 = −1 (1 mark); average rate = (21 − (−1))/(3 − 1) = 22/2 = 11 (1 mark); (b) it is the gradient of the secant (chord) joining (1, −1) and (3, 21) (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-rc-7",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "The number of bacteria in a culture after t hours is P(t) = 500 + 40t². (a) Find the average rate of change from t = 0 to t = 3. (b) Find the average rate of change from t = 3 to t = 4. (c) Comment on the difference. (3 marks)",
+   "model_answer": "(a) P(3) = 860, P(0) = 500, so (860 − 500)/3 = 120 bacteria per hour (1 mark); (b) P(4) = 1140, so (1140 − 860)/1 = 280 bacteria per hour (1 mark); (c) the growth rate is increasing over time, as expected for a quadratic with positive coefficient (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-rc-8",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "A cup of tea cools. Its temperature is 90 °C at t = 0 minutes, 60 °C at t = 5 minutes and 45 °C at t = 10 minutes. Find the average rate of change of temperature over each 5-minute interval and interpret the two values. (3 marks)",
+   "model_answer": "0 to 5 min: (60 − 90)/5 = −6 °C per minute (1 mark); 5 to 10 min: (45 − 60)/5 = −3 °C per minute (1 mark); the tea is cooling in both intervals (negative rates) but the rate of cooling slows down as it approaches room temperature (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-rc-9",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The average rate of change of f(x) = x² − 3x from x = 2 to x = 5 is",
+   "options": [
+    "12",
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-10",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "A car travels 150 km in 2.5 hours. Its average speed is",
+   "options": [
+    "75 km h⁻¹",
+    "50 km h⁻¹",
+    "60 km h⁻¹",
+    "375 km h⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-11",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The instantaneous rate of change of f(x) = x² at x = 3 is",
+   "options": [
+    "6",
+    "9",
+    "3",
+    "0"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-12",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The instantaneous rate of change of a function at x = a is best described as",
+   "options": [
+    "the average rate of change over a very long interval",
+    "the limit of the average rate of change over [a, a + h] as h approaches 0",
+    "the change in y divided by the change in x between two fixed points",
+    "the value of the function at x = a"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-13",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "A particle has displacement s(t) = t² + 4t metres at time t seconds. Its instantaneous velocity at t = 3 is",
+   "options": [
+    "9 m s⁻¹",
+    "21 m s⁻¹",
+    "10 m s⁻¹",
+    "7 m s⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-14",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The gradient of the tangent to y = x³ at x = 2 is",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "12"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-15",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The average rate of change of f(x) = x³ from x = 0 to x = 2 is",
+   "options": [
+    "8",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-16",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The average rate of change of f(x) = 5 − 2x over the interval [1, 10] is",
+   "options": [
+    "2",
+    "−18",
+    "−9",
+    "−2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-17",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The height h(t) of a ball is changing at an instantaneous rate that is negative at t = 4. At that moment the ball's height is",
+   "options": [
+    "decreasing",
+    "increasing",
+    "equal to zero",
+    "at its maximum value"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-18",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "For f(x) = x³, the gradient of the secant through (1, f(1)) and (1 + h, f(1 + h)) is",
+   "options": [
+    "3h + h²",
+    "3 + 3h + h²",
+    "1 + h",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-19",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The average rate of change of a function f over the interval [2, 6] is 5, and f(2) = 7. The value of f(6) is",
+   "options": [
+    "12",
+    "32",
+    "27",
+    "35"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-20",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The volume of water in a tank is V(t) = 400 − 20t litres after t minutes. The rate of change of the volume is",
+   "options": [
+    "20 L min⁻¹",
+    "400 L min⁻¹",
+    "−400 L min⁻¹",
+    "−20 L min⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-21",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "A particle has displacement s(t) = t³ − 6t² metres at time t seconds. Its instantaneous velocity at t = 2 is",
+   "options": [
+    "−12 m s⁻¹",
+    "−16 m s⁻¹",
+    "12 m s⁻¹",
+    "0 m s⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-22",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "A ball is thrown upwards and caught at the height it was launched from. Over the whole flight, its average velocity is",
+   "options": [
+    "equal to its launch speed",
+    "zero",
+    "equal to half its launch speed",
+    "equal to its maximum speed"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-23",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "For the linear function f(x) = mx + c, the average rate of change between any two values of x",
+   "options": [
+    "depends on which two values are chosen",
+    "equals c",
+    "equals m",
+    "equals m + c"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-24",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The average rate of change of f(x) = 1/x from x = 1 to x = 4 is",
+   "options": [
+    "−3/4",
+    "1/4",
+    "−3",
+    "−1/4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-25",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "Let f(x) = x² + 3x. Find the average rate of change of f from x = 1 to x = 5. (2 marks)",
+   "model_answer": "f(5) = 25 + 15 = 40 and f(1) = 1 + 3 = 4 [1]; average rate = (40 − 4)/(5 − 1) = 36/4 = 9 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-rc-26",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "Let s(t) = t² metres be the displacement of a particle at time t seconds. (a) Find and simplify the gradient of the secant between t = 2 and t = 2 + h. (b) Hence find the instantaneous velocity at t = 2. (3 marks)",
+   "model_answer": "(a) s(2 + h) − s(2) = (4 + 4h + h²) − 4 = 4h + h² [1]; gradient = (4h + h²)/h = 4 + h [1]; (b) as h → 0, 4 + h → 4, so the instantaneous velocity is 4 m s⁻¹ [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-rc-27",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "A car's distance from its starting point is 0 km at t = 0 h, 50 km at t = 2 h and 140 km at t = 5 h. Find its average speed over (a) the first 2 hours, (b) the last 3 hours and (c) the whole trip. Explain why the answer to (c) is not the mean of the answers to (a) and (b). (3 marks)",
+   "model_answer": "(a) 50/2 = 25 km h⁻¹ and (b) (140 − 50)/3 = 30 km h⁻¹ [1]; (c) 140/5 = 28 km h⁻¹ [1]; the mean of 25 and 30 is 27.5, which differs because the two intervals have different lengths (2 h and 3 h), so the average must be weighted by time [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-rc-28",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "Let f(x) = x² − 4x. (a) Find the average rate of change of f from x = 1 to x = 3. (b) Use first principles to find the instantaneous rate of change of f at x = 3. (c) Find the value of x at which the instantaneous rate of change is zero. (4 marks)",
+   "model_answer": "(a) f(3) = −3 and f(1) = −3, so the average rate is 0/2 = 0 [1]; (b) f(3 + h) − f(3) = (9 + 6h + h² − 12 − 4h) − (−3) = 2h + h² [1]; dividing by h gives 2 + h, which approaches 2 as h → 0, so the instantaneous rate is 2 [1]; (c) f′(x) = 2x − 4 = 0 gives x = 2 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-rc-29",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "The population of a town was 12 000 at the start of 2010 and 15 600 at the start of 2020. Find the average rate of change of the population per year over this period. (2 marks)",
+   "model_answer": "Change in population = 15 600 − 12 000 = 3600 over 10 years [1]; average rate = 3600/10 = 360 people per year [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-rc-30",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "A particle has displacement s(t) = 2t³ − t metres at time t seconds. (a) Find its average velocity from t = 1 to t = 3. (b) Find its instantaneous velocity at t = 2. (c) Explain why these two values differ. (4 marks)",
+   "model_answer": "(a) s(3) = 51 and s(1) = 1 [1]; average velocity = (51 − 1)/(3 − 1) = 25 m s⁻¹ [1]; (b) s′(t) = 6t² − 1, so s′(2) = 23 m s⁻¹ [1]; (c) the velocity is not constant, so the average over an interval need not equal the instantaneous value at its midpoint [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-rc-31",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "Explain the difference between the average rate of change and the instantaneous rate of change of the position of a car, and state how each is shown on a graph of position against time. (2 marks)",
+   "model_answer": "The average rate is the change in position divided by the change in time over an interval, shown as the gradient of a secant (chord) [1]; the instantaneous rate is the rate at a single moment, like a speedometer reading, found as the limit as the interval shrinks to zero and shown as the gradient of the tangent [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-rc-32",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "The cost of producing q items is C(q) = 500 + 4q² dollars. (a) Find the average rate of change of C from q = 10 to q = 20. (b) Find the instantaneous rate of change of C at q = 10, given that C′(q) = 8q. (3 marks)",
+   "model_answer": "(a) C(20) = 2100 and C(10) = 900 [1]; average rate = 1200/10 = $120 per item [1]; (b) C′(10) = 8 × 10 = $80 per item [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-rc-33",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "A plant is 12 cm tall at week 2 and 30 cm tall at week 8. Find its average growth rate in cm per week. (1 mark)",
+   "model_answer": "(30 − 12)/(8 − 2) = 18/6 = 3 cm per week [1].",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-34",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "Let f(x) = x² − 6x + 1. Find the value of x at which the instantaneous rate of change of f equals the average rate of change of f over the interval [0, 4]. (4 marks)",
+   "model_answer": "f(4) = 16 − 24 + 1 = −7 and f(0) = 1 [1]; average rate = (−7 − 1)/4 = −2 [1]; f′(x) = 2x − 6 [1]; setting 2x − 6 = −2 gives x = 2 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-rc-35",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The average rate of change of f(x) = 2x² − x from x = 1 to x = 3 is",
+   "options": [
+    "14",
+    "6",
+    "3",
+    "7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-rc-36",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "Let f(x) = 3x² − 2x. (a) Find and simplify the gradient of the secant through (1, f(1)) and (1 + h, f(1 + h)). (b) Hence find the instantaneous rate of change of f at x = 1. (3 marks)",
+   "model_answer": "f(1) = 1 and f(1 + h) = 3(1 + h)² − 2(1 + h) = 1 + 4h + 3h². [1] Secant gradient = (4h + 3h²)/h = 4 + 3h. [1] As h → 0, the instantaneous rate of change at x = 1 is 4. [1]",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-rc-37",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "written",
+   "prompt": "The height of a rocket is h(t) = 40t − 5t² metres, t seconds after launch. (a) Find the average velocity from t = 0 to t = 2. (b) Find the average velocity from t = 2 to t = 4. (c) Explain what the difference between these values shows about the rocket. (3 marks)",
+   "model_answer": "(a) h(0) = 0 and h(2) = 60, so the average velocity is 60/2 = 30 m/s. [1] (b) h(4) = 80, so the average velocity is (80 − 60)/2 = 10 m/s. [1] (c) The average velocity is smaller later, so the rocket is slowing down. [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-rc-c1",
+   "topic": "Introductory calculus",
+   "subtopic": "Rates of change",
+   "type": "mcq",
+   "prompt": "The average rate of change of f(x) = x² − 3x from x = 1 to x = 4 is:",
+   "options": [
+    "5",
+    "6",
+    "2",
+    "−2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-1",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "Which expression defines the derivative f′(x) from first principles?",
+   "options": [
+    "lim (h→0) [f(x + h) + f(x)]/h",
+    "lim (h→0) [f(x) − f(x + h)]/h",
+    "lim (h→0) [f(x + h) − f(x)]/h",
+    "lim (h→0) [f(x + h) − f(x)] × h"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-2",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "For f(x) = x², the expression [f(x + h) − f(x)]/h simplifies to",
+   "options": [
+    "2x",
+    "2x + h",
+    "2x + h²",
+    "x + h"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-3",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "For f(x) = x³, the expression [f(x + h) − f(x)]/h simplifies to",
+   "options": [
+    "3x² + 3xh + h²",
+    "x² + 3xh + h²",
+    "3x² + h²",
+    "3x² + 3xh"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-4",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "Using first principles, the gradient of the tangent to y = x² at x = 2 is found from lim (h→0) [(2 + h)² − 4]/h. This limit equals",
+   "options": [
+    "2",
+    "8",
+    "4",
+    "0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-5",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "Which of the following functions is not differentiable at x = 0?",
+   "options": [
+    "f(x) = 3x + 1",
+    "f(x) = |x|",
+    "f(x) = x²",
+    "f(x) = x³"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-6",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to find the derivative of f(x) = x² + 3x. (3 marks)",
+   "model_answer": "[f(x + h) − f(x)]/h = [(x + h)² + 3(x + h) − x² − 3x]/h (1 mark) = (2xh + h² + 3h)/h = 2x + 3 + h (1 mark); as h → 0, f′(x) = 2x + 3 (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-fp-7",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to find f′(3) for f(x) = 2x² − x. (3 marks)",
+   "model_answer": "f(3) = 18 − 3 = 15 (1 mark); f(3 + h) = 2(9 + 6h + h²) − 3 − h = 15 + 11h + 2h² (1 mark); [f(3 + h) − f(3)]/h = 11 + 2h → 11 as h → 0, so f′(3) = 11 (1 mark). Check: f′(x) = 4x − 1 gives 11.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-fp-8",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to show that the derivative of f(x) = x³ − x is f′(x) = 3x² − 1. (3 marks)",
+   "model_answer": "f(x + h) − f(x) = (x + h)³ − (x + h) − x³ + x = 3x²h + 3xh² + h³ − h (1 mark); dividing by h: 3x² + 3xh + h² − 1 (1 mark); as h → 0 this tends to 3x² − 1 (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-fp-9",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "For f(x) = x, the expression [f(x + h) − f(x)]/h simplifies to",
+   "options": [
+    "x",
+    "1",
+    "0",
+    "1 + h"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-10",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "Using first principles, the derivative of the constant function f(x) = 5 is",
+   "options": [
+    "5",
+    "5h",
+    "0",
+    "undefined"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-11",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "For f(x) = 3x², the expression [f(x + h) − f(x)]/h simplifies to",
+   "options": [
+    "6x",
+    "6x + h",
+    "3x + 3h",
+    "6x + 3h"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-12",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "In the first-principles definition of the derivative, h represents",
+   "options": [
+    "the gradient of the tangent",
+    "the value of f(x)",
+    "the horizontal distance between the two points on the secant",
+    "the vertical change in the function"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-13",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "Using first principles, f′(−1) for f(x) = x² is found from lim (h→0) [(−1 + h)² − 1]/h. This limit equals",
+   "options": [
+    "2",
+    "0",
+    "1",
+    "−2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-14",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "Why can h = 0 not simply be substituted into [f(x + h) − f(x)]/h to find the derivative?",
+   "options": [
+    "It gives 0/0, which is undefined, so the expression must first be simplified",
+    "It always gives the value 1",
+    "It gives the function value f(x) itself",
+    "h = 0 is only allowed for linear functions"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-15",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "For f(x) = 2x², the gradient of the tangent at x = 3, found from first principles, is",
+   "options": [
+    "6",
+    "12",
+    "18",
+    "4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-16",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "The limit lim (h→0) [(3 + h)² − 9]/h represents",
+   "options": [
+    "the value of the function at x = 3",
+    "the area under y = x² near x = 3",
+    "the gradient of y = x² at x = 6",
+    "the gradient of the tangent to y = x² at x = 3, which is 6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-17",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "The derivative of f(x) = x² − 4x, found from first principles, is f′(x) = 2x − 4. At which value of x is the tangent horizontal?",
+   "options": [
+    "x = 2",
+    "x = 4",
+    "x = −2",
+    "x = 0"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-18",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "A function has a jump discontinuity at x = a. Which statement is correct?",
+   "options": [
+    "It is differentiable at x = a only if the jump is small",
+    "It is differentiable at x = a with f′(a) = 0",
+    "It is not differentiable at x = a",
+    "It is differentiable at x = a from the left only, so the derivative exists"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-19",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "Using first principles, the derivative of f(x) = 4x − 7 is",
+   "options": [
+    "4x",
+    "−7",
+    "0",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

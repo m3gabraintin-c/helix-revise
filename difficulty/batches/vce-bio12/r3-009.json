@@ -1,0 +1,763 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a2-gen-11",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "Which statement correctly distinguishes genotype from phenotype?",
+   "options": [
+    "Genotype is the observable characteristic; phenotype is the set of alleles carried.",
+    "Genotype and phenotype are two names for the same thing.",
+    "Genotype is the set of alleles an organism carries; phenotype is the observable characteristic that results.",
+    "Phenotype is the DNA sequence; genotype is the protein it makes."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-12",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "In pea plants, the allele for purple flowers (P) is dominant to the allele for white flowers (p). Which genotype produces white flowers?",
+   "options": [
+    "PP",
+    "Pp",
+    "pp",
+    "PP or Pp"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-13",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "What is the main source of new alleles in a population?",
+   "options": [
+    "Meiosis, which halves the chromosome number.",
+    "Mutation, which changes the base sequence of a gene.",
+    "The addition of a new locus to a chromosome.",
+    "The removal of all non-coding DNA from a cell."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-14",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "A gene exists as three alleles in a population. Which statement is correct?",
+   "options": [
+    "Each diploid individual can carry at most two of these alleles, but the population as a whole can carry all three.",
+    "Each individual must carry all three alleles.",
+    "Each individual has three copies of the gene in every body cell.",
+    "Only one of the three alleles can exist in the population at a time."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-15",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "A single base change in the coding sequence of a gene creates a new allele. Which outcome is possible?",
+   "options": [
+    "The new allele always produces a non-functional protein.",
+    "The gene moves to a different locus on the chromosome.",
+    "The chromosome number of the cell increases by one.",
+    "The protein is unchanged, because more than one codon can code for the same amino acid."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-16",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "How many pairs of autosomes (non-sex chromosomes) does a typical human body cell contain?",
+   "options": [
+    "1",
+    "23",
+    "22",
+    "44"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-17",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "Two genetically identical plants grow to different heights because one receives less water. This shows that",
+   "options": [
+    "the phenotype depends only on the genotype.",
+    "the genotype changed during growth.",
+    "the alleles are not located on chromosomes.",
+    "the phenotype can be influenced by the environment as well as the genotype."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-18",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "The genome of Escherichia coli is about 4.6 × 10⁶ base pairs, and the human genome is about 3 × 10⁹ base pairs. Approximately how many times larger is the human genome?",
+   "options": [
+    "about 6.5 times",
+    "about 650 times",
+    "about 65 times",
+    "about 6 500 times"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-19",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "Which list correctly orders these from smallest to largest?",
+   "options": [
+    "nucleotide, gene, chromosome, genome",
+    "gene, nucleotide, chromosome, genome",
+    "nucleotide, chromosome, gene, genome",
+    "genome, chromosome, gene, nucleotide"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-20",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "Which statement about a eukaryotic chromosome is correct?",
+   "options": [
+    "It is a single long molecule of DNA associated with histone proteins.",
+    "It is made of RNA and protein, with no DNA.",
+    "It always carries exactly one gene.",
+    "It is always found in pairs, even in haploid gametes."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-21",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "Name the molecule that carries the genetic information in a human cell. (1 mark)",
+   "model_answer": "DNA (deoxyribonucleic acid) [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-22",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "Define the term single nucleotide polymorphism (SNP). (2 marks)",
+   "model_answer": "A variation in the DNA sequence in which a single base (nucleotide) differs at a specific position [1], and the variant is common enough to be found in a substantial proportion of a population [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gen-23",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "The haploid human genome contains about 3 × 10⁹ base pairs. Calculate the number of base pairs in the diploid genome of one human body cell, and express your answer in scientific notation. (2 marks)",
+   "model_answer": "Diploid genome = 2 × haploid genome [1]; 2 × 3 × 10⁹ = 6 × 10⁹ base pairs [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gen-24",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "Outline one way that knowing the complete DNA sequence of a species can help scientists. (2 marks)",
+   "model_answer": "Comparing sequences can identify genes or alleles linked to a trait or disease [1]; this can support diagnostic tests, treatments or the study of evolutionary relationships [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gen-25",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "Explain why a dominant allele is not necessarily more common in a population than a recessive allele. (2 marks)",
+   "model_answer": "Dominance describes how an allele's effect shows in a heterozygote, not how often the allele occurs [1]; allele frequency depends on factors such as mutation, selection and chance in a population [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gen-26",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "In a sample of 10 pea plants, 4 are homozygous for allele A (AA), 3 are heterozygous (Aa) and 3 are homozygous for allele a (aa). Calculate the frequency of allele A in this sample. Show your working. (3 marks)",
+   "model_answer": "Copies of allele A = 4 × 2 + 3 × 1 = 11 [1]; total alleles = 10 × 2 = 20 [1]; frequency of A = 11 ÷ 20 = 0.55 (55%) [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-gen-27",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "Define the term homozygous. (1 mark)",
+   "model_answer": "Having two identical alleles of a gene at a locus (for example AA or aa) [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-28",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "Explain why a skin cell and a liver cell from the same person have the same genome, even though they have different structures and functions. (2 marks)",
+   "model_answer": "Both cells developed by mitosis from the same fertilised egg, so each carries an identical copy of the DNA [1]; the cells express different sets of genes, producing different proteins that give each cell its structure and function [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gen-29",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "Define the term haploid. (1 mark)",
+   "model_answer": "Having a single set of chromosomes, so one allele of each gene in a cell [1].",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-gg-c1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "Two alleles of the same gene:",
+   "options": [
+    "Occupy the same locus on homologous chromosomes but differ in nucleotide sequence",
+    "Occupy different loci on the same chromosome and have identical nucleotide sequences",
+    "Always produce identical proteins, because they are copies of the same gene",
+    "Are two complete copies of the genome, one inherited from each parent"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "A typical human somatic cell contains",
+   "options": [
+    "23 chromosomes: 22 autosomes and one sex chromosome.",
+    "46 chromosomes: 23 pairs of autosomes.",
+    "46 chromosomes: 22 pairs of autosomes and one pair of sex chromosomes.",
+    "92 chromosomes after DNA replication."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-2",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "When a karyotype is prepared, chromosomes are arranged into homologous pairs according to their",
+   "options": [
+    "size, centromere position and banding pattern.",
+    "number of alleles and dominance.",
+    "colour after staining with iodine.",
+    "rate of transcription."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-3",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "A karyotype shows 47 chromosomes, including three copies of chromosome 21 and one X and one Y chromosome. This person is",
+   "options": [
+    "a female with Turner syndrome.",
+    "a male with Down syndrome.",
+    "a female with Down syndrome.",
+    "a male with Klinefelter syndrome."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-4",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "Which statement about a pair of homologous chromosomes is correct?",
+   "options": [
+    "They are identical copies made during DNA replication.",
+    "They carry different genes at different loci.",
+    "They are only present in gametes.",
+    "They carry the same genes at the same loci, but may have different alleles, with one inherited from each parent."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-5",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "A karyotype would NOT be useful for detecting",
+   "options": [
+    "trisomy 18.",
+    "a missing sex chromosome.",
+    "a single base substitution in the gene linked to cystic fibrosis.",
+    "a large section of chromosome 5 that has been deleted."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-6",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "Explain why cells used to prepare a karyotype are usually stopped at metaphase of mitosis. (2 marks)",
+   "model_answer": "At metaphase the chromosomes are fully condensed (supercoiled), so they are at their shortest and thickest and easiest to see and count; each chromosome is made of two sister chromatids joined at the centromere, so their size, shape, centromere position and banding pattern can be compared to pair them.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-chr-7",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "A somatic cell of a domestic dog contains 78 chromosomes. State the diploid number, the haploid number, and the number of autosomes in a dog sperm cell. Explain your answer for the sperm cell. (3 marks)",
+   "model_answer": "Diploid number 2n = 78; haploid number n = 39; a sperm cell has 38 autosomes, because a gamete contains one chromosome from each of the 39 pairs, and one of these is a sex chromosome (X or Y), leaving 38 autosomes.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-chr-8",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "A karyotype of a female shows 45 chromosomes with only one X chromosome (Turner syndrome, 45,X). Explain how this could arise during gamete formation in one of her parents. (3 marks)",
+   "model_answer": "Nondisjunction occurred during meiosis in one parent; the sex chromosomes (homologues in meiosis I, or sister chromatids in meiosis II) failed to separate, producing a gamete with no sex chromosome; this gamete was fertilised by a normal gamete carrying one X, giving a zygote with 45 chromosomes and a single X.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-chr-9",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "During anaphase of mitosis, the chromosomes moving towards opposite poles of the cell are",
+   "options": [
+    "sister chromatids, each now an individual chromosome.",
+    "homologous chromosomes, one from each parent.",
+    "chromosomes still paired as bivalents.",
+    "replicated chromosomes, each with four chromatids."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-10",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "The centromere of a chromosome is best described as",
+   "options": [
+    "the tip of the chromosome, which protects the DNA from degradation.",
+    "the region where two sister chromatids are joined and where spindle fibres attach.",
+    "a gene that codes for a protein in the spindle apparatus.",
+    "the site where homologous chromosomes exchange segments in prophase I."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-11",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "A chromosome is best described as",
+   "options": [
+    "a single molecule of RNA wound around ribosomes.",
+    "two DNA molecules joined at the telomere, with no protein present.",
+    "a long DNA molecule wound around histone proteins and condensed for division.",
+    "a protein chain that carries the genes of an organism."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-12",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "A segment of a chromosome breaks off and is lost, and it does not reattach anywhere. This structural change is called",
+   "options": [
+    "a deletion.",
+    "a duplication.",
+    "an inversion.",
+    "a translocation."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-13",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "A segment of a chromosome is cut out, turned end-to-end and rejoined at the same site. This structural change is called",
+   "options": [
+    "a deletion.",
+    "an inversion.",
+    "a translocation.",
+    "a duplication."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-14",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "A fruit fly has a diploid number of 8. How many pairs of homologous chromosomes does each somatic cell contain?",
+   "options": [
+    "8",
+    "2",
+    "16",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-15",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "In humans, the gene that normally triggers development of testes (SRY) is located on the",
+   "options": [
+    "Y chromosome.",
+    "X chromosome.",
+    "chromosome 21.",
+    "chromosome 1."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-16",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "Crossing over between non-sister chromatids during prophase I of meiosis results in",
+   "options": [
+    "gametes with one more chromosome than normal.",
+    "chromosomes with new combinations of alleles, while the chromosome number stays the same.",
+    "chromosomes that have lost their centromere.",
+    "a doubling of the chromosome number in each gamete."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-17",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "A karyotype is best described as",
+   "options": [
+    "a chart showing which alleles a person inherits from each parent.",
+    "a map of the positions of genes along a single chromosome.",
+    "a photographed, ordered display of the chromosomes from one cell, arranged in homologous pairs.",
+    "a list of the base sequence of an entire genome."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-18",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "Which cell type is most commonly used to prepare a karyotype of a living person?",
+   "options": [
+    "mature red blood cells.",
+    "neurons.",
+    "mature sperm cells.",
+    "white blood cells stimulated to divide in culture."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-19",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "A person has 47 chromosomes, with three copies of chromosome 18 and all other chromosomes in pairs. This condition is called",
+   "options": [
+    "trisomy 18, also known as Edwards syndrome.",
+    "monosomy 18, with one copy of chromosome 18 missing.",
+    "a deletion of chromosome 18.",
+    "a translocation of chromosome 18."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-20",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "Which of the following cells is haploid?",
+   "options": [
+    "a human zygote.",
+    "a human sperm cell.",
+    "a human neuron.",
+    "a human liver cell."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-21",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "State the karyotype notation for a female with 47 chromosomes and three X chromosomes. (1 mark)",
+   "model_answer": "47,XXX [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-22",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "Describe the difference between a karyotype and a pedigree chart. (2 marks)",
+   "model_answer": "A karyotype is an image of the chromosomes from one cell, showing their number and structure [1]; a pedigree is a family diagram that traces the inheritance of a trait across generations [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-chr-23",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "Explain why the X and Y chromosomes in a human male are not a true homologous pair along their full length. (2 marks)",
+   "model_answer": "The X and Y differ in size and carry different genes, so most of their length does not pair [1]; they share only a small pairing region at their tips, where they can pair and cross over in meiosis I [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-chr-24",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "Describe two processes in meiosis I that produce genetic variation among gametes. For each process, explain how it produces different chromosome combinations. (4 marks)",
+   "model_answer": "Crossing over: non-sister chromatids of a homologous pair exchange segments in prophase I [1], so the chromatids carry new combinations of alleles [1]; independent assortment: during metaphase I each homologous pair lines up and orients at random [1], so each gamete receives a random mix of maternal and paternal chromosomes [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a2-chr-25",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "A plant species has a haploid number of n = 12. State the diploid number and the number of chromosomes in a triploid cell of this species. Explain why a triploid cell is not described as a trisomy. (3 marks)",
+   "model_answer": "Diploid number 2n = 24 [1]; a triploid cell has 3n = 36 chromosomes [1]; triploidy adds a complete extra haploid set so every chromosome appears three times, whereas trisomy involves an extra copy of only one chromosome [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-chr-26",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "Compare the karyotypes of a male with Klinefelter syndrome and a female with Turner syndrome. Include the total number of chromosomes and the sex chromosome make-up for each. (4 marks)",
+   "model_answer": "Klinefelter (male): 47 chromosomes [1], sex chromosomes XXY [1]; Turner (female): 45 chromosomes [1], a single X chromosome with no second sex chromosome (45,X) [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a2-chr-27",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "Explain why trisomy 21 (Down syndrome) is compatible with survival to birth, whereas autosomal monosomies are almost always lethal in humans. (3 marks)",
+   "model_answer": "Monosomy removes one copy of every gene on the chromosome, halving the expression of those genes and usually disrupting development so the embryo does not survive [1]; trisomy 21 adds one copy of one of the smallest autosomes, which has relatively few genes, so the extra dose is tolerated and the embryo can develop to birth [1]; the extra dose still causes Down syndrome features, such as intellectual disability [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-chr-28",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "Name the stain most commonly used to produce the light and dark bands in G-banded karyotypes. (1 mark)",
+   "model_answer": "Giemsa stain [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-chr-29",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "written",
+   "prompt": "A karyotype is written as 46,XX,t(9;22). Interpret this notation by stating the sex of the person, the total number of chromosomes, and the type of chromosome change. (3 marks)",
+   "model_answer": "Female (XX) [1]; 46 chromosomes, so there is no change in the total number [1]; a translocation in which segments are exchanged between chromosomes 9 and 22 [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-ck-c1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Chromosomes and karyotypes",
+   "type": "mcq",
+   "prompt": "A karyotype shows 47 chromosomes, with three copies of chromosome 21. The most likely cause is:",
+   "options": [
+    "Non-disjunction during meiosis, giving a gamete with an extra chromosome 21",
+    "A point mutation on chromosome 21 that copied the whole chromosome",
+    "Crossing over between chromosomes 21 and 22 during prophase I",
+    "An error-free mitosis in the zygote that copied chromosome 21 twice"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "Crossing over occurs during",
+   "options": [
+    "prophase I, between non-sister chromatids of homologous chromosomes.",
+    "metaphase II, between sister chromatids.",
+    "anaphase I, when homologous chromosomes are pulled apart.",
+    "prophase of mitosis, between non-homologous chromosomes."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-2",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "Independent assortment during meiosis is the result of",
+   "options": [
+    "DNA replication during interphase.",
+    "crossing over at chiasmata.",
+    "separation of sister chromatids in anaphase II.",
+    "the random orientation of homologous pairs at the cell equator during metaphase I."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-3",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "A species of plant has a diploid number of 8 (2n = 8). Ignoring crossing over, how many genetically different combinations of chromosomes can its gametes have due to independent assortment?",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "64"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-4",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "At the end of meiosis, one diploid cell has produced",
+   "options": [
+    "two genetically identical diploid cells.",
+    "four genetically different haploid cells.",
+    "four genetically identical haploid cells.",
+    "two genetically different diploid cells."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-5",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "If homologous chromosomes fail to separate (nondisjunction) during meiosis I, and meiosis II then proceeds normally, the gametes produced will be",
+   "options": [
+    "all normal.",
+    "half normal and half abnormal.",
+    "all abnormal: two with an extra chromosome and two missing a chromosome.",
+    "all triploid."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-6",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "Compare mitosis and meiosis by giving three differences. (3 marks)",
+   "model_answer": "Mitosis involves one division and produces two daughter cells, while meiosis involves two divisions and produces four; mitosis keeps the chromosome number the same (diploid to diploid), while meiosis halves it (diploid to haploid); mitosis produces genetically identical cells for growth and repair, while meiosis produces genetically different gametes because of crossing over and independent assortment (homologues pair up only in meiosis).",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mei-7",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "Explain how crossing over increases genetic variation in gametes. (2 marks)",
+   "model_answer": "During prophase I, non-sister chromatids of homologous chromosomes exchange equivalent segments of DNA at chiasmata; this creates chromatids with new combinations of maternal and paternal alleles (recombinants), so each gamete gets a unique combination of alleles.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-mei-8",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "Two brothers who are not identical twins have the same parents but differ genetically. Explain three processes that account for this. (3 marks)",
+   "model_answer": "Crossing over in prophase I swaps segments between non-sister chromatids, making new allele combinations on each chromosome; independent assortment of homologous pairs at metaphase I produces many different combinations of maternal and paternal chromosomes in each gamete; random fertilisation means any one of the father's genetically different sperm can fuse with any one of the mother's genetically different eggs.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mei-9",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "During prophase I of meiosis, homologous chromosomes pair up. What is this pair of homologous chromosomes, with four chromatids in total, called?",
+   "options": [
+    "A bivalent, also called a tetrad.",
+    "A dyad, made of two sister chromatids joined at the centromere.",
+    "A single chromosome with two centromeres.",
+    "A pair of sister chromatids that separate at anaphase I."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-10",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "A horse has 64 chromosomes in each body cell. How many chromosomes does each egg cell contain?",
+   "options": [
+    "64",
+    "32",
+    "128",
+    "16"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

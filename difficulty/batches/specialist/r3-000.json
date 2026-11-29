@@ -1,0 +1,805 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-1-1-1",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "What is the converse of the statement 'If n is even, then n² is even'?",
+   "options": [
+    "If n² is even, then n is even.",
+    "If n is not even, then n² is not even.",
+    "If n² is not even, then n is not even.",
+    "n is even and n² is not even."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-2",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "What is the contrapositive of 'If x > 2, then x² > 4'?",
+   "options": [
+    "If x² > 4, then x > 2.",
+    "If x² ≤ 4, then x ≤ 2.",
+    "If x ≤ 2, then x² ≤ 4.",
+    "If x² < 4, then x < 2."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-3",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "Which statement is the negation of 'If it rains, then the cricket match at the MCG is cancelled'?",
+   "options": [
+    "If it does not rain, then the match is not cancelled.",
+    "It does not rain and the match is cancelled.",
+    "It rains and the match is not cancelled.",
+    "If it rains, then the match is not cancelled."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-4",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "written",
+   "prompt": "State the converse and the contrapositive of 'If a triangle is equilateral, then it is isosceles', and give the truth value of each.",
+   "model_answer": "Converse: 'If a triangle is isosceles, then it is equilateral', which is false (e.g. sides 5, 5, 8). Contrapositive: 'If a triangle is not isosceles, then it is not equilateral', which is true.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-5",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "Which is the negation of '∀x ∈ R, x² ≥ 0'?",
+   "options": [
+    "∀x ∈ R, x² < 0",
+    "∃x ∈ R such that x² ≤ 0",
+    "∃x ∈ R such that x² ≥ 0",
+    "∃x ∈ R such that x² < 0"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-6",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "Which is the negation of '∃n ∈ N such that n² = 2n'?",
+   "options": [
+    "∀n ∈ N, n² ≠ 2n",
+    "∃n ∈ N such that n² ≠ 2n",
+    "∀n ∈ N, n² = 2n",
+    "∃n ∈ N such that n² > 2n"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-7",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "Which value of p is a counterexample to the claim 'Every prime number p is odd'?",
+   "options": [
+    "p = 9",
+    "p = 2",
+    "p = 3",
+    "p = 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-8",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "written",
+   "prompt": "Give a counterexample to the claim 'For all real numbers a and b, √(a² + b²) = a + b'.",
+   "model_answer": "Take a = 3, b = 4: √(9 + 16) = 5, but a + b = 7, and 5 ≠ 7.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-9",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "Euler noticed that n² + n + 41 gives primes for many natural numbers n. Which value of n is a counterexample to the claim that it is always prime?",
+   "options": [
+    "n = 1",
+    "n = 10",
+    "n = 40",
+    "n = 20"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-10",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "Which of the following statements is true?",
+   "options": [
+    "∃y ∈ R such that ∀x ∈ R, y > x",
+    "∀x ∈ R, x² > x",
+    "∃x ∈ R such that x² = −1",
+    "∀x ∈ R ∃y ∈ R such that y > x"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-11",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "The implication P ⇒ Q is evaluated when P is false and Q is true. What is its truth value?",
+   "options": [
+    "True",
+    "False",
+    "True only if Q ⇒ P is also true",
+    "It cannot be determined"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-12",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "written",
+   "prompt": "Disprove the statement 'For all n ∈ N, 2ⁿ > n²'.",
+   "model_answer": "Take n = 3: 2³ = 8 and 3² = 9, and 8 < 9, so the statement is false. (n = 2 or n = 4 also work, since equality holds there.)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-13",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "Which pair of statements is logically equivalent?",
+   "options": [
+    "P ⇒ Q and Q ⇒ P",
+    "P ⇒ Q and ¬Q ⇒ ¬P",
+    "P ⇒ Q and ¬P ⇒ ¬Q",
+    "P ⇒ Q and P ∧ ¬Q"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-14",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "For real x, consider the claim 'If x² = 9, then x = 3'. Which is correct?",
+   "options": [
+    "It is true for all real x.",
+    "It is false; x = 0 is a counterexample.",
+    "It is false; x = −3 is a counterexample.",
+    "It is false; x = 9 is a counterexample."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-15",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "Consider 'If a quadrilateral is a square, then it is a rectangle'. Which is correct?",
+   "options": [
+    "The statement, its converse and its contrapositive are all true.",
+    "The statement and its converse are true; the contrapositive is false.",
+    "Only the converse is true.",
+    "The statement and its contrapositive are true; the converse is false."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-16",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "written",
+   "prompt": "Write the negation of '∃x ∈ R such that x² + 1 = 0'. Which is true, the statement or its negation?",
+   "model_answer": "Negation: '∀x ∈ R, x² + 1 ≠ 0'. The negation is true, because x² ≥ 0 gives x² + 1 ≥ 1 > 0 for every real x.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-17",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "'Being even is a necessary condition for an integer n to be divisible by 6.' Which statement does this mean?",
+   "options": [
+    "If n is divisible by 6, then n is even.",
+    "If n is even, then n is divisible by 6.",
+    "n is even if and only if n is divisible by 6.",
+    "If n is not divisible by 6, then n is odd."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-18",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "For integers n, which biconditional is true?",
+   "options": [
+    "n > 2 ⇔ n² > 4",
+    "n is odd ⇔ n² is odd",
+    "n is divisible by 4 ⇔ n is even",
+    "n² is divisible by 4 ⇔ n is divisible by 4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-19",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "A teacher claims, 'All the students in my class passed the Specialist Maths SAC.' Which statement is the negation?",
+   "options": [
+    "No student in the class passed the SAC.",
+    "Exactly one student in the class did not pass the SAC.",
+    "At least one student in the class did not pass the SAC.",
+    "At least one student in the class passed the SAC."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-20",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "written",
+   "prompt": "Is the statement 'For all real a and b, if a < b then a² < b²' true? Justify your answer.",
+   "model_answer": "False. Counterexample: a = −3, b = 1. Here a < b, but a² = 9 > 1 = b².",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-21",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "Which is the negation of '∀x ∈ Z ∃y ∈ Z such that x + y = 0'?",
+   "options": [
+    "∀x ∈ Z ∃y ∈ Z such that x + y ≠ 0",
+    "∃x ∈ Z ∃y ∈ Z such that x + y ≠ 0",
+    "∃y ∈ Z such that ∀x ∈ Z, x + y ≠ 0",
+    "∃x ∈ Z such that ∀y ∈ Z, x + y ≠ 0"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-22",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "Which value of x is a counterexample to 'For all real x, if x > 0 then x³ > x'?",
+   "options": [
+    "x = 0.5",
+    "x = 2",
+    "x = −0.5",
+    "x = 3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-23",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "Let n be an integer. Which of the following statements is false?",
+   "options": [
+    "If n is a multiple of 4, then n is a multiple of 2.",
+    "If n is not a multiple of 4, then n is not a multiple of 2.",
+    "If n is not a multiple of 2, then n is not a multiple of 4.",
+    "If n is a multiple of 8, then n is a multiple of 2."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-24",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "written",
+   "prompt": "Over the real numbers, explain the difference in truth value between '∀x ∃y such that x < y' and '∃y such that ∀x, x < y'.",
+   "model_answer": "The first is true: for any x, take y = x + 1. The second is false: it says some y is greater than every real number, but taking x = y gives x < y false.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-25",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "written",
+   "prompt": "Show that the statement 'The sum of two irrational numbers is always irrational' is false.",
+   "model_answer": "√2 and −√2 are both irrational, but √2 + (−√2) = 0, which is rational.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-1-c1",
+   "topic": "Logic & proof",
+   "subtopic": "Statements, quantifiers and counterexamples",
+   "type": "mcq",
+   "prompt": "The negation of 'for every integer \\(n\\), there exists an integer \\(m\\) with \\(m > n\\)' is:",
+   "options": [
+    "For every integer n, there exists an integer m with m ≤ n",
+    "There exists an integer n and an integer m with m ≤ n",
+    "For every integer n and every integer m, m ≤ n",
+    "There exists an integer n such that, for every integer m, m ≤ n"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-1",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "In a direct proof that the square of an odd integer is odd, let n = 2k + 1 for an integer k. Which form of n² shows that it is odd?",
+   "options": [
+    "n² = 2(2k² + k) + 1",
+    "n² = 2(2k² + 2k) + 1",
+    "n² = 4k² + 1",
+    "n² = 2(2k² + 2k + 1)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-2",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "Which number must divide n(n + 1) for every integer n?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-3",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "What is the largest of these numbers that divides n(n + 1)(n + 2) for every integer n?",
+   "options": [
+    "4",
+    "12",
+    "9",
+    "6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-4",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "written",
+   "prompt": "Prove that the sum of any two even integers is even.",
+   "model_answer": "Let the integers be 2a and 2b, where a, b ∈ Z. Then 2a + 2b = 2(a + b), and a + b is an integer, so the sum is even.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-5",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "For integers a, b and c, if a | b and b | c, which must be true?",
+   "options": [
+    "a | c",
+    "c | a",
+    "b | a",
+    "a = c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-6",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "The sum of any three consecutive integers is always divisible by which of these numbers?",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "9"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-7",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "Let a = 2m + 1 and b = 2n + 1 be odd integers. Which expression for a + b proves that the sum is even?",
+   "options": [
+    "2(m + n) + 1",
+    "2m + 2n",
+    "2(m + n + 1)",
+    "(m + n + 1)²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-8",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "written",
+   "prompt": "Prove that n² + n is even for every integer n.",
+   "model_answer": "n² + n = n(n + 1). Of the consecutive integers n and n + 1, one is even, so the product is even. (Or by cases: if n = 2k then n² + n = 2(2k² + k); if n = 2k + 1 then n² + n = 2(2k² + 3k + 1).)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-9",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "In a proof that n³ − n is divisible by 6 for every integer n, which factorisation is the key step?",
+   "options": [
+    "n(n − 1)²",
+    "n(n² + 1)",
+    "(n − 1)(n + 1)²",
+    "(n − 1)n(n + 1)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-10",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "Which statement is true for every integer n?",
+   "options": [
+    "n² − n is even.",
+    "n² + n is odd.",
+    "n² + 1 is even.",
+    "n³ + 1 is even."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-11",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "If n = 3k + 2 for some integer k, what is the remainder when n² is divided by 3?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "It depends on the value of k"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-12",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "written",
+   "prompt": "Prove that if a | b and a | c, then a | (b + c), where a, b and c are integers.",
+   "model_answer": "Since a | b and a | c, b = ak and c = am for some integers k, m. Then b + c = a(k + m), and k + m is an integer, so a | (b + c).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-13",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "When the square of any integer is divided by 4, which remainders are possible?",
+   "options": [
+    "0 or 2 only",
+    "1 or 3 only",
+    "0 or 1 only",
+    "0, 1, 2 or 3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-14",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "Which number divides 5ⁿ − 1 for every n ∈ N?",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-15",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "The product of two consecutive even integers, 2k(2k + 2), is always divisible by which of these numbers?",
+   "options": [
+    "8",
+    "16",
+    "6",
+    "12"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-16",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "written",
+   "prompt": "Prove that 8 divides n² − 1 for every odd integer n.",
+   "model_answer": "Let n = 2k + 1. Then n² − 1 = 4k² + 4k = 4k(k + 1). k(k + 1) is a product of consecutive integers, so it is even: k(k + 1) = 2m. Hence n² − 1 = 8m.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-17",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "Suppose 3 | a and 3 | b for integers a and b. Which expression must be divisible by 3?",
+   "options": [
+    "a + b + 1",
+    "2a − 5b",
+    "ab + 2",
+    "a² + 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-18",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "In a direct proof that the product of two rational numbers x = a/b and y = c/d (a, b, c, d integers) is rational, which condition is essential?",
+   "options": [
+    "a ≠ 0 and c ≠ 0",
+    "a/b is written in lowest terms",
+    "b ≠ 0 and d ≠ 0, so that bd ≠ 0",
+    "b = d"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-19",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "Which fact explains why a whole number is divisible by 9 exactly when the sum of its digits is divisible by 9?",
+   "options": [
+    "10ᵏ is divisible by 9 for every k ≥ 1",
+    "10ᵏ + 1 is divisible by 9 for every k ≥ 0",
+    "Every digit of a multiple of 9 is divisible by 9",
+    "10ᵏ − 1 is divisible by 9 for every integer k ≥ 0"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-20",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "written",
+   "prompt": "Prove that the product of two odd integers is odd.",
+   "model_answer": "Let the integers be 2a + 1 and 2b + 1. Their product is 4ab + 2a + 2b + 1 = 2(2ab + a + b) + 1, which has the form 2m + 1 with m an integer, so it is odd.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-21",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "What is the correct opening line of a direct proof of 'If n is a multiple of 4, then n² is a multiple of 16'?",
+   "options": [
+    "Let n = 4k for some integer k.",
+    "Assume n² is not a multiple of 16.",
+    "Let n = 4k + 1 for some integer k.",
+    "Assume n is not a multiple of 4."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-22",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "For positive real numbers a and b, which inequality expands to give a direct proof that a + b ≥ 2√(ab)?",
+   "options": [
+    "(a + b)² ≥ 0",
+    "(√a − √b)² ≥ 0",
+    "(√a + √b)² ≥ 0",
+    "a² + b² ≥ 0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-23",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "mcq",
+   "prompt": "For every integer n, the number n² + n + 1 is always:",
+   "options": [
+    "even",
+    "prime",
+    "odd",
+    "divisible by 3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-24",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "written",
+   "prompt": "Prove that x² − 6x + 10 > 0 for all real x.",
+   "model_answer": "Complete the square: x² − 6x + 10 = (x − 3)² + 1. Since (x − 3)² ≥ 0, the expression is at least 1, so it is greater than 0 for all real x.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-25",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "written",
+   "prompt": "Prove that n³ − n is divisible by 6 for every integer n.",
+   "model_answer": "n³ − n = (n − 1)n(n + 1), a product of three consecutive integers. One of them is a multiple of 2 and one is a multiple of 3. Since 2 and 3 are coprime, 6 divides the product.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-2-c1",
+   "topic": "Logic & proof",
+   "subtopic": "Direct proof and divisibility",
+   "type": "written",
+   "prompt": "Prove that \\(n^3 - n\\) is divisible by 6 for every integer \\(n\\).",
+   "model_answer": "\\(n^3 - n = (n - 1)n(n + 1)\\), a product of three consecutive integers, so it contains a multiple of 2 and a multiple of 3, and is therefore divisible by 6.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-1",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "To prove that √2 is irrational by contradiction, what is the initial assumption?",
+   "options": [
+    "√2 is irrational",
+    "√2 = p/q, where p and q are both even",
+    "√2 = p/q, where p and q are integers with q ≠ 0 and no common factors",
+    "(√2)² = 2 is rational"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-2",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "In the proof that √2 is irrational, the equation p² = 2q² is reached. What follows immediately?",
+   "options": [
+    "q² is even, so q is even.",
+    "p = 2q",
+    "p and q are both odd.",
+    "p² is even, so p is even."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-3",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "In the proof that √2 is irrational, where does the contradiction come from?",
+   "options": [
+    "Both p and q turn out to be even, which contradicts p/q being in lowest terms.",
+    "p² turns out to be negative.",
+    "q turns out to equal zero.",
+    "√2 turns out to be greater than 2."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-4",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "written",
+   "prompt": "Prove by contradiction that √3 is irrational.",
+   "model_answer": "Assume √3 = p/q with p, q integers, q ≠ 0, in lowest terms. Then p² = 3q², so 3 | p² and, since 3 is prime, 3 | p. Write p = 3k: 9k² = 3q² gives q² = 3k², so 3 | q. Then 3 divides both p and q, which contradicts lowest terms. Hence √3 is irrational.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-5",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "To prove 'If n² is even, then n is even' by the contrapositive, what do we prove?",
+   "options": [
+    "If n is even, then n² is even.",
+    "If n is odd, then n² is odd.",
+    "If n² is odd, then n is odd.",
+    "n² is even and n is odd."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-6",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "In Euclid's proof by contradiction that there are infinitely many primes, assume p₁, p₂, …, pₖ are all the primes. Which number is then considered?",
+   "options": [
+    "N = p₁p₂…pₖ",
+    "N = pₖ + 1",
+    "N = p₁p₂…pₖ + 1",
+    "N = p₁ + p₂ + … + pₖ"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-7",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "In Euclid's proof, N = p₁p₂…pₖ + 1 leaves remainder 1 when divided by each pᵢ. What can we validly conclude?",
+   "options": [
+    "N must itself be prime.",
+    "N must be even.",
+    "N is divisible by pₖ.",
+    "None of p₁, …, pₖ divides N, so N has a prime factor not in the list."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-8",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "written",
+   "prompt": "Prove by contrapositive: for integers n, if n² is odd then n is odd.",
+   "model_answer": "Contrapositive: if n is even, then n² is even. Let n = 2k. Then n² = 4k² = 2(2k²), which is even. Since the contrapositive is true, the original statement is true.",
+   "marks": 1
+  }
+ ]
+}

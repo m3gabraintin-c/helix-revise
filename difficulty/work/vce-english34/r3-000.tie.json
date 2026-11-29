@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "id": "vce-english34-jane-eyre-q4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-eal-C1d",
+    "english-2021-eal-C1e",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Tie-break: 1-mark item asking speaker, listener and meaning of a quote whose wording is given. Speaker and listener are recallable (Jane to Rochester, Ch 23) but the combined recall-plus-explanation lowers the estimate. Judge A (62) overrates the recall step; judge B (45) underrates the given quote. Pack 1-mark explain items sit near 50 per cent."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Tie-break: requires recalling that the quote comes from Maria's forged letter (Act 2 Scene 5) and explaining that it flatters Malvolio's ambition. Recall of the letter source is harder than the given-wording explanation, so judge B's 45 is closer to the demand than judge A's 60, but the pack's 1-mark explain items average about 50, so 50 is used."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: plain plot recall (shipwreck, serving Orsino) with a clearly wrong spy and Olivia distractor. Judge A's 78 is slightly high because 'arranged marriage' is a plausible distractor, and judge B's 65 underweights that the correct option is the most complete. No MCQ statistic exists in the pack (mcq_mean_pct is null), so confidence stays low."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2021-eal-C1e",
+    "english-2022-eal-C1d"
+   ],
+   "basis": "Tie-break: the quote states the grandmother's view that marriage is a girl's only proper sphere, so the explanation largely paraphrases the given text. Judge A's 60 fits this; judge B's 40 assumes a chapter-level purpose recall that the question does not ask for."
+  }
+ ]
+}

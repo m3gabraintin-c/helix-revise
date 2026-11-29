@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "spr-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "mcq",
+   "prompt": "Chlamydia can be prevented by:",
+   "options": [
+    "Using condoms",
+    "Boiling water",
+    "Mosquito nets",
+    "Antibiotics before contact"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "spr-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "written",
+   "prompt": "Explain why washing hands reduces the spread of disease.",
+   "model_answer": "It removes pathogens from the hands so they are not transferred to food, surfaces, or into the body via the mouth, nose or eyes.",
+   "marks": 1
+  },
+  {
+   "id": "g09-spread-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "mcq",
+   "prompt": "Malaria is spread from person to person by:",
+   "options": [
+    "Direct contact with skin",
+    "Contaminated drinking water",
+    "Droplets from coughs and sneezes",
+    "A vector, the female Anopheles mosquito"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g09-spread-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "mcq",
+   "prompt": "Which pair correctly matches a disease with how it is spread?",
+   "options": [
+    "Measles, contaminated food",
+    "Salmonella food poisoning, undercooked or contaminated food",
+    "HIV, airborne droplets",
+    "Cholera, mosquito bites"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g09-spread-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "mcq",
+   "prompt": "Which action is most effective at reducing the spread of an airborne virus in a school?",
+   "options": [
+    "Covering the mouth and nose when coughing or sneezing",
+    "Spraying insecticide on the playground",
+    "Washing fruit before eating it",
+    "Boiling all drinking water"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g09-spread-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "mcq",
+   "prompt": "HIV is mainly spread through:",
+   "options": [
+    "Eating contaminated food",
+    "Mosquito bites",
+    "Exchange of body fluids such as blood during unprotected sex or by sharing needles",
+    "Breathing in droplets"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g09-spread-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "mcq",
+   "prompt": "A sudden outbreak of cholera follows a flood that damages sewage pipes. Why does the disease spread quickly?",
+   "options": [
+    "Floodwater weakens people's skin",
+    "Mosquitoes breed in the floodwater",
+    "Faeces containing cholera bacteria contaminate drinking water",
+    "The bacteria become airborne in wet weather"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g09-spread-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "written",
+   "prompt": "Explain how the rate of spread of a communicable disease could be reduced in a crowded city. (3 marks)",
+   "model_answer": "Isolate infected people so they cannot pass on the pathogen; vaccinate people so fewer are susceptible; improve hygiene, e.g. hand washing and clean water/sewage treatment; control vectors or use barriers such as condoms; (any three with a link to reducing transmission).",
+   "marks": 3
+  },
+  {
+   "id": "g09-spread-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "written",
+   "prompt": "What is meant by a vector? Give one example of a disease it spreads. (2 marks)",
+   "model_answer": "An organism that carries a pathogen from one host to another without usually being harmed/without causing the disease itself; example: mosquito spreading malaria.",
+   "marks": 2
+  },
+  {
+   "id": "g09-spread-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "written",
+   "prompt": "Describe how the number of cases of a disease spread by mosquitoes could be reduced. (3 marks)",
+   "model_answer": "Drain standing water/destroy breeding sites; use insecticides; use mosquito nets over beds; use repellents or screens; introduce predators of mosquito larvae; (any three).",
+   "marks": 3
+  },
+  {
+   "id": "pdd-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "mcq",
+   "prompt": "Which is a physical plant defence?",
+   "options": [
+    "Antibacterial chemicals",
+    "Waxy cuticle",
+    "Poisons",
+    "Hormones"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "pdd-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "mcq",
+   "prompt": "Plants can be identified as diseased by:",
+   "options": [
+    "Stunted growth, spots or discoloured leaves",
+    "Faster growth",
+    "More flowers",
+    "Larger roots"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "pdd-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "mcq",
+   "prompt": "A plant lacking magnesium ions would show:",
+   "options": [
+    "Chlorosis (yellow leaves)",
+    "Stunted growth only",
+    "Extra flowers",
+    "Thick roots"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "pdd-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "written",
+   "prompt": "Describe two ways scientists can identify a plant disease.",
+   "model_answer": "Observe symptoms; compare with a reference/gardening manual; send samples to a lab; use monoclonal antibody testing kits; analyse DNA of the pathogen; check distribution of affected plants.",
+   "marks": 1
+  },
+  {
+   "id": "g09-plant-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "mcq",
+   "prompt": "Tobacco mosaic virus (TMV) affects plants by:",
+   "options": [
+    "Making leaves curl due to insects",
+    "Causing purple or black spots on leaves",
+    "Producing a mosaic pattern of discolouration so photosynthesis is reduced",
+    "Causing roots to rot"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g09-plant-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "mcq",
+   "prompt": "Rose black spot is caused by a:",
+   "options": [
+    "Virus",
+    "Bacterium",
+    "Fungus",
+    "Protist"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g09-plant-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "mcq",
+   "prompt": "A gardener finds yellow leaves and stunted growth on a plant. A lab test shows low nitrate ions in the soil. Why does nitrate deficiency stunt growth?",
+   "options": [
+    "Nitrates are needed to make amino acids and proteins",
+    "Nitrates are used in respiration to release energy",
+    "Nitrates make cell walls from cellulose",
+    "Nitrates are needed to make starch for storage"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g09-plant-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "mcq",
+   "prompt": "Which of these is a chemical plant defence?",
+   "options": [
+    "Antibacterial compounds in the leaves",
+    "Layers of dead cells in bark",
+    "Thorns",
+    "Leaves that fold when touched"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g09-plant-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "mcq",
+   "prompt": "Some plants have leaves that look like the leaves of a distasteful species or have patterns that mimic insect eggs. This is an example of:",
+   "options": [
+    "A deficiency symptom",
+    "A chemical defence",
+    "Mimicry to deter herbivores or egg-laying insects",
+    "A cuticle"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g09-plant-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "written",
+   "prompt": "Describe how a gardener could show that a plant disease is caused by a virus and not a mineral deficiency. (3 marks)",
+   "model_answer": "Symptoms such as a mosaic pattern differ from deficiency symptoms; send samples to a laboratory/use testing kits (monoclonal antibodies) to detect the pathogen; compare with a gardening manual; test the soil for mineral ions and add fertiliser to see if symptoms improve.",
+   "marks": 3
+  },
+  {
+   "id": "g09-plant-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "written",
+   "prompt": "Explain how the waxy cuticle and cell walls protect a plant from disease. (2 marks)",
+   "model_answer": "They are physical barriers; pathogens cannot easily get through them into the plant cells / the cuticle also stops water collecting where pathogens could grow.",
+   "marks": 2
+  },
+  {
+   "id": "g09-plant-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Plant diseases and defences",
+   "type": "written",
+   "prompt": "Explain why aphids can cause serious damage to crop plants. (3 marks)",
+   "model_answer": "Aphids pierce phloem and feed on sugars; this removes sugars/nutrients needed for growth; they can transmit viruses/pathogens; wounds allow pathogens to enter; so yield falls.",
+   "marks": 3
+  },
+  {
+   "id": "bar-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "How does mucus in the airways help defend the body?",
+   "options": [
+    "It kills all viruses",
+    "It traps pathogens",
+    "It makes antibodies",
+    "It forms clots"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bar-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Which enzyme in tears kills bacteria?",
+   "options": [
+    "Amylase",
+    "Lysozyme",
+    "Lipase",
+    "Protease"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bar-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Stomach acid helps defence by:",
+   "options": [
+    "Killing pathogens in food",
+    "Making mucus",
+    "Producing antibodies",
+    "Clotting blood"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bar-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "written",
+   "prompt": "Explain how the skin protects against infection.",
+   "model_answer": "It is a physical barrier; damaged skin forms scabs; it secretes antimicrobial substances; and it hosts harmless microbes that compete with pathogens.",
+   "marks": 1
+  },
+  {
+   "id": "g09-barr-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Cilia in the trachea help to defend against infection by:",
+   "options": [
+    "Engulfing pathogens",
+    "Producing antibodies",
+    "Wafting mucus containing trapped pathogens upwards",
+    "Killing bacteria with acid"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g09-barr-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Which is a physical barrier to pathogens?",
+   "options": [
+    "Hydrochloric acid in the stomach",
+    "Lysozyme in tears",
+    "Hairs in the nose",
+    "Antibodies in blood"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g09-barr-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Platelets help prevent entry of pathogens through a cut by:",
+   "options": [
+    "Producing antitoxins",
+    "Forming a clot that dries to a scab",
+    "Making lysozyme",
+    "Engulfing bacteria"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g09-barr-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Smoking damages the lining of the airways. Why does this increase the risk of chest infections?",
+   "options": [
+    "It makes mucus more acidic",
+    "It makes platelets stick together",
+    "It increases the amount of stomach acid",
+    "It destroys cilia so mucus and trapped pathogens are not removed"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g09-barr-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Why does the low pH of stomach acid protect against pathogens that are swallowed?",
+   "options": [
+    "The acid clots blood",
+    "The acid makes antibodies",
+    "The acid kills many pathogens",
+    "The acid forms mucus"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g09-barr-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "written",
+   "prompt": "Explain two ways the nose helps prevent pathogens reaching the lungs. (2 marks)",
+   "model_answer": "Hairs trap particles/pathogens; mucus traps pathogens (and contains enzymes); cilia move the mucus away from the lungs.",
+   "marks": 2
+  },
+  {
+   "id": "g09-barr-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "written",
+   "prompt": "Tears and saliva contain lysozyme. Explain how this helps protect the body. (2 marks)",
+   "model_answer": "Lysozyme is an enzyme that breaks down the cell walls of bacteria; this kills the bacteria so they cannot infect the eyes or mouth.",
+   "marks": 2
+  },
+  {
+   "id": "g09-barr-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Physical and chemical barriers",
+   "type": "written",
+   "prompt": "Describe what happens when skin is cut and explain why this is important. (3 marks)",
+   "model_answer": "Blood vessels leak; platelets clump and trigger clotting; a clot forms and dries to a scab; the scab acts as a barrier so pathogens cannot enter; it also stops blood loss.",
+   "marks": 3
+  },
+  {
+   "id": "imm-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "mcq",
+   "prompt": "Which cells produce antibodies?",
+   "options": [
+    "Red blood cells",
+    "Lymphocytes",
+    "Platelets",
+    "Phagocytes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "imm-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "mcq",
+   "prompt": "An antigen is:",
+   "options": [
+    "A protein on the surface of a pathogen that the immune system recognises",
+    "A type of white blood cell",
+    "A medicine",
+    "A hormone"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "imm-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "mcq",
+   "prompt": "Why is the secondary response faster than the primary response?",
+   "options": [
+    "The pathogen is weaker",
+    "Memory lymphocytes recognise the antigen",
+    "Antibiotics are present",
+    "Red blood cells help"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "imm-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "written",
+   "prompt": "Describe how lymphocytes respond to a new pathogen.",
+   "model_answer": "A specific lymphocyte recognises the antigen, divides rapidly (clones), and produces antibodies that bind to the antigen; memory lymphocytes are also produced.",
+   "marks": 1
+  },
+  {
+   "id": "g09-imm-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "mcq",
+   "prompt": "A phagocyte destroys a pathogen by:",
+   "options": [
+    "Engulfing and digesting it",
+    "Forming a scab",
+    "Releasing antitoxins",
+    "Producing antibodies"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g09-imm-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "mcq",
+   "prompt": "What do antitoxins do?",
+   "options": [
+    "Form memory cells",
+    "Carry oxygen",
+    "Engulf bacteria",
+    "Neutralise toxins released by pathogens"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g09-imm-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "mcq",
+   "prompt": "Why can an antibody for one pathogen not be used against another?",
+   "options": [
+    "Antibodies are only made after vaccination",
+    "Antibodies are destroyed too quickly",
+    "The antibody shape is complementary to one specific antigen",
+    "Other pathogens do not have antigens"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g09-imm-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes memory lymphocytes?",
+   "options": [
+    "They engulf pathogens",
+    "They remain in the body and produce antibodies quickly if the same antigen is met again",
+    "They die after infection ends",
+    "They carry antitoxins"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g09-imm-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "mcq",
+   "prompt": "A person is infected by a pathogen for the first time. What happens to the antibody concentration in their blood compared to a second infection with the same pathogen?",
+   "options": [
+    "It rises slowly and to a lower level the first time",
+    "It is the same each time",
+    "It does not rise the first time",
+    "It rises faster and higher the first time"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g09-imm-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "written",
+   "prompt": "Explain how white blood cells defend the body against a pathogen. (4 marks)",
+   "model_answer": "Phagocytes engulf and digest pathogens; lymphocytes produce antibodies specific to the antigen; antibodies bind to the pathogen and help destroy it/cause clumping; antitoxins neutralise toxins; memory cells provide future immunity.",
+   "marks": 4
+  },
+  {
+   "id": "g09-imm-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "written",
+   "prompt": "Explain why a person who has recovered from chickenpox is unlikely to get it again. (3 marks)",
+   "model_answer": "Memory lymphocytes remain after infection; they recognise the same antigen if the virus re-enters; they quickly produce large numbers of antibodies so the virus is destroyed before symptoms develop.",
+   "marks": 3
+  },
+  {
+   "id": "g09-imm-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "The immune response",
+   "type": "written",
+   "prompt": "A person catches a new strain of flu even though they had flu last year. Explain why. (2 marks)",
+   "model_answer": "The new strain has different antigens; memory cells for last year's strain do not recognise them / antibodies are not complementary, so a new primary response is needed.",
+   "marks": 2
+  },
+  {
+   "id": "vac-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "mcq",
+   "prompt": "A vaccine usually contains:",
+   "options": [
+    "Live, harmful pathogens",
+    "Dead or inactive pathogens or their antigens",
+    "Antibiotics",
+    "Antibodies only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vac-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "mcq",
+   "prompt": "Herd immunity means:",
+   "options": [
+    "Only animals are immune",
+    "If enough people are vaccinated, the disease spreads less, protecting the unvaccinated",
+    "Everyone gets ill together",
+    "Vaccines work instantly"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vac-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "mcq",
+   "prompt": "Vaccination works by:",
+   "options": [
+    "Killing pathogens directly",
+    "Causing production of memory lymphocytes",
+    "Replacing red blood cells",
+    "Blocking all antigens"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vac-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "written",
+   "prompt": "Give one advantage and one disadvantage of vaccination.",
+   "model_answer": "Advantages: prevents disease, can control epidemics, herd immunity. Disadvantages: side effects (usually mild), doesn't always give immunity, some people can't be vaccinated.",
+   "marks": 1
+  },
+  {
+   "id": "g09-vacc-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "mcq",
+   "prompt": "Why are booster vaccinations sometimes given?",
+   "options": [
+    "To replace white blood cells",
+    "To kill any remaining pathogens",
+    "To increase memory cell numbers and antibody levels for longer protection",
+    "To provide antibiotics"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g09-vacc-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "mcq",
+   "prompt": "The flu vaccine has to be updated every year because:",
+   "options": [
+    "The vaccine loses its effect in storage",
+    "Flu viruses mutate so antigens change",
+    "Flu is caused by bacteria",
+    "Antibodies last only a week"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g09-vacc-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "mcq",
+   "prompt": "Which is a reason some people cannot be vaccinated and rely on herd immunity?",
+   "options": [
+    "Vaccines only work on children",
+    "They are immune to all diseases",
+    "Herd immunity makes vaccines unnecessary for everyone",
+    "They have a weakened immune system or an allergy to a vaccine ingredient"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g09-vacc-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "mcq",
+   "prompt": "Why do vaccines contain dead or weakened pathogens rather than live, harmful ones?",
+   "options": [
+    "They work as antibiotics",
+    "They make antibodies directly",
+    "They are cheaper to make",
+    "They still carry antigens but cannot cause the disease"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g09-vacc-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "mcq",
+   "prompt": "A disease needs 95% of a population to be vaccinated to prevent outbreaks. In a town of 20 000 people, 17 800 are vaccinated. What happens?",
+   "options": [
+    "Nothing can be concluded",
+    "Herd immunity is reached because the number is over 95%",
+    "Herd immunity is not reached because only 89% are vaccinated",
+    "Herd immunity is reached because the number is over 80%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g09-vacc-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "written",
+   "prompt": "Explain how a vaccine gives protection against a disease. (4 marks)",
+   "model_answer": "The vaccine contains dead/weakened pathogens or antigens; lymphocytes recognise the antigen; they produce antibodies and memory cells; if the live pathogen is met later, memory cells rapidly produce large amounts of antibodies, so the pathogen is destroyed before it makes the person ill.",
+   "marks": 4
+  },
+  {
+   "id": "g09-vacc-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "written",
+   "prompt": "Explain why a high vaccination rate protects people who are not vaccinated. (3 marks)",
+   "model_answer": "Fewer people are susceptible; the pathogen is less likely to be passed on/chains of transmission are broken; this is herd immunity, so unvaccinated people are less likely to be exposed.",
+   "marks": 3
+  },
+  {
+   "id": "g09-vacc-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Vaccination",
+   "type": "written",
+   "prompt": "Suggest why some parents choose not to vaccinate their children, and explain a possible consequence for the population. (3 marks)",
+   "model_answer": "Fear of side effects or belief in unproven risks; vaccination rate falls below the level needed for herd immunity; disease spreads more easily so outbreaks and epidemics occur, harming those who cannot be vaccinated.",
+   "marks": 3
+  },
+  {
+   "id": "abx-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "mcq",
+   "prompt": "Antibiotics work against:",
+   "options": [
+    "Viruses",
+    "Bacteria",
+    "Fungi and viruses",
+    "All pathogens"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "abx-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "mcq",
+   "prompt": "Why can't antibiotics treat viral infections?",
+   "options": [
+    "Viruses are too big",
+    "Viruses live inside host cells and lack the structures antibiotics target",
+    "Viruses are dead",
+    "Antibiotics are made by viruses"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

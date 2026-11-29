@@ -1,0 +1,25 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A strong magnet is dropped down a vertical copper pipe and falls much more slowly than through a plastic pipe. Explain why, including the energy changes.",
+   "model_answer": "The falling magnet changes the flux through the copper, inducing eddy currents. By Lenz's law their fields oppose the motion, slowing the magnet. Gravitational potential energy becomes heat in the copper, not just kinetic energy.",
+   "marks": 1
+  },
+  {
+   "id": "physics-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Find the minimum energy needed to lift a 1000 kg probe from Earth's surface to a distance of 2R from Earth's centre (R = 6.37 × 10⁶ m). Why is mgh wrong here?",
+   "model_answer": "About 3.1 × 10¹⁰ J; g is not constant over this distance (it falls to g/4 at 2R)",
+   "marks": 1
+  }
+ ]
+}

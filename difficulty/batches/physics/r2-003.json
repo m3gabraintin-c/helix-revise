@@ -1,0 +1,805 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-2-3-25",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "written",
+   "prompt": "A positive ion travels horizontally towards the east and enters a region where the magnetic field points vertically upwards. In which direction is the ion initially deflected? Justify your answer.",
+   "model_answer": "South. Using F = qv × B (or the right-hand slap rule) with velocity east and field up, the force on a positive charge points south.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-c1",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "written",
+   "prompt": "An electron moves at 2.0 × 10⁶ m/s perpendicular to a uniform magnetic field of 5.0 mT. Find the radius of its path.",
+   "model_answer": "2.3 × 10⁻³ m (2.3 mm)",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-1",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "Where is the Australian Synchrotron located?",
+   "options": [
+    "Lucas Heights, New South Wales",
+    "Parkes, New South Wales",
+    "Clayton, Victoria",
+    "Hobart, Tasmania"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-2",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "In the storage ring of a synchrotron, what is the main purpose of the bending magnets?",
+   "options": [
+    "To increase the speed of the electrons",
+    "To produce the electrons by thermionic emission",
+    "To slow the electrons before they reach the beamlines",
+    "To change the direction of the electrons so they follow a closed path"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-3",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "What is the function of the radio-frequency (RF) cavities in a synchrotron storage ring?",
+   "options": [
+    "To replace the energy the electrons lose as synchrotron radiation",
+    "To bend the electrons around the ring",
+    "To focus the X-rays onto samples",
+    "To remove unwanted electrons from the beam"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-4",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "Synchrotron radiation is emitted when:",
+   "options": [
+    "electrons collide with atoms in the vacuum tube",
+    "electrons are accelerated by changing direction in a magnetic field",
+    "electrons travel in a straight line at constant velocity",
+    "electrons are absorbed by the walls of the storage ring"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-5",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "In an electron gun, electrons released from a heated filament are accelerated by:",
+   "options": [
+    "the magnetic field of the filament current",
+    "gravitational attraction towards the anode",
+    "the electric field between the cathode and the anode",
+    "collisions with gas molecules in the tube"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-6",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "An electron gun accelerates electrons from rest through 15 kV. What kinetic energy does each electron gain?",
+   "options": [
+    "1.5 × 10⁴ J",
+    "1.1 × 10⁻²³ J",
+    "2.4 × 10⁻¹⁸ J",
+    "2.4 × 10⁻¹⁵ J"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-7",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "Why are magnetic fields used to steer charged particles in accelerators, but not to increase their kinetic energy?",
+   "options": [
+    "The magnetic force is perpendicular to the velocity, so it does no work on the particles.",
+    "Magnetic fields only act on stationary charges.",
+    "Magnetic fields are too weak to affect electrons.",
+    "The magnetic force always acts opposite to the velocity, slowing the particles."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-8",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "Why are electric fields used to accelerate charged particles in a linear accelerator?",
+   "options": [
+    "Electric fields only exert forces perpendicular to the particle's motion.",
+    "The electric force acts along the field, so it can do work on the particles and increase their kinetic energy.",
+    "Electric fields keep the particles moving in a circle.",
+    "Electric fields reduce the mass of the particles."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-9",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "As electrons gain speed in a synchrotron's booster ring, what must happen to the magnetic field in the bending magnets for the electrons to stay on the same circular path?",
+   "options": [
+    "It must decrease.",
+    "It must stay constant.",
+    "It must increase.",
+    "It must reverse direction every lap."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-10",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "What is the role of the linear accelerator (linac) at the start of a synchrotron?",
+   "options": [
+    "To store electrons for many hours",
+    "To bend the electrons into a circular orbit",
+    "To convert electrons into X-ray photons",
+    "To accelerate electrons from the electron gun to very high speed in a straight line using electric fields"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-11",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "An electron is accelerated from rest through 100 V and then enters a 1.0 × 10⁻³ T magnetic field at right angles. What is the radius of its path? (mₑ = 9.1 × 10⁻³¹ kg)",
+   "options": [
+    "3.4 cm",
+    "2.4 cm",
+    "6.7 cm",
+    "1.7 cm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-12",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "In a mass spectrometer, ions with the same charge and speed enter a uniform magnetic field. Compared with lighter ions, heavier ions:",
+   "options": [
+    "follow a path of smaller radius",
+    "follow a path of larger radius",
+    "follow the same path",
+    "travel in a straight line"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-13",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "Which is a common use of synchrotron light at facilities such as the Australian Synchrotron?",
+   "options": [
+    "Generating electricity for the power grid",
+    "Detecting gravitational waves",
+    "Determining the structure of proteins using X-ray diffraction",
+    "Powering nuclear fission reactions"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-14",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "The accelerating voltage of an electron gun is increased by a factor of 4. Assuming non-relativistic speeds, the final speed of the electrons:",
+   "options": [
+    "increases by a factor of 4",
+    "increases by a factor of 16",
+    "increases by a factor of √2",
+    "doubles"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-15",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "Electrons in a synchrotron storage ring of circumference 216 m travel at very nearly the speed of light (3.0 × 10⁸ m s⁻¹). Approximately how long does each lap take?",
+   "options": [
+    "0.72 μs",
+    "7.2 μs",
+    "1.4 μs",
+    "7.2 ms"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-16",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "An alpha particle (charge +2e) is accelerated from rest through a potential difference of 50 kV. How much kinetic energy does it gain?",
+   "options": [
+    "8.0 × 10⁻¹⁵ J",
+    "1.6 × 10⁻¹⁴ J",
+    "3.2 × 10⁻¹⁴ J",
+    "1.0 × 10⁵ J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-17",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "An electron enters the region between two charged parallel plates moving parallel to the plates. While between the plates, its velocity component parallel to the plates:",
+   "options": [
+    "increases steadily",
+    "decreases steadily",
+    "stays constant",
+    "becomes zero"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-18",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "mcq",
+   "prompt": "An electron moves in a circular path in a uniform magnetic field directed into the page. As seen by someone looking at the page, the electron circulates:",
+   "options": [
+    "anticlockwise",
+    "in a straight line into the page",
+    "in an outward spiral at constant speed",
+    "clockwise"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-19",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "written",
+   "prompt": "Outline the role of each of these parts of the Australian Synchrotron: electron gun, linac, booster ring, storage ring and beamlines.",
+   "model_answer": "Electron gun: produces electrons by thermionic emission and accelerates them with an electric field. Linac: uses electric fields to accelerate the electrons to near light speed in a straight line. Booster ring: further increases their energy as bending magnets' field increases to keep them on the circular path. Storage ring: bending magnets keep the electrons circulating for hours, producing synchrotron light, while RF cavities replace lost energy. Beamlines: channel the synchrotron light to experimental stations.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-20",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "written",
+   "prompt": "Explain why electrons in a synchrotron storage ring emit synchrotron radiation and why energy must be continually supplied to them.",
+   "model_answer": "In the bending magnets the electrons change direction, so they are accelerating; accelerating charges emit electromagnetic radiation. This radiation carries energy away, so RF cavities must keep supplying energy, otherwise the electrons would lose energy and their orbit would not be maintained.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-21",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "written",
+   "prompt": "An electron gun accelerates electrons from rest through 3.0 kV. Calculate the speed of the electrons leaving the gun. (mₑ = 9.1 × 10⁻³¹ kg)",
+   "model_answer": "½mv² = qV, so v = √(2qV/m) = √(2 × 1.6 × 10⁻¹⁹ × 3.0 × 10³/9.1 × 10⁻³¹) ≈ 3.2 × 10⁷ m s⁻¹.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-22",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "written",
+   "prompt": "Electrons travelling at 3.2 × 10⁷ m s⁻¹ enter a uniform magnetic field of 5.0 × 10⁻³ T at right angles. Calculate the radius of their circular path. (mₑ = 9.1 × 10⁻³¹ kg)",
+   "model_answer": "r = mv/(qB) = (9.1 × 10⁻³¹ × 3.2 × 10⁷)/(1.6 × 10⁻¹⁹ × 5.0 × 10⁻³) ≈ 3.6 × 10⁻² m (about 3.6 cm).",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-23",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "written",
+   "prompt": "In a mass spectrometer, singly charged carbon-12 and carbon-14 ions enter the same magnetic field with the same speed. Find the ratio of the radius of the carbon-14 path to the carbon-12 path.",
+   "model_answer": "r = mv/(qB) with q, v and B equal, so r ∝ m. Ratio = 14/12 ≈ 1.17.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-24",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "written",
+   "prompt": "Explain why the tubes in which electrons travel in a particle accelerator must be kept at a very high vacuum.",
+   "model_answer": "Any gas molecules in the tube would collide with the electrons, scattering them out of the beam and causing them to lose energy. A high vacuum lets the beam travel long distances (for hours in a storage ring) without these collisions.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-25",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "written",
+   "prompt": "Two parallel plates 4.0 cm apart have a potential difference of 200 V. Calculate the acceleration of an electron between the plates. (mₑ = 9.1 × 10⁻³¹ kg)",
+   "model_answer": "E = V/d = 200/0.040 = 5.0 × 10³ V m⁻¹; F = qE = 8.0 × 10⁻¹⁶ N; a = F/m = 8.0 × 10⁻¹⁶/9.1 × 10⁻³¹ ≈ 8.8 × 10¹⁴ m s⁻², towards the positive plate.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-4-c1",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Particle accelerators and the synchrotron",
+   "type": "written",
+   "prompt": "In an electron gun, electrons are accelerated from rest through 5000 V. Find their kinetic energy in joules and their speed (non-relativistic).",
+   "model_answer": "8.0 × 10⁻¹⁶ J; 4.2 × 10⁷ m/s",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-1",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A 1200 kg car accelerates uniformly from rest to 20 m/s in 8.0 s. What is the magnitude of the net force on the car?",
+   "options": [
+    "3000 N",
+    "2400 N",
+    "9600 N",
+    "150 N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-2",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A book rests on a table. According to Newton's third law, the reaction force to the book's weight is:",
+   "options": [
+    "the normal force exerted by the table on the book",
+    "the gravitational force exerted by the book on Earth",
+    "the force exerted by the book on the table",
+    "the friction force between the book and the table"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-3",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A 70 kg student stands in a lift that is accelerating upwards at 1.5 m/s². What is the normal force from the floor on the student? Take g = 9.8 m/s².",
+   "options": [
+    "581 N",
+    "686 N",
+    "791 N",
+    "105 N"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-4",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A 50 kg person stands in a lift moving downwards at a constant 3.0 m/s. What is the normal force on the person? Take g = 9.8 m/s².",
+   "options": [
+    "340 N",
+    "640 N",
+    "0 N",
+    "490 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-5",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A block slides down a frictionless ramp inclined at 30° to the horizontal. What is its acceleration? Take g = 9.8 m/s².",
+   "options": [
+    "4.9 m/s²",
+    "8.5 m/s²",
+    "9.8 m/s²",
+    "2.5 m/s²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-6",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "Two blocks of mass 3.0 kg and 2.0 kg sit side by side on a frictionless surface. A 20 N horizontal force pushes the 3.0 kg block, which pushes the 2.0 kg block. What is the force between the blocks?",
+   "options": [
+    "12 N",
+    "8.0 N",
+    "20 N",
+    "10 N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-7",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A 2.0 kg trolley on a frictionless bench is connected by a light string over a frictionless pulley to a 0.50 kg mass hanging freely. What is the acceleration of the system? Take g = 9.8 m/s².",
+   "options": [
+    "2.45 m/s²",
+    "9.8 m/s²",
+    "1.96 m/s²",
+    "4.9 m/s²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-8",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "For a 2.0 kg trolley on a frictionless bench pulled by a 0.50 kg hanging mass (system acceleration 1.96 m/s²), what is the tension in the string?",
+   "options": [
+    "4.9 N",
+    "1.0 N",
+    "5.9 N",
+    "3.9 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-9",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A passenger on a Melbourne tram lurches forward when the tram brakes suddenly. The best explanation is that:",
+   "options": [
+    "the passenger tends to keep moving at the original velocity while the tram slows down",
+    "a forward force acts on the passenger when the brakes are applied",
+    "momentum is transferred from the tram to the passenger",
+    "the braking force on the tram is also applied to the passenger"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-10",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A ute tows a trailer along a straight highway and speeds up. How does the force of the ute on the trailer compare with the force of the trailer on the ute?",
+   "options": [
+    "The ute's force on the trailer is larger, which is why they accelerate",
+    "They are equal in magnitude and opposite in direction",
+    "The trailer's force on the ute is larger because the trailer resists motion",
+    "They are equal only when the speed is constant"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-11",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A 5.0 kg box rests on a ramp inclined at 25° to the horizontal. What is the normal force on the box? Take g = 9.8 m/s².",
+   "options": [
+    "21 N",
+    "49 N",
+    "44 N",
+    "54 N"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-12",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A 10 kg box slides down a ramp inclined at 20° at constant velocity. What is the magnitude of the friction force on the box? Take g = 9.8 m/s².",
+   "options": [
+    "92 N",
+    "98 N",
+    "0 N",
+    "34 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-13",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A skydiver falls at terminal velocity. Which statement is correct?",
+   "options": [
+    "The air resistance equals the skydiver's weight and the net force is zero",
+    "The air resistance is greater than the weight, so the skydiver slows",
+    "The acceleration of the skydiver is 9.8 m/s² downwards",
+    "The net force on the skydiver equals the skydiver's weight"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-14",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A 1500 kg car travelling at 25 m/s brakes with a constant net braking force of 6000 N. What is its stopping distance?",
+   "options": [
+    "6.3 m",
+    "78 m",
+    "156 m",
+    "39 m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-15",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A child pulls a 40 kg toboggan across frictionless snow with a rope that makes 30° above the horizontal and has a tension of 150 N. What is the horizontal acceleration of the toboggan?",
+   "options": [
+    "3.8 m/s²",
+    "1.9 m/s²",
+    "3.2 m/s²",
+    "6.5 m/s²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-16",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A locomotive pulls three identical 20 000 kg carriages along a frictionless level track with an acceleration of 0.50 m/s². What is the tension in the coupling between the first and second carriages?",
+   "options": [
+    "10 000 N",
+    "30 000 N",
+    "60 000 N",
+    "20 000 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-17",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "An 80 kg astronaut stands on the Moon, where g = 1.6 m/s². Which describes the astronaut's mass and weight there?",
+   "options": [
+    "Mass 80 kg, weight 128 N",
+    "Mass 13 kg, weight 128 N",
+    "Mass 80 kg, weight 784 N",
+    "Mass 13 kg, weight 784 N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-18",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A person whose true weight is 600 N stands on bathroom scales in a lift. The scales read 500 N. The lift could be:",
+   "options": [
+    "moving upwards at constant speed",
+    "moving upwards and slowing down",
+    "moving upwards and speeding up",
+    "moving downwards and slowing down"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-19",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "written",
+   "prompt": "A child pulls a 40 kg toboggan across level snow with a rope at 30° above the horizontal and a tension of 150 N. Calculate the normal force from the snow on the toboggan. (g = 9.8 m/s²)",
+   "model_answer": "N = mg − T sin 30° = 392 − 75 = 317 N (about 3.2 × 10² N).",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-20",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "written",
+   "prompt": "A horse pulls a cart. A student argues that by Newton's third law the cart pulls back on the horse with an equal force, so they can never move. Explain the error in this argument.",
+   "model_answer": "The third-law pair forces act on different objects, so they do not cancel. The cart accelerates because the horse's forward pull on it is larger than the friction on the cart. The horse accelerates because the ground's forward friction on its hooves is larger than the cart's backward pull.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-21",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "written",
+   "prompt": "A 65 kg passenger is in a lift moving downwards that slows down at 1.2 m/s². Calculate the normal force on the passenger. (g = 9.8 m/s²)",
+   "model_answer": "Slowing while moving down means the acceleration is upwards: N = m(g + a) = 65 × (9.8 + 1.2) = 715 N.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-22",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "written",
+   "prompt": "A 4.0 kg block slides down a ramp inclined at 35°, with a constant friction force of 10 N acting on it. Calculate its acceleration. (g = 9.8 m/s²)",
+   "model_answer": "Down-slope weight component = 4.0 × 9.8 × sin 35° ≈ 22.5 N. Net force = 22.5 − 10 = 12.5 N, so a = 12.5/4.0 ≈ 3.1 m/s² down the slope.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-23",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "written",
+   "prompt": "Masses of 5.0 kg and 3.0 kg hang on either side of a light, frictionless pulley (an Atwood machine). Calculate the acceleration and the tension in the string. (g = 9.8 m/s²)",
+   "model_answer": "a = (5.0 − 3.0) × 9.8 / 8.0 = 2.45 m/s². T = 3.0 × (9.8 + 2.45) ≈ 36.8 N.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-24",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "written",
+   "prompt": "A student claims that while a ball thrown upwards is rising, an upward force of the throw keeps acting on it. Evaluate this claim, ignoring air resistance.",
+   "model_answer": "The claim is wrong. After release, the only force on the ball is gravity, acting downwards. The ball keeps rising because of its inertia (its initial upward velocity), and the downward net force slows it at 9.8 m/s².",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-25",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "written",
+   "prompt": "A car tows a 500 kg trailer with a horizontal force of 1500 N. The trailer experiences 300 N of resistance. Calculate the trailer's acceleration.",
+   "model_answer": "Net force = 1500 − 300 = 1200 N, so a = 1200/500 = 2.4 m/s².",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-1-c1",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Newton's laws and forces",
+   "type": "mcq",
+   "prompt": "A 20 N horizontal force pushes a 3.0 kg block, which pushes a 2.0 kg block in front of it across a frictionless floor. The force the 3.0 kg block exerts on the 2.0 kg block is:",
+   "options": [
+    "20 N",
+    "12 N",
+    "8.0 N",
+    "10 N"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-1",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A ball rolls horizontally off a wall 4.9 m high at 3.0 m/s. How far from the base of the wall does it land? Take g = 9.8 m/s². Ignore air resistance.",
+   "options": [
+    "1.5 m",
+    "6.0 m",
+    "3.0 m",
+    "14.7 m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-2",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A stone is thrown horizontally from the top of a 20 m sea cliff. How long does it take to reach the water below? Take g = 9.8 m/s². Ignore air resistance.",
+   "options": [
+    "4.1 s",
+    "1.4 s",
+    "2.9 s",
+    "2.0 s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-3",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A football is kicked at 40° above the horizontal. At the highest point of its flight, ignoring air resistance:",
+   "options": [
+    "its velocity is horizontal and its acceleration is 9.8 m/s² downwards",
+    "its velocity and acceleration are both zero",
+    "its velocity is zero and its acceleration is 9.8 m/s² downwards",
+    "its velocity is horizontal and its acceleration is zero"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-4",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A football is kicked from level ground at 20 m/s at 30° above the horizontal. What is its maximum height? Take g = 9.8 m/s². Ignore air resistance.",
+   "options": [
+    "15.3 m",
+    "5.1 m",
+    "20.4 m",
+    "10.2 m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-5",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A football is kicked from level ground at 20 m/s at 30° above the horizontal. What is its time of flight? Take g = 9.8 m/s². Ignore air resistance.",
+   "options": [
+    "1.0 s",
+    "3.5 s",
+    "2.0 s",
+    "4.1 s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-2-6",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Projectile motion",
+   "type": "mcq",
+   "prompt": "A football is kicked from level ground at 20 m/s at 30° above the horizontal. What is its horizontal range? Take g = 9.8 m/s². Ignore air resistance.",
+   "options": [
+    "18 m",
+    "41 m",
+    "20 m",
+    "35 m"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-fdr-28",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bii",
+    "methods-2021-mc-q10"
+   ],
+   "basis": "Tie-break: A 50 and B 65. 2022-e2-4bii (60%, examiner note on wrong interval type) is the closest match for interval notation; 2021-mc-q10 (70%) is a different skill and only supports the complement step. Two short parts, so 60."
+  },
+  {
+   "id": "methods12a1-fdr-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5b",
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Tie-break: A 60 and B 45. 2022-e2-4a (80%, one mark, range of a log function) matches the range step but is easier. 2023-e2-5b (50%, domain and range of an inverse, varied domains accepted) is closer in demand. The show-that on the vertical line test has no direct evidence. Midpoint 55."
+  },
+  {
+   "id": "methods12a1-fdr-31",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2020-mc-q16"
+   ],
+   "basis": "Tie-break: A 55 and B 42. Both cited items are calculus optimisation with a physical domain (63% and 53%). Part (a) is routine, but part (b) needs open-endpoint domain and a closed range at the maximum, which pulls the expected mean down. Estimate 48."
+  },
+  {
+   "id": "methods12a1-quad-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Tie-break: A 75 and B 62. 2022-e2-1a (70%, axis of symmetry of a quadratic) is the same vertex step, but its examiner note shows the losses came from giving the wrong form, not the calculation. The 2020-mc-q16 and 2024-mc-q18 items (53% and 58%) are multi-step calculus maxima and too hard as a match. Substitution is one step. Estimate 72."
+  },
+  {
+   "id": "methods12a1-cq-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Tie-break: A 60 and B 75. 2017-mc-q2 (interval where the derivative is negative) is not about turning points. 2023-e2-1b (stationary points of a cubic, 80% of marks) is the closer skill. Recall item with a degree-as-answer distractor, so 72."
+  }
+ ]
+}

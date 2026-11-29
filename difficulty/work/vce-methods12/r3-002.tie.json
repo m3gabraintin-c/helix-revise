@@ -1,0 +1,31 @@
+{
+ "items": [
+  {
+   "id": "methods12a2-prob-17",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Three of four options assert independence, so a student holding the mutually-exclusive-equals-independent misconception scores zero even though the product test (0.3 x 0.4 = 0.12 against P(A and B) = 0) settles it. Verified 2019 independence-condition MCQ sits at 30%, the closest skill match, and it is harder than this direct check. Kept between the judges' 35 and 55; the 1-mark MCQ floor is about 20%."
+  },
+  {
+   "id": "methods12a2-prob-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Pure recall of the independence condition with a clear correct option, which argues for judge A's 70. The P(A|B)=P(B|A) and P(A intersect B)=0 distractors pull it down, and for a typical Year 11 student the verified 2019 independence-condition MCQ (30%, two conditionals to reason through) is the nearest skill evidence. Midpoint of 55 and 70, leaning toward recall, so 60."
+  },
+  {
+   "id": "methods12a3-cp-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Direct recall of Pr(A|B) = Pr(A intersect B)/Pr(B). Judge A's 75 is closer than judge B's 88, because the A/B reversal and the product distractor are real traps for Year 11 students. Verified 2024 reverse-conditional item sits at 66% on a multi-step task, so pure recall should sit above it but below the top band. Set at 80."
+  }
+ ]
+}

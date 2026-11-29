@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "chem-8-1-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Two-part open response on reducing hazards, with weak direct evidence on contrasting environmental effects."
+  },
+  {
+   "id": "chem-8-1-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Explanation contrasting fossil feedstock and high-temperature steps with renewable electrolysis; examiners report contrasting is often missed."
+  },
+  {
+   "id": "chem-8-1-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recognising a catalyst lowering energy requirements is a familiar green principle; one distractor is clearly wrong."
+  },
+  {
+   "id": "chem-8-2-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Recall of the atom economy definition, a direct formula choice from the same topic."
+  },
+  {
+   "id": "chem-8-2-2",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Single-step atom economy calculation with given molar masses and a multiplied product coefficient."
+  },
+  {
+   "id": "chem-8-2-3",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy calculation for an addition reaction; the 100% result needs a check that all atoms end in the product."
+  },
+  {
+   "id": "chem-8-2-4",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "One-step written atom economy calculation with the formula supplied."
+  },
+  {
+   "id": "chem-8-2-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Recall that addition reactions have a single product and so 100% atom economy."
+  },
+  {
+   "id": "chem-8-2-6",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy calculation needing a stoichiometric factor of 3 for hydrogen, with a 17.6% distractor for a common slip."
+  },
+  {
+   "id": "chem-8-2-7",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Single-step atom economy with a clean product-to-reactant ratio."
+  },
+  {
+   "id": "chem-8-2-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Two atom economy calculations and a comparison, with a written response needed for 1 mark."
+  },
+  {
+   "id": "chem-8-2-9",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Multi-reactant atom economy calculation requiring summation of three CO molecules; distractors catch partial sums."
+  },
+  {
+   "id": "chem-8-2-10",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Ester atom economy with two reactant masses summed; standard single-step calculation."
+  },
+  {
+   "id": "chem-8-2-11",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Two routes needing a missing HCl molar mass to be recalled, which raises the demand above a simple calculation."
+  },
+  {
+   "id": "chem-8-2-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Conceptual explanation of theoretical versus experimental measures; written explanations are often under-detailed."
+  },
+  {
+   "id": "chem-8-2-13",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Calculation needing both NaOH and Cl2 summed as useful products over a multi-part reactant mass."
+  },
+  {
+   "id": "chem-8-2-14",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy for electrolysis of water with a coefficient of 2 on every species; a common slip is misweighting oxygen."
+  },
+  {
+   "id": "chem-8-2-15",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recognising that selling a by-product improves effective atom economy is a direct application of the green principle."
+  },
+  {
+   "id": "chem-8-2-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Explanation of how by-product sale changes effective atom economy, which requires a careful distinction from the theoretical value."
+  },
+  {
+   "id": "chem-8-2-17",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Two-reactant atom economy calculation with a single by-product omitted from the numerator."
+  },
+  {
+   "id": "chem-8-2-18",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy calculation with two reactants and one product; distractors catch using the wrong denominator."
+  },
+  {
+   "id": "chem-8-2-19",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Single-step atom economy for dehydration of ethanol, with a 100% distractor for elimination."
+  },
+  {
+   "id": "chem-8-2-20",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "One-step written atom economy calculation for a cracking reaction with two species."
+  },
+  {
+   "id": "chem-8-2-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Conceptual statement about atom economy versus percentage yield; the correct option is identified by reasoning about the two measures."
+  },
+  {
+   "id": "chem-8-2-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Judging that a 100% atom economy does not make a reaction fully green needs an understanding of wider green principles."
+  },
+  {
+   "id": "chem-8-2-23",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Thermite atom economy with a two-reactant denominator; the 52.2% answer is a close numerical neighbour of 47.8%."
+  },
+  {
+   "id": "chem-8-2-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Explanation linking by-product formation in condensation to lower atom economy; a two-point answer is needed."
+  },
+  {
+   "id": "chem-8-2-25",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Atom economy for NaOH alone with a multi-species denominator; the 2:2:2 stoichiometry must be carried through."
+  },
+  {
+   "id": "chem-8-2-c1",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Two atom economy calculations followed by a comparison, with the fermentation calculation needing the 2:1 coefficient."
+  },
+  {
+   "id": "chem-8-3-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q4d"
+   ],
+   "basis": "Recall of the percentage yield formula, a recognised formula-selection task."
+  },
+  {
+   "id": "chem-8-3-2",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Multi-step yield calculation (moles of glucose, 2:1 ratio, mass of ethanol), with the mass-to-mole step reflected in evidence."
+  },
+  {
+   "id": "chem-8-3-3",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Mass-to-mole conversion with a kg-to-g step, then a ratio and a yield division; several steps for a MCQ."
+  },
+  {
+   "id": "chem-8-3-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Overall yield from two steps is a simple product, and the explanation adds a short conceptual part."
+  },
+  {
+   "id": "chem-8-3-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Percentage yield requiring a theoretical mass from moles of the limiting acid, then a ratio."
+  },
+  {
+   "id": "chem-8-3-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Limiting-reagent identification followed by theoretical mass and percentage yield; the 56.3% and 52.3% distractors catch the limiting-reagent error."
+  },
+  {
+   "id": "chem-8-3-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Overall yield by multiplying three step yields; a conceptual slip is taking the average or the minimum."
+  },
+  {
+   "id": "chem-8-3-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q9eii"
+   ],
+   "basis": "Two sensible reasons for a yield below theory are common knowledge, though the written form needs both points."
+  },
+  {
+   "id": "chem-8-3-9",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Explaining a yield above 100% as residual solvent is a known error analysis point; the distractors are plausible losses."
+  },
+  {
+   "id": "chem-8-3-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Negative-phrased MCQ on causes of yield below 100%; the answer is the factor that inflates mass."
+  },
+  {
+   "id": "chem-8-3-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Two-step calculation of moles then theoretical mass of CaO, then a percentage yield."
+  },
+  {
+   "id": "chem-8-3-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Explanation of why both atom economy and percentage yield matter, which needs conceptual linking of waste and efficiency."
+  },
+  {
+   "id": "chem-8-3-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Mole-ratio conversion from salicylic acid to aspirin and a percentage yield."
+  },
+  {
+   "id": "chem-8-3-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Kilogram-scale mass-to-mole conversion, a 1:1 ratio and a mass back to yield; several unit steps for an MCQ."
+  },
+  {
+   "id": "chem-8-3-15",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Reverse yield calculation to find a starting mass, with a 1:1 ratio and division by the yield."
+  },
+  {
+   "id": "chem-8-3-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Written percentage yield from a given amount of acid, with a theoretical mass step."
+  },
+  {
+   "id": "chem-8-3-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Mass-to-mole conversion for SO2, a 2:2 ratio and a percentage yield, with a 121% distractor."
+  },
+  {
+   "id": "chem-8-3-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Multi-step mass calculation: moles of CaCO3, moles of CaO, then 95% yield applied to the mass."
+  },
+  {
+   "id": "chem-8-3-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q28"
+   ],
+   "basis": "A catalyst does not change the equilibrium yield, a concept close to the factors that do not alter equilibrium constants."
+  },
+  {
+   "id": "chem-8-3-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q1bii"
+   ],
+   "basis": "Explanation of recycling unreacted gases to improve yield, which applies equilibrium reasoning to a practical context."
+  },
+  {
+   "id": "chem-8-3-21",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q1bi"
+   ],
+   "basis": "Le Chatelier's principle applied to lowering temperature for an exothermic reaction; the same skill as a written item."
+  },
+  {
+   "id": "chem-8-3-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Mole calculation for Fe2O3, then 2:1 ratio to Fe, then a percentage yield."
+  },
+  {
+   "id": "chem-8-3-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Conceptual MCQ separating atom economy from percentage yield; the correct option needs the distinction understood."
+  },
+  {
+   "id": "chem-8-3-24",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Reverse yield calculation: moles of aspirin, divided by the yield fraction, then converted to a salicylic acid mass."
+  },
+  {
+   "id": "chem-8-3-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Explaining that yields above 100% indicate error and giving one cause, a common chemistry explanation."
+  },
+  {
+   "id": "chem-8-3-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Limiting-reagent identification from moles of HCl, then a percentage yield from the H2 collected."
+  },
+  {
+   "id": "chem-8-4-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recognition of the definition of a circular economy, which is a direct recall item with clear distractors."
+  },
+  {
+   "id": "chem-8-4-2",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recognition that a linear economy is take, make, use, dispose; a memorised model."
+  },
+  {
+   "id": "chem-8-4-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recognising deposit schemes as a circular approach to PET bottles from a short list."
+  },
+  {
+   "id": "chem-8-4-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Explaining the difference between linear and circular economies, which requires two contrasting points."
+  },
+  {
+   "id": "chem-8-4-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Choosing the reason burning plastic is less circular, where the permanent loss of material is the key idea."
+  }
+ ]
+}

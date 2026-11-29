@@ -1,0 +1,438 @@
+{
+ "items": [
+  {
+   "id": "bio12a3-ped-11",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic Aa x aa cross gives 50%, but 1/4 and 3/4 distractors trap students who misset the Punnett square; no verified genetics-cross evidence."
+  },
+  {
+   "id": "bio12a3-ped-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "X-linked dominant with a heterozygous mother; students must track which X goes to sons; no matching evidence."
+  },
+  {
+   "id": "bio12a3-ped-13",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Y-linked pattern recognition with clearly distinguishable distractors."
+  },
+  {
+   "id": "bio12a3-ped-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must infer both parents are Dd from affected parents with an unaffected child; DD x dd is a common wrong choice."
+  },
+  {
+   "id": "bio12a3-ped-15",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single pedigree-symbol recall item."
+  },
+  {
+   "id": "bio12a3-ped-16",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Daughters of a carrier mother and normal father are unaffected; the 1/2 distractor confuses them with sons."
+  },
+  {
+   "id": "bio12a3-ped-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Deduce carrier mother genotype from an affected son in X-linked recessive inheritance."
+  },
+  {
+   "id": "bio12a3-ped-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must infer X-linked recessive from carrier daughters and male bias; X-linked dominant is a tempting wrong answer."
+  },
+  {
+   "id": "bio12a3-ped-19",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-child probability needs multiplying 1/4 by 1/4; 1/8 and 1/4 are common errors."
+  },
+  {
+   "id": "bio12a3-ped-20",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Daughter of a haemophilic father is always a carrier, which many students do not expect (1/2 is a common pick)."
+  },
+  {
+   "id": "bio12a3-ped-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "An unaffected parent with an affected child must be heterozygous; the cannot-be-determined distractor is tempting."
+  },
+  {
+   "id": "bio12a3-ped-22",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark recall definition of carrier."
+  },
+  {
+   "id": "bio12a3-ped-23",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation tracing an X-linked allele across three generations; the carrier-daughter step is often missed."
+  },
+  {
+   "id": "bio12a3-ped-24",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark sex-linked calculation with explanation; all sons unaffected and all daughters affected is counter-intuitive."
+  },
+  {
+   "id": "bio12a3-ped-25",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark multi-part genotype and probability item requiring deduction of carrier parents then a cross."
+  },
+  {
+   "id": "bio12a3-ped-26",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark reasoning that an affected daughter must inherit the allele from an affected father."
+  },
+  {
+   "id": "bio12a3-ped-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Consanguinity raises the chance of shared recessive alleles, close to founder-effect loss of diversity; no direct match."
+  },
+  {
+   "id": "bio12a3-ped-28",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must know X-linked dominant fathers pass the allele to all daughters, so an unaffected daughter rules it out; reasoning trap."
+  },
+  {
+   "id": "vce-bio12-pd-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must reason that an affected mother passes X-linked recessive to every son; the carrier-parents distractor is plausible."
+  },
+  {
+   "id": "bio12a3-asex-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognise strawberry runners as vegetative propagation; other options are clearly sexual or spore-based."
+  },
+  {
+   "id": "bio12a3-asex-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall yeast budding from four clearly different terms."
+  },
+  {
+   "id": "bio12a3-asex-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall parthenogenesis; only the fertilisation distractor is plausible."
+  },
+  {
+   "id": "bio12a3-asex-4",
+   "p": 88,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Same skill: a low-diversity population is highly vulnerable to one pressure; MCQ format and similar demand."
+  },
+  {
+   "id": "bio12a3-asex-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparison MCQ where three distractors are clearly wrong, though the rapid-growth option is wordy."
+  },
+  {
+   "id": "bio12a3-asex-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark description of binary fission plus explanation of identical daughters; several steps needed."
+  },
+  {
+   "id": "bio12a3-asex-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Four marks for two advantages and two disadvantages; verified written diversity item sits at about 43%."
+  },
+  {
+   "id": "bio12a3-asex-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Two-mark seasonal strategy explanation linking sexual reproduction to variation; same diversity area."
+  },
+  {
+   "id": "bio12a3-asex-9",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Planarian regeneration by mitosis of stem cells; the binary-fission distractor is plausible."
+  },
+  {
+   "id": "bio12a3-asex-10",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rhizome recall; the term is less familiar than tuber or root."
+  },
+  {
+   "id": "bio12a3-asex-11",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rhizopus spores are mitotic; the meiosis distractor is common because of zygospore knowledge."
+  },
+  {
+   "id": "bio12a3-asex-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negative question: students must know tuber and root suckers are asexual and identify seed formation as sexual."
+  },
+  {
+   "id": "bio12a3-asex-13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sugarcane stem-cutting recall, a well-known practice."
+  },
+  {
+   "id": "bio12a3-asex-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Six doublings give 2^6 = 64; 32 and 12 are common errors."
+  },
+  {
+   "id": "bio12a3-asex-15",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Somatic mutation confined to one branch is a conceptual trap; the meiosis distractor is attractive."
+  },
+  {
+   "id": "bio12a3-asex-16",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Haploid drones from unfertilised eggs; the father-based distractors are confusing."
+  },
+  {
+   "id": "bio12a3-asex-17",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nucleus removed in somatic cell nuclear transfer; mitochondria and cytoplasm distractors are plausible."
+  },
+  {
+   "id": "bio12a3-asex-18",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Grafted scion keeps the donor genotype; students may think scion and rootstock blend genetically."
+  },
+  {
+   "id": "bio12a3-asex-19",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Budding gives a genetically identical bud by mitosis; distractors are clearly wrong."
+  },
+  {
+   "id": "bio12a3-asex-20",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fragmentation example recall; Spirogyra is less familiar than yeast or E. coli."
+  },
+  {
+   "id": "bio12a3-asex-21",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitosis keeps chromosome number at 14; the halved value (7) is a common error."
+  },
+  {
+   "id": "bio12a3-asex-22",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark multi-step description of micropropagation plus genetic explanation."
+  },
+  {
+   "id": "bio12a3-asex-23",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition of clone; direct recall."
+  },
+  {
+   "id": "bio12a3-asex-24",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation that tuber eyes divide by mitosis to give identical plants."
+  },
+  {
+   "id": "bio12a3-asex-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11b"
+   ],
+   "basis": "Four-mark explanation of mutation as the source of variation and selection spreading a beneficial mutation; a verified bacterial mutation item is at about 70%, but this is harder."
+  },
+  {
+   "id": "bio12a3-asex-26",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Kalanchoe plantlet formation is an unfamiliar example needing mitosis reasoning across three marks."
+  },
+  {
+   "id": "bio12a3-asex-27",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of gemmae as asexual; must note no gametes and mitosis."
+  },
+  {
+   "id": "bio12a3-asex-28",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark advantage and disadvantage of tissue culture; standard points that must be specific."
+  },
+  {
+   "id": "bio12a3-asex-29",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition of vegetative propagation."
+  },
+  {
+   "id": "bio12a3-asex-30",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark sponge fragment development; must state identical offspring from mitosis."
+  },
+  {
+   "id": "vce-bio12-as-c1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trade-off MCQ where the reversed option A is a plausible distractor."
+  },
+  {
+   "id": "bio12a3-sex-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Crossing over at prophase I recall; metaphase I and anaphase I are common confusions."
+  },
+  {
+   "id": "bio12a3-sex-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2^4 = 16 gametes from n = 4; errors include 8 (2^3) and 4."
+  },
+  {
+   "id": "bio12a3-sex-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Homologue separation at anaphase I; direct recall."
+  },
+  {
+   "id": "bio12a3-sex-4",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamete of 24 plus normal gamete of 23 gives 47; students may choose 46 or 69."
+  },
+  {
+   "id": "bio12a3-sex-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognise sexual-only sources of variation; binary fission is excluded by wording."
+  },
+  {
+   "id": "bio12a3-sex-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Four marks requiring two mechanisms each explained; verified written diversity mechanism item is at about 43%."
+  },
+  {
+   "id": "bio12a3-sex-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Explain diversity for long-term survival with an Australian example; verified diversity-vulnerability item is at 90% but is an MCQ."
+  },
+  {
+   "id": "bio12a3-sex-8",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark comparison of meiosis I and II covering what separates and ploidy."
+  },
+  {
+   "id": "bio12a3-sex-9",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamete and somatic chromosome numbers recall."
+  },
+  {
+   "id": "bio12a3-sex-10",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitosis preserves 2n = 6; the halved value (3) is a common error."
+  }
+ ]
+}

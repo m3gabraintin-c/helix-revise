@@ -1,0 +1,769 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a3-cp-16",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A and B are independent events. Which of the following must also be true?",
+   "options": [
+    "Pr(A ∩ B) = 0",
+    "Pr(A | B) = Pr(B | A)",
+    "Pr(A ∪ B) = Pr(A) + Pr(B)",
+    "A′ and B are independent"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-17",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "The probability of rain on Monday is 0.3. Given that it rains on Monday, the probability of rain on Tuesday is 0.6. What is the probability that it rains on both days?",
+   "options": [
+    "0.18",
+    "0.90",
+    "0.30",
+    "0.60"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-18",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "In a class of 30 students, 18 play tennis, 12 play netball and 5 play both. A student is chosen at random. Given that the student plays tennis, what is the probability that they also play netball?",
+   "options": [
+    "5/12",
+    "5/18",
+    "5/30",
+    "12/30"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-19",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Two cards are drawn without replacement from a standard pack of 52 cards. What is the probability that both are hearts?",
+   "options": [
+    "1/16",
+    "1/4",
+    "1/17",
+    "12/51"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-20",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "For events A and B, Pr(A | B) = Pr(A). Which statement is correct?",
+   "options": [
+    "A and B are mutually exclusive",
+    "Pr(A) = Pr(B)",
+    "A is a subset of B",
+    "A and B are independent"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-21",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A) = 0.2, Pr(B | A) = 0.5 and Pr(B | A′) = 0.25. What is Pr(A | B)?",
+   "options": [
+    "0.50",
+    "1/3",
+    "0.10",
+    "0.30"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-22",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A and B are independent with Pr(A) = 0.5 and Pr(B) = 0.4. What is Pr(A′ ∩ B′)?",
+   "options": [
+    "0.30",
+    "0.10",
+    "0.90",
+    "0.70"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-23",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A) = 0.5, Pr(B) = 0.4 and Pr(A ∩ B) = 0.15. Which statement is correct?",
+   "options": [
+    "A and B are independent because Pr(A ∩ B) > 0",
+    "A and B are mutually exclusive",
+    "A and B are not independent because Pr(B | A) = 0.3 ≠ Pr(B)",
+    "Pr(A | B) = 0.3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-24",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A bag holds 4 red and 6 blue counters. Two counters are drawn with replacement. What is the probability that both are blue?",
+   "options": [
+    "1/3",
+    "0.60",
+    "0.16",
+    "0.36"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-25",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Given that Pr(A | B) = 0.35, what is Pr(A′ | B)?",
+   "options": [
+    "0.65",
+    "0.35",
+    "0.15",
+    "1.35"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-26",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "In a population, 5% of people have a condition. A test is positive for 90% of people with the condition and for 10% of people without it. What is the probability that a randomly chosen person tests positive?",
+   "options": [
+    "0.045",
+    "0.14",
+    "0.90",
+    "0.10"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-27",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A and B are independent with Pr(A) = 0.4 and Pr(B) = 0.3. What is Pr(A | B′)?",
+   "options": [
+    "0.12",
+    "0.28",
+    "0.4",
+    "0.70"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-28",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "A bag contains 6 green and 4 yellow counters. Two counters are drawn without replacement. (a) Find the probability that both are green. (b) Find the probability that the counters are different colours. (3 marks)",
+   "model_answer": "(a) Pr(GG) = 6/10 × 5/9 = 1/3 [1] (b) Pr(GY) = 6/10 × 4/9 = 4/15 and Pr(YG) = 4/10 × 6/9 = 4/15 [1] Pr(different) = 8/15 [1]",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-cp-29",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "Pr(A) = 0.7, Pr(B | A) = 0.2 and Pr(B) = 0.3. Find Pr(A | B). (3 marks)",
+   "model_answer": "Pr(A ∩ B) = Pr(A) × Pr(B | A) = 0.7 × 0.2 = 0.14 [1] Pr(A | B) = Pr(A ∩ B)/Pr(B) = 0.14/0.3 [1] = 7/15 ≈ 0.467 [1]",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-cp-30",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "In a population, 2% of people have a condition. A test is positive for 95% of people with the condition and for 4% of people without it. (a) Find the probability that a randomly chosen person tests positive. (b) Given that a person tests positive, find the probability that they have the condition, correct to three decimal places. (4 marks)",
+   "model_answer": "(a) Pr(positive) = 0.02 × 0.95 + 0.98 × 0.04 [1] = 0.019 + 0.0392 = 0.0582 [1] (b) Pr(condition | positive) = 0.019/0.0582 [1] ≈ 0.326 [1]",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-cp-31",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "A and B are independent events with Pr(A) = 0.5 and Pr(A ∩ B′) = 0.2. Find Pr(B). (3 marks)",
+   "model_answer": "Pr(A ∩ B) = Pr(A) − Pr(A ∩ B′) = 0.5 − 0.2 = 0.3 [1] Independence: 0.3 = 0.5 × Pr(B) [1] Pr(B) = 0.6 [1]",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-cp-32",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "Show that if A and B are independent events, then A′ and B are also independent. (3 marks)",
+   "model_answer": "Pr(A′ ∩ B) = Pr(B) − Pr(A ∩ B) [1] = Pr(B) − Pr(A)Pr(B) by independence [1] = Pr(B)(1 − Pr(A)) = Pr(A′)Pr(B), so A′ and B are independent [1]",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-cp-33",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "A group of 120 students includes 70 girls. Of the 45 students who study Physics, 30 are girls. (a) Find the probability that a randomly chosen girl studies Physics. (b) Find the probability that a randomly chosen Physics student is a girl. (c) Are 'being a girl' and 'studying Physics' independent? Justify. (4 marks)",
+   "model_answer": "(a) 30/70 = 3/7 [1] (b) 30/45 = 2/3 [1] (c) Pr(Physics) = 45/120 = 3/8 [1] Pr(Physics | girl) = 3/7 ≠ 3/8, so the events are not independent [1]",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-cp-34",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "Pr(A) = 0.6, Pr(B) = 0.5 and Pr(A ∪ B) = 0.9. (a) Find Pr(A ∩ B). (b) Find Pr(A | B) and hence decide whether A and B are independent. (3 marks)",
+   "model_answer": "(a) Pr(A ∩ B) = 0.6 + 0.5 − 0.9 = 0.2 [1] (b) Pr(A | B) = 0.2/0.5 = 0.4 [1] Pr(A | B) ≠ Pr(A) = 0.6 (or 0.6 × 0.5 = 0.3 ≠ 0.2), so A and B are not independent [1]",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-cp-35",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "Two fair six-sided dice are rolled. Given that the sum of the two numbers is 8, find the probability that both numbers are even. (3 marks)",
+   "model_answer": "Pr(sum is 8) = 5/36, from (2,6), (3,5), (4,4), (5,3), (6,2) [1] Pr(sum is 8 and both even) = 3/36, from (2,6), (4,4), (6,2) [1] Pr(both even | sum 8) = 3/36 ÷ 5/36 = 3/5 [1]",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-cp-36",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "A and B are independent events with Pr(A) = 0.3 and Pr(B) = 0.6. Find the probability that exactly one of A and B occurs. (3 marks)",
+   "model_answer": "Pr(A ∩ B′) = 0.3 × 0.4 = 0.12 [1] Pr(A′ ∩ B) = 0.7 × 0.6 = 0.42 [1] Pr(exactly one) = 0.12 + 0.42 = 0.54 [1]",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-cp-37",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "Pr(A) = 0.5, Pr(B | A′) = 0.2 and Pr(B) = 0.4. (a) Find Pr(B | A). (b) Find Pr(A | B). (c) Are A and B independent? Justify. (4 marks)",
+   "model_answer": "(a) 0.4 = 0.5 × Pr(B | A) + 0.5 × 0.2 [1] so Pr(B | A) = 0.6 [1] (b) Pr(A | B) = 0.5 × 0.6/0.4 = 0.75 [1] (c) Pr(B | A) = 0.6 ≠ Pr(B) = 0.4, so A and B are not independent [1]",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-cp-38",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A ∩ B′) = 0.2 and Pr(B′) = 0.5. What is Pr(A | B′)?",
+   "options": [
+    "0.1",
+    "0.4",
+    "0.25",
+    "0.7"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-ci-c1",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "In a class, 60% study French, 50% study Spanish and 30% study both. Which statement is correct?",
+   "options": [
+    "Pr(French | Spanish) = 0.6, so the events are independent",
+    "Pr(French | Spanish) = 0.3, so the events are independent",
+    "Pr(French | Spanish) = 0.5, so the events are not independent",
+    "The events are mutually exclusive"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-1",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "How many different arrangements are there of the letters of the word BANANA?",
+   "options": [
+    "720",
+    "120",
+    "60",
+    "30"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-2",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "A committee of 3 people is chosen from 8 people. How many different committees are possible?",
+   "options": [
+    "336",
+    "512",
+    "24",
+    "56"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-3",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "Four different books are chosen from 7 and placed in order on a shelf. How many arrangements are possible?",
+   "options": [
+    "35",
+    "210",
+    "2401",
+    "840"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-4",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "How many 4-digit PINs can be made from the digits 0 to 9 if digits may be repeated but the first digit cannot be 0?",
+   "options": [
+    "4536",
+    "9000",
+    "10 000",
+    "5040"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-5",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "Given that ⁿC₂ = 45, the value of n is",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "9"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-6",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "Five people, including Alice and Ben, sit in a row of five chairs. (a) How many arrangements have Alice and Ben sitting next to each other? (b) How many have them not next to each other? (3 marks)",
+   "model_answer": "(a) Treat Alice and Ben as one block: 4! arrangements of 4 objects × 2! orders within the block = 48 (2 marks); (b) total 5! = 120, so 120 − 48 = 72 (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-pc-7",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "A team of 4 is chosen from 6 boys and 5 girls. How many teams contain at least 2 girls? (3 marks)",
+   "model_answer": "Cases: 2 girls, 2 boys = ⁵C₂ × ⁶C₂ = 10 × 15 = 150; 3 girls, 1 boy = ⁵C₃ × ⁶C₁ = 10 × 6 = 60; 4 girls = ⁵C₄ = 5 (2 marks for correct cases). Total = 150 + 60 + 5 = 215 (1 mark). Check: ¹¹C₄ = 330, minus 0 girls (15) and 1 girl (100) = 215.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-pc-8",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "How many even 4-digit numbers can be formed from the digits 1, 2, 3, 4, 5, 6 if no digit is used more than once? (3 marks)",
+   "model_answer": "The last digit must be even: 3 choices (2, 4 or 6) (1 mark); the other three places are filled from the remaining 5 digits in order: 5 × 4 × 3 = 60 (1 mark); total 3 × 60 = 180 (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-pc-9",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "The value of 7!/5! is",
+   "options": [
+    "14",
+    "35",
+    "42",
+    "2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-10",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "The value of ¹⁰C₈ is",
+   "options": [
+    "90",
+    "45",
+    "80",
+    "10"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-11",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "How many different arrangements are there of the four letters of the word MATH?",
+   "options": [
+    "24",
+    "16",
+    "12",
+    "4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-12",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "Eight runners compete in a race. In how many ways can first, second and third places be filled?",
+   "options": [
+    "56",
+    "120",
+    "210",
+    "336"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-13",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "The value of ⁵P₂ is",
+   "options": [
+    "10",
+    "25",
+    "20",
+    "120"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-14",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "How many different arrangements are there of the letters of the word TOOTH?",
+   "options": [
+    "120",
+    "60",
+    "30",
+    "15"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-15",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "If ⁿP₂ = 56, then n equals",
+   "options": [
+    "8",
+    "7",
+    "9",
+    "28"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-16",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "An outfit consists of one of 4 shirts, one of 3 pairs of trousers and one of 2 hats. How many different outfits are possible?",
+   "options": [
+    "9",
+    "12",
+    "18",
+    "24"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-17",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "Given that ⁹C₂ = ⁹Cₖ and k ≠ 2, the value of k is",
+   "options": [
+    "9",
+    "6",
+    "7",
+    "11"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-18",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "At a meeting, each of 12 people shakes hands exactly once with every other person. How many handshakes occur?",
+   "options": [
+    "132",
+    "66",
+    "144",
+    "24"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-19",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "How many 3-letter codes can be made from the letters A, B, C, D, E if letters may be repeated?",
+   "options": [
+    "125",
+    "60",
+    "10",
+    "15"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-20",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "Three boys and three girls sit in a row so that boys and girls alternate. How many arrangements are possible?",
+   "options": [
+    "36",
+    "144",
+    "720",
+    "72"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-21",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "How many diagonals does a hexagon have?",
+   "options": [
+    "15",
+    "12",
+    "9",
+    "6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-22",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "A group of 5 is chosen from 5 men and 4 women so that it has exactly 3 men and 2 women. How many different groups are possible?",
+   "options": [
+    "126",
+    "60",
+    "20",
+    "9"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-23",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "How many 4-digit numbers can be formed using the digits 1 to 9 if no digit is repeated?",
+   "options": [
+    "6561",
+    "126",
+    "3024",
+    "15 120"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-24",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "How many different arrangements are there of the letters of the word MISSISSIPPI?",
+   "options": [
+    "39 916 800",
+    "69 300",
+    "11 550",
+    "34 650"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-25",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "A committee of 4 is chosen from 9 people. How many committees include one particular person, Sam?",
+   "options": [
+    "126",
+    "56",
+    "70",
+    "84"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-26",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "mcq",
+   "prompt": "How many odd 3-digit numbers can be formed from the digits 1, 2, 3, 4, 5 if no digit is repeated?",
+   "options": [
+    "36",
+    "60",
+    "24",
+    "30"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-pc-27",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "Evaluate ⁷C₃ and ⁷P₃, showing your working. (2 marks)",
+   "model_answer": "⁷C₃ = 7!/(3! × 4!) = (7 × 6 × 5)/6 = 35 [1]; ⁷P₃ = 7 × 6 × 5 = 210 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-pc-28",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "How many 4-digit numbers greater than 3000 can be formed from the digits 1, 2, 3, 4, 5 if digits may be repeated? (2 marks)",
+   "model_answer": "The first digit must be 3, 4 or 5, so there are 3 choices [1]; each of the other three digits has 5 choices, so 3 × 5 × 5 × 5 = 375 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-pc-29",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "Solve ⁿP₂ = 12 for n, where n is a positive integer. (2 marks)",
+   "model_answer": "n(n − 1) = 12, so n² − n − 12 = 0, giving (n − 4)(n + 3) = 0 [1]; n must be positive, so n = 4 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-pc-30",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "A committee of 5 is chosen from 7 men and 5 women. (a) How many committees are possible with no restrictions? (b) How many contain exactly 3 women? (c) How many contain at least one man? (4 marks)",
+   "model_answer": "(a) ¹²C₅ = 792 [1]; (b) ⁵C₃ × ⁷C₂ = 10 × 21 = 210 [1] [1]; (c) subtract the all-women committees: 792 − ⁵C₅ = 792 − 1 = 791 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-pc-31",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "Evaluate ⁸C₃ + ⁸C₄ and show that it equals ⁹C₄. (3 marks)",
+   "model_answer": "⁸C₃ = 56 [1]; ⁸C₄ = 70, so the sum is 126 [1]; ⁹C₄ = (9 × 8 × 7 × 6)/24 = 126, so the two are equal [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-pc-32",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "Eight runners compete in a race with gold, silver and bronze medals awarded to the first three. In how many ways can the medals be awarded if runner A must win a medal? (3 marks)",
+   "model_answer": "Runner A can take any one of the 3 medals: 3 ways [1]; the other two medals go to 2 of the remaining 7 runners in order: ⁷P₂ = 42 ways [1]; total 3 × 42 = 126 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-pc-33",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "(a) How many 4-digit numbers can be formed from the digits 0 to 9 if no digit is repeated and the first digit is not 0? (b) How many of these numbers are divisible by 5? (4 marks)",
+   "model_answer": "(a) 9 × 9 × 8 × 7 = 4536 [1]; (b) ends in 0: 9 × 8 × 7 = 504 [1]; ends in 5: first digit has 8 choices (not 0 or 5), then 8 × 7 for the middle digits, giving 8 × 8 × 7 = 448 [1]; total 504 + 448 = 952 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-pc-34",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "A pizza shop offers 6 different toppings. A customer chooses either 2 or 3 different toppings. How many different choices of toppings are possible? (2 marks)",
+   "model_answer": "Choosing 2 toppings: ⁶C₂ = 15, and choosing 3 toppings: ⁶C₃ = 20 [1]; the cases are exclusive, so total 15 + 20 = 35 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-pc-35",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "Three couples sit in a row of six chairs so that each couple sits together. How many seating arrangements are possible? (3 marks)",
+   "model_answer": "Treat each couple as a block; the 3 blocks can be arranged in 3! = 6 ways [1]; within each block the two people can swap, giving 2³ = 8 ways [1]; total 6 × 8 = 48 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-pc-36",
+   "topic": "Probability and counting",
+   "subtopic": "Permutations and combinations",
+   "type": "written",
+   "prompt": "A hand of 5 cards is dealt from a standard pack of 52 cards, which contains 13 hearts. How many hands contain exactly 2 hearts? (3 marks)",
+   "model_answer": "Choose the 2 hearts from 13: ¹³C₂ = 78 [1]; choose the other 3 cards from the 39 non-hearts: ³⁹C₃ = 9139 [1]; total 78 × 9139 = 712 842 [1].",
+   "marks": 3
+  }
+ ]
+}

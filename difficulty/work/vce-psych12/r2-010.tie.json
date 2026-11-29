@@ -1,0 +1,109 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-cg-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-4a",
+    "psychology-2020-e2-4b"
+   ],
+   "basis": "Outline items in the pack average about 60%, but this asks for specific Asch details (18 trials, 12 critical, confederates) that are harder to recall. Sides with judge b on the detail, takes a midpoint of the two."
+  },
+  {
+   "id": "psych12a2-cg-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Two marks each need a distinct mechanism (diffusion of responsibility, informational influence). Explain items average 57% in the pack, so 50 allows for the second mechanism being less known."
+  },
+  {
+   "id": "psych12a2-cg-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2b",
+    "psychology-2023-e2-1a"
+   ],
+   "basis": "The scenario signals all three symptoms clearly, but each must be named and all three are needed for full marks. Identify-in-scenario items average 60-80% per mark in the pack, lowered for the three-part requirement."
+  },
+  {
+   "id": "psych12a2-cg-33",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Single-mark definition of a core term. The pack define item averages 47% but is a 3-mark item on a harder term, so a 1-mark definition sits higher. Confusion with other participant roles keeps it below 70."
+  },
+  {
+   "id": "psych12a2-sv-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q3",
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Plain recall of a defined term. Only the perception distractor is plausible; the other three are easy to eliminate. Pack MCQ mean is 62% and nervous-system key-knowledge MCQs run 81-87% on the same kind of item, which supports a little above the mean."
+  },
+  {
+   "id": "psych12a2-sv-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Scenario-to-process mapping. Light adaptation (cones) and accommodation are plausible distractors, so the item needs the rod/cone distinction. Pack scenario-mapping MCQ is 59%."
+  },
+  {
+   "id": "psych12a2-sv-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q3",
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "The stem cues the cornea directly (transparent, curved, front, most focusing power). The lens is a real confusion, but the cue is strong, and nervous-system key-knowledge MCQs run 81-87%."
+  },
+  {
+   "id": "psych12a2-sv-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q3",
+    "psychology-2021-mc-q4"
+   ],
+   "basis": "The stem describes the sclera directly (tough white outer coat). Iris and retina are clearly different structures; choroid is a partial confusion. Nervous-system key-knowledge MCQs run 72-87% in the pack."
+  },
+  {
+   "id": "psych12a2-sv-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q2",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Requires telling light from dark adaptation. Three distractors are misconceptions (30-minute timing, pupil enlargement, dark adaptation only slower), so it is hard even though the correct option is clear. Same-area MCQs run 72-84%, lowered for the close distractors."
+  },
+  {
+   "id": "psych12a2-sv-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Two marks need two mechanisms: the other eye covers the region, and the brain fills in the gap. The first is commonly known; the brain fill-in is less so. Explain items average 57% in the pack, lowered for the second mechanism."
+  },
+  {
+   "id": "psych12a2-sv-34",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "One-mark definition, but the model answer needs the precise condition (eyes fixed on one point), which students often miss. Define items average 47% in the pack; a 1-mark item sits a little higher."
+  }
+ ]
+}

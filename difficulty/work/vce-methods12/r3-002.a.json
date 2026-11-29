@@ -1,0 +1,545 @@
+{
+ "items": [
+  {
+   "id": "methods12a2-sol-34",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2017-mc-q12"
+   ],
+   "basis": "Three-step trig solve with an extended 3x range over [0, 3π]; many students drop solutions."
+  },
+  {
+   "id": "methods12a2-sol-35",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "MCQ on general trig solutions; the negative-angle and range traps reduce accuracy."
+  },
+  {
+   "id": "methods12a2-sol-36",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q12"
+   ],
+   "basis": "Counting solutions of sin(2x) on a closed interval; endpoint and doubled-angle traps."
+  },
+  {
+   "id": "methods12a2-sol-37",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Needs identity substitution, factorisation and rejection of cos x = -2; multi-step."
+  },
+  {
+   "id": "methods12a2-sol-38",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q12"
+   ],
+   "basis": "Domain transformation x/2 over [0, 2π] with two solutions to map back to x."
+  },
+  {
+   "id": "vce-methods12-st-c1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "One mark for all four solutions of sin(2x) = 1/2; missing solutions is the common error."
+  },
+  {
+   "id": "methods12a2-prob-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Single addition-rule step with a direct subtraction of the intersection."
+  },
+  {
+   "id": "methods12a2-prob-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Union under independence needs the product term; a common slip."
+  },
+  {
+   "id": "methods12a2-prob-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Complement of union for mutually exclusive events; distractor 0.0875 traps product use."
+  },
+  {
+   "id": "methods12a2-prob-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Direct conditional probability from a given intersection and marginal."
+  },
+  {
+   "id": "methods12a2-prob-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Restricted sample space after conditioning on not-art; the 25/60 distractor is tempting."
+  },
+  {
+   "id": "methods12a2-prob-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Five-mark Venn and independence task with a justification; mid-range demand."
+  },
+  {
+   "id": "methods12a2-prob-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Derives intersection, then tests independence and uses complement independence."
+  },
+  {
+   "id": "methods12a2-prob-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Total probability then Bayes reversal; reversed conditional is a known difficulty."
+  },
+  {
+   "id": "methods12a2-prob-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Rearranging the addition rule for the intersection; one step."
+  },
+  {
+   "id": "methods12a2-prob-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Must test independence by product; the 0.28 product check is not obvious."
+  },
+  {
+   "id": "methods12a2-prob-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Multiplication rule from a conditional; one step."
+  },
+  {
+   "id": "methods12a2-prob-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Subtraction for the event not-B within A; one step."
+  },
+  {
+   "id": "methods12a2-prob-13",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Solve for P(B) from independence union relation; algebra with a product term."
+  },
+  {
+   "id": "methods12a2-prob-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Venn count: union is 40, so both is 15; common slip is 30+25-10."
+  },
+  {
+   "id": "methods12a2-prob-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "De Morgan complement of union; students often misapply the rule."
+  },
+  {
+   "id": "methods12a2-prob-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Conditional on instrument players, so the denominator is 45, not 100."
+  },
+  {
+   "id": "methods12a2-prob-17",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Mutually exclusive versus independent misconception; the correct option needs the product test."
+  },
+  {
+   "id": "methods12a2-prob-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Neither-event from the union; two steps."
+  },
+  {
+   "id": "methods12a2-prob-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Complement independence under independent events; one product step."
+  },
+  {
+   "id": "methods12a2-prob-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Recall of the definition of independence; recognition task."
+  },
+  {
+   "id": "methods12a2-prob-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Bread-only count from a Venn with two sets; 48/80 is the common distractor."
+  },
+  {
+   "id": "methods12a2-prob-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Conditional on not-bread gives a reduced sample of 32; a two-step restriction."
+  },
+  {
+   "id": "methods12a2-prob-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Recover intersection from conditional, then apply union rule; two steps."
+  },
+  {
+   "id": "methods12a2-prob-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Set-complement law for a complement of an intersection; symbolic recognition."
+  },
+  {
+   "id": "methods12a2-prob-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Marginal from two intersections, then conditional on A; two steps."
+  },
+  {
+   "id": "methods12a2-prob-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Total probability across two machines; weighting by proportions."
+  },
+  {
+   "id": "methods12a2-prob-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Intersection from the union rule, then conditional; two steps."
+  },
+  {
+   "id": "methods12a2-prob-28",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Standard union, independence check and conditional; three short parts."
+  },
+  {
+   "id": "methods12a2-prob-29",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Mutually exclusive union and conditional on B; part (c) gives zero which can confuse."
+  },
+  {
+   "id": "methods12a2-prob-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Four-part Venn counting with conditional on an unlisted set; part (d) needs care."
+  },
+  {
+   "id": "methods12a2-prob-31",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Independent events; complement intersection step is a common error."
+  },
+  {
+   "id": "methods12a2-prob-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Law of total probability, Bayes reversal and an independence check; multi-step."
+  },
+  {
+   "id": "methods12a2-prob-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Show-that with complement rearrangement; standard but requires algebra."
+  },
+  {
+   "id": "methods12a2-prob-34",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Tree-style two-branch setting with reversal to choir given drama."
+  },
+  {
+   "id": "methods12a2-prob-35",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Intersection from union, then complement of union; two steps."
+  },
+  {
+   "id": "methods12a2-prob-36",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Four-part Venn with neither, exactly-one, conditional and independence justification."
+  },
+  {
+   "id": "methods12a2-prob-37",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Conceptual explanation of mutual exclusion versus independence; few students justify fully."
+  },
+  {
+   "id": "methods12a2-prob-38",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Reverse-engineer P(A) and P(B) from two conditionals; three linked steps."
+  },
+  {
+   "id": "vce-methods12-pv-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Subtraction from union then complement intersection; two steps."
+  },
+  {
+   "id": "methods12a3-cp-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Independence test by product rule; the product check is the key step."
+  },
+  {
+   "id": "methods12a3-cp-2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Pr(B) from total of intersections, then conditional; two steps."
+  },
+  {
+   "id": "methods12a3-cp-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Without replacement after a red draw; 3/8 is the common error."
+  },
+  {
+   "id": "methods12a3-cp-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Total probability over complement branches; standard two-branch step."
+  },
+  {
+   "id": "methods12a3-cp-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Independent union; students often omit the product term."
+  },
+  {
+   "id": "methods12a3-cp-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Conditional from a two-way count, then independence check; 3 marks."
+  },
+  {
+   "id": "methods12a3-cp-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Solve for P(B) from independent union; algebra with product term."
+  },
+  {
+   "id": "methods12a3-cp-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Total probability then Bayes reversal to three decimals; multi-step."
+  },
+  {
+   "id": "methods12a3-cp-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Definition of conditional probability; recall, with A/B reversal distractor."
+  },
+  {
+   "id": "methods12a3-cp-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Product rule for independent events; one step."
+  },
+  {
+   "id": "methods12a3-cp-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Mutually exclusive means conditional is zero; misconception-prone."
+  },
+  {
+   "id": "methods12a3-cp-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Multiplication rule from a conditional; one step."
+  },
+  {
+   "id": "methods12a3-cp-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Conditional on even outcomes, so sample space is {2,4,6}; 1/2 is a common slip."
+  },
+  {
+   "id": "methods12a3-cp-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Coin-toss conditional with at least one head; 1/4 is the common error."
+  },
+  {
+   "id": "methods12a3-cp-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Intersection from union rule, then conditional; two steps."
+  }
+ ]
+}

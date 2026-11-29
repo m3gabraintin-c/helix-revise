@@ -1,0 +1,457 @@
+{
+ "items": [
+  {
+   "id": "bio12a3-ped-11",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single Aa x aa cross gives 1/2; 1/4 is a common Aa x Aa slip, and the pack has no inheritance statistic."
+  },
+  {
+   "id": "bio12a3-ped-12",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Heterozygous X-linked dominant mother; sons inherit the dominant allele half the time, a common error source."
+  },
+  {
+   "id": "bio12a3-ped-13",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising the Y-linked pedigree pattern is a recall-and-match item; the distractors are clearly different patterns."
+  },
+  {
+   "id": "bio12a3-ped-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Deducing both parents heterozygous from affected parents with an unaffected child; the DD option is a tempting error."
+  },
+  {
+   "id": "bio12a3-ped-15",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the consanguinity symbol, taught early and widely known."
+  },
+  {
+   "id": "bio12a3-ped-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Father's X goes to every daughter, so 0 is correct; students often apply a 1/2 or 1/4 Punnett ratio instead."
+  },
+  {
+   "id": "bio12a3-ped-17",
+   "p": 57,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Deducing a carrier mother from an affected son; elimination of XAXA helps but the reasoning is two-step."
+  },
+  {
+   "id": "bio12a3-ped-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pattern identification from an affected father with unaffected sons and carrier daughters; several modes look similar."
+  },
+  {
+   "id": "bio12a3-ped-19",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Product of two independent 1/4 probabilities gives 1/16; the product rule and the 1/8 slip are common weak points."
+  },
+  {
+   "id": "bio12a3-ped-20",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "All daughters of an affected father and unaffected mother are carriers, giving 1; 1/2 is a common error."
+  },
+  {
+   "id": "bio12a3-ped-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "An unaffected parent of an affected child implies heterozygous; the 'cannot be determined' distractor is tempting."
+  },
+  {
+   "id": "bio12a3-ped-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark definition recall; same skill type as the verified 2-mark define item (40% of marks), set higher for a shorter answer."
+  },
+  {
+   "id": "bio12a3-ped-23",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Three-mark multi-step explanation of skipping a generation; the verified explain-mechanism item averages 43% of marks."
+  },
+  {
+   "id": "bio12a3-ped-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Two-part probability plus explanation, similar mark load and reasoning demand to the 43% explain-mechanism benchmark."
+  },
+  {
+   "id": "bio12a3-ped-25",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Four-mark pedigree deduction plus Aa x Aa probability combines the two hardest steps, so below the explain benchmark."
+  },
+  {
+   "id": "bio12a3-ped-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Two-mark justification that an affected female needs an affected father; short logic that must be stated precisely."
+  },
+  {
+   "id": "bio12a3-ped-27",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Two-mark explanation of consanguinity raising recessive risk; related to the verified founder-effect item on shared alleles."
+  },
+  {
+   "id": "bio12a3-ped-28",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark logic that all daughters of an affected father would be affected under XLD; no verified pedigree-logic item in the pack."
+  },
+  {
+   "id": "vce-bio12-pd-c1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must recognise that an affected mother with an unaffected son rules out XLR; option B is a tempting non-diagnostic trap."
+  },
+  {
+   "id": "bio12a3-asex-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of runners as vegetative propagation; the other options are clearly seed, spore or pollen processes."
+  },
+  {
+   "id": "bio12a3-asex-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of budding as the yeast process; distractors are clearly different named processes, though binary fission may confuse."
+  },
+  {
+   "id": "bio12a3-asex-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parthenogenesis as development from an unfertilised egg; the sperm-storage option is a common confusion."
+  },
+  {
+   "id": "bio12a3-asex-4",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Monoculture disease risk from low genetic variation; the verified low-diversity vulnerability item is 90%, discounted for a simpler stem."
+  },
+  {
+   "id": "bio12a3-asex-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Correct comparison requires weighing a long option; the rapid-growth statement is subtle and the distractors look plausible."
+  },
+  {
+   "id": "bio12a3-asex-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark process recall and explanation of binary fission; no verified same-skill item in the pack."
+  },
+  {
+   "id": "bio12a3-asex-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q7b"
+   ],
+   "basis": "Four marks across two advantages and two disadvantages with many accepted points; above the 45% advantages benchmark."
+  },
+  {
+   "id": "bio12a3-asex-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4b"
+   ],
+   "basis": "Two-mark explanation of seasonal switching; the verified explain-advantage item averages 65%, lowered for multi-idea reasoning."
+  },
+  {
+   "id": "bio12a3-asex-9",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stem-cell mitosis in regeneration is recognisable by elimination; the binary fission option is a plausible trap."
+  },
+  {
+   "id": "bio12a3-asex-10",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rhizome recall; tuber and stolon are plausible confusions."
+  },
+  {
+   "id": "bio12a3-asex-11",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sporangial spores are mitotic, but many students assume fungal spores are meiotic; a conceptual trap."
+  },
+  {
+   "id": "bio12a3-asex-12",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "NOT-question where sunflower seeds come from sexual reproduction; the negative wording and asexual-looking distractors add error."
+  },
+  {
+   "id": "bio12a3-asex-13",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sugarcane stem propagation is a common-knowledge crop example; the cereal options are distractors."
+  },
+  {
+   "id": "bio12a3-asex-14",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exponential calculation 2^6 = 64 over six 20-minute divisions; the common errors are 12 or 6 from multiplying."
+  },
+  {
+   "id": "bio12a3-asex-15",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitotic lineage explanation of a somatic mutation; the meiosis option is a trap, but the reasoning is not hard."
+  },
+  {
+   "id": "bio12a3-asex-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Haploid drones from unfertilised eggs; the diploid distractor is plausible for Year 11."
+  },
+  {
+   "id": "bio12a3-asex-17",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Enucleation of the egg is the key step; mitochondria and cytoplasm are plausible but wrong."
+  },
+  {
+   "id": "bio12a3-asex-18",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Long four-option statement on grafting; the correct option is long and the distractors are close."
+  },
+  {
+   "id": "bio12a3-asex-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Budding by mitosis gives an identical bud; the meiosis and half-genes options are clear distractors."
+  },
+  {
+   "id": "bio12a3-asex-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fragmentation example among unicellular and plant options; Spirogyra is less familiar than the distractors."
+  },
+  {
+   "id": "bio12a3-asex-21",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitosis preserves chromosome number, so 14; the common error is halving to 7."
+  },
+  {
+   "id": "bio12a3-asex-22",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6a"
+   ],
+   "basis": "Three-mark multi-step procedure; the verified 5-mark production procedure averages 48% of marks."
+  },
+  {
+   "id": "bio12a3-asex-23",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark definition, same skill type as the verified define item, set above its 40% average for a shorter answer."
+  },
+  {
+   "id": "bio12a3-asex-24",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of genetic identity from tuber eyes; no verified same-skill item in the pack."
+  },
+  {
+   "id": "bio12a3-asex-25",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Four-mark explanation of mutation as sole variation source and selection spread; complex reasoning, below the 43% benchmark."
+  },
+  {
+   "id": "bio12a3-asex-26",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of Kalanchoe plantlet formation and identity; no verified same-skill item."
+  },
+  {
+   "id": "bio12a3-asex-27",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation that gemmae are asexual; the mitosis point is standard recall."
+  },
+  {
+   "id": "bio12a3-asex-28",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q7b",
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Two-mark advantage and disadvantage of tissue culture; the advantage and low-diversity vulnerability items are the closest matches."
+  },
+  {
+   "id": "bio12a3-asex-29",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark definition of vegetative propagation; same skill type as the verified define item."
+  },
+  {
+   "id": "bio12a3-asex-30",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation that sponge fragments develop by mitosis; no verified same-skill item."
+  },
+  {
+   "id": "vce-bio12-as-c1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reasoning about combined reproduction advantages; the two-clause wording makes the distractors plausible."
+  },
+  {
+   "id": "bio12a3-sex-1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of prophase I crossing over; metaphase I is a close distractor that Year 11 students confuse."
+  },
+  {
+   "id": "bio12a3-sex-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Independent assortment gives 2^n = 2^4 = 16; students may confuse n with 2n."
+  },
+  {
+   "id": "bio12a3-sex-3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Anaphase I homologue separation is standard; anaphase II is a clear distractor."
+  },
+  {
+   "id": "bio12a3-sex-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nondisjunction in meiosis I giving 47 chromosomes after fertilisation; the reasoning needs two steps."
+  },
+  {
+   "id": "bio12a3-sex-5",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying sexual-only sources of variation; clear once binary fission and budding are rejected."
+  },
+  {
+   "id": "bio12a3-sex-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Four-mark explanation of two variation mechanisms; close to the 43% explain benchmark with more content."
+  },
+  {
+   "id": "bio12a3-sex-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Three-mark explanation with a Tasmanian devil example; the low-diversity vulnerability item is a close conceptual match."
+  },
+  {
+   "id": "bio12a3-sex-8",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark comparison of meiosis I and II on separation and ploidy; the ploidy point is commonly muddled, no verified same-skill item."
+  },
+  {
+   "id": "bio12a3-sex-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Human gamete and somatic chromosome numbers are standard recall; the reversed option is the main trap."
+  },
+  {
+   "id": "bio12a3-sex-10",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitosis preserves 2n = 6; the halving error gives 3."
+  }
+ ]
+}

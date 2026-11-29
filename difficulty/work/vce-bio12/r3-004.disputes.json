@@ -1,0 +1,314 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-004.json",
+ "disputes": [
+  {
+   "id": "bio12a1-ap-18",
+   "a": {
+    "id": "bio12a1-ap-18",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of radiotherapy mechanism; no matching statistic."
+   },
+   "b": {
+    "id": "bio12a1-ap-18",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Mechanism of radiotherapy (DNA damage in dividing cells); distractors include drug-type mechanisms."
+   }
+  },
+  {
+   "id": "bio12a1-ap-20",
+   "a": {
+    "id": "bio12a1-ap-20",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q9"
+    ],
+    "basis": "Apply the idea that DNA-damaged cells are removed by apoptosis; easy application, proxy at 96%."
+   },
+   "b": {
+    "id": "bio12a1-ap-20",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q11"
+    ],
+    "basis": "Identifying a cell suited to apoptotic removal (damaged or unneeded cell); links to the apoptosis-in-development item."
+   }
+  },
+  {
+   "id": "bio12a1-ap-24",
+   "a": {
+    "id": "bio12a1-ap-24",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q10ci"
+    ],
+    "basis": "Net change from two rates plus a growing or shrinking judgement; calculation proxy at 80%."
+   },
+   "b": {
+    "id": "bio12a1-ap-24",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q4"
+    ],
+    "basis": "Two-step calculation (12 000 minus 9 500) plus a stated conclusion; the calculation skill matches the mRNA length item at 77%."
+   }
+  },
+  {
+   "id": "vce-bio12-ap-c1",
+   "a": {
+    "id": "vce-bio12-ap-c1",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q9"
+    ],
+    "basis": "Scenario MCQ: a disabled apoptosis trigger lets damaged cells survive and divide; proxy item at 96%, the reasoning chain adds demand."
+   },
+   "b": {
+    "id": "vce-bio12-ap-c1",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q9"
+    ],
+    "basis": "Predicting the outcome of losing a DNA-damage apoptosis trigger; needs reasoning, with the apoptosis signalling item at 96% as a reference."
+   }
+  },
+  {
+   "id": "bio12a1-sc-3",
+   "a": {
+    "id": "bio12a1-sc-3",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q6"
+    ],
+    "basis": "Specialisation from differential gene expression; selective-expression item at 75%, the different-genes distractor is a common misconception."
+   },
+   "b": {
+    "id": "bio12a1-sc-3",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q2c"
+    ],
+    "basis": "Specialisation through different gene expression; the regulatory gene item averaged 50% of 2 marks."
+   }
+  },
+  {
+   "id": "bio12a1-sc-5",
+   "a": {
+    "id": "bio12a1-sc-5",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two defining properties of stem cells; one option clearly wrong, no matching statistic."
+   },
+   "b": {
+    "id": "bio12a1-sc-5",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of self-renewal and differentiation as defining features; the options are close."
+   }
+  },
+  {
+   "id": "bio12a1-sc-11",
+   "a": {
+    "id": "bio12a1-sc-11",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Xylem vessel features combined into one option; plausible distractors, no matching statistic."
+   },
+   "b": {
+    "id": "bio12a1-sc-11",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Xylem vessel features need two correct characteristics (lignified walls, no end walls or contents)."
+   }
+  },
+  {
+   "id": "bio12a1-sc-12",
+   "a": {
+    "id": "bio12a1-sc-12",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Myelinated long axon adaptation; common adaptation item."
+   },
+   "b": {
+    "id": "bio12a1-sc-12",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Myelin sheath as an adaptation for fast long-distance impulses; a common structure-function item."
+   }
+  },
+  {
+   "id": "bio12a1-sc-13",
+   "a": {
+    "id": "bio12a1-sc-13",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Multinucleate muscle fibre function; near-miss distractors, no matching statistic."
+   },
+   "b": {
+    "id": "bio12a1-sc-13",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Multiple nuclei in long muscle fibres; the advantage (protein synthesis across the cell) is less obvious."
+   }
+  },
+  {
+   "id": "bio12a1-sc-16",
+   "a": {
+    "id": "bio12a1-sc-16",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Cilia function recall in trachea; no matching statistic."
+   },
+   "b": {
+    "id": "bio12a1-sc-16",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Cilia move mucus and particles; a standard function item."
+   }
+  },
+  {
+   "id": "bio12a1-sc-19",
+   "a": {
+    "id": "bio12a1-sc-19",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Companion cell mitochondria for active loading; no matching statistic."
+   },
+   "b": {
+    "id": "bio12a1-sc-19",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Mitochondria in companion cells linked to energy for active loading; the link is not stated in the question."
+   }
+  },
+  {
+   "id": "bio12a1-sc-22",
+   "a": {
+    "id": "bio12a1-sc-22",
+    "p": 30,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Umbilical cord blood advantage needs specific knowledge; no matching statistic."
+   },
+   "b": {
+    "id": "bio12a1-sc-22",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One advantage of cord blood (less invasive collection or less rejection risk); needs recall of the source comparison."
+   }
+  },
+  {
+   "id": "vce-bio12-st-c1",
+   "a": {
+    "id": "vce-bio12-st-c1",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Matching three cells to potency; zygote as totipotent is a common error, no matching statistic."
+   },
+   "b": {
+    "id": "vce-bio12-st-c1",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Matching several cell types to potency levels; a multi-item match with close distractors."
+   }
+  },
+  {
+   "id": "bio12a1-pl-2",
+   "a": {
+    "id": "bio12a1-pl-2",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Transpiration pull versus root pressure; plausible distractors, no matching statistic."
+   },
+   "b": {
+    "id": "bio12a1-pl-2",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Transpiration pull (cohesion-tension) for tall trees; distractors include root pressure and capillary action."
+   }
+  },
+  {
+   "id": "bio12a1-pl-3",
+   "a": {
+    "id": "bio12a1-pl-3",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Translocation term recall; no matching statistic."
+   },
+   "b": {
+    "id": "bio12a1-pl-3",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Sucrose movement through phloem named as translocation; a vocabulary item."
+   }
+  },
+  {
+   "id": "bio12a1-pl-4",
+   "a": {
+    "id": "bio12a1-pl-4",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q12"
+    ],
+    "basis": "Interpret a fan-and-water-uptake result; qualitative investigation item at 64% on similar reasoning."
+   },
+   "b": {
+    "id": "bio12a1-pl-4",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q40"
+    ],
+    "basis": "Inferring the mechanism of a fan effect from an experiment; the hormone-experiment conclusion item sits at 47%."
+   }
+  },
+  {
+   "id": "bio12a1-pl-5",
+   "a": {
+    "id": "bio12a1-pl-5",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Sieve element structure and companion cells; no matching statistic."
+   },
+   "b": {
+    "id": "bio12a1-pl-5",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Sieve tube structure (living cells, perforated end walls, no nucleus); several correct-looking distractors."
+   }
+  }
+ ]
+}

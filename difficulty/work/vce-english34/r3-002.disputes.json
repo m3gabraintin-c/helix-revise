@@ -1,0 +1,58 @@
+{
+ "batch": "difficulty/batches/vce-english34/r3-002.json",
+ "disputes": [
+  {
+   "id": "vce-english34-educated-cc1",
+   "a": {
+    "id": "vce-english34-educated-cc1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "MCQ with long, close options where the correct answer carries two effects (credibility and whose version counts), so distractors are plausible."
+   },
+   "b": {
+    "id": "vce-english34-educated-cc1",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Four-option MCQ with a clear correct answer, though the longest option is correct and two distractors are close; no relevant verified statistic."
+   }
+  },
+  {
+   "id": "vce-english34-arg-tc1",
+   "a": {
+    "id": "vce-english34-arg-tc1",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Combination MCQ requiring simile and figurative language plus purpose; distractors are plausible and the stated 'statistics' is a shaky fit for the sentence."
+   },
+   "b": {
+    "id": "vce-english34-arg-tc1",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "english-2021-eal-C1a"
+    ],
+    "basis": "Combined simile and statistic, with a purpose the student must name; verified EAL metaphor-explanation mean is about 60 per cent, adjusted up for the MCQ format."
+   }
+  },
+  {
+   "id": "vce-english34-challenge-8",
+   "a": {
+    "id": "vce-english34-challenge-8",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "MCQ on the best first step in analysing a topic; the correct option is the standard unpacking step, but the distractors are partly plausible."
+   },
+   "b": {
+    "id": "vce-english34-challenge-8",
+    "p": 86,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Four-option MCQ where the best first step is clearly distinguished from clearly poor options; no relevant verified statistic."
+   }
+  }
+ ]
+}

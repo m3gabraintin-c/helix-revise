@@ -1,0 +1,111 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-012.json",
+ "disputes": [
+  {
+   "id": "chem12a3-rs-14",
+   "a": {
+    "id": "chem12a3-rs-14",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q3bi",
+     "chem-2021-wr-Q5c"
+    ],
+    "basis": "Iron dissolved for 0.100 mol Cu: 1:1 ratio and Fe molar mass; the half and double distractors catch ratio errors."
+   },
+   "b": {
+    "id": "chem12a3-rs-14",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q24"
+    ],
+    "basis": "Mole ratio 1:1 from Cu to Fe, then multiply by Fe molar mass; factor-of-two and Cu-mass distractors."
+   }
+  },
+  {
+   "id": "chem12a3-rs-17",
+   "a": {
+    "id": "chem12a3-rs-17",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q30"
+    ],
+    "basis": "Protective oxide layer explains aluminium cookware; a standard conceptual point with plausible distractors."
+   },
+   "b": {
+    "id": "chem12a3-rs-17",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q30"
+    ],
+    "basis": "Passivation by aluminium oxide is a known idea, but students often pick a reducing-agent distractor."
+   }
+  },
+  {
+   "id": "chem12a3-cd-1",
+   "a": {
+    "id": "chem12a3-cd-1",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q3bi",
+     "chem-2020-wr-Q6b"
+    ],
+    "basis": "Moles from mass, then divide by 0.250 L; routine two-step calculation with unit-conversion distractors."
+   },
+   "b": {
+    "id": "chem12a3-cd-1",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q5c"
+    ],
+    "basis": "Mass to moles then divide by 0.2500 L; the 23.4 and 0.100 distractors catch volume-unit errors."
+   }
+  },
+  {
+   "id": "chem12a3-cd-3",
+   "a": {
+    "id": "chem12a3-cd-3",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "ppm to mg/L with density 1.00 g/mL; no verified statistic in the pack covers ppm conversion."
+   },
+   "b": {
+    "id": "chem12a3-cd-3",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q18"
+    ],
+    "basis": "ppm equated to mg L-1 for a water sample; the 15 g L-1 and 1.5 mg L-1 distractors test unit conversion."
+   }
+  },
+  {
+   "id": "chem12a3-cd-5",
+   "a": {
+    "id": "chem12a3-cd-5",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q3bi",
+     "chem-2020-wr-Q6b"
+    ],
+    "basis": "Percent (m/v) from mass and volume: 12.0 g in 300 mL, a single calculation with unit traps."
+   },
+   "b": {
+    "id": "chem12a3-cd-5",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q8b"
+    ],
+    "basis": "Percentage m/v is mass over volume in mL times 100; the 0.0400 unit-slip distractor catches some."
+   }
+  }
+ ]
+}

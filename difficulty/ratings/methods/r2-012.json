@@ -1,0 +1,1211 @@
+{
+ "batch": "difficulty/batches/methods/r2-012.json",
+ "items": [
+  {
+   "id": "methods-8-3-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q16",
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Normal approximation to a sample proportion with a z-to-tail step and a complement trap.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-5",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Recognise that P-hat takes values X/n, so 0.33 is not possible for n=20.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-6",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q16"
+   ],
+   "basis": "Tie-break: judge B's anchor holds. Same skill (exact sample-proportion probability via P̂→X mapping, MCQ) scored 41%. Judge A's 88% item (methods-2021-mc-q6) is an exact-count question with no P̂ mapping step, so it overstates. Calculator binomial with plausible distractors (0.2668, 0.3000, 0.0900) keeps it in the 4-star band.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-3-7",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of statistic versus parameter terminology.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Compare standard deviations across four p and n pairs using sqrt(p(1-p)/n).",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-9",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Conceptual maximum of p(1-p) at 0.5, with 0.25 as a tempting distractor.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-10",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Solve for n from a given standard deviation with p fixed at 0.5.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-11",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q16",
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Normal approximation tail at z = -2 for a sample proportion, with clean numbers.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-12",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q16",
+    "methods-2023-e2-4d"
+   ],
+   "basis": "Binomial tail on four tosses, needing P(X >= 3) and the proportion-to-count link.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14"
+   ],
+   "basis": "Tie-break: judge A's evidence holds better. Var(P̂)=p(1-p)/n is a direct substitution (0.21/50), and the sd distractor (0.0648) is the main trap. Closest verified item is the discrete-variance MCQ at 62%. Judge B's cited note (methods-2022-e2-3aiv) records variance given instead of sd, the reverse of the direction B relies on, so B's 45 is not supported.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-3-14",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of P-hat as X/n, recall only.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-15",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5",
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Sampling-distribution conceptual truths about spread, mean and normality, with plausible distractors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-16",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognise a random sampling method, recall only.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4c",
+    "methods-2024-mc-q19"
+   ],
+   "basis": "Two-sided normal probability with a standard deviation computed first.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-18",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Reverse step: solve p(1-p)=0.09 from a given standard deviation.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-19",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5",
+    "methods-2022-e2-3aiv"
+   ],
+   "basis": "Recall of the mean and standard deviation of P-hat; the standard deviation formula is often misremembered.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12",
+    "methods-2022-e2-3cii"
+   ],
+   "basis": "Single standard deviation calculation with four-decimal rounding.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-21",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3ai"
+   ],
+   "basis": "Tie-break: judge A holds. Same skill and format (written exact binomial probability for a small n) scored 0.9 of 1 mark (90%). The extra P̂→X=2 mapping and hand-computed product justify a drop to about 72. Judge B's 45 underweights the 90% matched item.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-3-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3biii",
+    "methods-2023-e2-4d"
+   ],
+   "basis": "Written explanation of when the normal approximation fails, which students rarely articulate fully.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-23",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4a",
+    "methods-2024-mc-q19"
+   ],
+   "basis": "Normal tail probability for a sample proportion with a three-decimal answer and tail choice.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-24",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Reason that sd scales with 1/sqrt(n) to find n = 400; common answers are 200 or 50.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-3-25",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3aii"
+   ],
+   "basis": "Tie-break: judge A's evidence choice holds. methods-2022-e2-3aii (written exact binomial probability of a stated event, 0.9 of 1) is the closest match, not the 3ai item judge B used. The item adds a cumulative sum of three terms, the P̂→X mapping and 4 dp rounding, so it sits well below 90%. Judge B's 40 is too low.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-3-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiv",
+    "methods-2020-mc-q8"
+   ],
+   "basis": "Tie-break: neither judge fully holds. The sd part resembles the binomial mean/sd written item (70%), and the n=50 tail resembles the binomial tail MCQ (50%), but the written tail needs a boundary choice and technology with 4 dp. Averaging part-level estimates gives about 50. Judge A's 45 and judge B's 30 each ignore one part.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-4-1",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q3",
+    "methods-2022-mc-q10"
+   ],
+   "basis": "Direct approximate 95% interval for a proportion with n = 400; same skill as the 2021 and 2022 items.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-2",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Tie-break: midpoint with a lean toward judge B. Width = 2M is a single recall fact with M as the tempting distractor. The cited item (47%) tests recovering p̂ from an interval, a harder skill, so it understates the recall demand. Judge A's 65 is too low and judge B's 80 is slightly high.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-4-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Confidence interval interpretation, where the probability-statement misconception is a common distractor.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-4",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Conceptual effect of raising the confidence level on interval width.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Tie-break: judge A holds. This is z-value recall (1.645) with a close distractor (1.282). Judge A's CI-computation item (72%) is the closer verified area. Judge B's 60 relies on methods-2023-e2-4g, which asks for the confidence level from an interval (25% as written), a reverse-calculation skill that is much harder than z recall.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-4-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Recover p-hat and margin of error from a given interval, same skill as the 2017 item.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Recover sample size from an interval, a two-stage reverse calculation.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-8",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Solve for n from a margin-of-error bound and round up; forgetting to round up is a common trap.",
+   "judges": {
+    "a": [
+     38,
+     "high"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-9",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12",
+    "methods-2022-mc-q10"
+   ],
+   "basis": "Relate interval width to sqrt(n) to see that halving the width needs n times 4.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-10",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3",
+    "methods-2022-mc-q10"
+   ],
+   "basis": "Judge a claim against an interval that excludes 0.5; a reasoning item with plausible distractors.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-11",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3",
+    "methods-2022-mc-q10"
+   ],
+   "basis": "99% interval needs z = 2.576 and a calculator step; the level is a common slip.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Tie-break: midpoint of the two judges. Conceptual NOT question with four plausible options. Population size is the correct NOT answer, but the sample proportion option is a real misconception trap. The cited CI item (72%) is only a loose match, so neither judge's extreme value is strongly supported.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-4-13",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Tie-break: midpoint. The expected count is 0.95 x 20 = 19, a short conceptual step with the tempting 20 distractor. Neither judge's evidence matches the skill: methods-2017-mc-q5 (CI recovery, 47%) is loosely related, and methods-2023-e2-4g is about z-values. Medium confidence is the honest level.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-8-4-14",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Probability that three independent intervals all capture p, using 0.95 cubed.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Reverse calculation from an interval to a sample size, with rounding to the nearest whole number.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-16",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Conceptual: p is fixed while the interval varies; the reverse is a common misconception.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-17",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q3",
+    "methods-2022-mc-q10"
+   ],
+   "basis": "Approximate 95% interval from n = 500 and 160 successes, a multi-step calculator item.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3",
+    "methods-2023-e2-4g"
+   ],
+   "basis": "Compare 90% and 95% intervals on the same data: narrower with the same centre.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-19",
+   "p": 56,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3cii"
+   ],
+   "basis": "Written approximate 95% interval with technology and three-decimal endpoints.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-20",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3cii",
+    "methods-2023-e2-4g"
+   ],
+   "basis": "Written interpretation needs the many-samples repeated-sampling idea, which students often omit.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3cii"
+   ],
+   "basis": "Margin of error at 90% with z = 1.645 and three-decimal rounding.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-22",
+   "p": 36,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q12",
+    "methods-2022-e2-3ciii"
+   ],
+   "basis": "Sample size from a margin bound, requiring rounding up to 385; common wrong sizes.",
+   "judges": {
+    "a": [
+     38,
+     "high"
+    ],
+    "b": [
+     35,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-23",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5",
+    "methods-2022-e2-3ciii"
+   ],
+   "basis": "Reverse from interval to p-hat, M and n, a multi-step written item with rounding.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     30,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-24",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5",
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Judge a claim against an interval that excludes 0.70; written reasoning.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3biii",
+    "methods-2022-e2-3cii"
+   ],
+   "basis": "Written explanation of why the interval is approximate, which students rarely state fully.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-8-4-c1",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12",
+    "methods-2022-mc-q10"
+   ],
+   "basis": "Halving interval width needs n multiplied by 4; same reasoning as 8-4-9.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-challenge-1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q9",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Tangency condition for y = kx with e^x requires solving two equations simultaneously.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-challenge-2",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q17",
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area between two curves from their intersection points, a two-step integration.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-challenge-3",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Substitution to a quadratic in e^x, requiring both roots and a check.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-challenge-4",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2018-mc-q5",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Find stationary points of a cubic and decide which is the local minimum; a multi-step reasoning item.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     25,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-challenge-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Conditional probability over a small sample space of sums of two dice.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-challenge-6",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3bi",
+    "methods-2022-mc-q14",
+    "methods-2023-e2-4i"
+   ],
+   "basis": "Normalise a density with a logarithmic integral, then compute an expected value.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-challenge-7",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Equate instantaneous and average rates of change for a cubic, then solve for c.",
+   "judges": {
+    "a": [
+     38,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-challenge-8",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q15"
+   ],
+   "basis": "Derivative of an inverse function at a point via reciprocal of f'; same skill as the 2019 item.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-challenge-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q17",
+    "methods-2024-mc-q7"
+   ],
+   "basis": "Smallest number of trials by solving a power inequality with logarithms, written form.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-challenge-10",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2021-mc-q18"
+   ],
+   "basis": "Count solutions of sin(2x) = 1/2 over two periods; counting only one period is a common error.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "g17-abf-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Abiotic and biotic factors",
+   "type": "mcq",
+   "prompt": "Which is a biotic factor?",
+   "options": [
+    "Carbon dioxide concentration",
+    "Soil pH",
+    "Wind speed",
+    "Number of predators"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g17-abf-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Abiotic and biotic factors",
+   "type": "mcq",
+   "prompt": "A new species of pathogen kills many individuals in a population of rabbits. This is an example of a change in a:",
+   "options": [
+    "Abiotic factor",
+    "Biotic factor",
+    "Physical factor",
+    "Chemical factor"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g17-abf-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Abiotic and biotic factors",
+   "type": "mcq",
+   "prompt": "Why might a decrease in the mean temperature reduce the number of insects in a habitat?",
+   "options": [
+    "Enzyme activity and metabolism slow, reducing activity, feeding and reproduction",
+    "Temperature is a biotic factor",
+    "Insects maintain a constant body temperature",
+    "Insects photosynthesise more slowly"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g17-abf-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Abiotic and biotic factors",
+   "type": "mcq",
+   "prompt": "Which pair of factors would most directly limit the rate of photosynthesis of plants growing under a dense tree canopy?",
+   "options": [
+    "Wind and hunting",
+    "Soil colour and noise",
+    "Light intensity and carbon dioxide",
+    "Predation and disease"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g17-abf-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Abiotic and biotic factors",
+   "type": "written",
+   "prompt": "Name three abiotic factors that can affect the distribution of organisms. (3 marks)",
+   "model_answer": "Any three from: light intensity; temperature; moisture/water availability; soil pH; mineral ions in soil; wind intensity and direction; carbon dioxide concentration (plants); oxygen concentration (aquatic animals).",
+   "marks": 3
+  },
+  {
+   "id": "g17-abf-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Abiotic and biotic factors",
+   "type": "written",
+   "prompt": "Explain how a new, more aggressive competitor could affect a population of a native species. (3 marks)",
+   "model_answer": "Competitor uses more of the shared resources (food, light, space, water); less resources are available for the native species; so fewer survive and reproduce and the population decreases.",
+   "marks": 3
+  },
+  {
+   "id": "g17-abf-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Abiotic and biotic factors",
+   "type": "written",
+   "prompt": "A farmer notices fewer earthworms in compacted, dry soil. Suggest two abiotic reasons. (2 marks)",
+   "model_answer": "Less moisture so earthworms dry out/cannot move or breathe through skin; less oxygen in compacted soil / harder to burrow.",
+   "marks": 2
+  },
+  {
+   "id": "int-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "mcq",
+   "prompt": "Mutualism is a relationship where:",
+   "options": [
+    "Both organisms benefit",
+    "One benefits and one is harmed",
+    "Neither benefits",
+    "One organism eats the other"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "int-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "mcq",
+   "prompt": "A parasite:",
+   "options": [
+    "Benefits its host",
+    "Lives on or in a host and harms it",
+    "Produces its own food",
+    "Is a decomposer"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "int-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "mcq",
+   "prompt": "In a predator–prey cycle, the predator population peak usually:",
+   "options": [
+    "Comes before the prey peak",
+    "Comes after the prey peak",
+    "Happens at the same time",
+    "Never changes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "int-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "written",
+   "prompt": "Explain what is meant by interdependence.",
+   "model_answer": "Organisms in a community depend on each other for food, shelter, pollination, seed dispersal etc. A change in one population affects others.",
+   "marks": 1
+  },
+  {
+   "id": "g17-int-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "mcq",
+   "prompt": "A tick feeds on the blood of a dog and the dog is harmed. This relationship is:",
+   "options": [
+    "Mutualism",
+    "Parasitism",
+    "Predation",
+    "Competition"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g17-int-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "mcq",
+   "prompt": "Which is an example of mutualism?",
+   "options": [
+    "Nitrogen-fixing bacteria in root nodules of legumes",
+    "A lion hunting a zebra",
+    "Two plants competing for light",
+    "A tapeworm in a human gut"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g17-int-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "mcq",
+   "prompt": "In a stable community, a sudden rise in the number of aphids is most likely to cause the number of ladybirds (which eat aphids) to:",
+   "options": [
+    "Stay exactly the same",
+    "Rise before the aphids",
+    "Fall immediately",
+    "Rise after a delay"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g17-int-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "mcq",
+   "prompt": "A food web shows that owls and foxes both eat voles. If all foxes are removed, what is the most likely short-term effect on voles?",
+   "options": [
+    "Voles become extinct",
+    "Voles decrease because of fewer predators",
+    "Voles increase because there is less predation",
+    "No change at all"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g17-int-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "mcq",
+   "prompt": "Which statement best describes a stable community?",
+   "options": [
+    "Population sizes never change",
+    "Population sizes fluctuate around a roughly constant level and processes such as material cycling balance",
+    "Only producers are present",
+    "No competition occurs"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g17-int-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "written",
+   "prompt": "Explain what is meant by interdependence in a community, using an example. (3 marks)",
+   "model_answer": "Organisms depend on others for food, shelter, pollination or seed dispersal; e.g. bees need nectar from flowers and flowers need bees for pollination; a change in one population affects others.",
+   "marks": 3
+  },
+  {
+   "id": "g17-int-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "written",
+   "prompt": "Describe the shape of a typical predator–prey graph and explain why the predator peak follows the prey peak. (3 marks)",
+   "model_answer": "Both populations rise and fall in repeating cycles; predator peak occurs slightly after the prey peak; more prey gives more food so predators increase; then more predators eat more prey, so prey fall, then predators fall due to lack of food.",
+   "marks": 3
+  },
+  {
+   "id": "g17-int-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "written",
+   "prompt": "Disease kills most of the trees in a woodland. Explain how this could affect the populations of insects that feed on the trees and the birds that feed on those insects. (4 marks)",
+   "model_answer": "Fewer trees means less food and habitat for insects; the insect population decreases; birds have less food so bird numbers decrease or birds move away; interdependence in the food web.",
+   "marks": 4
+  },
+  {
+   "id": "qua-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "Why should quadrats be placed randomly?",
+   "options": [
+    "To save time",
+    "To avoid bias",
+    "To find rare species",
+    "To kill organisms"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "qua-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "A belt transect is used to:",
+   "options": [
+    "Estimate population of a whole field",
+    "Show how distribution changes along a gradient",
+    "Count animals",
+    "Measure pH"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "qua-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "Mean of 4 daisies per 0.25 m² quadrat. Field is 100 m². Estimated population?",
+   "options": [
+    "400",
+    "1600",
+    "100",
+    "25"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "qua-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "written",
+   "prompt": "Give two ways to make quadrat sampling more reliable.",
+   "model_answer": "Use more quadrats / larger sample size; place randomly (e.g. random number generator); repeat and calculate a mean.",
+   "marks": 1
+  },
+  {
+   "id": "g18-quad-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "A student counts 12 plants in a 0.5 m × 0.5 m quadrat. What is the density per m²?",
+   "options": [
+    "24",
+    "48",
+    "3",
+    "6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g18-quad-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "Which is the best way to choose quadrat positions in a field?",
+   "options": [
+    "Only near the fence",
+    "Along the edge of a path",
+    "Where plants look most numerous",
+    "Using random coordinates from a random number generator"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g18-quad-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "A quadrat is used to measure percentage cover rather than counting individuals. This is most useful when:",
+   "options": [
+    "Measuring soil pH",
+    "Organisms are large and rare",
+    "Organisms are small, numerous or hard to count, such as grass",
+    "Organisms move quickly"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g18-quad-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "Which piece of equipment is needed to carry out a belt transect from a hedge into an open field?",
+   "options": [
+    "Measuring tape to lay a line and quadrat placed at regular intervals",
+    "A pooter",
+    "A pH probe only",
+    "A sweep net"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g18-quad-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "Quadrat counts of dandelions in five places were 3, 5, 4, 8 and 0. What is the mean number per quadrat?",
+   "options": [
+    "5",
+    "3.5",
+    "20",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g18-quad-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "written",
+   "prompt": "A field has an area of 600 m². A student places ten 1 m² quadrats at random and finds a total of 45 buttercups. Estimate the population in the field. (3 marks)",
+   "model_answer": "Mean per quadrat = 45 ÷ 10 = 4.5; per m² = 4.5; population = 4.5 × 600 = 2700 buttercups.",
+   "marks": 3
+  },
+  {
+   "id": "g18-quad-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "written",
+   "prompt": "Describe how you would investigate whether the number of daisies changes with distance from a tree. (4 marks)",
+   "model_answer": "Lay a tape/transect line from the tree outwards; place a quadrat at regular intervals along the line; count daisies in each quadrat; repeat with several transects and calculate means for each distance; use the same size quadrat.",
+   "marks": 4
+  },
+  {
+   "id": "g18-quad-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "written",
+   "prompt": "Explain why a larger number of quadrats gives a more reliable estimate of population size. (2 marks)",
+   "model_answer": "A larger sample is more likely to be representative of the whole area; reduces the effect of anomalies/chance (unusually dense or sparse patches) on the mean.",
+   "marks": 2
+  },
+  {
+   "id": "ene-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "mcq",
+   "prompt": "Approximately what percentage of energy is passed to the next trophic level?",
+   "options": [
+    "90%",
+    "50%",
+    "10%",
+    "1%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "ene-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "mcq",
+   "prompt": "A pyramid of biomass shows:",
+   "options": [
+    "Number of organisms at each level",
+    "Mass of living material at each level",
+    "Speed of energy transfer",
+    "Number of species"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "ene-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "mcq",
+   "prompt": "A producer stores 20 000 kJ and the primary consumer stores 2 000 kJ. Efficiency?",
+   "options": [
+    "1%",
+    "10%",
+    "20%",
+    "90%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "ene-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "written",
+   "prompt": "Give two reasons why energy is lost between trophic levels.",
+   "model_answer": "Respiration releases energy used for movement/heat; not all of the organism is eaten (bones, roots); some is egested as faeces; urea excreted.",
+   "marks": 1
+  },
+  {
+   "id": "g18-ene-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "mcq",
+   "prompt": "Which is NOT a reason why energy is lost between trophic levels?",
+   "options": [
+    "Energy being created by photosynthesis in consumers",
+    "Parts of organisms not eaten, such as bones",
+    "Heat released during respiration",
+    "Faeces that are not digested"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g18-ene-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "mcq",
+   "prompt": "Why are food chains rarely longer than four or five trophic levels?",
+   "options": [
+    "Decomposers use all the energy first",
+    "Predators dislike small prey",
+    "So little energy remains at the higher levels",
+    "Plants cannot support herbivores"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g18-ene-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "mcq",
+   "prompt": "Grass stores 8000 kJ per m². A cow eats it and stores 800 kJ. The percentage efficiency of transfer is:",
+   "options": [
+    "1%",
+    "10%",
+    "80%",
+    "0.1%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g18-ene-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "mcq",
+   "prompt": "A pyramid of biomass is measured using dry mass because:",
+   "options": [
+    "Dry mass is easier to see",
+    "Wet organisms are too heavy",
+    "It shows energy lost as heat",
+    "Water content varies and is not part of the organism's stored biomass"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g18-ene-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "mcq",
+   "prompt": "Why is eating plants more efficient than eating meat for supplying energy to people?",
+   "options": [
+    "Animals contain no energy",
+    "Plants are always cheaper",
+    "Plants contain more protein",
+    "Fewer energy-transfer steps so less energy is lost"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g18-ene-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "written",
+   "prompt": "Calculate the percentage efficiency of energy transfer from a primary consumer storing 1500 kJ to a secondary consumer storing 120 kJ. (2 marks)",
+   "model_answer": "120 ÷ 1500 × 100; = 8%.",
+   "marks": 2
+  },
+  {
+   "id": "g18-ene-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "written",
+   "prompt": "Explain why a pyramid of biomass is usually pyramid-shaped. (3 marks)",
+   "model_answer": "Biomass is lost between trophic levels; because energy is lost as heat from respiration, in waste and undigested material; so less biomass can be supported at each higher level.",
+   "marks": 3
+  },
+  {
+   "id": "g18-ene-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "written",
+   "prompt": "Suggest two ways farmers can increase the efficiency of energy transfer to livestock. (2 marks)",
+   "model_answer": "Restrict movement of animals so less energy is lost in movement; keep them warm/indoors to reduce heat loss; control pests and disease; feed high-energy food.",
+   "marks": 2
+  },
+  {
+   "id": "hib-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "mcq",
+   "prompt": "Eutrophication is caused by:",
+   "options": [
+    "Too much oxygen in water",
+    "Fertiliser run-off causing algae growth",
+    "Acid rain",
+    "Overfishing"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "hib-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "mcq",
+   "prompt": "Introducing a non-indigenous species can:",
+   "options": [
+    "Always increase biodiversity",
+    "Out-compete native species and reduce biodiversity",
+    "Have no effect",
+    "Remove pollution"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "hib-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "mcq",
+   "prompt": "Fish farms can harm the environment by:",
+   "options": [
+    "Spreading disease and waste into wild populations",
+    "Increasing biodiversity",
+    "Removing nutrients",
+    "Cooling water"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "hib-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "written",
+   "prompt": "Explain how eutrophication leads to fish dying.",
+   "model_answer": "Fertilisers wash into water; algae grow rapidly and block light; plants below die; bacteria decompose dead material and use up oxygen through respiration; fish suffocate.",
+   "marks": 1
+  },
+  {
+   "id": "g18-hib-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "mcq",
+   "prompt": "Which gas released by burning fossil fuels contributes most to global warming?",
+   "options": [
+    "Argon",
+    "Oxygen",
+    "Nitrogen",
+    "Carbon dioxide"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g18-hib-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "mcq",
+   "prompt": "Peat bogs are drained for compost. One effect on the environment is:",
+   "options": [
+    "Carbon dioxide is released as peat decomposes",
+    "Biodiversity increases",
+    "Less carbon dioxide enters the air",
+    "Water becomes cleaner"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g18-hib-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "mcq",
+   "prompt": "A rising global temperature may harm biodiversity because:",
+   "options": [
+    "Species may have to migrate or die as their habitats change",
+    "It increases rainfall everywhere",
+    "It lowers sea level",
+    "All species benefit from warmth"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g18-hib-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "mcq",
+   "prompt": "Deforestation reduces biodiversity mainly because it:",
+   "options": [
+    "Increases competition among plants",
+    "Lowers the water table to zero",
+    "Destroys habitats and food sources",
+    "Adds oxygen to the air"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g18-hib-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "mcq",
+   "prompt": "Which is a reason people clear tropical rainforest?",
+   "options": [
+    "To cool the climate",
+    "To plant crops such as palm oil and for cattle grazing",
+    "To increase carbon dioxide absorption",
+    "To protect rare species"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g18-hib-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "written",
+   "prompt": "Explain how deforestation can increase the carbon dioxide concentration in the atmosphere. (3 marks)",
+   "model_answer": "Fewer trees to absorb CO₂ in photosynthesis; burning of trees releases CO₂; decomposition of the felled wood by microorganisms releases CO₂ through respiration.",
+   "marks": 3
+  },
+  {
+   "id": "g18-hib-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "written",
+   "prompt": "Describe two ways humans pollute the environment and one effect of each. (4 marks)",
+   "model_answer": "Fertiliser run-off: eutrophication, killing aquatic life; smoke/sulfur dioxide from burning fuels: acid rain damaging trees; waste/chemicals in water or on land: poisoning organisms; plastics: harm to wildlife.",
+   "marks": 4
+  },
+  {
+   "id": "g18-hib-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "written",
+   "prompt": "Suggest why human population growth has led to a reduction in biodiversity. (3 marks)",
+   "model_answer": "More land is needed for housing, farming and quarrying; this destroys habitats; more waste and pollution is produced; more resources are used and more carbon dioxide released.",
+   "marks": 3
+  },
+  {
+   "id": "cbd-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "mcq",
+   "prompt": "Which helps conserve biodiversity?",
+   "options": [
+    "Clearing hedgerows",
+    "Reforestation",
+    "Overfishing",
+    "Draining wetlands"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cbd-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "mcq",
+   "prompt": "Captive breeding programmes:",
+   "options": [
+    "Breed endangered species in zoos and may release them",
+    "Kill invasive species",
+    "Grow GM crops",
+    "Increase pollution"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cbd-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "written",
+   "prompt": "Give two benefits of maintaining biodiversity.",
+   "model_answer": "Stable ecosystems; protects food sources; potential new medicines; ecotourism; cultural/aesthetic value; protects pollinators.",
+   "marks": 1
+  },
+  {
+   "id": "g18-con-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "mcq",
+   "prompt": "A seed bank helps conserve biodiversity by:",
+   "options": [
+    "Storing seeds of rare plants so they can be grown later",
+    "Selling seeds for profit",
+    "Killing weeds",
+    "Producing GM crops only"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g18-con-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "mcq",
+   "prompt": "Why is replanting hedgerows useful for conservation?",
+   "options": [
+    "They provide habitats and food for wildlife",
+    "They increase soil erosion",
+    "They produce fertiliser",
+    "They remove all insects"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "id": "specialist-challenge-9",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e1-8"
+      ],
+      "basis": "Short one-mark contrapositive proof; same area as the 4-mark induction proof (mean 2.1/4) but no close match, and students often attempt a direct proof."
+    },
+    {
+      "id": "specialist-challenge-10",
+      "p": 52,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2017-e2-6b",
+        "specialist-2023-e1-6a"
+      ],
+      "basis": "Four-option MCQ on variance of a sum versus a scaled variable; the scaling error in option A and the adding-SD trap are both recorded in examiner notes, against an MCQ base of 56.8."
+    }
+  ]
+}

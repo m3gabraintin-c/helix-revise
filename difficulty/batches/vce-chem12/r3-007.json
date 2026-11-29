@@ -1,0 +1,775 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a2-mol-29",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "Calculate the number of aluminium atoms in a 1.00 kg block of aluminium. (2 marks)",
+   "model_answer": "n(Al) = 1000 ÷ 27.0 = 37.0 mol [1]; N = 37.0 × 6.02 × 10²³ = 2.23 × 10²⁵ atoms [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-mol-30",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "Calculate the total number of ions in 2.34 g of sodium chloride, NaCl. (3 marks)",
+   "model_answer": "M(NaCl) = 23.0 + 35.5 = 58.5 g mol⁻¹, so n = 2.34 ÷ 58.5 = 0.0400 mol [1]; each formula unit gives 2 ions (Na⁺ and Cl⁻), so n(ions) = 0.0800 mol [1]; N = 0.0800 × 6.02 × 10²³ = 4.82 × 10²² ions [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-mol-31",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "A 2.86 g sample of hydrated sodium carbonate, Na₂CO₃·10H₂O, is heated until all water is removed. Calculate the amount of the hydrated salt, the mass of water of crystallisation it contains, and the number of hydrogen atoms in that water. (4 marks)",
+   "model_answer": "M(Na₂CO₃·10H₂O) = 106.0 + 10(18.0) = 286.0 g mol⁻¹, so n = 2.86 ÷ 286.0 = 0.0100 mol [1]; n(H₂O) = 10 × 0.0100 = 0.100 mol [1]; m(H₂O) = 0.100 × 18.0 = 1.80 g [1]; n(H) = 2 × 0.100 = 0.200 mol, so N = 0.200 × 6.02 × 10²³ = 1.20 × 10²³ atoms [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-mol-32",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "mcq",
+   "prompt": "What is the mass of 2.50 × 10²² molecules of nitrogen, N₂? (N = 14.0; NA = 6.02 × 10²³ mol⁻¹)",
+   "options": [
+    "0.581 g",
+    "0.0415 g",
+    "1.16 g",
+    "2.32 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-mo-c1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "The mole and molar mass",
+   "type": "written",
+   "prompt": "How many oxygen atoms are in 0.50 mol of calcium nitrate, Ca(NO₃)₂?",
+   "model_answer": "1.8 × 10²⁴ atoms",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "What is the percentage by mass of nitrogen in ammonium nitrate, NH₄NO₃?",
+   "options": [
+    "17.5%",
+    "35.0%",
+    "33.3%",
+    "46.7%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-2",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Its empirical formula is:",
+   "options": [
+    "C₂H₄O",
+    "CHO",
+    "C₂H₃O₂",
+    "CH₂O"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-3",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "A hydrocarbon has the empirical formula CH₂ and a molar mass of 84.0 g mol⁻¹. Its molecular formula is:",
+   "options": [
+    "C₅H₁₀",
+    "C₇H₁₄",
+    "C₆H₁₂",
+    "C₆H₁₄"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-4",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "Which pair of compounds has the same empirical formula?",
+   "options": [
+    "Ethyne, C₂H₂, and benzene, C₆H₆",
+    "Ethane, C₂H₆, and ethene, C₂H₄",
+    "Methane, CH₄, and methanol, CH₃OH",
+    "Propane, C₃H₈, and butane, C₄H₁₀"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-5",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "A student heated magnesium ribbon in a crucible to find the empirical formula of magnesium oxide. The calculated mole ratio Mg : O was 1 : 0.85 rather than 1 : 1. Which error best explains this result?",
+   "options": [
+    "The magnesium ribbon was cleaned with sandpaper before weighing",
+    "The product absorbed water vapour from the air before the final weighing",
+    "Some magnesium remained unreacted at the end of heating",
+    "More oxygen was available than was needed to react with the magnesium"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-6",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "A hydrocarbon used in the manufacture of a synthetic rubber contains 85.6% carbon and 14.4% hydrogen by mass. Its molar mass is 56.0 g mol⁻¹. Determine its empirical and molecular formulas. (3 marks)",
+   "model_answer": "In 100 g: n(C) = 85.6 ÷ 12.0 = 7.13 mol and n(H) = 14.4 ÷ 1.0 = 14.4 mol; ratio 7.13 : 14.4 = 1 : 2.02 ≈ 1 : 2, so the empirical formula is CH₂ (M = 14.0 g mol⁻¹); 56.0 ÷ 14.0 = 4, so the molecular formula is C₄H₈.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-emp-7",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "A 2.50 g sample of hydrated copper(II) sulfate, CuSO₄·xH₂O, was heated to constant mass, leaving 1.60 g of anhydrous CuSO₄. Determine the value of x. (3 marks)",
+   "model_answer": "m(H₂O) lost = 2.50 − 1.60 = 0.90 g, so n(H₂O) = 0.90 ÷ 18.0 = 0.050 mol; M(CuSO₄) = 63.5 + 32.1 + 64.0 = 159.6 g mol⁻¹, so n(CuSO₄) = 1.60 ÷ 159.6 = 0.0100 mol; ratio H₂O : CuSO₄ = 0.050 : 0.0100 = 5, so x = 5 (CuSO₄·5H₂O).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-emp-8",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "Haematite ore mined in Western Australia contains 80.0% Fe₂O₃ by mass. Calculate (a) the percentage by mass of iron in Fe₂O₃ and (b) the maximum mass of iron that could be extracted from 500 kg of the ore. (3 marks)",
+   "model_answer": "M(Fe₂O₃) = 2(55.8) + 3(16.0) = 159.6 g mol⁻¹; %Fe = 111.6 ÷ 159.6 × 100 = 69.9%; m(Fe₂O₃) = 0.800 × 500 = 400 kg, so m(Fe) = 0.699 × 400 = 280 kg (2.80 × 10² kg).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-emp-9",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "What is the percentage by mass of calcium in calcium carbonate, CaCO₃?",
+   "options": [
+    "12.0%",
+    "40.1%",
+    "48.0%",
+    "60.0%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-10",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "A compound contains 32.4% sodium, 22.6% sulfur and 45.0% oxygen by mass. Its empirical formula is:",
+   "options": [
+    "Na₂SO₃",
+    "NaSO₂",
+    "NaSO₄",
+    "Na₂SO₄"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-11",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "The empirical formula of a nitrogen oxide is NO₂ and its molar mass is 92.0 g mol⁻¹. Its molecular formula is:",
+   "options": [
+    "N₂O₄",
+    "NO₂",
+    "N₂O₂",
+    "N₃O₆"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-12",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "What mass of nitrogen is present in 50.0 g of urea, CO(NH₂)₂?",
+   "options": [
+    "23.3 g",
+    "28.0 g",
+    "11.7 g",
+    "14.0 g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-13",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "What is the percentage by mass of water in magnesium sulfate heptahydrate, MgSO₄·7H₂O?",
+   "options": [
+    "7.3%",
+    "51.1%",
+    "48.9%",
+    "104.7%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-14",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "A sample of an aluminium oxide contains 5.40 g of aluminium combined with 4.80 g of oxygen. Its empirical formula is:",
+   "options": [
+    "AlO",
+    "Al₂O",
+    "Al₂O₃",
+    "Al₃O₂"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-15",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "Why can the formula NaCl for sodium chloride be described as an empirical formula?",
+   "options": [
+    "Sodium chloride exists as separate NaCl molecules",
+    "Each compound contains exactly one atom of each element",
+    "The formula was found by mass spectrometry",
+    "It shows the simplest whole-number ratio of ions in the lattice"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-16",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "A hydrocarbon sample contains 2.40 g of carbon and 0.600 g of hydrogen. Its empirical formula is:",
+   "options": [
+    "CH₃",
+    "CH₄",
+    "C₂H₃",
+    "C₂H₆"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-17",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "Which additional piece of information is needed to convert an empirical formula into a molecular formula?",
+   "options": [
+    "The melting point of the compound",
+    "The molar mass of the compound",
+    "The state of the compound at room temperature",
+    "The colour of the compound"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-18",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "Sulfur dioxide, SO₂, and sulfur trioxide, SO₃, are both oxides of sulfur. Which statement about their sulfur content is correct?",
+   "options": [
+    "SO₃ has the higher percentage of sulfur because it has more atoms",
+    "SO₃ has the higher percentage of sulfur because it contains more oxygen",
+    "SO₂ has the higher percentage of sulfur: 50.0% compared with 40.1%",
+    "The percentages are equal because each formula contains one sulfur atom"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-19",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "A fertiliser is 90.0% ammonium sulfate, (NH₄)₂SO₄, by mass. What mass of nitrogen is present in 100 kg of the fertiliser?",
+   "options": [
+    "9.5 kg",
+    "21.2 kg",
+    "90.0 kg",
+    "19.1 kg"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-20",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "A student heated a hydrated salt but stopped before all the water had been driven off. How will this affect the calculated value of x in the formula salt·xH₂O?",
+   "options": [
+    "x will be too low because the measured mass of water lost is too small",
+    "x will be too high because the mass of residue is too large",
+    "x will be unaffected because the ratio of water to salt is unchanged",
+    "x cannot be calculated from the results"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-21",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "An iron oxide contains 70.0% iron and 30.0% oxygen by mass. Its empirical formula is:",
+   "options": [
+    "FeO",
+    "Fe₂O₃",
+    "Fe₃O₂",
+    "Fe₃O₄"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-22",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "mcq",
+   "prompt": "A compound contains 54.5% carbon, 9.1% hydrogen and 36.4% oxygen by mass and has a molar mass of 88.0 g mol⁻¹. Its molecular formula is:",
+   "options": [
+    "C₂H₄O",
+    "C₄H₈O",
+    "C₄H₈O₂",
+    "C₆H₁₂O₃"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-emp-23",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "Calculate the percentage by mass of oxygen in aluminium sulfate, Al₂(SO₄)₃. (2 marks)",
+   "model_answer": "M(Al₂(SO₄)₃) = 2(27.0) + 3(32.1) + 12(16.0) = 342.3 g mol⁻¹ [1]; %O = 192.0 ÷ 342.3 × 100 = 56.1% [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-emp-24",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "A sample of lead oxide contains 2.07 g of lead combined with 0.320 g of oxygen. Determine the empirical formula of the oxide. (3 marks)",
+   "model_answer": "n(Pb) = 2.07 ÷ 207 = 0.0100 mol [1]; n(O) = 0.320 ÷ 16.0 = 0.0200 mol [1]; ratio Pb : O = 1 : 2, so the empirical formula is PbO₂ [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-emp-25",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "Complete combustion of 1.15 g of a compound containing only carbon, hydrogen and oxygen produced 2.20 g of carbon dioxide and 1.35 g of water. Determine the empirical formula of the compound. (4 marks)",
+   "model_answer": "n(C) = n(CO₂) = 2.20 ÷ 44.0 = 0.0500 mol, so m(C) = 0.600 g [1]; n(H) = 2 × 1.35 ÷ 18.0 = 0.150 mol, so m(H) = 0.150 g [1]; m(O) = 1.15 − 0.600 − 0.150 = 0.400 g, so n(O) = 0.400 ÷ 16.0 = 0.0250 mol [1]; ratio C : H : O = 0.0500 : 0.150 : 0.0250 = 2 : 6 : 1, so the empirical formula is C₂H₆O [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-emp-26",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "Hydrated sodium carbonate, Na₂CO₃·xH₂O, contains 62.9% water by mass. Determine the value of x. (3 marks)",
+   "model_answer": "In 100 g: m(H₂O) = 62.9 g and m(Na₂CO₃) = 37.1 g; n(H₂O) = 62.9 ÷ 18.0 = 3.49 mol [1]; M(Na₂CO₃) = 106.0 g mol⁻¹, so n(Na₂CO₃) = 37.1 ÷ 106.0 = 0.350 mol [1]; ratio H₂O : Na₂CO₃ = 3.49 ÷ 0.350 ≈ 10, so x = 10 [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-emp-27",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "The empirical formula of ascorbic acid (vitamin C) is C₃H₄O₃ and its molar mass is 176 g mol⁻¹. Determine its molecular formula. (2 marks)",
+   "model_answer": "M(C₃H₄O₃) = 3(12.0) + 4(1.0) + 3(16.0) = 88.0 g mol⁻¹ [1]; 176 ÷ 88.0 = 2, so the molecular formula is C₆H₈O₆ [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-emp-28",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "A student determines the empirical formula of magnesium oxide by heating magnesium ribbon in a crucible. Explain why the student should (a) clean the ribbon with sandpaper before weighing and (b) heat the crucible repeatedly until constant mass is reached. (2 marks)",
+   "model_answer": "(a) Cleaning removes the layer of magnesium oxide already on the ribbon, so the initial mass is that of magnesium only and the mass of oxygen gained is not underestimated [1]; (b) constant mass shows that the reaction is complete and no more oxygen is being gained, so the mass of oxygen combined is accurate [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-emp-29",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "A 2.20 g sample of an iron sulfide contains 1.40 g of iron and the remainder is sulfur. Calculate the percentage by mass of iron in the sample and determine the empirical formula of the compound. (3 marks)",
+   "model_answer": "%Fe = 1.40 ÷ 2.20 × 100 = 63.6% [1]; m(S) = 2.20 − 1.40 = 0.80 g, so n(Fe) = 1.40 ÷ 55.8 = 0.0251 mol and n(S) = 0.80 ÷ 32.1 = 0.0249 mol [1]; ratio Fe : S = 1 : 1, so the empirical formula is FeS [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-emp-30",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "A compound used as a moth repellent contains 49.0% carbon, 2.7% hydrogen and 48.3% chlorine by mass and has a molar mass of 147 g mol⁻¹. Determine its empirical formula and its molecular formula. (4 marks)",
+   "model_answer": "In 100 g: n(C) = 49.0 ÷ 12.0 = 4.08 mol, n(H) = 2.7 ÷ 1.0 = 2.7 mol, n(Cl) = 48.3 ÷ 35.5 = 1.36 mol [1]; dividing by 1.36 gives C : H : Cl = 3 : 2 : 1, so the empirical formula is C₃H₂Cl [1]; M(C₃H₂Cl) = 36.0 + 2.0 + 35.5 = 73.5 g mol⁻¹ [1]; 147 ÷ 73.5 = 2, so the molecular formula is C₆H₄Cl₂ [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-emp-31",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "When 1.35 g of aluminium reacts completely with chlorine, 6.67 g of aluminium chloride is formed. Determine the empirical formula of aluminium chloride. (Al = 27.0; Cl = 35.5) (3 marks)",
+   "model_answer": "Mass of chlorine = 6.67 − 1.35 = 5.32 g [1]; n(Al) = 1.35 ÷ 27.0 = 0.0500 mol and n(Cl) = 5.32 ÷ 35.5 = 0.150 mol [1]; ratio Al : Cl = 1 : 3, so the empirical formula is AlCl₃ [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-chem12-pc-c1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Percentage composition and empirical formulas",
+   "type": "written",
+   "prompt": "A compound is 40.0% C, 6.7% H and 53.3% O by mass, and its molar mass is 180 g/mol. Find its empirical and molecular formulas.",
+   "model_answer": "Empirical formula CH₂O; molecular formula C₆H₁₂O₆",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH(CH₃)CH₂CH₃?",
+   "options": [
+    "3-methylbutane",
+    "2-methylbutane",
+    "pentane",
+    "2-ethylpropane"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-2",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "Which molecular formula could represent an alkene?",
+   "options": [
+    "C₅H₁₀",
+    "C₅H₁₂",
+    "C₅H₈",
+    "C₆H₁₄"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-3",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "How many structural isomers have the molecular formula C₄H₁₀?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-4",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH=CHCH₂CH₃?",
+   "options": [
+    "pent-3-ene",
+    "pent-2-ene",
+    "pent-2-yne",
+    "2-methylbut-2-ene"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-5",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "The boiling points of the unbranched alkanes increase from methane to decane. This trend is best explained by:",
+   "options": [
+    "the increasing number of covalent bonds that must be broken",
+    "the increasing strength of hydrogen bonds between molecules",
+    "the increasing polarity of the C–H bonds",
+    "the increasing strength of dispersion forces as the molecules become larger"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-6",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "written",
+   "prompt": "Give the IUPAC name for each of the following: (a) CH₃CH₂CH₂CH₂CH₃, (b) CH≡CCH₂CH₃, (c) (CH₃)₃CH. (3 marks)",
+   "model_answer": "(a) pentane; (b) but-1-yne; (c) 2-methylpropane (methylpropane is also accepted).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-hc-7",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "written",
+   "prompt": "Pentane and 2,2-dimethylpropane both have the formula C₅H₁₂, but their boiling points are 36 °C and 10 °C respectively. Explain this difference. (3 marks)",
+   "model_answer": "Both are non-polar, so the only intermolecular forces are dispersion forces, and both have the same number of electrons; pentane is a linear (unbranched) molecule, so its molecules have a larger surface area of contact and can approach more closely; this gives stronger dispersion forces in pentane, needing more energy to separate the molecules, hence a higher boiling point than the compact, spherical 2,2-dimethylpropane.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-hc-8",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "written",
+   "prompt": "Propane is the main component of LPG. (a) Write a balanced equation, with states at SLC, for the complete combustion of propane. (b) A student names a compound 3-methylbutane. Explain the error and give the correct name. (3 marks)",
+   "model_answer": "(a) C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l); (b) the chain should be numbered from the end that gives the branch the lowest locant; the correct name is 2-methylbutane.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-hc-9",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "What is the molecular formula of an alkane with 7 carbon atoms?",
+   "options": [
+    "C₇H₁₂",
+    "C₇H₁₄",
+    "C₇H₁₆",
+    "C₇H₁₈"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-10",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂CH(CH₃)CH₂CH₃?",
+   "options": [
+    "2-ethylbutane",
+    "3-methylpentane",
+    "2-methylpentane",
+    "3-ethylbutane"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-11",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "Which of the following is a saturated hydrocarbon?",
+   "options": [
+    "C₃H₈",
+    "C₂H₄",
+    "C₄H₆",
+    "C₂H₂"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-12",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂C≡CCH₃?",
+   "options": [
+    "pent-3-yne",
+    "pent-2-ene",
+    "pent-2-yne",
+    "pent-1-yne"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-13",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "Which formula correctly represents 2,2-dimethylpropane?",
+   "options": [
+    "CH₃CH₂CH₂CH₂CH₃",
+    "CH₃CH(CH₃)CH₂CH₃",
+    "CH₃CH₂CH₂CH₃",
+    "C(CH₃)₄"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-14",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "How many hydrogen atoms are in one molecule of but-2-yne?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-15",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "Which pair of compounds are structural isomers of each other?",
+   "options": [
+    "but-1-ene and 2-methylpropene",
+    "butane and but-1-ene",
+    "propane and propene",
+    "ethane and ethyne"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-16",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH(CH₃)CH(CH₃)CH₃?",
+   "options": [
+    "2-ethylbutane",
+    "3-methylpentane",
+    "2-methylpentane",
+    "2,3-dimethylbutane"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-17",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "Cyclohexane and hex-1-ene are best described as:",
+   "options": [
+    "the same compound",
+    "structural isomers",
+    "members of the same homologous series",
+    "homologues differing by CH₂"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-18",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "Which statement about the forces between hexane molecules in the liquid state is correct?",
+   "options": [
+    "Hydrogen bonds form between C–H groups.",
+    "Only dispersion forces act between the molecules.",
+    "Strong dipole–dipole forces act because C–H bonds are polar.",
+    "Covalent bonds form between neighbouring molecules."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-19",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "Which unbranched alkane is a liquid at SLC (25 °C and 100 kPa)?",
+   "options": [
+    "ethane",
+    "propane",
+    "butane",
+    "hexane"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-20",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "Which set of products could form from the incomplete combustion of methane?",
+   "options": [
+    "CO and H₂O",
+    "CO₂ and H₂O only",
+    "C₂H₆ and H₂",
+    "CH₃OH and O₂"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-21",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₂=C(CH₃)CH₂CH₃?",
+   "options": [
+    "3-methylbut-1-ene",
+    "2-methylbut-1-ene",
+    "2-ethylprop-1-ene",
+    "3-methylbut-3-ene"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-22",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "written",
+   "prompt": "Distinguish between a saturated and an unsaturated hydrocarbon, giving one example of each. (2 marks)",
+   "model_answer": "Saturated hydrocarbons contain only single C–C bonds, e.g. propane [1]; unsaturated hydrocarbons contain at least one C=C or C≡C bond, e.g. ethene [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-hc-23",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "written",
+   "prompt": "State the general formula for each of the following homologous series: alkanes, alkenes (one C=C) and alkynes (one C≡C). (3 marks)",
+   "model_answer": "Alkanes CₙH₂ₙ₊₂ [1]; alkenes CₙH₂ₙ [1]; alkynes CₙH₂ₙ₋₂ [1].",
+   "marks": 3
+  }
+ ]
+}

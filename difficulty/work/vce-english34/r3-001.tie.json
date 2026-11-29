@@ -1,0 +1,84 @@
+{
+ "items": [
+  {
+   "id": "vce-english34-my-brilliant-career-c2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics exist in the pack (mcq_mean_pct is null). The literal and Harold distractors are clearly wrong, but the landscape metaphor is a real trap. Judge b's 80 is a bit high and judge a's 55 undervalues the weak distractors, so the rating sits between them, nearer b."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. Only one option is a plausible answer to 'what does this do', and the other three are clearly off. Judge b's reasoning holds; judge a's 60 underrates how easy elimination is."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-cc1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The concept (anti-romance, frank address) needs abstraction, and the correct option is wordy. The unreliable-narrator and objective-narrator distractors are plausible, so the rating sits between judge a's 45 and judge b's 65."
+  },
+  {
+   "id": "vce-english34-memory-police-q1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2018-eal-C1c"
+   ],
+   "basis": "Both judges' evidence is weak. Judge a cites a listening item (2021 A1d) and judge b cites a 10-mark essay (2022 English A), neither of which matches a locate-and-explain short answer. The closest verified items are 2020 EAL C1c (explain a speaker's reservation using the text's wording, 1 mark, mean 0.3) and 2018 EAL C1c (explain a word's meaning, 2 marks, mean 0.9 of 2). Both point below judge a's 60, so the rating is 50."
+  },
+  {
+   "id": "vce-english34-memory-police-i2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The reason for hiding R is a central plot point, and the distractors are clearly distinct. Judge b's 85 is close; judge a's 55 underrates a well-known plot point. Settled at 82."
+  },
+  {
+   "id": "vce-english34-memory-police-i3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. This is a single-fact recall with four distinct professions, so it is close to the easy end. Judge b's 90 is slightly high for a recall item that students can miss if they skim the opening; judge a's 70 is too low."
+  },
+  {
+   "id": "vce-english34-memory-police-c3",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The normalisation answer is the key concept for understatement, and the 'not important' option is a real trap for students who read the calm tone as indifference. Judge b's 65 is close; judge a's 45 underrates the distractors."
+  },
+  {
+   "id": "vce-english34-memory-police-cc1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The allegory answer is abstract, but the other options (translation, twist ending, narrator lying) are fairly weak, so it is near the middle. Judge b's 60 is a little high and judge a's 35 is too low."
+  },
+  {
+   "id": "vce-english34-educated-i1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The father's distrust is clearly stated in the memoir, but 'no school near Buck's Peak' is a plausible distractor given the family's remote location. Judge b's 80 is a bit high and judge a's 60 is a bit low."
+  },
+  {
+   "id": "vce-english34-educated-i2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. Recall of which brother encouraged college turns on sibling detail, and the two brothers are both plausible. Father and grandmother are clearly wrong. Judge a's 40 is slightly low and judge b's 60 is slightly high."
+  },
+  {
+   "id": "vce-english34-educated-i4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The correct option is the central conflict of the later memoir, and the other three (doctor, marriage, scrapyard) are clearly unrelated to the memoir arc. Judge b's 75 holds; judge a's 50 underrates the elimination."
+  }
+ ]
+}

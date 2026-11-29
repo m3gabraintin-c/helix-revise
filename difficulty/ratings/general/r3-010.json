@@ -1,0 +1,1233 @@
+{
+ "batch": "difficulty/batches/general/r3-010.json",
+ "items": [
+  {
+   "id": "general-6-4-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25",
+    "general-2024-e1-26"
+   ],
+   "basis": "Mechanical permutation-matrix product; matrix-rule items in the pack scored 76-79%.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-4",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-28",
+    "general-2024-e1-25"
+   ],
+   "basis": "Identify the permutation that swaps two rows; several distractors are other permutations.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25",
+    "general-2024-e1-27"
+   ],
+   "basis": "Post-multiplying a row matrix by a 4x4 permutation needs the column mapping worked out.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-6",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Reading the direction of a communication entry; the reversed-direction option is a common trap.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-7",
+   "p": 87,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Near-recall of why the diagonal is zero; the answer follows from the context.",
+   "judges": {
+    "a": [
+     86,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-8",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Tie-break: both judges cite the same verified 84% MCQ on reading matrix entries. Judge A's 75 ignores that the item needs a full 16-entry count, and judge B's 62 is too low for a direct count. Error-prone summing with close distractors (6 and 8) pulls it below the 84% anchor, so 72.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-6-4-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32",
+    "general-2024-e1-29"
+   ],
+   "basis": "A two-step count needs one entry of C squared; the multi-step pack items scored 18-49%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28",
+    "general-2023-e1-27"
+   ],
+   "basis": "Tie-break: the 84% entry-reading item is the closer skill, which supports judge A's 72. The row-reading distractor (B and C) is a real trap, which supports judge B's 55. The 39% steady-state item tests a different skill, so it is only weak support. Settled between the two at 65.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-6-4-11",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28",
+    "general-2024-e1-29"
+   ],
+   "basis": "Interpreting the entries of C + C squared needs the one-step and two-step counts combined.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-12",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Row sums of a dominance matrix are stated in the prompt; mainly recall of meaning.",
+   "judges": {
+    "a": [
+     78,
+     "high"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-13",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32",
+    "general-2024-e1-29",
+    "general-2024-e1-31"
+   ],
+   "basis": "Needs D plus D squared row sums for four players and a ranking; several computed steps.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-29",
+    "general-2024-e1-31"
+   ],
+   "basis": "One two-step dominance score from D squared; short but needs the two-step idea.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-15",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Round-robin game count of 10 from n(n-1)/2; 20 and 25 are likely wrong choices.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-16",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Meaning of a two-step dominance in words; reasoning rather than computation, with close options.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-17",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Interpreting symmetry as two-way links; distractors are close but clearly wrong.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-18",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Pre-multiplying by a permutation rearranges rows; students sometimes say columns.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-19",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-11a",
+    "general-2024-e2-11aii"
+   ],
+   "basis": "Written definition plus a valid 3x3 example; one mark needs both parts.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-20",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9b"
+   ],
+   "basis": "Tie-break: judge B is right that the verified matrix-product item (mean 0.8/1) is the same skill and format. Judge A's 65 gives no evidence for the match. The added row-swap description costs a little, so 76 rather than 80.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-6-4-21",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-10bii",
+    "general-2024-e2-9c"
+   ],
+   "basis": "Counting and listing two-step directed links; the directed-communication reading item scored 30%.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-22",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9c"
+   ],
+   "basis": "Tie-break: the verified ranking item (mean 0.7) covers only the ordering step. Here the D squared row sums must be computed first, which judge B's 50 underweights and judge A's 35 overweights. Four totals across multi-step written working gives 42.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-6-4-23",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9b"
+   ],
+   "basis": "Applying a permutation to a row word; mapping each letter to its column is error-prone.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-24",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-10bii",
+    "general-2024-e2-11ai"
+   ],
+   "basis": "Two structural facts explained in words; the no-draws reasoning is short but must be precise.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-25",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-10bi",
+    "general-2024-e2-11aii"
+   ],
+   "basis": "Writing a matrix from a directed description (same skill, 60%) plus a two-step count.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-6-4-c1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9c"
+   ],
+   "basis": "One-step plus two-step ranking of four players in a round robin; similar ranking item scored 70%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-1",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Column sums equal 1 is recall; the closest pack item is a transition-matrix item at 39%.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Single element read with the from/to convention; the other column is the distractor.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27",
+    "general-2023-e1-32",
+    "general-2024-e1-25"
+   ],
+   "basis": "One matrix-vector product; the nearest pack item (state over consecutive days) scored 18%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-4",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "Two-step state calculation from a transition matrix; same skill as the 18% item without the diagram.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-5",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27",
+    "general-2024-e1-25"
+   ],
+   "basis": "Column sums to 1 give the missing element with simple arithmetic.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27",
+    "general-2023-e1-32"
+   ],
+   "basis": "Meaning of a matrix element by the row-column convention; the pack notes diagram-proportion confusion.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "Three-term matrix-vector product for one state.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-8",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "Flow from N to A is one element times one state; direction is the main error.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-9",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "A diagonal element times one state; a single product.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27",
+    "general-2024-e1-25"
+   ],
+   "basis": "Checking column sums across four candidates; the column check is the key step.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-11",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "Recall that the state after n steps uses the nth power of T applied to S0.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-12",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "One-step state product with two proportions and whole numbers.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-13",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32",
+    "general-2023-e2-6b"
+   ],
+   "basis": "One-step state calculation with rounding to the nearest whole; rounding within steps scored 40%.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-14",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "Two-step probability as an element of T squared; the squared-entry-only distractor is likely.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-15",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-8c"
+   ],
+   "basis": "State matrix dimensions; the written item showed students often confuse row and column shape.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27",
+    "general-2024-e2-12a"
+   ],
+   "basis": "Locating an arrow label in the matrix; the row-column reversal is the usual trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-17",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27",
+    "general-2024-e1-32"
+   ],
+   "basis": "Total conserved in a closed population is conceptual with a plausible decreasing-total distractor.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-18",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32",
+    "general-2024-e1-32"
+   ],
+   "basis": "Meaning of an element of T squared over two steps; abstract with close distractors.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-11a"
+   ],
+   "basis": "Writing a transition matrix from verbal proportions; same skill as the 30% item, but direct here.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-32"
+   ],
+   "basis": "Working back to S0 needs the inverse transition matrix; same skill as the 33% item.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-12a",
+    "general-2024-e2-12a"
+   ],
+   "basis": "Interpreting one transition element in words; the from/to direction is the main risk.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-12bi"
+   ],
+   "basis": "Tie-break: judge B's high confidence overstates the match. The verified 90% item asks for a state, while this asks for a switch count, which needs reading the direction of the 0.3 entry. Judge A's 45 overweights the misreading risk. The single-entry multiplication is the anchor, so 60.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-7-1-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-12bi"
+   ],
+   "basis": "Tie-break: the state-after-one-step calculation (90%) is verified support, but writing T from the word problem is a separate and common error (rows and columns swapped). Judge A's 40 weights that too heavily and judge B's 58 ignores it. Settled at 50.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-7-1-24",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-12bi"
+   ],
+   "basis": "One-step proportion calculation with decimals; same skill as the 90% item.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-1-25",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9c"
+   ],
+   "basis": "Tie-break: judge B is right. The verified 70% item applies a matrix rule to find a state, the same skill and similar demand as a three-term product. Judge A's 40 ignores that match. The 'after two months' wording with S1 given leaves a risk of applying the matrix twice, so 55 rather than 70.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-7-1-c1",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32",
+    "general-2024-e1-32"
+   ],
+   "basis": "Two-step state calculation with a 2x2 matrix; same skill as the 18% item without the diagram.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-2-1",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Steady-state train share from a 2x2 matrix; same skill as the 39% long-run item.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-2-2",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Steady-state proportion needs solving and a one-decimal percentage; harder than the long-run item.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-2-3",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Tie-break: this is recall of the steady-state condition TS = S, which is easier than applying it. Judge B's 72 is slightly high given the close distractors T²S = 2S and T = S. The verified 39% steady-state item is the same concept but a harder application, so it gives a weak anchor. Settled at 66.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-7-2-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32",
+    "general-2024-e1-32"
+   ],
+   "basis": "Recognising a high power of T as the long-term approximation; the close distractors need care.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-2-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Steady state depends only on T; the initial-state misconception is common.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-2-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-12b"
+   ],
+   "basis": "Identifying an absorbing column; same skill as the 30% absorbing-state item, but multiple choice.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-2-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-12bii",
+    "general-2024-e2-12b"
+   ],
+   "basis": "Classifying an absorbing state (80% item) and reasoning to the long-term outcome.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-2-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27",
+    "general-2024-e1-32"
+   ],
+   "basis": "Steady-state fraction is given, so this is multiplication by 500 and rounding.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-2-9",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Two-state steady-state proportion; same skill as the 39% long-run item.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     42,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-7-2-10",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27",
+    "general-2024-e1-32"
+   ],
+   "basis": "Spotting a non-regular (oscillating) matrix that has no stable long-term state.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

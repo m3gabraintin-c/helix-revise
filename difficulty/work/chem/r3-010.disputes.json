@@ -1,0 +1,132 @@
+{
+ "batch": "difficulty/batches/chem/r3-010.json",
+ "disputes": [
+  {
+   "id": "chem-6-1-19",
+   "a": {
+    "id": "chem-6-1-19",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q3bi"
+    ],
+    "basis": "Short explanation of molecular ion instability; partial answers likely."
+   },
+   "b": {
+    "id": "chem-6-1-19",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q3bi"
+    ],
+    "basis": "Short written explanation of an unstable molecular ion; one mark, standard idea."
+   }
+  },
+  {
+   "id": "chem-6-2-5",
+   "a": {
+    "id": "chem-6-2-5",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q10b"
+    ],
+    "basis": "Fingerprint use for identity is a standard idea; principle evidence only."
+   },
+   "b": {
+    "id": "chem-6-2-5",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q10b"
+    ],
+    "basis": "Fingerprint region for matching a reference spectrum is conceptual; the principle of IR evidence was weak."
+   }
+  },
+  {
+   "id": "chem-6-2-8",
+   "a": {
+    "id": "chem-6-2-8",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q8a"
+    ],
+    "basis": "Oxidation product and its IR signature; acid recognition from spectra was partly weak."
+   },
+   "b": {
+    "id": "chem-6-2-8",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q8e",
+     "chem-2020-wr-Q8b"
+    ],
+    "basis": "Requires knowing excess dichromate gives the acid and reading the new C=O and broad O-H bands; the N-H distractor is easy to exclude."
+   }
+  },
+  {
+   "id": "chem-6-2-11",
+   "a": {
+    "id": "chem-6-2-11",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q8a"
+    ],
+    "basis": "Ester versus acid by the broad O-H band; both show C=O near 1700."
+   },
+   "b": {
+    "id": "chem-6-2-11",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q7b"
+    ],
+    "basis": "Requires seeing that both have C=O and only the acid has a broad O-H band; the comparison has to be made explicitly."
+   }
+  },
+  {
+   "id": "chem-6-2-16",
+   "a": {
+    "id": "chem-6-2-16",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q10b"
+    ],
+    "basis": "Fingerprint comparison for isomers; other options describe features both share."
+   },
+   "b": {
+    "id": "chem-6-2-16",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q8c"
+    ],
+    "basis": "Requires recognising that fingerprint comparison is needed to separate isomers; the other options are plausible but wrong."
+   }
+  },
+  {
+   "id": "chem34a3-ir-3",
+   "a": {
+    "id": "chem34a3-ir-3",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q8c"
+    ],
+    "basis": "Needs an aldehyde C=O and residual O-H together in a mixture."
+   },
+   "b": {
+    "id": "chem34a3-ir-3",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q8e"
+    ],
+    "basis": "Partial oxidation: must recognise both the aldehyde C=O and the leftover broad O-H band; verified oxidation-product evidence was low."
+   }
+  }
+ ]
+}

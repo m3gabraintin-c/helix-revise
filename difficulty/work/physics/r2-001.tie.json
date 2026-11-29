@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "physics-1-4-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q8",
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "Tie-break: energy exchange while a rocket rises is core Unit 3 content, so judge a's 85 is too high for a 4-option MCQ with a plausible 'mechanical energy decreases' distractor. Judge b's 70 leans on a falling-mass item (68%) that tests a different misconception. The 2020 KE item (31%) tests kinetic energy in circular motion, so it is only loosely relevant. Stem's 'ignoring air resistance' helps. Settle at 75."
+  },
+  {
+   "id": "physics-1-4-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d"
+   ],
+   "basis": "Tie-break: same skill (energy change from area under a field-strength graph), verified 2020 written item at 0.9/3 marks (about 30%). That is a multi-part written item with a broken-axis and constant-g step, which this MCQ gives as J/kg directly, so the MCQ is easier. Answer is one multiplication (area x 500 kg) and the 2.0 MJ distractor is a common forgetting-the-mass trap. Midpoint of 50 and 70 is supported by the evidence. Settle at 60."
+  },
+  {
+   "id": "physics-2-1-16",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Tie-break: the verified 2023 Q2 item (Coulomb force scaling with distance, 55%) is the closest skill match but is one step. The disputed item adds charge sharing on contact (+2 uC each), a product-of-charges force comparison, and a sign reversal to repulsive. Each added step drops the expected score, and the sign-reversal distractor (one-third, attractive) is a targeted trap. Judge b's 25 is slightly low for a 4-option MCQ, and judge a's 40 is slightly high. Settle at 35."
+  }
+ ]
+}

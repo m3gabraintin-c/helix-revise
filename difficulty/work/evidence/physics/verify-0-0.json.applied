@@ -1,0 +1,185 @@
+{
+  "patches": {
+    "physics-2020-mc-Q1": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q2": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q3": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q4": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q5": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q6": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q7": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true,
+      "key_note": "Key not printed in report text; pct 16 matches option A, while B (70) is the misconception the examiner comment describes."
+    },
+    "physics-2020-mc-Q8": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q9": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q10": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q11": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q12": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q13": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q14": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q15": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q16": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q17": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q18": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q19": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-mc-Q20": {
+      "verified": true,
+      "verified_by": "haiku",
+      "key_unconfirmed": true
+    },
+    "physics-2020-e1-Q1": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q2": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q3a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q3b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q3ci": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q3cii": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q4a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q4b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q4c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q4d": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q5a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q5b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q5c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q5d": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q6a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q6b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q6c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q7a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q7b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2020-e1-Q7c": {
+      "verified": true,
+      "verified_by": "haiku"
+    }
+  }
+}

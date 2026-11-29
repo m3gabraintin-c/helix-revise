@@ -1,0 +1,781 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-6-4-22",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "Explain why two different compounds in a mixture have different retention times in HPLC.",
+   "model_answer": "Each compound has a different balance of attraction to the stationary phase and solubility in the mobile phase (for example, due to differences in polarity). The compound more strongly adsorbed to the stationary phase moves more slowly and has a longer retention time.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-23",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "A student rinses the pipette with deionised water instead of the solution being analysed. Explain the effect on the titre and on the calculated concentration of the analysed solution.",
+   "model_answer": "The water left in the pipette dilutes the aliquot, so it contains fewer moles of analyte. The titre is smaller, and the calculated concentration is lower than the true value.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-24",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "An iron tablet is dissolved in acid and all its iron is converted to Fe²⁺. The solution needs 12.40 mL of 0.0150 M KMnO₄ to reach the end point (MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O). Calculate the mass of iron in the tablet in mg. M(Fe) = 55.85 g/mol.",
+   "model_answer": "n(MnO₄⁻) = 0.0150 × 0.01240 = 1.86 × 10⁻⁴ mol; n(Fe²⁺) = 5 × 1.86 × 10⁻⁴ = 9.30 × 10⁻⁴ mol; m = 9.30 × 10⁻⁴ × 55.85 = 0.0519 g = 51.9 mg.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-25",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "Explain why HPLC columns are packed with very small particles and why this requires high pressure.",
+   "model_answer": "Small particles give the stationary phase a very large surface area, which improves separation and resolution. They also pack tightly and resist flow, so high pressure is needed to push the mobile phase through the column at a useful rate.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-chr-1",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "In a thin-layer chromatogram, a dye spot travels 3.6 cm while the solvent front travels 8.0 cm from the origin. The Rf value of the dye is",
+   "options": [
+    "0.36",
+    "0.45",
+    "2.2",
+    "4.4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-chr-2",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "In reversed-phase HPLC, the stationary phase is non-polar and the mobile phase is a polar solvent mixture. Which compound would be expected to have the shortest retention time?",
+   "options": [
+    "hexane",
+    "octan-1-ol",
+    "ethanoic acid",
+    "1-chlorohexane"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-chr-3",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "Which statement about the separation of components in chromatography is correct?",
+   "options": [
+    "Components separate because they have different molar masses only",
+    "A component that adsorbs strongly to the stationary phase moves further in a given time",
+    "Components separate because of differences in their relative attraction to the stationary and mobile phases",
+    "The mobile phase must always be more polar than the stationary phase"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-chr-4",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "Caffeine standards of 20, 40, 60 and 80 mg L⁻¹ give HPLC peak areas of 1500, 3000, 4500 and 6000 units. A cola sample, diluted by a factor of 10 before injection, gives a caffeine peak area of 3750. The caffeine concentration in the original cola is",
+   "options": [
+    "50 mg L⁻¹",
+    "5.0 mg L⁻¹",
+    "500 mg L⁻¹",
+    "375 mg L⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-chr-5",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "An analyst changes the mobile phase in a reversed-phase HPLC run from 80% water to 50% water (with the rest methanol, which is less polar). The most likely effect on the retention time of a moderately non-polar compound is that it",
+   "options": [
+    "decreases, because the compound is now more soluble in the mobile phase",
+    "increases, because the compound is now less soluble in the mobile phase",
+    "stays the same, because retention time depends only on the column",
+    "increases, because the stationary phase becomes more polar"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-chr-6",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "State the information that can be obtained from (a) the retention time and (b) the peak area in an HPLC chromatogram, and explain how each is used. (3 marks)",
+   "model_answer": "(a) Retention time is used for qualitative identification: a component is identified by comparing its retention time with that of a known standard run under identical conditions (same column, mobile phase, flow rate, temperature); (b) peak area is proportional to the amount/concentration of the component; it is used quantitatively by comparing with a calibration curve made from standards of known concentration.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a3-chr-7",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "A student identifies a pesticide in a water sample because a peak has the same retention time as a pesticide standard. Explain why this alone is not conclusive and suggest how the identification could be confirmed. (2 marks)",
+   "model_answer": "Different compounds can have the same (or very similar) retention time under a given set of conditions, so a match is not proof of identity; confirmation could be obtained by spiking the sample with the standard and checking that only the single peak increases (no new peak), by repeating with a different column or mobile phase, or by coupling HPLC to a mass spectrometer.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a3-chr-8",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "A sports drink is analysed for its vitamin B₃ content using HPLC. 10.0 mL of drink is diluted to 50.0 mL. From the calibration curve, the diluted solution contains 12.4 mg L⁻¹ of vitamin B₃. Calculate the mass of vitamin B₃ in a 600 mL bottle of the drink, in mg. (2 marks)",
+   "model_answer": "Concentration in original drink = 12.4 × (50.0 ÷ 10.0) = 62.0 mg L⁻¹; mass in 0.600 L = 62.0 × 0.600 = 37.2 mg.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a3-vol-1",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "25.00 mL of vinegar is diluted to 250.0 mL. A 20.00 mL aliquot of the diluted solution requires 17.50 mL of 0.100 mol L⁻¹ NaOH(aq) to reach the endpoint. The concentration of ethanoic acid in the original vinegar is",
+   "options": [
+    "0.0875 mol L⁻¹",
+    "0.700 mol L⁻¹",
+    "0.875 mol L⁻¹",
+    "1.09 mol L⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-vol-2",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "Which indicator is most suitable for titrating ethanoic acid (a weak acid) with sodium hydroxide (a strong base)?",
+   "options": [
+    "methyl orange (colour change pH 3.1–4.4)",
+    "bromothymol blue (colour change pH 6.0–7.6)",
+    "phenolphthalein (colour change pH 8.3–10.0)",
+    "methyl red (colour change pH 4.4–6.2)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-vol-3",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "Ethanol is oxidised by acidified dichromate according to: 3CH₃CH₂OH(aq) + 2Cr₂O₇²⁻(aq) + 16H⁺(aq) → 3CH₃COOH(aq) + 4Cr³⁺(aq) + 11H₂O(l). A 10.00 mL sample of wine is diluted to 100.0 mL, and a 10.00 mL aliquot reacts with 15.20 mL of 0.0500 mol L⁻¹ K₂Cr₂O₇. The ethanol concentration in the wine is",
+   "options": [
+    "0.507 mol L⁻¹",
+    "0.760 mol L⁻¹",
+    "0.114 mol L⁻¹",
+    "1.14 mol L⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-vol-4",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "In a titration, the burette is rinsed with deionised water but not with the titrant solution before being filled. The effect on the calculated concentration of the analyte is that it will be",
+   "options": [
+    "too high, because the titrant is diluted and a larger titre is needed",
+    "too low, because the titrant is diluted and a smaller titre is needed",
+    "unaffected, because water does not react",
+    "too high, because the aliquot is diluted"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-vol-5",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "Vitamin C (ascorbic acid, C₆H₈O₆) reacts with iodine in a 1 : 1 mole ratio. Which indicator is commonly used to detect the endpoint, and what is observed?",
+   "options": [
+    "phenolphthalein; colourless to pink",
+    "starch; the first permanent blue-black colour",
+    "methyl orange; red to yellow",
+    "starch; the blue-black colour disappears as iodine is added"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-vol-6",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "A vitamin C tablet is dissolved and made up to 100.0 mL in a volumetric flask. 20.00 mL aliquots are titrated with 0.0250 mol L⁻¹ I₂(aq); the average concordant titre is 22.70 mL. Vitamin C (M = 176.0 g mol⁻¹) reacts with I₂ in a 1 : 1 ratio. Calculate the mass of vitamin C in the tablet, in grams, to an appropriate number of significant figures. (3 marks)",
+   "model_answer": "n(I₂) = 0.0250 × 0.02270 = 5.675 × 10⁻⁴ mol = n(vitamin C) in 20.00 mL; n in 100.0 mL = 5.675 × 10⁻⁴ × (100.0 ÷ 20.00) = 2.838 × 10⁻³ mol; m = 2.838 × 10⁻³ × 176.0 = 0.499 g (3 significant figures, limited by 0.0250 mol L⁻¹).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a3-vol-7",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "Explain the meaning of 'concordant titres' and why the average of concordant titres, rather than all titres, is used in the calculation. (2 marks)",
+   "model_answer": "Concordant titres are titres that agree closely with each other, typically within 0.10 mL; averaging only concordant titres excludes the rough/trial titre and any outliers, which reduces the effect of random errors and improves the precision (and reliability) of the result.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a3-vol-8",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "A 0.250 g sample of an unknown monoprotic carboxylic acid is dissolved in water and titrated with 0.115 mol L⁻¹ NaOH(aq). The titre is 24.65 mL. Calculate the molar mass of the acid and suggest its identity from the following: propanoic acid (74.0 g mol⁻¹), butanoic acid (88.0 g mol⁻¹), benzoic acid (122.0 g mol⁻¹). (3 marks)",
+   "model_answer": "n(NaOH) = 0.115 × 0.02465 = 2.835 × 10⁻³ mol = n(acid) (1 : 1 for a monoprotic acid); M = 0.250 ÷ 2.835 × 10⁻³ = 88.2 g mol⁻¹; this matches butanoic acid, CH₃CH₂CH₂COOH (88.0 g mol⁻¹).",
+   "marks": 3
+  },
+  {
+   "id": "chem-6-4-c1",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "10.00 mL of vinegar is diluted to 100.0 mL. A 25.00 mL aliquot needs 21.50 mL of 0.100 M NaOH. Find the concentration of ethanoic acid in the original vinegar.",
+   "model_answer": "0.860 M",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-1",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "Which two functional groups are present in every 2-amino acid found in proteins?",
+   "options": [
+    "Amino and carboxyl",
+    "Hydroxyl and carboxyl",
+    "Amino and ester",
+    "Amide and hydroxyl"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-2",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "The bond formed between two amino acids in a condensation reaction is called a:",
+   "options": [
+    "ester bond",
+    "peptide (amide) bond",
+    "glycosidic bond",
+    "hydrogen bond"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-3",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "How many water molecules are released when a single polypeptide chain of 150 amino acid residues is formed?",
+   "options": [
+    "150",
+    "151",
+    "149",
+    "75"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-4",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "Glycine (C₂H₅NO₂, M = 75.0 g mol⁻¹) forms the dipeptide Gly-Gly. What is the molar mass of Gly-Gly?",
+   "options": [
+    "150.0 g mol⁻¹",
+    "168.0 g mol⁻¹",
+    "114.0 g mol⁻¹",
+    "132.0 g mol⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-5",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "Which level of protein structure is defined by the sequence of amino acids in a polypeptide chain?",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Tertiary",
+    "Quaternary"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-6",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "α-helices and β-pleated sheets in proteins are stabilised mainly by:",
+   "options": [
+    "disulfide bridges between cysteine side chains",
+    "hydrogen bonds between C=O and N–H groups of the polypeptide backbone",
+    "ionic interactions between charged side chains",
+    "peptide bonds between side chains"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-7",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "A disulfide bridge in a protein forms between the side chains of which amino acid?",
+   "options": [
+    "Serine",
+    "Glycine",
+    "Cysteine",
+    "Lysine"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-8",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "Which statement best describes the quaternary structure of a protein?",
+   "options": [
+    "The folding of a single polypeptide chain into its overall 3D shape",
+    "The local coiling of the backbone into α-helices",
+    "The sequence of amino acids in the chain",
+    "The association of two or more polypeptide chains into one functional protein"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-9",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "When egg white is fried, the protein albumin is denatured. Which bonds remain intact?",
+   "options": [
+    "Peptide bonds",
+    "Hydrogen bonds between side chains",
+    "Ionic interactions between side chains",
+    "Dispersion forces between non-polar side chains"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-10",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "Which of the following amino acids is not chiral?",
+   "options": [
+    "Alanine",
+    "Glycine",
+    "Serine",
+    "Cysteine"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-11",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "An essential amino acid is one that:",
+   "options": [
+    "is found in every protein in the body",
+    "is needed only to make enzymes",
+    "cannot be made by the body in sufficient amounts and must be obtained from the diet",
+    "is made in the liver from glucose"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-12",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "Lysine has the side chain –(CH₂)₄NH₂ and aspartic acid has –CH₂COOH. At physiological pH (about 7.4) these side chains are most likely to interact through:",
+   "options": [
+    "a disulfide bridge",
+    "a peptide bond",
+    "dispersion forces only",
+    "an ionic interaction between –NH₃⁺ and –COO⁻"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-13",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "In a strongly acidic solution such as pH 1, the amino group of an amino acid is present mainly as:",
+   "options": [
+    "–NH₃⁺",
+    "–NH⁻",
+    "–NO₂",
+    "–NH₂"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-14",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "How many different dipeptides can be formed from one glycine molecule and one alanine molecule, each used once?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-15",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "How many different tripeptides can be formed using one molecule each of three different amino acids?",
+   "options": [
+    "3",
+    "9",
+    "6",
+    "27"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-16",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "Complete acid hydrolysis of a protein produces:",
+   "options": [
+    "glucose and fructose",
+    "glycerol and fatty acids",
+    "peptides only, because peptide bonds cannot be hydrolysed",
+    "amino acids"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-17",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "Valine has the non-polar side chain –CH(CH₃)₂. In a water-soluble globular protein, valine residues are most likely to be found:",
+   "options": [
+    "in the interior of the protein, interacting with other non-polar side chains via dispersion forces",
+    "on the surface, forming hydrogen bonds with water",
+    "forming disulfide bridges with cysteine",
+    "forming ionic bonds with water molecules"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-18",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "Which statement about a linear polypeptide chain is correct?",
+   "options": [
+    "It has free carboxyl groups at both ends",
+    "It has a free amino group at one end and a free carboxyl group at the other end",
+    "It has no free functional groups at either end",
+    "It has free amino groups at both ends"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-19",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "written",
+   "prompt": "Write the semi-structural formula of the dipeptide formed when the carboxyl group of glycine (H₂NCH₂COOH) reacts with the amino group of alanine (H₂NCH(CH₃)COOH).",
+   "model_answer": "H₂NCH₂CONHCH(CH₃)COOH (water is also produced).",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-20",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "written",
+   "prompt": "Explain why heating an enzyme-containing protein solution to 80 °C causes the protein to lose its biological function.",
+   "model_answer": "The extra kinetic energy disrupts the hydrogen bonds, ionic interactions and dispersion forces that maintain the secondary and tertiary structure, so the protein unfolds (denatures). Its specific 3D shape (e.g. active site) is lost, so it can no longer function, even though the peptide bonds remain.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-21",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "written",
+   "prompt": "Distinguish between the secondary and tertiary structure of a protein, referring to the bonding involved in each.",
+   "model_answer": "Secondary structure is the local folding of the backbone into α-helices or β-pleated sheets, held by hydrogen bonds between backbone C=O and N–H groups. Tertiary structure is the overall 3D folding of the whole chain, held by interactions between side chains (hydrogen bonds, ionic interactions, dispersion forces and covalent disulfide bridges).",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-22",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "written",
+   "prompt": "A dipeptide with molecular formula C₅H₁₀N₂O₃ is hydrolysed. One product is glycine (C₂H₅NO₂). Determine the molecular formula of the other amino acid.",
+   "model_answer": "C₃H₇NO₂ (alanine).",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-23",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "written",
+   "prompt": "Explain why people following a vegan diet are advised to eat a variety of plant protein sources, such as legumes together with grains.",
+   "model_answer": "Many individual plant proteins are low in one or more essential amino acids (e.g. grains are low in lysine, legumes in methionine). Combining complementary proteins ensures all essential amino acids, which the body cannot synthesise, are obtained in sufficient amounts.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-24",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "written",
+   "prompt": "Explain how adding lemon juice (lowering the pH) to milk can cause milk proteins to denature and curdle.",
+   "model_answer": "Lowering the pH protonates –COO⁻ side chains to –COOH, changing the charges on R groups. This disrupts the ionic interactions and hydrogen bonds that hold the tertiary structure, so the proteins unfold and clump together (coagulate).",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-1-25",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "written",
+   "prompt": "Calculate the mass of water needed to completely hydrolyse 1.00 mol of a single-chain polypeptide containing 51 amino acid residues.",
+   "model_answer": "900 g",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-prot-1",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "In a solution of very low pH, the amino acid glycine (H₂NCH₂COOH) exists mainly as",
+   "options": [
+    "H₂NCH₂COO⁻",
+    "H₃N⁺CH₂COO⁻",
+    "H₃N⁺CH₂COOH",
+    "H₂NCH₂COOH"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-prot-2",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "The secondary structure of a protein, such as an α-helix or β-pleated sheet, is held together mainly by",
+   "options": [
+    "peptide bonds between adjacent amino acids",
+    "hydrogen bonds between C=O and N–H groups of the polypeptide backbone",
+    "disulfide bridges between cysteine side chains",
+    "ionic interactions between charged R groups"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-prot-3",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "A protein is heated to 80 °C and loses its biological activity. Which level of protein structure is NOT disrupted by this denaturation?",
+   "options": [
+    "primary",
+    "secondary",
+    "tertiary",
+    "quaternary"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-prot-4",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "An enzyme increases the rate of a reaction in the body by",
+   "options": [
+    "increasing the temperature of the reactants",
+    "providing an alternative reaction pathway with a lower activation energy",
+    "making the reaction more exothermic",
+    "shifting the equilibrium position towards products"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-prot-5",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "Three different amino acids, X, Y and Z, are each used once to form a tripeptide. How many different tripeptides are possible?",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "27"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-prot-6",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "written",
+   "prompt": "Explain, with reference to the active site, why a change in pH can reduce the activity of an enzyme. (3 marks)",
+   "model_answer": "Changing the pH alters the concentration of H⁺, which changes the charges on acidic and basic R groups (e.g. –COOH/–COO⁻ and –NH₂/–NH₃⁺) in the enzyme; this disrupts ionic interactions and hydrogen bonds that maintain the tertiary structure, changing the shape of the active site; the substrate can no longer bind as effectively (and charged groups involved in catalysis may be altered), so activity decreases; large changes cause denaturation.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a3-prot-7",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "written",
+   "prompt": "Many water-soluble vitamins act as coenzymes. Explain what a coenzyme is and why a deficiency of such a vitamin could slow certain metabolic reactions. (2 marks)",
+   "model_answer": "A coenzyme is a non-protein organic molecule that binds to an enzyme (often at or near the active site) and is required for the enzyme to catalyse its reaction, frequently by carrying electrons, atoms or groups; without enough of the vitamin, the coenzyme cannot be made, so the enzymes that depend on it are less active and those reactions proceed more slowly.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a3-prot-8",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "written",
+   "prompt": "Draw or describe the structure of the dipeptide formed when the amino group of alanine (H₂NCH(CH₃)COOH) reacts with the carboxyl group of glycine (H₂NCH₂COOH). Name the type of reaction and the bond formed. (3 marks)",
+   "model_answer": "H₂NCH₂CONHCH(CH₃)COOH, i.e. glycine is at the N-terminal end: the –COOH of glycine and the –NH₂ of alanine join to form –CO–NH–; it is a condensation reaction releasing one H₂O molecule; the bond formed is a peptide (amide) bond.",
+   "marks": 3
+  },
+  {
+   "id": "chem-7-1-c1",
+   "topic": "Food chemistry",
+   "subtopic": "Proteins and amino acids",
+   "type": "mcq",
+   "prompt": "Which interaction is NOT part of a protein's tertiary structure?",
+   "options": [
+    "Disulfide bridges between cysteine side chains",
+    "Ionic interactions between charged side chains",
+    "Hydrogen bonds between backbone C=O and N–H groups in an α-helix",
+    "Dispersion forces between non-polar side chains"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-1",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Glucose and fructose both have the molecular formula C₆H₁₂O₆. They are best described as:",
+   "options": [
+    "the same compound",
+    "polysaccharides",
+    "structural isomers",
+    "disaccharides"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-2",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Complete hydrolysis of sucrose produces:",
+   "options": [
+    "two glucose molecules",
+    "glucose and galactose",
+    "fructose and galactose",
+    "glucose and fructose"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-3",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Lactose, the sugar found in milk, is a disaccharide made from:",
+   "options": [
+    "glucose and galactose",
+    "two glucose units",
+    "glucose and fructose",
+    "two galactose units"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-4",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Two monosaccharide molecules of formula C₆H₁₂O₆ (M = 180.0 g mol⁻¹) join to form a disaccharide. What is the molar mass of the disaccharide?",
+   "options": [
+    "360.0 g mol⁻¹",
+    "342.0 g mol⁻¹",
+    "378.0 g mol⁻¹",
+    "324.0 g mol⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-5",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "The linkage between monosaccharide units in a disaccharide is a:",
+   "options": [
+    "peptide linkage",
+    "ester linkage",
+    "glycosidic (ether) linkage",
+    "hydrogen bond"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,799 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-8-3-1",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "A sample of 100 has mean 52. Given σ = 10, an approximate 95% confidence interval for μ is",
+   "options": [
+    "(50.04, 53.96)",
+    "(32.40, 71.60)",
+    "(50.36, 53.64)",
+    "(49.42, 54.58)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-2",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "Which z-value is used to construct a 99% confidence interval for μ?",
+   "options": [
+    "1.96",
+    "2.576",
+    "2.326",
+    "1.645"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-3",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "Which is the correct interpretation of a 95% confidence interval for μ?",
+   "options": [
+    "There is a 95% probability that μ lies in this particular interval",
+    "95% of the sample values lie inside the interval",
+    "If many such intervals were constructed from repeated samples, about 95% of them would contain μ",
+    "95% of the population values lie inside the interval"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-4",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "If the sample size is multiplied by 4 (all else unchanged), the width of a confidence interval for μ is",
+   "options": [
+    "quartered",
+    "doubled",
+    "unchanged",
+    "halved"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-5",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "Using the same sample, changing the confidence level from 95% to 99% makes the interval",
+   "options": [
+    "wider",
+    "narrower",
+    "unchanged in width",
+    "shift to the right"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-6",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "A 95% confidence interval for mean commute time is (24.2, 27.8) minutes. What was the sample mean?",
+   "options": [
+    "1.8 minutes",
+    "26 minutes",
+    "3.6 minutes",
+    "25 minutes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-7",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "A 95% confidence interval (24.2, 27.8) was based on a sample of 36 with known σ. Find σ, correct to two decimal places.",
+   "options": [
+    "0.92",
+    "11.02",
+    "5.51",
+    "10.80"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-8",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "With σ = 12, what is the minimum sample size so that a 95% confidence interval has margin of error at most 2?",
+   "options": [
+    "138",
+    "12",
+    "70",
+    "139"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-9",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "A manufacturer claims μ = 50. A 95% confidence interval from a sample is (51.2, 54.8). What is the most appropriate conclusion?",
+   "options": [
+    "There is evidence, at the 5% level, that μ ≠ 50",
+    "The interval supports the claim that μ = 50",
+    "It is certain that μ is not 50",
+    "No conclusion can be drawn about the claim"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-10",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "Which z-value is used to construct a 90% confidence interval for μ?",
+   "options": [
+    "1.282",
+    "1.645",
+    "1.96",
+    "0.90"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-11",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "A random sample of 225 bags of Victorian potatoes has x̄ = 8.4 kg and s = 1.5 kg. An approximate 95% confidence interval for the mean mass is",
+   "options": [
+    "(5.460, 11.340)",
+    "(8.300, 8.500)",
+    "(8.204, 8.596)",
+    "(8.142, 8.658)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-12",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "Which change narrows a confidence interval for μ, with all other factors unchanged?",
+   "options": [
+    "Increasing the confidence level",
+    "Using a population with a larger standard deviation",
+    "Decreasing the sample size",
+    "Increasing the sample size"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-13",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "Twenty independent 95% confidence intervals for the same μ are calculated. How many are expected to contain μ?",
+   "options": [
+    "19",
+    "20",
+    "1",
+    "18"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-14",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "With σ = 8 and n = 64, what is the total width of a 95% confidence interval for μ?",
+   "options": [
+    "1.96",
+    "3.92",
+    "7.84",
+    "31.36"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-15",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "When σ is unknown and n is large, an approximate 95% confidence interval for μ is",
+   "options": [
+    "x̄ ± 1.96 s",
+    "x̄ ± 1.96 s/n",
+    "x̄ ± 1.96 s/√n",
+    "x̄ ± 1.96 √(s/n)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-16",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "A 95% confidence interval for μ is (40.08, 43.92), based on n = 64 with known σ. Using the same data, the 99% confidence interval is closest to",
+   "options": [
+    "(39.08, 44.92)",
+    "(40.39, 43.61)",
+    "(40.08, 43.92)",
+    "(39.48, 44.52)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-17",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "A 95% confidence interval for mean café waiting time is (3.1, 4.5) minutes. What is the margin of error?",
+   "options": [
+    "0.7 minutes",
+    "1.4 minutes",
+    "3.8 minutes",
+    "0.35 minutes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-18",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "mcq",
+   "prompt": "A 95% confidence interval for μ is calculated. Compared with it, the 90% interval from the same data is",
+   "options": [
+    "centred at the same value and wider",
+    "centred at the same value and narrower",
+    "centred at a different value and the same width",
+    "centred at the same value and the same width"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-19",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "written",
+   "prompt": "A random sample of 50 Victorian Year 12 students had mean nightly sleep 7.2 hours and standard deviation 1.1 hours. Find an approximate 95% confidence interval for the mean sleep time, correct to two decimal places.",
+   "model_answer": "Standard error = 1.1/√50 ≈ 0.1556. Margin = 1.96 × 0.1556 ≈ 0.305. Interval ≈ (6.90, 7.50) hours.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-20",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "written",
+   "prompt": "Interpret the statement 'a 95% confidence interval for the mean is (12.4, 15.6)'.",
+   "model_answer": "If the sampling were repeated many times and an interval constructed each time, about 95% of those intervals would contain the true population mean. (12.4, 15.6) is one such interval, giving a plausible range for μ.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-21",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "written",
+   "prompt": "With σ = 4, find the minimum sample size for a 99% confidence interval for μ to have margin of error at most 0.5.",
+   "model_answer": "n ≥ (2.576 × 4/0.5)² = 20.608² ≈ 424.7, so n = 425.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-22",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "written",
+   "prompt": "Why is it incorrect to say 'there is a 95% probability that μ lies in the interval (12.4, 15.6)'?",
+   "model_answer": "μ is a fixed (unknown) constant and the interval is now fixed, so μ either is or is not in it. The 95% describes the proportion of intervals that would capture μ in repeated sampling.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-23",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "written",
+   "prompt": "A 95% confidence interval for μ is (12.4, 15.6), based on a sample of 100 with known σ. Find x̄ and σ.",
+   "model_answer": "x̄ = (12.4 + 15.6)/2 = 14. Margin 1.6 = 1.96σ/10, so σ = 16/1.96 ≈ 8.16.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-24",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "written",
+   "prompt": "A Geelong factory claims the mean mass of its packets is 500 g. A 99% confidence interval for the mean, from a sample, is (496.1, 499.3) g. Comment on the claim.",
+   "model_answer": "500 g is outside the interval, so it is not a plausible value for μ at the 99% level. There is evidence (at the 1% level of significance) that the mean mass is less than 500 g.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-25",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "written",
+   "prompt": "State three factors that affect the width of a confidence interval for μ, and say what happens to the width when n increases from 100 to 400.",
+   "model_answer": "Width depends on the confidence level (z-value), the population standard deviation σ and the sample size n. Increasing n from 100 to 400 multiplies √n by 2, so the width halves.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-3-c1",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Confidence intervals for the mean",
+   "type": "written",
+   "prompt": "The population standard deviation is 12. What is the smallest sample size for which an approximate 95% confidence interval for the mean has a margin of error of at most 2?",
+   "model_answer": "139",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-1",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "A soft-drink company claims its bottles hold a mean of 250 mL. A consumer group suspects underfilling. Which hypotheses are appropriate?",
+   "options": [
+    "H₀: μ = 250, H₁: μ < 250",
+    "H₀: μ < 250, H₁: μ = 250",
+    "H₀: x̄ = 250, H₁: x̄ < 250",
+    "H₀: μ = 250, H₁: μ ≠ 250"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-2",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "A Type I error occurs when",
+   "options": [
+    "H₀ is not rejected when H₀ is false",
+    "H₀ is rejected when H₀ is true",
+    "H₀ is rejected when H₀ is false",
+    "H₀ is not rejected when H₀ is true"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-3",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "A Type II error occurs when",
+   "options": [
+    "H₀ is rejected when H₀ is true",
+    "H₀ is rejected when H₀ is false",
+    "H₀ is not rejected when H₀ is false",
+    "H₀ is not rejected when H₀ is true"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-4",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "The p-value of a test is",
+   "options": [
+    "the probability that H₀ is true",
+    "the probability that H₁ is true",
+    "the probability of making a Type II error",
+    "the probability, assuming H₀ is true, of obtaining a sample mean at least as extreme as the one observed"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-5",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "A test gives a p-value of 0.03 and uses a 5% significance level. What is the correct decision?",
+   "options": [
+    "Reject H₀ in favour of H₁",
+    "Do not reject H₀",
+    "Accept H₀ as true",
+    "Conclude H₀ has been proven false"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-6",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "A test gives p = 0.03. At which significance level would H₀ be rejected?",
+   "options": [
+    "α = 0.01",
+    "α = 0.05",
+    "α = 0.025",
+    "α = 0.001"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-7",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "H₀: μ = 80 with σ = 12. A sample of 36 has x̄ = 83. Find the test statistic z.",
+   "options": [
+    "0.25",
+    "9",
+    "1.5",
+    "3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-8",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "For an upper-tailed test with test statistic z = 1.5, the p-value is closest to",
+   "options": [
+    "0.1336",
+    "0.9332",
+    "0.0334",
+    "0.0668"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-9",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "For a two-tailed test with test statistic z = −2, the p-value is closest to",
+   "options": [
+    "0.0455",
+    "0.0228",
+    "0.9545",
+    "0.9772"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-10",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "A test is carried out at the 5% level of significance. What is the probability of a Type I error?",
+   "options": [
+    "0.95",
+    "0.05",
+    "It depends on the true value of μ",
+    "0.025"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-11",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "The significance level of a test is changed from 5% to 1%, with the same sample size. What is the effect on the probabilities of errors?",
+   "options": [
+    "Both probabilities decrease",
+    "Pr(Type I error) increases and Pr(Type II error) decreases",
+    "Pr(Type I error) decreases and Pr(Type II error) increases",
+    "Pr(Type I error) decreases and Pr(Type II error) is unchanged"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-12",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "For an upper-tailed z-test at the 5% level, H₀ is rejected when the test statistic exceeds",
+   "options": [
+    "1.96",
+    "2.326",
+    "0.05",
+    "1.645"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-13",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "H₀: μ = 40 vs H₁: μ > 40 with σ = 6, n = 36 and α = 0.05. H₀ is rejected when x̄ exceeds approximately",
+   "options": [
+    "41.645",
+    "41.96",
+    "49.87",
+    "40.27"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-14",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "A researcher wants to know whether the mean reaction time of Victorian drivers differs from 0.25 s. The appropriate alternative hypothesis is",
+   "options": [
+    "H₁: μ > 0.25",
+    "H₁: μ ≠ 0.25",
+    "H₁: μ < 0.25",
+    "H₁: x̄ ≠ 0.25"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-15",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "A test does not reject H₀ at the 5% level. Which conclusion is correct?",
+   "options": [
+    "H₀ has been proven true",
+    "H₁ has been proven false",
+    "There is insufficient evidence to support H₁",
+    "The sample mean equals the hypothesised mean"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-16",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "A company claims bottles hold 250 mL; the test is H₀: μ = 250 vs H₁: μ < 250. In context, a Type II error is",
+   "options": [
+    "concluding bottles are underfilled when the mean is actually 250 mL",
+    "concluding the mean is 250 mL when it actually is 250 mL",
+    "concluding bottles are underfilled when they actually are",
+    "concluding the mean is 250 mL when bottles are actually underfilled"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-17",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "H₀: μ = 500 vs H₁: μ < 500, with σ = 10. A sample of 25 has x̄ = 496. The p-value is closest to",
+   "options": [
+    "0.0228",
+    "0.0455",
+    "0.3446",
+    "0.9772"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-18",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "For a fixed significance level, what is the effect of increasing the sample size on a hypothesis test?",
+   "options": [
+    "Pr(Type I error) increases",
+    "Pr(Type II error) decreases",
+    "Pr(Type II error) increases",
+    "There is no effect on either error"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-19",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "written",
+   "prompt": "A Melbourne café claims its coffee is served at a mean of 65 °C with σ = 3 °C. A sample of 36 cups has mean 64 °C. Test at the 5% level whether the mean is less than 65 °C.",
+   "model_answer": "H₀: μ = 65, H₁: μ < 65. z = (64 − 65)/(3/6) = −2, p = Pr(Z ≤ −2) ≈ 0.0228. Since 0.0228 < 0.05, reject H₀: there is evidence the mean temperature is less than 65 °C.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-20",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "written",
+   "prompt": "H₀: μ = 100 vs H₁: μ ≠ 100, with σ = 15 and n = 100. The sample mean is 103. Find the p-value and state the conclusion at the 5% and 1% levels.",
+   "model_answer": "z = 3/1.5 = 2, so p = 2Pr(Z ≥ 2) ≈ 0.0455. Reject H₀ at the 5% level (0.0455 < 0.05) but not at the 1% level (0.0455 > 0.01).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-21",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "written",
+   "prompt": "Define the p-value of a hypothesis test.",
+   "model_answer": "The p-value is the probability of obtaining a sample statistic at least as extreme as the one observed, assuming the null hypothesis is true.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-22",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "written",
+   "prompt": "A battery manufacturer claims a mean life of 30 hours. A consumer group tests H₀: μ = 30 vs H₁: μ < 30. Describe a Type I error and a Type II error in this context.",
+   "model_answer": "Type I: concluding the mean life is less than 30 hours when it actually is 30 hours. Type II: concluding there is no evidence against the claim (mean 30 hours) when the mean life is actually less than 30 hours.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-23",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "written",
+   "prompt": "H₀: μ = 60 vs H₁: μ < 60 with σ = 8, n = 64 and α = 0.05. Find the values of x̄ for which H₀ is rejected.",
+   "model_answer": "Standard error = 8/8 = 1. Reject H₀ if x̄ < 60 − 1.645 × 1, i.e. x̄ < 58.355 (approximately 58.36).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-24",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "written",
+   "prompt": "Explain the connection between a 95% confidence interval for μ and a two-tailed hypothesis test at the 5% level.",
+   "model_answer": "H₀: μ = μ₀ is rejected in a two-tailed test at the 5% level exactly when μ₀ lies outside the 95% confidence interval (using the same σ and sample).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-25",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "written",
+   "prompt": "H₀: μ = 50 vs H₁: μ > 50 with σ = 10, n = 25 and α = 0.05. If the true mean is actually 55, find the probability of a Type II error, correct to two decimal places.",
+   "model_answer": "Critical value: x̄ > 50 + 1.645 × 2 = 53.29. Pr(Type II) = Pr(X̄ < 53.29 | μ = 55) = Pr(Z < (53.29 − 55)/2) = Pr(Z < −0.855) ≈ 0.20.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-4-c1",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Hypothesis testing, p-values and errors",
+   "type": "mcq",
+   "prompt": "A type II error occurs when:",
+   "options": [
+    "the null hypothesis is rejected even though it is true",
+    "the p-value is less than the significance level",
+    "the null hypothesis is not rejected even though it is false",
+    "the sample size is too small to calculate a p-value"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Find all complex numbers \\(z\\) such that \\(\\bar{z} = z^2\\).",
+   "model_answer": "\\(z = 0\\), \\(z = 1\\), \\(z = -\\frac{1}{2} \\pm \\frac{\\sqrt{3}}{2}i\\)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "\\(\\displaystyle\\int_0^{\\pi/2} \\sin^3 x\\,dx\\) equals:",
+   "options": [
+    "\\(\\frac{1}{3}\\)",
+    "\\(\\frac{3}{4}\\)",
+    "\\(\\frac{2}{3}\\)",
+    "\\(1\\)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A particle has velocity \\(v = 3t^2 - 12t + 9\\) m/s. The distance it travels from \\(t = 0\\) to \\(t = 3\\) is:",
+   "options": [
+    "8 m",
+    "0 m",
+    "4 m",
+    "12 m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Determine whether the lines \\(\\mathbf{r} = (1, 2, 3) + s(1, -1, 2)\\) and \\(\\mathbf{r} = (2, 1, 0) + t(2, 1, 1)\\) intersect, are parallel or are skew.",
+   "model_answer": "Skew",
+   "marks": 1
+  },
+  {
+   "id": "specialist-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "How many solutions of \\(z^6 = 1\\) lie strictly inside the first quadrant?",
+   "options": [
+    "2",
+    "0",
+    "3",
+    "1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Solve \\(\\dfrac{dy}{dx} = y^2\\) with \\(y(0) = 1\\), and state the largest interval containing \\(x = 0\\) on which the solution is defined.",
+   "model_answer": "\\(y = \\dfrac{1}{1 - x}\\), defined for \\(x < 1\\)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A test of \\(H_0: \\mu = 50\\) against \\(H_1: \\mu \\ne 50\\) gives \\(z = 1.8\\). The p-value is closest to:",
+   "options": [
+    "0.036",
+    "0.964",
+    "0.018",
+    "0.072"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "\\(\\displaystyle\\int_0^{\\pi/4} \\tan^2 x\\,dx\\) equals:",
+   "options": [
+    "\\(1 + \\frac{\\pi}{4}\\)",
+    "\\(\\frac{\\pi}{4}\\)",
+    "\\(\\frac{1}{3}\\)",
+    "\\(1 - \\frac{\\pi}{4}\\)"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

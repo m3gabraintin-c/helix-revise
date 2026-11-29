@@ -1,0 +1,553 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "vce-chem12-uv-c1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Colorimetry and UV-visible spectroscopy",
+   "type": "written",
+   "prompt": "A calibration curve gives an absorbance of 0.080 per mg/L of copper(II). A sample diluted by a factor of 10 has an absorbance of 0.36. Find the copper concentration in the original sample.",
+   "model_answer": "45 mg/L",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Which of the following gases in the atmosphere is NOT a greenhouse gas?",
+   "options": [
+    "Methane, CH₄",
+    "Water vapour, H₂O",
+    "Nitrogen, N₂",
+    "Nitrous oxide, N₂O"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-2",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Greenhouse gases warm the lower atmosphere mainly because they:",
+   "options": [
+    "absorb incoming ultraviolet radiation from the Sun",
+    "absorb infrared radiation emitted from Earth's surface and re-emit some of it back towards the surface",
+    "reflect visible sunlight back to Earth",
+    "destroy the ozone layer, letting more radiation in"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-3",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "As atmospheric CO₂ rises, more CO₂ dissolves in the oceans. What happens to the concentration of carbonate ions, CO₃²⁻, in seawater?",
+   "options": [
+    "It increases, because CO₂ forms carbonic acid which ionises to carbonate",
+    "It is unchanged, because the ocean is buffered",
+    "It increases, because more calcium carbonate dissolves",
+    "It decreases, because the extra H₃O⁺ reacts with CO₃²⁻ to form HCO₃⁻"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-4",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Which organisms are most directly threatened by ocean acidification?",
+   "options": [
+    "Organisms that build calcium carbonate shells or skeletons, such as corals and molluscs",
+    "Large fish that breathe through gills",
+    "Seaweeds that photosynthesise",
+    "Seabirds that feed at the surface"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-5",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "The average surface ocean pH has fallen from about 8.2 to 8.1 since pre-industrial times. By approximately what percentage has [H₃O⁺] increased?",
+   "options": [
+    "1 %",
+    "10 %",
+    "26 %",
+    "100 %"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-6",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "written",
+   "prompt": "Write a series of equations, with states, to show how carbon dioxide from the atmosphere lowers the pH of seawater. (3 marks)",
+   "model_answer": "CO₂(g) ⇌ CO₂(aq); CO₂(aq) + H₂O(l) ⇌ H₂CO₃(aq); H₂CO₃(aq) + H₂O(l) ⇌ HCO₃⁻(aq) + H₃O⁺(aq), and the rise in [H₃O⁺] lowers the pH (some HCO₃⁻ also ionises further to CO₃²⁻ and H₃O⁺).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-go-7",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "written",
+   "prompt": "Explain how ocean acidification affects the ability of marine organisms to build and keep calcium carbonate shells. Include at least one equation. (3 marks)",
+   "model_answer": "Shells form by Ca²⁺(aq) + CO₃²⁻(aq) → CaCO₃(s), which needs a good supply of carbonate ions; extra H₃O⁺ from dissolved CO₂ converts carbonate to hydrogencarbonate (H₃O⁺(aq) + CO₃²⁻(aq) → HCO₃⁻(aq) + H₂O(l)), so less CO₃²⁻ is available and shell building costs organisms more energy; at lower pH existing shells can dissolve: CaCO₃(s) + H₃O⁺(aq) → Ca²⁺(aq) + HCO₃⁻(aq) + H₂O(l).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-go-8",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "written",
+   "prompt": "Distinguish between the natural greenhouse effect and the enhanced greenhouse effect, and explain why methane is a significant contributor despite its much lower atmospheric concentration than CO₂. (3 marks)",
+   "model_answer": "The natural greenhouse effect is warming from naturally occurring greenhouse gases that keeps Earth's average temperature about 33 °C warmer than it would be otherwise; the enhanced greenhouse effect is the additional warming caused by human activities (fossil fuel combustion, land clearing, agriculture) raising greenhouse gas concentrations; methane absorbs infrared radiation far more effectively per molecule than CO₂ (a global warming potential of roughly 25–30 times CO₂ over 100 years), so emissions from livestock, landfill and gas leaks have a large effect.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-go-9",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Without the natural greenhouse effect, Earth's average surface temperature would be closest to:",
+   "options": [
+    "−18 °C",
+    "0 °C",
+    "15 °C",
+    "−100 °C"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-10",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "The main reason atmospheric CO₂ concentration has risen since the Industrial Revolution is:",
+   "options": [
+    "increased volcanic eruptions",
+    "a decrease in the Sun's output",
+    "combustion of fossil fuels and land clearing",
+    "increased photosynthesis in the oceans"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-11",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Methane burns according to CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). What mass of CO₂ is produced by the complete combustion of 16.0 g of methane? (M(CH₄) = 16.0 g mol⁻¹, M(CO₂) = 44.0 g mol⁻¹)",
+   "options": [
+    "16.0 g",
+    "22.0 g",
+    "32.0 g",
+    "44.0 g"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-12",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Octane burns completely: 2C₈H₁₈(l) + 25O₂(g) → 16CO₂(g) + 18H₂O(l). What mass of CO₂ forms from 57.0 g of octane? (M(C₈H₁₈) = 114.0 g mol⁻¹, M(CO₂) = 44.0 g mol⁻¹)",
+   "options": [
+    "176 g",
+    "88.0 g",
+    "352 g",
+    "22.0 g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-13",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "The surface ocean has a pH of 8.1. What is [H₃O⁺] in this seawater?",
+   "options": [
+    "8.1 × 10⁻¹⁴ M",
+    "7.9 × 10⁻⁹ M",
+    "1.3 × 10⁻⁶ M",
+    "8.1 × 10⁻⁷ M"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-14",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Scientists describe the ocean as undergoing 'acidification' even though its pH is about 8.1. This is because:",
+   "options": [
+    "the ocean's pH is below 7 and it is already acidic",
+    "pH is falling, so seawater is becoming less basic (moving towards neutral)",
+    "the ocean contains no bases",
+    "CO₂ is converted into strong acids in the water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-15",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "An increase in atmospheric CO₂ partial pressure shifts the equilibrium CO₂(g) ⇌ CO₂(aq) so that:",
+   "options": [
+    "more CO₂ dissolves in seawater, because the system partly opposes the increase in CO₂(g)",
+    "less CO₂ dissolves in seawater",
+    "the equilibrium constant increases",
+    "there is no change, because the ocean is very large"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-16",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Compared with cold polar water, warm tropical surface water can hold less dissolved CO₂. This is because the solubility of a gas in water generally:",
+   "options": [
+    "increases as temperature rises",
+    "decreases as temperature rises",
+    "is independent of temperature",
+    "depends only on the salt content"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-17",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Which human activity is a major source of nitrous oxide, N₂O?",
+   "options": [
+    "Rice paddies and livestock digestion",
+    "Burning of coal for electricity",
+    "Use of nitrogen-based fertilisers on farmland",
+    "Refrigerant leaks from air conditioners"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-18",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "As CO₂ dissolves in seawater, the concentration of hydrogencarbonate ions, HCO₃⁻:",
+   "options": [
+    "decreases, because it is converted to CO₃²⁻",
+    "stays constant",
+    "decreases, because it is converted to CO₂ gas",
+    "increases, because carbonic acid ionises and carbonate reacts with H₃O⁺"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-19",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "What volume does 22.0 g of CO₂ occupy at SLC (25 °C and 100 kPa, molar volume 24.8 L mol⁻¹)? (M(CO₂) = 44.0 g mol⁻¹)",
+   "options": [
+    "12.4 L",
+    "24.8 L",
+    "6.20 L",
+    "1.82 L"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-20",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Earth's surface radiates mainly infrared rather than visible light because:",
+   "options": [
+    "greenhouse gases convert visible light to infrared",
+    "infrared is the only radiation that reaches Earth",
+    "the surface is much cooler than the Sun",
+    "the atmosphere absorbs all visible light"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-21",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "The global warming potential (GWP) of methane over 100 years is about 28. How many tonnes of CO₂-equivalent are represented by 2.0 tonnes of methane released?",
+   "options": [
+    "0.071 t",
+    "14 t",
+    "30 t",
+    "56 t"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-22",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "written",
+   "prompt": "The pH of surface seawater is predicted to fall from 8.2 to 7.9. By what factor does [H₃O⁺] change? (3 marks)",
+   "model_answer": "[H₃O⁺] = 10⁻ᵖᴴ, so initial [H₃O⁺] = 10⁻⁸·² = 6.3 × 10⁻⁹ M [1]; final [H₃O⁺] = 10⁻⁷·⁹ = 1.3 × 10⁻⁸ M [1]; the ratio is 10⁰·³ ≈ 2.0, so [H₃O⁺] doubles [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-go-23",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "written",
+   "prompt": "Identify one human activity that releases each of the following greenhouse gases: CO₂, CH₄ and N₂O. (3 marks)",
+   "model_answer": "CO₂: burning fossil fuels (or land clearing) [1]; CH₄: livestock digestion, landfill or rice paddies (or gas leaks) [1]; N₂O: use of nitrogen-based fertilisers (or some industrial processes) [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-go-24",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "written",
+   "prompt": "Propane burns completely in air. Calculate the volume of CO₂ produced at SLC (molar volume 24.8 L mol⁻¹) when 5.00 g of propane, C₃H₈, is burned. (M(C₃H₈) = 44.0 g mol⁻¹) (4 marks)",
+   "model_answer": "C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l) [1]; n(C₃H₈) = 5.00 ÷ 44.0 = 0.114 mol [1]; n(CO₂) = 3 × 0.1136 = 0.341 mol [1]; V(CO₂) = 0.341 × 24.8 = 8.45 L [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-go-25",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Ethanol burns completely: C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l). What mass of CO₂ forms when 23.0 g of ethanol is burned? (M(C₂H₅OH) = 46.0 g mol⁻¹, M(CO₂) = 44.0 g mol⁻¹)",
+   "options": [
+    "22.0 g",
+    "66.0 g",
+    "44.0 g",
+    "88.0 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-26",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "The pH of surface seawater falls by 0.2 units. By what factor does [H₃O⁺] change?",
+   "options": [
+    "It increases by a factor of about 0.2",
+    "It increases by a factor of about 1.6",
+    "It increases by a factor of about 2.0",
+    "It increases by a factor of about 20"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-27",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "Shells of marine organisms are mainly CaCO₃(s), which is in equilibrium with its ions: CaCO₃(s) ⇌ Ca²⁺(aq) + CO₃²⁻(aq). Why does ocean acidification tend to dissolve shells?",
+   "options": [
+    "Extra H₃O⁺ reacts with Ca²⁺, which lowers the solubility product",
+    "Extra H₃O⁺ makes the water warmer, so more CaCO₃ dissolves",
+    "Dissolved CO₂ reacts directly with solid CaCO₃ to form a precipitate",
+    "Extra H₃O⁺ removes CO₃²⁻ by forming HCO₃⁻, so the equilibrium shifts right and CaCO₃(s) dissolves"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-go-28",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "written",
+   "prompt": "Using Le Chatelier's principle, explain why the ability of the oceans to absorb CO₂ decreases as sea temperature rises, and state the consequence for atmospheric CO₂. (3 marks)",
+   "model_answer": "The dissolving of CO₂ is exothermic: CO₂(g) ⇌ CO₂(aq), ΔH < 0 [1]; a rise in temperature favours the endothermic (reverse) reaction, so the equilibrium shifts left and less CO₂ stays dissolved [1]; less CO₂ is absorbed by the oceans, so more remains in the atmosphere, strengthening the enhanced greenhouse effect [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-go-29",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "written",
+   "prompt": "A farm releases 150 t of methane and 4.0 t of nitrous oxide in a year. The 100-year global warming potentials are 28 for CH₄ and 265 for N₂O. Calculate the total emissions in tonnes of CO₂-equivalent. (3 marks)",
+   "model_answer": "CO₂-e from methane = 150 × 28 = 4200 t [1]; CO₂-e from nitrous oxide = 4.0 × 265 = 1060 t [1]; total = 4200 + 1060 = 5260 t (5.3 × 10³ t) CO₂-equivalent [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-go-30",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "written",
+   "prompt": "A furnace burns 1.00 × 10³ kg of pure carbon completely to carbon dioxide. Calculate the mass of CO₂ produced and its volume at SLC (molar volume 24.8 L mol⁻¹). (M(C) = 12.0 g mol⁻¹, M(CO₂) = 44.0 g mol⁻¹) (4 marks)",
+   "model_answer": "C(s) + O₂(g) → CO₂(g) [1]; n(C) = 1.00 × 10⁶ ÷ 12.0 = 8.33 × 10⁴ mol = n(CO₂) [1]; m(CO₂) = 8.33 × 10⁴ × 44.0 = 3.67 × 10⁶ g (3.67 × 10³ kg) [1]; V(CO₂) = 8.33 × 10⁴ × 24.8 = 2.07 × 10⁶ L [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-chem12-gg-c1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Greenhouse gases and ocean acidification",
+   "type": "mcq",
+   "prompt": "How does increased atmospheric CO₂ make it harder for shellfish to build calcium carbonate shells?",
+   "options": [
+    "CO₂ dissolves to form carbonic acid; the extra H⁺ reacts with carbonate ions, lowering [CO₃²⁻]",
+    "CO₂ reacts directly with calcium ions in seawater, so less calcium is left for building shells",
+    "CO₂ raises the pH of seawater, so calcium carbonate is less likely to precipitate",
+    "CO₂ dissolves and releases extra carbonate ions, which dissolve the existing shells"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Copper is 69.2% ⁶³Cu and 30.8% ⁶⁵Cu. Its relative atomic mass is closest to:",
+   "options": [
+    "64.0",
+    "64.4",
+    "63.0",
+    "63.6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "2.4 g of magnesium burns to form 4.0 g of magnesium oxide. Find the empirical formula of the oxide.",
+   "model_answer": "MgO",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "CO₂ and H₂O both contain polar bonds. Which statement is correct?",
+   "options": [
+    "Both are polar, because both contain polar bonds to oxygen",
+    "Both are non-polar, because both are symmetrical molecules",
+    "H₂O is linear, so it is non-polar; CO₂ is bent, so it is polar",
+    "CO₂ is linear, so its dipoles cancel; H₂O is bent, so it is polar"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "0.010 mol of AgNO₃ is mixed with 0.015 mol of NaCl in solution. What mass of AgCl (M = 143.4 g/mol) forms?",
+   "model_answer": "1.43 g",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "50.0 mL of 0.100 M HCl is mixed with 50.0 mL of 0.0800 M NaOH. Find the pH of the mixture.",
+   "model_answer": "pH = 2.00",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Using PV = nRT, the volume of 1.00 mol of an ideal gas at 0 °C and 100 kPa is about:",
+   "options": [
+    "24.8 L",
+    "2.27 L",
+    "0.227 L",
+    "22.7 L"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "In the reaction Cl₂(aq) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(aq), the reductant is:",
+   "options": [
+    "Cl₂",
+    "Br⁻",
+    "Cl⁻",
+    "Br₂"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A colourless solution gives a white precipitate with Ba²⁺(aq) but no precipitate with Ag⁺(aq). It most likely contains:",
+   "options": [
+    "Chloride ions",
+    "Nitrate ions",
+    "Sodium ions only",
+    "Sulfate ions"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "The average pH of surface seawater has fallen from about 8.2 to 8.1. The hydronium ion concentration has increased by about:",
+   "options": [
+    "1%",
+    "10%",
+    "100%",
+    "26%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain why butan-1-ol (M = 74) boils at a much higher temperature than pentane (M = 72).",
+   "model_answer": "Both have similar dispersion forces because their molar masses are similar, but butan-1-ol also forms hydrogen bonds between its O–H groups, which need more energy to overcome.",
+   "marks": 1
+  }
+ ]
+}

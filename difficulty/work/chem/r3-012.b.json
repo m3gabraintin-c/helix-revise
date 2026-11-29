@@ -1,0 +1,546 @@
+{
+ "items": [
+  {
+   "id": "chem-6-4-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5b",
+    "chem-2023-mc-Q6"
+   ],
+   "basis": "HPLC retention explained by attraction to the phases; analogous retention-reasoning items scored 30 to 43 percent."
+  },
+  {
+   "id": "chem-6-4-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8d"
+   ],
+   "basis": "Dilution error in titration explanation; the 2-mark analogue scored 40 percent, so this 1-mark conceptual answer is easier."
+  },
+  {
+   "id": "chem-6-4-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Multi-step titration mole calculation with a 1:5 redox ratio for 1 mark."
+  },
+  {
+   "id": "chem-6-4-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q20"
+   ],
+   "basis": "Conceptual HPLC column design; related chromatography mobile-phase item scored 47 percent."
+  },
+  {
+   "id": "chem34a3-chr-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q6"
+   ],
+   "basis": "Rf is one division of two given distances; chromatography interpretation evidence only loosely matches."
+  },
+  {
+   "id": "chem34a3-chr-2",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q24"
+   ],
+   "basis": "Same polarity-retention skill for reversed phase; ethanoic acid is the most polar option."
+  },
+  {
+   "id": "chem34a3-chr-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q24"
+   ],
+   "basis": "Conceptual statement choice on separation with an adsorption misconception distractor."
+  },
+  {
+   "id": "chem34a3-chr-4",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Same calibration-curve plus dilution-factor skill; the analogue scored 37 percent."
+  },
+  {
+   "id": "chem34a3-chr-5",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q20"
+   ],
+   "basis": "Same mobile-phase change effect on chromatographic retention; the counter-intuitive answer lowers the score."
+  },
+  {
+   "id": "chem34a3-chr-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5a",
+    "chem-2023-mc-Q6"
+   ],
+   "basis": "Two-part chromatography information question for 3 marks; chromatogram interpretation analogue scored 60 percent for 2 marks."
+  },
+  {
+   "id": "chem34a3-chr-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q6"
+   ],
+   "basis": "Two-mark explanation of why retention time alone is not conclusive; HPLC identification item scored 43 percent."
+  },
+  {
+   "id": "chem34a3-chr-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Dilution then bottle-volume calculation over two steps for 2 marks."
+  },
+  {
+   "id": "chem34a3-vol-1",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Same titration concentration calculation with aliquot and dilution steps; analogue scored 45 percent and the 0.0875 distractor is a common error."
+  },
+  {
+   "id": "chem34a3-vol-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8c"
+   ],
+   "basis": "Indicator choice for a weak acid and strong base; titration-technique analogue scored 70 percent."
+  },
+  {
+   "id": "chem34a3-vol-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Redox titration with a 3:2 mole ratio and dilution factor; multi-step analogue scored 43 percent."
+  },
+  {
+   "id": "chem34a3-vol-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8d"
+   ],
+   "basis": "Burette rinse error effect on titre and concentration; explanation analogue scored 40 percent."
+  },
+  {
+   "id": "chem34a3-vol-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5d"
+   ],
+   "basis": "Starch endpoint identification in an iodine titration; related titration explanation scored 45 percent."
+  },
+  {
+   "id": "chem34a3-vol-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Three-mark iodine titration mass calculation with dilution to 100 mL and significant figures."
+  },
+  {
+   "id": "chem34a3-vol-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8a"
+   ],
+   "basis": "Explaining concordant titres and why they are averaged; precision analogue scored 20 percent."
+  },
+  {
+   "id": "chem34a3-vol-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Molar mass from titration over several steps, with identification of the acid for 3 marks."
+  },
+  {
+   "id": "chem-6-4-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Free-response dilution titration with no options for 1 mark; multi-step analogues scored 43 and 60 percent."
+  },
+  {
+   "id": "chem-7-1-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3bi"
+   ],
+   "basis": "Recall of amino and carboxyl groups in amino acids; recognising structure items scored 80 percent."
+  },
+  {
+   "id": "chem-7-1-2",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2a"
+   ],
+   "basis": "Recall of the peptide bond name; analogous bond-naming item scored 80 percent."
+  },
+  {
+   "id": "chem-7-1-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5di"
+   ],
+   "basis": "Needs n-1 water losses for n residues; related peptide-bond item scored 70 percent."
+  },
+  {
+   "id": "chem-7-1-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Dipeptide molar mass needs one water loss; the 150 distractor comes from omitting it; molar-mass analogue scored 75 percent."
+  },
+  {
+   "id": "chem-7-1-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q7"
+   ],
+   "basis": "Recall of primary structure; related protein-level item scored 78 percent."
+  },
+  {
+   "id": "chem-7-1-6",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q7"
+   ],
+   "basis": "Same skill of identifying bonding that holds secondary structure; analogue scored 78 percent."
+  },
+  {
+   "id": "chem-7-1-7",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q6"
+   ],
+   "basis": "Recall of the cysteine disulfide bridge; protein-bonding MCQ scored 61 percent."
+  },
+  {
+   "id": "chem-7-1-8",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q7"
+   ],
+   "basis": "Recall of the quaternary structure definition."
+  },
+  {
+   "id": "chem-7-1-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7a",
+    "chem-2021-mc-Q6"
+   ],
+   "basis": "Which bonds survive denaturation; heat-denaturation egg analogue scored 20 percent for 3 marks, so this MCQ is easier."
+  },
+  {
+   "id": "chem-7-1-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q4ci"
+   ],
+   "basis": "Chirality recognition; defining optical isomers scored 50 percent."
+  },
+  {
+   "id": "chem-7-1-11",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q3a"
+   ],
+   "basis": "Same definition of an essential amino acid; analogue scored 70 percent."
+  },
+  {
+   "id": "chem-7-1-12",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q12"
+   ],
+   "basis": "Same acidic and basic side-group interaction concept; analogue scored 42 percent."
+  },
+  {
+   "id": "chem-7-1-13",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q5dii"
+   ],
+   "basis": "Same ionised amino group at low pH; the analogue (30 percent) is a drawing task, so this MCQ is easier."
+  },
+  {
+   "id": "chem-7-1-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified statistic on counting dipeptides; estimated from combinatorial reasoning."
+  },
+  {
+   "id": "chem-7-1-15",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified statistic on counting tripeptides; factorial reasoning with 6 correct."
+  },
+  {
+   "id": "chem-7-1-16",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ai"
+   ],
+   "basis": "Recall of the hydrolysis products of proteins; hydrolysis classification item scored 70 percent."
+  },
+  {
+   "id": "chem-7-1-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified statistic on where non-polar residues sit in proteins; estimated."
+  },
+  {
+   "id": "chem-7-1-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5dii"
+   ],
+   "basis": "Terminal functional groups of a polypeptide; related ionised amino-group item scored 30 percent."
+  },
+  {
+   "id": "chem-7-1-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q1biii"
+   ],
+   "basis": "Same skill of drawing an amide link from reactants; analogue scored 50 percent."
+  },
+  {
+   "id": "chem-7-1-20",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q6e"
+   ],
+   "basis": "Same reason heating stops enzyme action through protein structure; analogue scored 35 percent for 2 marks."
+  },
+  {
+   "id": "chem-7-1-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3c",
+    "chem-2022-mc-Q7"
+   ],
+   "basis": "Distinguishing secondary and tertiary bonding; related protein-shape item scored 45 percent."
+  },
+  {
+   "id": "chem-7-1-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Deriving a molecular formula with water-loss accounting; analogue scored 65 percent."
+  },
+  {
+   "id": "chem-7-1-23",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q4aii"
+   ],
+   "basis": "Same essential amino acid nutrition skill; analogue scored 30 percent for 3 marks."
+  },
+  {
+   "id": "chem-7-1-24",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q3c",
+    "chem-2022-mc-Q12"
+   ],
+   "basis": "Same pH effect on protein structure through ionic side groups; analogues scored 42 to 45 percent."
+  },
+  {
+   "id": "chem-7-1-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Requires counting 50 peptide bonds and 18 g per water; mole-to-mass analogue scored 75 percent."
+  },
+  {
+   "id": "chem34a3-prot-1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q5dii"
+   ],
+   "basis": "Same low-pH ionised amino group; analogue scored 30 percent and the zwitterion distractor is common."
+  },
+  {
+   "id": "chem34a3-prot-2",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q7"
+   ],
+   "basis": "Same skill of secondary-structure bonding; analogue scored 78 percent."
+  },
+  {
+   "id": "chem34a3-prot-3",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q6"
+   ],
+   "basis": "Same skill of which protein levels denaturation disrupts; analogue scored 61 percent."
+  },
+  {
+   "id": "chem34a3-prot-4",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Recall that enzymes lower activation energy; enzyme catalysis item scored 66 percent."
+  },
+  {
+   "id": "chem34a3-prot-5",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified statistic on counting distinct tripeptides; estimated."
+  },
+  {
+   "id": "chem34a3-prot-6",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q3c"
+   ],
+   "basis": "Same pH effect on protein shape; analogue scored 45 percent for 2 marks, here 3 marks with an active-site link."
+  },
+  {
+   "id": "chem34a3-prot-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q4cii"
+   ],
+   "basis": "Same coenzyme explanation skill; analogue scored 40 percent for 2 marks."
+  },
+  {
+   "id": "chem34a3-prot-8",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q4c"
+   ],
+   "basis": "Same amide and peptide drawing task; analogue scored 40 percent, here with extra naming and orientation demand."
+  },
+  {
+   "id": "chem-7-1-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q6"
+   ],
+   "basis": "Which interaction is not tertiary; protein-level MCQ analogue scored 61 percent."
+  },
+  {
+   "id": "chem-7-2-1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Same structural isomer identification; analogue scored 56 percent."
+  },
+  {
+   "id": "chem-7-2-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5bii"
+   ],
+   "basis": "Hydrolysis products of a disaccharide; monosaccharide hydrolysis analogue scored 90 percent."
+  },
+  {
+   "id": "chem-7-2-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2bii"
+   ],
+   "basis": "Monomer units of lactose; analogue scored 50 percent for 1 mark."
+  },
+  {
+   "id": "chem-7-2-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3e"
+   ],
+   "basis": "Disaccharide molar mass needs one water loss; the 360 distractor is common; glucose-unit carbohydrate analogue scored 57 percent."
+  },
+  {
+   "id": "chem-7-2-5",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q2a"
+   ],
+   "basis": "Same bond-naming skill for linked sugar units; analogue scored 80 percent."
+  }
+ ]
+}

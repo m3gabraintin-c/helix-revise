@@ -1,0 +1,475 @@
+{
+ "items": [
+  {
+   "id": "chem12a2-bl-13",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that water is amphiprotic; no comparable pack entry."
+  },
+  {
+   "id": "chem12a2-bl-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a conjugate pair in a written equation; distractors pair species from opposite sides."
+  },
+  {
+   "id": "chem12a2-bl-15",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall of the hydronium ion formula."
+  },
+  {
+   "id": "chem12a2-bl-16",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recalling carbonate-acid products; CO2 inclusion is the less obvious choice."
+  },
+  {
+   "id": "chem12a2-bl-17",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the limewater test for carbon dioxide."
+  },
+  {
+   "id": "chem12a2-bl-18",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall; distractors are common concentration misconceptions."
+  },
+  {
+   "id": "chem12a2-bl-19",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conjugate base of a strong acid is a very weak base; the wording makes it less obvious."
+  },
+  {
+   "id": "chem12a2-bl-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conjugate base needs one H+ removed; S2- and H3O+ are common distractors."
+  },
+  {
+   "id": "chem12a2-bl-21",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reading H2PO4- as a proton donor in a single-step equation; no pack analogue."
+  },
+  {
+   "id": "chem12a2-bl-22",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "One-step mass-to-moles then 1:1 stoichiometry, matching the pack's MCQ mass-to-moles item."
+  },
+  {
+   "id": "chem12a2-bl-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7d",
+    "chem-2018-wr-Q6ai"
+   ],
+   "basis": "Multi-part written ionic equation with states, definition and conjugate acid; equation-writing analogues score 45-50%."
+  },
+  {
+   "id": "chem12a2-bl-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7d",
+    "chem-2021-wr-Q2aii"
+   ],
+   "basis": "Short equation with states plus strength reasoning; equation-writing analogues score 50-70%."
+  },
+  {
+   "id": "chem12a2-bl-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q10"
+   ],
+   "basis": "Equation plus explaining reversibility; the pack's equilibrium interpretation item scores 26%."
+  },
+  {
+   "id": "chem12a2-bl-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7d"
+   ],
+   "basis": "Two equations with states plus an observation; equation-writing analogues average about 50%."
+  },
+  {
+   "id": "chem12a2-bl-27",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q6ai"
+   ],
+   "basis": "Net ionic equation keeping the weak acid molecular, plus proton donor and acceptor identification."
+  },
+  {
+   "id": "chem12a2-bl-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii"
+   ],
+   "basis": "Stepwise diprotic ionisation with states; reversibility of the second stage is a common error."
+  },
+  {
+   "id": "chem12a2-bl-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Neutralisation equation plus two-step concentration calculation; titration calculation analogues score 45-60%."
+  },
+  {
+   "id": "chem12a2-bl-30",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Self-ionisation equation and amphiprotic explanation; no pack analogue for water chemistry."
+  },
+  {
+   "id": "chem12a2-bl-31",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conductivity explanation must link full ionisation to ion number; vague answers are common."
+  },
+  {
+   "id": "chem12a2-bl-32",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying base versus acid role and conjugate partner; the reversed-role option is tempting."
+  },
+  {
+   "id": "vce-chem12-bl-c1",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Amphiprotic identity with the correct conjugate pair; the reversed-pair option is a close distractor."
+  },
+  {
+   "id": "chem12a2-ph-1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single log step; common errors are misapplying the logarithm or reading pH as concentration."
+  },
+  {
+   "id": "chem12a2-ph-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inverse logarithm to get [H3O+]; the 1.0 × 10-10 option is a common swap."
+  },
+  {
+   "id": "chem12a2-ph-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual strong versus weak comparison at equal concentration; the same-pH distractor is common."
+  },
+  {
+   "id": "chem12a2-ph-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Dilution by a factor of 100 then pH; dilution-based concentration item scores 37%."
+  },
+  {
+   "id": "chem12a2-ph-5",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ba(OH)2 releases two OH- per unit, then pOH to pH; factor-of-two error is common."
+  },
+  {
+   "id": "chem12a2-ph-6",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark open explanation distinguishing strength from concentration with examples."
+  },
+  {
+   "id": "chem12a2-ph-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Excess-reagent determination, total volume and pH; a titration-type calculation with several steps."
+  },
+  {
+   "id": "chem12a2-ph-8",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step pOH calculation with a logarithm; no pack analogue for pH calculation."
+  },
+  {
+   "id": "chem12a2-ph-9",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of a strong acid; concentration and hydrogen-count distractors are common."
+  },
+  {
+   "id": "chem12a2-ph-10",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single log step for a strong acid of known concentration."
+  },
+  {
+   "id": "chem12a2-ph-11",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "pH to [OH-] needs a pOH conversion; the 1.0 × 10-9 option is the common swap."
+  },
+  {
+   "id": "chem12a2-ph-12",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising ethanoic acid as a weak acid from its formula."
+  },
+  {
+   "id": "chem12a2-ph-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual pH change to a concentration factor; logarithmic reasoning drives the distractors."
+  },
+  {
+   "id": "chem12a2-ph-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conductivity comparison relies on ion count; the equal-concentration distractor is common."
+  },
+  {
+   "id": "chem12a2-ph-15",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Calcium hydroxide releases two OH-; omitting the factor of two gives 11.30."
+  },
+  {
+   "id": "chem12a2-ph-16",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparing [H3O+] from two pH values needs a factor of 1000 from logarithmic reasoning."
+  },
+  {
+   "id": "chem12a2-ph-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising the equilibrium arrow for weak acid ionisation."
+  },
+  {
+   "id": "chem12a2-ph-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Dilution by a factor of two then pH; leaving the solution undiluted is a common error."
+  },
+  {
+   "id": "chem12a2-ph-19",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equal-volume titration reasoning about acid strength; the stronger-needs-more distractor is common."
+  },
+  {
+   "id": "chem12a2-ph-20",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising neutral pure water at 50 °C from equal H3O+ and OH-; pH 7 misconception is common."
+  },
+  {
+   "id": "chem12a2-ph-21",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Weak base partial ionisation compared with NaOH needs reasoning about [OH-]."
+  },
+  {
+   "id": "chem12a2-ph-22",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying undissociated HA as dominant species requires recognising partial ionisation."
+  },
+  {
+   "id": "chem12a2-ph-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7d"
+   ],
+   "basis": "Definition plus single-arrow ionisation equation; equation-writing analogues score about 50%."
+  },
+  {
+   "id": "chem12a2-ph-24",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Dilution from 10.0 mL to 250 mL needs moles, concentration and pH over three marks."
+  },
+  {
+   "id": "chem12a2-ph-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inverse logarithm for [H3O+] from pH 3.40 over two marks."
+  },
+  {
+   "id": "chem12a2-ph-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q10"
+   ],
+   "basis": "Equation with equilibrium arrow plus explanation of weakness; equilibrium interpretation item scores 26%."
+  },
+  {
+   "id": "chem12a2-ph-27",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Excess-reagent determination, total volume, then pOH to pH over four marks; multi-step titration calculation."
+  },
+  {
+   "id": "chem12a2-ph-28",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inverse log then percent ionised over three marks; no pack analogue."
+  },
+  {
+   "id": "chem12a2-ph-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Mass to moles, dilution to concentration, then pH; the mass-to-moles analogue scores 75% but this is multi-step."
+  },
+  {
+   "id": "vce-chem12-ph-c1",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark pH for Ba(OH)2 needing the factor of two and pOH conversion."
+  },
+  {
+   "id": "chem12a3-rr-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q30"
+   ],
+   "basis": "Identifying the oxidising agent by its reduction in a displacement reaction; ordering-species item scores 48%."
+  },
+  {
+   "id": "chem12a3-rr-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Oxidation number of Mn in a polyatomic ion; oxidation-number tracking item scores 62%."
+  },
+  {
+   "id": "chem12a3-rr-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22"
+   ],
+   "basis": "Balancing electrons, H+ and water in an acidic half-equation; half-equation MCQ scores 41%."
+  },
+  {
+   "id": "chem12a3-rr-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising a precipitation as non-redox by checking oxidation numbers; the Cl2/KBr option is redox."
+  },
+  {
+   "id": "chem12a3-rr-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Oxidation number change of S from SO2 to sulfate; the direction and size of change need care."
+  },
+  {
+   "id": "chem12a3-rr-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii",
+    "chem-2023-wr-Q1fi"
+   ],
+   "basis": "Two half-equations with states and a combined ionic equation over three marks."
+  },
+  {
+   "id": "chem12a3-rr-7",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6ci",
+    "chem-2022-wr-Q7d"
+   ],
+   "basis": "Four-mark acidic permanganate half-equations balancing H+ and water, then combining; demanding."
+  },
+  {
+   "id": "chem12a3-rr-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Explaining disproportionation with oxidation numbers over three marks; same element oxidised and reduced is unusual."
+  },
+  {
+   "id": "chem12a3-rr-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of oxidation as loss of electrons; gain-of-electrons is a common mix-up."
+  }
+ ]
+}

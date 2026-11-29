@@ -1,0 +1,1152 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-000.json",
+ "items": [
+  {
+   "id": "physics12a1-tkp-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2021-mc-Q1"
+   ],
+   "basis": "One-step K conversion MCQ with distinct distractors; analogous one-step substitution MCQ scored 86%.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual definition of temperature with a near-miss internal energy distractor; no comparable statistic.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3",
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "Conceptual pressure explanation; the correct option is clear but students can pick the wrong mechanism.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-4",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q11",
+    "physics-2020-mc-Q9"
+   ],
+   "basis": "Mass versus temperature versus internal energy; common error is linking mass to temperature.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Two proportionalities (KE with T, speed with root T) in one item; the examiner note flags wrong proportionality choices.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-6",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three simple conversions in one 3-mark item; unit and sign slips reduce marks.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c",
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Written distinction of two concepts with an example; students often blur temperature and internal energy.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Multi-link particle explanation; students usually get the collision idea but miss the force or constant-volume link.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-9",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single recall conversion (0 °C = 273 K) with an easy distractor set.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     92,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-10",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of absolute zero in Celsius; the -373 distractor catches some students.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-11",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Temperature change in kelvin equals change in Celsius; students who add 273 choose a distractor.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-12",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Brownian motion explanation with clear distractors; no comparable statistic.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-13",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4",
+    "physics-2020-mc-Q9"
+   ],
+   "basis": "Same temperature implies same average KE; students often assume the lighter molecule has the greater KE.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-14",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Absolute zero as minimum random KE; the 'at rest and no forces' distractor is tempting.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-15",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Kelvin conversion is needed; the 'about twelvefold' distractor from using Celsius is strong.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Thermal equilibrium means equal average random KE; the 'average speed' distractor invites a mass error.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-17",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Net heat transfer runs hot to cold (cup to bath), a 1-mark conceptual MCQ. Judge a's 75 ignores the large-bath and more-internal-energy traps; judge b's 55 is set too low because students who know heat flows down a temperature gradient usually avoid them. Settle at 60. Judge b cited physics-2020-mc-Q3 (63%, charged particle in a magnetic field), which is a different area and skill, so it is dropped and confidence is low.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-tkp-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pressure rise at constant temperature when volume halves: the answer is collision frequency rising, with force per collision unchanged. The greater-force distractor D is strong, and the constant-temperature cue catches students who reason from heating. Judge a's 45 is slightly low and judge b's 65 slightly high; settle at 55. Both judges cited physics-2020-mc-Q3, which is a different skill (magnetic-field motion), so it is dropped and confidence is low.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-tkp-19",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising ideal-gas assumptions is recall with plausible distractors; no comparable statistic.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-20",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Solid particles vibrate in place with more KE; the other options are clearly wrong.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-21",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the two Celsius fixed points; no comparable statistic.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-22",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Random motion gives uniform pressure; the distractors are mostly obviously wrong.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-23",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4",
+    "physics-2021-mc-Q16"
+   ],
+   "basis": "Doubling KE needs a kelvin temperature ratio then conversion back; the 40 °C and 586 °C distractors are traps.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-24",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4",
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Speed scales with root T in kelvin; the 3 and 9 distractors trap students who skip the square root.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-25",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Latent energy goes to potential energy with no temperature change; the KE distractor is a common misconception.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-26",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two simple conversions in a 2-mark item; mainly arithmetic and sign checks.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Brownian motion explanation with an imbalance-of-collisions step that students often leave out.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2023-e1-Q14c"
+   ],
+   "basis": "Equal KE gives speed ratio via root mass; three linked steps and a square root.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-29",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Particle-level account of thermal equilibrium; students often describe energy without the net-transfer logic.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-30",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q2",
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Recall of state arrangement and motion with three required points; most students know it.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-31",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Kelvin conversions and a change in temperature; the sign and the 273 trap reduce marks.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-32",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4c",
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Explaining evaporative cooling needs a distribution argument; students often give only a generic answer.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-tkp-33",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b",
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Evaluating a claim needs K conversion and a ratio; unit conversion errors are frequent.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-tk-c1",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Duplicate of the 27 to 327 °C item; same kelvin-conversion trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step Q = mcDeltaT with a 40 K temperature change and 0.500 kg mass. The three distractors match common slips (final temperature used as DeltaT, mass omitted, DeltaT of 20). The closest verified analog is physics-2020-mc-Q2 (86%, one-step formula substitution MCQ). The extra subtraction and mass step pull below it. Judge a's 65 is too low given the analog; judge b's 82 is slightly high. physics-2022-mc-Q8 (72%) is a weaker analog and is not cited.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-shc-2",
+   "p": 69,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equal energy with different c requires reasoning about the ratio, not calculation.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of c; the latent-heat distractor catches students mixing concepts.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-4",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Power times time then mcΔT; two chained steps with a mass trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-5",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Water's high specific heat explains coastal climate; a familiar context with no comparable statistic.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a",
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Energy balance algebra for final temperature; the ΔT for aluminium and sign handling are error-prone.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q5b",
+    "physics-2022-e1-Q5c"
+   ],
+   "basis": "Three linked parts of energy, time and efficiency; the sequence is routine but multi-step.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-8",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q10dii",
+    "physics-2023-e1-Q17h"
+   ],
+   "basis": "Calculating c from P t and then explaining the direction of systematic error; students often miss the loss argument.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the SI unit of specific heat capacity, J kg-1 K-1. Distractor C (kg instead of kg-1) is a near miss, and A and D test heat-capacity and notation confusions. Judge a's 85 (low) and judge b's 70 (medium) both lack a close analog. physics-2020-mc-Q13 (power as energy per second) is a different skill and is dropped. Settle at 75 with low confidence and no evidence.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-shc-10",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-step Q = mcΔT with a clear ΔT subtraction.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-11",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rearranging Q = mcΔT for ΔT in one step; the 15 K distractor traps students who misplace mass.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-12",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18f",
+    "physics-2022-e1-Q14e"
+   ],
+   "basis": "Gradient of a graph equals mc; students often confuse gradient with intercept or invert it.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-13",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mixing equal substances needs a mass-weighted energy balance; the 45 °C and 50 °C distractors are plausible.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-14",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Water needs more energy because of its larger c; the equal-energy distractor is tempting.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-15",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Energy released from a 100 K change; the sign and factor-of-ten distractors catch slips.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-16",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual choice of a coolant; the correct reason is familiar.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-17",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Faster warming means lower c; the reversed-logic distractor is common.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-18",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rearranging c = Q/(mΔT) in one step; the 900 distractor is a plausible slip.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-19",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q19"
+   ],
+   "basis": "Stirring to make temperature uniform so the thermometer reflects the whole liquid. Options B, C and D are clearly wrong, so this is a standard experimental-technique recall. Judge a's 55 underweights the easy distractors. Judge b's 80 cites physics-2020-mc-Q19 (84%, investigation-area MCQ), which is the same area and the closest analog. Settle at 82.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-shc-20",
+   "p": 44,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Final temperature closer to the substance with the larger c; the 'exactly 60 °C' distractor is common.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sand heats more because of its lower c; the reversed-c distractor is strong.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-22",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equal energy with different masses; the inverted 1:2 ratio is a plausible error.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-23",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Power, efficiency and mcΔT in three steps; the 34 K distractor omits the efficiency.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-24",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A temperature change equals the Celsius change; the 308 K distractor tempts students who add 273.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Q = mcΔT with g to kg and unit prefix handling; the 1000 times distractor is a common slip.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-shc-26",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a definition and SI unit in a 2-mark item; naming questions score moderately well.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

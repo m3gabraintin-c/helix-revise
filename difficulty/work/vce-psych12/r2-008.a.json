@@ -1,0 +1,603 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-sp-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark explain item where students tend to restate the idea rather than give the mechanism, as with the 2024 explain-pathways item."
+  },
+  {
+   "id": "psych12a2-sp-9",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q13",
+    "psychology-2021-mc-q19"
+   ],
+   "basis": "Definitional MCQ with a clear correct option; the main trap is confusing prejudice with discrimination or stereotype."
+  },
+  {
+   "id": "psych12a2-sp-10",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Term-recognition MCQ on a core concept; distractors are recognisable bias names but the definition is direct."
+  },
+  {
+   "id": "psych12a2-sp-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Scenario requiring the student to name out-group homogeneity from a described judgement; cues are explicit but applied reasoning is needed."
+  },
+  {
+   "id": "psych12a2-sp-12",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Scenario linking two rare behaviours to a group, requiring recognition of illusory correlation among plausible biases."
+  },
+  {
+   "id": "psych12a2-sp-13",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2022-mc-q13"
+   ],
+   "basis": "Less common term (subtyping) that must be matched to a scenario; students often have not met it in class."
+  },
+  {
+   "id": "psych12a2-sp-14",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35",
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Named concept (self-fulfilling prophecy) applied to a teacher scenario; the term is well taught but the scenario needs a causal read."
+  },
+  {
+   "id": "psych12a2-sp-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3"
+   ],
+   "basis": "Requires separating unintended structural disadvantage from prejudice and stereotypes, where intent is the key discriminator."
+  },
+  {
+   "id": "psych12a2-sp-16",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q19"
+   ],
+   "basis": "True-statement selection where three of four options are clearly false; close to the easy end of definitional MCQs."
+  },
+  {
+   "id": "psych12a2-sp-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2021-mc-q13"
+   ],
+   "basis": "Minimal-group study result must be read as showing that mere categorisation drives favouritism; distractors are plausible."
+  },
+  {
+   "id": "psych12a2-sp-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Standard scapegoating scenario with a clear economic cue; the term is textbook-level and the distractors are less tempting."
+  },
+  {
+   "id": "psych12a2-sp-19",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Definition of implicit prejudice requires separating automatic from explicit attitudes, a common point of confusion."
+  },
+  {
+   "id": "psych12a2-sp-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10",
+    "psychology-2021-mc-q46"
+   ],
+   "basis": "Requires mapping an intervention to the cognitive component; two options are clearly wrong, but the law-versus-education contrast needs reasoning."
+  },
+  {
+   "id": "psych12a2-sp-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3"
+   ],
+   "basis": "Requires identifying anger as the affective component of prejudice with no discrimination, a frequent confusion point."
+  },
+  {
+   "id": "psych12a2-sp-22",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21",
+    "psychology-2021-mc-q14"
+   ],
+   "basis": "Core social identity theory term matched to its definition; the distractors (comparison, identification) are plausible but distinct."
+  },
+  {
+   "id": "psych12a2-sp-23",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "The action-versus-attitude contrast is clear once students separate behaviour from feelings and beliefs."
+  },
+  {
+   "id": "psych12a2-sp-24",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q19"
+   ],
+   "basis": "Only one option acknowledges both simplification and error; the other three are plainly incorrect."
+  },
+  {
+   "id": "psych12a2-sp-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Application MCQ asking which intervention targets the cause; distractor A is tempting but the correct option is the most complete."
+  },
+  {
+   "id": "psych12a2-sp-26",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Less familiar term (individuation) that is easily confused with deindividuation; the scenario-free stem gives little help."
+  },
+  {
+   "id": "psych12a2-sp-27",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5bi",
+    "psychology-2024-e2-5bii"
+   ],
+   "basis": "One-mark definition of out-group; most students recall the core idea, with the less favourable comparison as the common omission."
+  },
+  {
+   "id": "psych12a2-sp-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-6c",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark explanation chain (rare pairing, then stereotype formation) where the mechanism is often given without the link."
+  },
+  {
+   "id": "psych12a2-sp-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark outline with a causal chain; students often name the effect without linking it to applying one belief to all members."
+  },
+  {
+   "id": "psych12a2-sp-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2020-e2-2d"
+   ],
+   "basis": "Three-mark distinguish-and-exemplify item requiring two definitions and two examples; the intent difference is often underdeveloped."
+  },
+  {
+   "id": "psych12a2-sp-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3c",
+    "psychology-2020-e2-2d"
+   ],
+   "basis": "Three-mark explanation requiring a multi-step chain from individuating detail to reduced stereotype use; students often stop after one step."
+  },
+  {
+   "id": "psych12a2-sp-32",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3c",
+    "psychology-2022-e2-4b"
+   ],
+   "basis": "Three-mark explanation using recategorisation, a specialised term that students may not have met; the answer requires three linked steps."
+  },
+  {
+   "id": "psych12a2-sp-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2020-e2-3b"
+   ],
+   "basis": "Three-mark explanation that names three processes; students usually list them but struggle to link comparison to favouritism."
+  },
+  {
+   "id": "psych12a2-sp-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c",
+    "psychology-2020-e2-4b"
+   ],
+   "basis": "Four-mark explanation integrating three components with a law's limits; multi-step reasoning reduces the expected mean."
+  },
+  {
+   "id": "psych12a2-sp-35",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-2c",
+    "psychology-2020-e2-5c"
+   ],
+   "basis": "Four-mark two-part item (theory-based explanation plus strategy) where the theory link is usually underdeveloped."
+  },
+  {
+   "id": "psych12a2-sp-36",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8c",
+    "psychology-2020-e2-6c"
+   ],
+   "basis": "Two-mark explanation of a causal chain (belief, then justification of unfair treatment) that students often give only partially."
+  },
+  {
+   "id": "vce-psych12-sp-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21",
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Single-condition MCQ where the correct option (equal status, shared goal, authority) is the most detailed and recognisable from the contact hypothesis."
+  },
+  {
+   "id": "psych12a2-hc-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q19"
+   ],
+   "basis": "Basic definition of a heuristic with clearly wrong alternatives; easy definitional MCQ."
+  },
+  {
+   "id": "psych12a2-hc-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Availability heuristic identified from a news-driven scenario; a single-step match with a plausible but weaker distractor."
+  },
+  {
+   "id": "psych12a2-hc-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Requires recognising base-rate neglect within the representativeness heuristic from a stereotype-style scenario; distractors are plausible."
+  },
+  {
+   "id": "psych12a2-hc-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21",
+    "psychology-2021-mc-q19"
+   ],
+   "basis": "Standard definition of confirmation bias; the long correct option is recognisable and distractors are clearly different biases."
+  },
+  {
+   "id": "psych12a2-hc-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35",
+    "psychology-2022-mc-q3"
+   ],
+   "basis": "Familiar confirmation-bias scenario (reading only supporting articles) with an explicit cue."
+  },
+  {
+   "id": "psych12a2-hc-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Three-mark define-and-distinguish item; students often conflate heuristics with biases and give partial definitions."
+  },
+  {
+   "id": "psych12a2-hc-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3d",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-mark identify-and-explain item; naming the heuristic is easy but the statistical reason for poor reasoning is hard."
+  },
+  {
+   "id": "psych12a2-hc-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark advantage and disadvantage recall; generic answers are common, though the disadvantage needs a specific bias."
+  },
+  {
+   "id": "psych12a2-hc-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q13",
+    "psychology-2021-mc-q14"
+   ],
+   "basis": "Anchoring effect in a familiar shopping context; the anchor-versus-availability contrast is the main difficulty."
+  },
+  {
+   "id": "psych12a2-hc-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2021-mc-q14"
+   ],
+   "basis": "Gambler-style sequence judged by representativeness; the fair-coin example is well known but the option set includes close heuristics."
+  },
+  {
+   "id": "psych12a2-hc-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q11",
+    "psychology-2022-mc-q3"
+   ],
+   "basis": "Affect heuristic inferred from a dislike of a company; the term is less familiar than availability, so students may pick a distractor."
+  },
+  {
+   "id": "psych12a2-hc-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Hindsight bias identified from a direct quote; the 'knew it all along' cue is explicit."
+  },
+  {
+   "id": "psych12a2-hc-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2022-mc-q3"
+   ],
+   "basis": "False consensus effect is a less common term; the survey-versus-belief scenario requires recognising overestimation of agreement."
+  },
+  {
+   "id": "psych12a2-hc-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q21",
+    "psychology-2021-mc-q14"
+   ],
+   "basis": "Belief perseverance from a discredited-evidence scenario; the term is less familiar but the cue is clear."
+  },
+  {
+   "id": "psych12a2-hc-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21",
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Overconfidence (illusory superiority) matched to a common driving example; the option set is fairly distinct."
+  },
+  {
+   "id": "psych12a2-hc-16",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q19"
+   ],
+   "basis": "Framing effect from a well-known survival-versus-mortality example; the same facts in two frames is a standard cue."
+  },
+  {
+   "id": "psych12a2-hc-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q25",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Identifies base-rate neglect from a screening-test scenario; students must notice the 1-in-100 prevalence is ignored."
+  },
+  {
+   "id": "psych12a2-hc-18",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q13",
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Illusion of control from a dice example; the gambler's-fallacy distractor is close and may attract some students."
+  },
+  {
+   "id": "psych12a2-hc-19",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q21",
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Classic gambler's fallacy scenario (black is 'due'); distractors are less close than in the illusion-of-control item."
+  },
+  {
+   "id": "psych12a2-hc-20",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Sunk cost fallacy in a familiar everyday scenario; the other options are clearly unrelated."
+  },
+  {
+   "id": "psych12a2-hc-21",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Optimism bias versus self-serving bias is a close pair; the risk-comparison scenario needs careful matching."
+  },
+  {
+   "id": "psych12a2-hc-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q21",
+    "psychology-2022-mc-q13"
+   ],
+   "basis": "Recognition heuristic is a less common term; the recognised-city choice is intuitive but students may choose availability."
+  },
+  {
+   "id": "psych12a2-hc-23",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q19"
+   ],
+   "basis": "Accurate-statement MCQ where three options contain obvious absolutes or deliberate-choice claims."
+  },
+  {
+   "id": "psych12a2-hc-24",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19",
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Halo effect identified from an everyday teacher-judgement scenario; the term is taught but the cue requires application."
+  },
+  {
+   "id": "psych12a2-hc-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2024-mc-q25"
+   ],
+   "basis": "Conjunction fallacy requires recognising that a more specific conjunction cannot be more probable; base-rate neglect is a tempting distractor."
+  },
+  {
+   "id": "psych12a2-hc-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark explanation needing both the anchor concept and insufficient adjustment; the second mark is often missed."
+  },
+  {
+   "id": "psych12a2-hc-27",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5bi",
+    "psychology-2024-e2-5bii"
+   ],
+   "basis": "One-mark recall of a named bias from its definition; the answer is a single well-known term."
+  },
+  {
+   "id": "psych12a2-hc-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3d",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-mark identify-and-explain item where the base-rate reasoning is the step most often omitted."
+  },
+  {
+   "id": "psych12a2-hc-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-2c",
+    "psychology-2020-e2-5c"
+   ],
+   "basis": "Four-part item (name, explain, justify, strategy) where the strategy and the reason it is an error are usually underdeveloped."
+  },
+  {
+   "id": "psych12a2-hc-30",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3c",
+    "psychology-2020-e2-6c"
+   ],
+   "basis": "Three-mark explanation requiring both a mechanism and a specific failure case; the failure case is rarely given."
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "batch": "difficulty/batches/chem/r3-006.json",
+ "disputes": [
+  {
+   "id": "chem-4-3-24",
+   "a": {
+    "id": "chem-4-3-24",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q29"
+    ],
+    "basis": "Adding six 2 V cells in series is conceptually simple; series reasoning scored 48%."
+   },
+   "b": {
+    "id": "chem-4-3-24",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q29"
+    ],
+    "basis": "Written: series cells add voltage; one-mark conceptual answer."
+   }
+  }
+ ]
+}

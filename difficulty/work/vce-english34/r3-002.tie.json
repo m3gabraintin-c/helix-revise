@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "id": "vce-english34-educated-cc1",
+      "p": 76,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Tie-break: 4-option MCQ with three distractors that are clearly off (proving family lying, humour, fiction). Correct option is the longest and carries two effects, which gives some test-wise cue but needs a close reading of credibility. Judge B (80) overrates the distractor closeness; Judge A (60) underweights how clear the distractors are. No verified MCQ statistic in the pack."
+    },
+    {
+      "id": "vce-english34-arg-tc1",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "english-2021-eal-C1a"
+      ],
+      "basis": "Tie-break: recognition-level MCQ. The simile (\"Like a tap\") is easy to spot and is the only option containing one, and the purpose option is the only sensible one. Judge B cites a verified same-area entry (EAL metaphor explanation, mean 1.2/2 = 60 per cent) and correctly adjusts up for MCQ format. Judge A (55) is right that \"statistics\" is a shaky label for a dollar figure but overweights that, given the rest of the item."
+    },
+    {
+      "id": "vce-english34-challenge-8",
+      "p": 80,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Tie-break: the correct option (unpack key terms and test the absolute word) is the standard first step, and two distractors are clearly poor (agree fully and list; explain Shakespeare biography). Option D (set aside love for disguise) is a real trap for weaker students, which keeps this below Judge B (86). Judge A (60) underrates the clear distractors. No verified statistic exists for this skill."
+    }
+  ]
+}

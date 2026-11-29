@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/007.json",
+ "items": [
+  {
+   "id": "gee-4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vector definition with plasmid cue in the correct option; distractors weak.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gee-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "This is a core Higher triple recall sequence (restriction enzyme, plasmid, ligase, bacteria, fermenter) worth only 1 mark, but the full chain is needed, so many answers stay incomplete.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-ge-1",
+   "p": 83,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Golden rice and vitamin A is well-known recall.",
+   "judges": {
+    "haiku": [
+     78,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-ge-2",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Transgenic is a less familiar term at GCSE, though the distractors are weak.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-ge-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sticky ends is standard recall; the ligase distractor tempts some students, but option D is clearly worded.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-ge-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "This needs the link from the same enzyme to complementary sticky ends; the distractors are weak, so most Higher students get it.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-ge-5",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious correct answer; the others are implausible.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-ge-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition needs gene transfer plus a desired characteristic; students often give vague answers.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-ge-7",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Many acceptable answers; common-sense concerns.",
+   "judges": {
+    "haiku": [
+     72,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-ge-8",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The context is familiar, but full marks need three linked steps (spray weeds, crop survives, less competition so higher yield), and students often drop the last link.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "ptc-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clones is straightforward recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ptc-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contamination is an obvious answer.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ptc-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Many acceptable points and only 1 mark available, so most students score.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-ptc-1",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explant is specialist vocabulary that Edexcel names but students recall weakly; scion is a plausible distractor and vector/plasmid are clearly wrong.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-ptc-2",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Auxins and cytokinins is a specification detail, but gibberellin only and the others are easy to exclude.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-ptc-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Many identical plants quickly is an obvious answer.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-ptc-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The clone vulnerability idea is well taught, and the other options are implausible.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-ptc-5",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Aseptic technique is an obvious answer.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-ptc-6",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "This is a 4-mark sequence; students usually give the explant, the medium and the hormones but often omit sterilising or transferring the plantlets.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-ptc-7",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs mitosis plus no gametes; many say only 'clone'.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-ptc-8",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multiple acceptable advantages.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct definition with clear distractors.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bt toxin is well known; 'grow faster' is a mild distractor.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio-3",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Becoming a pest is the standard risk; the bioaccumulation option is a mild distractor.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio-4",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One advantage and one concern; easy to give.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-bgm-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parasitic wasps is an obvious answer.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-bgm-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No toxic residues is a plausible answer; the distractors are absolute claims.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-bgm-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct meaning of herbicide resistance.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-bgm-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The distractors are implausible and the 'predators need time to build up' answer is sensible, so the item is easy to reason out.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-bgm-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gene spread to wild relatives is a common concern; the distractors are weak.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-bgm-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "This is a 3-mark chain (Bt gene, toxin kills pests, less damage so higher yield); the gene source and the toxin are often vague.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-bgm-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "'Slow' and 'may become a pest' are well known, but vague answers lose marks.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-bgm-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "This evaluate item needs balanced points and a conclusion; students typically score about 2 of 4.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "hea-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "WHO definition is standard recall.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hea-2",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic definition.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hea-3",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "CHD is the obvious non-communicable disease.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hea-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires a precise link to white blood cells or immune weakening.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-hd-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Type 2 diabetes is a clear non-communicable example.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-hd-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The correct option is clear.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-hd-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The answer is obvious, though the NOT wording causes a few slips.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-hd-4",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Options A and B mirror each other and need careful reading, but the scenario points directly to B.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-hd-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The other options contain false absolute statements.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-hd-6",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three marks need both communicable and non-communicable reasons; students often cover only one.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-hd-7",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition mentions pathogen and spread; example easy.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-hd-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "This is a 2-mark mechanism; many give generic lung damage without cilia or mucus clearance, so a typical score is 1 of 2.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "pat-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Malaria and protist is a classic link.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pat-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "TB as bacterial is well taught.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pat-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ash dieback as fungus is less familiar.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pat-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ebola as a haemorrhagic fever is an Edexcel-specified fact, and the distractors map to cholera, TB and H. pylori, which sharper students can eliminate.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "pat-5",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part recall of H. pylori and its transmission is niche content.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-pcd-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Measles is the clear answer.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-pcd-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "TMV mosaic is well known and the option wording echoes the name, which makes it easy.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-pcd-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gonorrhoea is the only bacterial STI offered; HIV is a plausible distractor.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-pcd-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rose black spot as a fungus is commonly taught, though some students confuse pathogen types.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-pcd-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Malaria and protist is standard.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-pcd-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mosquito vector and nets are well known, but students are often imprecise about how transmission happens and give fewer than the full control measures.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g08-pcd-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs T helper cells or white blood cells, plus the AIDS link.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g08-pcd-8",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Symptoms and prevention are common knowledge.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "spr-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cholera and water is standard.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "spr-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Isolation and avoiding crowds is the best fit, but 'clean water' might tempt some.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

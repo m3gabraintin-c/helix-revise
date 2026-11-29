@@ -1,0 +1,539 @@
+{
+ "items": [
+  {
+   "id": "chem-5-3-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1bi"
+   ],
+   "basis": "Basic alkene reactivity concept in one sentence, with little demand beyond recall of the C=C bond."
+  },
+  {
+   "id": "chem-5-3-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3ei"
+   ],
+   "basis": "Needs oxidation product control by distillation versus reflux, a less-practised distinction."
+  },
+  {
+   "id": "chem-5-3-23",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy of an addition reaction is 100%, a conceptual point that is quickly reached."
+  },
+  {
+   "id": "chem-5-3-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Single atom economy calculation with given molar masses, written without options."
+  },
+  {
+   "id": "chem-5-3-25",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10a"
+   ],
+   "basis": "Bromine water test for an alkene is standard, though students must state the colour change."
+  },
+  {
+   "id": "chem34a2-rxn-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3b"
+   ],
+   "basis": "Recall of steam hydration conditions among plausible distractors; alkene hydration reagents are a known weak point."
+  },
+  {
+   "id": "chem34a2-rxn-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ai"
+   ],
+   "basis": "Recognising a substitution from its equation is a classification step with clear distractors."
+  },
+  {
+   "id": "chem34a2-rxn-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3ei"
+   ],
+   "basis": "Requires both the colour change and the excess-oxidant product for a primary alcohol."
+  },
+  {
+   "id": "chem34a2-rxn-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Ester formation by condensation with H2SO4 is recalled, with water as the by-product."
+  },
+  {
+   "id": "chem34a2-rxn-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence on free-radical substitution; first-product recall with plausible multi-substitution distractors."
+  },
+  {
+   "id": "chem34a2-rxn-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bi"
+   ],
+   "basis": "Three-mark equation, product name and conditions, each a standard ester fact."
+  },
+  {
+   "id": "chem34a2-rxn-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bi"
+   ],
+   "basis": "Three-mark amine equation, naming and reaction type, with the HCl by-product easy to miss."
+  },
+  {
+   "id": "chem34a2-rxn-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1bi"
+   ],
+   "basis": "Three-mark bromine water question combining observation, addition equation and an inert-alkane contrast."
+  },
+  {
+   "id": "chem-5-3-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1b"
+   ],
+   "basis": "Regiochemistry of HCl addition; answer key is contestable because 2-methylpropene also gives one product."
+  },
+  {
+   "id": "chem-5-4-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3b"
+   ],
+   "basis": "Two-step pathway from ethene to ethanoic acid needs both reagents right."
+  },
+  {
+   "id": "chem-5-4-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Working backwards from ester name to its acid and alcohol, with plausible isomeric distractors."
+  },
+  {
+   "id": "chem-5-4-3",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Naming an ester from its alcohol and acid, same skill and format as the cited MCQ."
+  },
+  {
+   "id": "chem-5-4-4",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Reverse of ester naming, same skill and format as the cited MCQ."
+  },
+  {
+   "id": "chem-5-4-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aii"
+   ],
+   "basis": "Molecular formula of a four-carbon ester, requiring careful carbon and hydrogen counting."
+  },
+  {
+   "id": "chem-5-4-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3f"
+   ],
+   "basis": "Two-step pathway through substitution then oxidation to a carboxylic acid, with distractors that stop early."
+  },
+  {
+   "id": "chem-5-4-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3b"
+   ],
+   "basis": "Two-step addition then amination pathway from ethene, with the amine step less familiar."
+  },
+  {
+   "id": "chem-5-4-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Boiling point explained by hydrogen bonding in an isomer pair, same skill and format as the cited MCQ."
+  },
+  {
+   "id": "chem-5-4-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Percentage yield with a mole-based theoretical mass calculation, two steps."
+  },
+  {
+   "id": "chem-5-4-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Overall yield of two steps, multiply not add; no verified yield evidence in the pack."
+  },
+  {
+   "id": "chem-5-4-11",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q8",
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Triglyceride reaction products, with methyl esters and glycerol as the non-obvious answer."
+  },
+  {
+   "id": "chem-5-4-12",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Esterification reagents are recalled, with the other options clearly wrong for ester formation."
+  },
+  {
+   "id": "chem-5-4-13",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q8",
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Hydrolysis products of an ester in dilute acid, same skill as cited MCQs."
+  },
+  {
+   "id": "chem-5-4-14",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6d"
+   ],
+   "basis": "Recognising the ester linkage among four group names is a simple functional-group identification."
+  },
+  {
+   "id": "chem-5-4-15",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "IUPAC naming of an ester from its structure, same skill and format as the cited MCQ."
+  },
+  {
+   "id": "chem-5-4-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3ei"
+   ],
+   "basis": "Secondary alcohol gives a ketone on oxidation, with the propanoic acid distractor catching students who forget the alcohol type."
+  },
+  {
+   "id": "chem-5-4-17",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy of an esterification calculation, same skill and format as the cited MCQ."
+  },
+  {
+   "id": "chem-5-4-18",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Working backwards from a named ester to its reactants, same skill as the cited MCQ."
+  },
+  {
+   "id": "chem-5-4-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3b"
+   ],
+   "basis": "Three-step pathway with reagents for one mark, a demanding multi-step outline."
+  },
+  {
+   "id": "chem-5-4-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bi"
+   ],
+   "basis": "Balanced equation for ester formation, with water as a product and an equilibrium arrow."
+  },
+  {
+   "id": "chem-5-4-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Three-stage calculation of ester mass from moles and percentage yield for one mark."
+  },
+  {
+   "id": "chem-5-4-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Naming an ester and giving its two hydrolysis products, a standard recall with a written answer."
+  },
+  {
+   "id": "chem-5-4-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3d"
+   ],
+   "basis": "Two-step pathway with reagents and conditions from chloroethane to ethanoic acid."
+  },
+  {
+   "id": "chem-5-4-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Naming a formate ester from methanoic acid and ethanol, requiring the methanoate root."
+  },
+  {
+   "id": "chem-5-4-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-step overall yield, multiply the fractions; no verified yield evidence in the pack."
+  },
+  {
+   "id": "chem34a2-syn-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3b"
+   ],
+   "basis": "Two-step ethene to ethanoic acid pathway, a multi-step recall with plausible reagent-order distractors."
+  },
+  {
+   "id": "chem34a2-syn-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy of an addition reaction is 100%, a conceptual point reached quickly."
+  },
+  {
+   "id": "chem34a2-syn-3",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Atom economy of ethanol from chloroethane, the same calculation as chem-5-3-24, MCQ format."
+  },
+  {
+   "id": "chem34a2-syn-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Overall yield of three steps by multiplication; no verified yield evidence in the pack."
+  },
+  {
+   "id": "chem34a2-syn-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Distinguishes yield from atom economy, a concept students often confuse."
+  },
+  {
+   "id": "chem34a2-syn-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Three-mark percentage yield calculation through moles and theoretical mass."
+  },
+  {
+   "id": "chem34a2-syn-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3d"
+   ],
+   "basis": "Three-step synthesis with reagents and conditions for three marks, a demanding outline."
+  },
+  {
+   "id": "chem34a2-syn-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Atom economy calculation plus one valid equilibrium yield improvement, across three marks."
+  },
+  {
+   "id": "chem-5-4-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Three-step mass calculation with a 65% yield, the same demand type as chem-5-4-21."
+  },
+  {
+   "id": "chem34a2-phys-1",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Highest boiling point from hydrogen-bonded ethanoic acid, a well-known comparison."
+  },
+  {
+   "id": "chem34a2-phys-2",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Boiling points rise with dispersion forces in alkanes, with the hydrogen-bonding distractor plausible."
+  },
+  {
+   "id": "chem34a2-phys-3",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Branching lowers surface contact and dispersion forces, a subtle shape argument."
+  },
+  {
+   "id": "chem34a2-phys-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Alcohol solubility from the hydrocarbon chain, with three clearly wrong distractors."
+  },
+  {
+   "id": "chem34a2-phys-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Two properties must both be correctly directed, viscosity and flash point with chain length."
+  },
+  {
+   "id": "chem34a2-phys-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Three-mark intermolecular force explanation comparing hydrogen bonding with dispersion forces."
+  },
+  {
+   "id": "chem34a2-phys-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Two-mark hydrogen-bonding explanation contrasting an acid with an ester isomer."
+  },
+  {
+   "id": "chem34a2-phys-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Three-mark comparison of N–H and O–H hydrogen bond strength, more demanding than the cited item."
+  },
+  {
+   "id": "chem-5-5-c1",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Ranking three similar-mass compounds by boiling point, the same skill as the cited ranking MCQ."
+  },
+  {
+   "id": "chem-6-1-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bi"
+   ],
+   "basis": "Identifying the molecular ion as the whole molecule losing one electron, a standard definition."
+  },
+  {
+   "id": "chem-6-1-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bii"
+   ],
+   "basis": "Base peak definition as the most abundant ion at 100%, with a clear correct option."
+  },
+  {
+   "id": "chem-6-1-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5ci",
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Chlorine's 3:1 isotope peaks at m/z 50 and 52, with the cited isotope items much lower."
+  }
+ ]
+}

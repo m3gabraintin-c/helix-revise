@@ -1,0 +1,99 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-003.json",
+ "disputes": [
+  {
+   "id": "bio12a1-bf-4",
+   "a": {
+    "id": "bio12a1-bf-4",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identical daughters from one replicated chromosome; no comparable verified item, distractors are recall-based."
+   },
+   "b": {
+    "id": "bio12a1-bf-4",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of replicated chromosome copy; meiosis and crossing-over distractors are easy to reject."
+   }
+  },
+  {
+   "id": "bio12a1-bf-6",
+   "a": {
+    "id": "bio12a1-bf-6",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q10c"
+    ],
+    "basis": "Three-mark sequenced process description; a 3-mark outline-steps question averaged 40%."
+   },
+   "b": {
+    "id": "bio12a1-bf-6",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q4a",
+     "biology-2020-e1-q5bii"
+    ],
+    "basis": "Three-mark describe-a-process answer needing ordered steps; analogous multi-mark describe items scored about 50-58%."
+   }
+  },
+  {
+   "id": "bio12a1-cc-6",
+   "a": {
+    "id": "bio12a1-cc-6",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q10c"
+    ],
+    "basis": "Three-mark description of a sequence of events; a 3-mark outline-steps item averaged 40%."
+   },
+   "b": {
+    "id": "bio12a1-cc-6",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q5bii"
+    ],
+    "basis": "Three-mark describe of two mitotic stages; analogous describe-events item scored 50%."
+   }
+  },
+  {
+   "id": "bio12a1-cc-14",
+   "a": {
+    "id": "bio12a1-cc-14",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of tubulin as spindle protein; no comparable verified item."
+   },
+   "b": {
+    "id": "bio12a1-cc-14",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Spindle protein identity; actin is a tempting distractor."
+   }
+  },
+  {
+   "id": "bio12a1-cc-16",
+   "a": {
+    "id": "bio12a1-cc-16",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of mitotic index formula; no comparable verified item."
+   },
+   "b": {
+    "id": "bio12a1-cc-16",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Mitotic index definition; several distractors are formula-like."
+   }
+  }
+ ]
+}

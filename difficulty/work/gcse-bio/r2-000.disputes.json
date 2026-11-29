@@ -1,0 +1,73 @@
+{
+ "batch": "difficulty/batches/gcse-bio/r2-000.json",
+ "disputes": [
+  {
+   "id": "gcse-bio-synapses-and-reflex-arcs-c1",
+   "a": {
+    "id": "gcse-bio-synapses-and-reflex-arcs-c1",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-way synapse explanation; the correct answer is correct for a reason students often leave out."
+   },
+   "b": {
+    "id": "gcse-bio-synapses-and-reflex-arcs-c1",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Explaining one-way synaptic transmission requires knowing where neurotransmitter and receptors sit."
+   }
+  },
+  {
+   "id": "gcse-bio-the-eye-and-its-defects-c1",
+   "a": {
+    "id": "gcse-bio-the-eye-and-its-defects-c1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Myopia focus and lens correction; the concave versus convex confusion is a known common error."
+   },
+   "b": {
+    "id": "gcse-bio-the-eye-and-its-defects-c1",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Myopia focus and lens type; two options differ only by lens type and are easy to confuse."
+   }
+  },
+  {
+   "id": "gcse-bio-non-communicable-diseases-c1",
+   "a": {
+    "id": "gcse-bio-non-communicable-diseases-c1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "BMI calculation (80 divided by 1.75 squared, about 26.1) plus a category; a two-step calculation with unit squaring."
+   },
+   "b": {
+    "id": "gcse-bio-non-communicable-diseases-c1",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "BMI calculation with squared height in metres, plus a category; a multi-step numeric item."
+   }
+  },
+  {
+   "id": "gcse-bio-hormones-and-endocrine-glands-c1",
+   "a": {
+    "id": "gcse-bio-hormones-and-endocrine-glands-c1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Pituitary master gland role via TSH and FSH; the insulin and adrenaline distractors are plausible."
+   },
+   "b": {
+    "id": "gcse-bio-hormones-and-endocrine-glands-c1",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Pituitary as the master gland releasing TSH and FSH; a standard named-hormone fact."
+   }
+  }
+ ]
+}

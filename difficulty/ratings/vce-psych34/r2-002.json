@@ -1,0 +1,1219 @@
+{
+ "batch": "difficulty/batches/vce-psych34/r2-002.json",
+ "items": [
+  {
+   "id": "psych34a2-eim-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Four-option type-to-example matching; same area, no close format match.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-eim-5",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14",
+    "psychology-2023-mc-q16"
+   ],
+   "basis": "Conceptual distinction of explicit vs implicit; plausible distractors in the options.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-eim-6",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-4a",
+    "psychology-2024-e2-1c"
+   ],
+   "basis": "Recall of two explicit types with examples; low-demand written recall.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-eim-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d",
+    "psychology-2024-e2-1a"
+   ],
+   "basis": "Scenario requiring procedural vs episodic identification with justification over 4 marks.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-eim-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1a"
+   ],
+   "basis": "Explaining separate memory systems through brain damage; abstract 3-mark reasoning.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-ei-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1a",
+    "psychology-2022-e2-1c",
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Identifying an implicit conditioned fear response among plausible explicit-memory distractors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-brm-1",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q16",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Basic hippocampus-consolidation recall; the hippocampus-vs-cortex trap lowers it slightly.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-brm-2",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q16"
+   ],
+   "basis": "Amygdala emotional role among plausible brain-region distractors.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-brm-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Inferring explicit vs procedural dependence on hippocampus from a patient scenario.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-brm-4",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Matching four brain regions to memory roles; straightforward recall.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-brm-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q16",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Scenario identifying amygdala for fear response; some students choose hippocampus.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-brm-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1a"
+   ],
+   "basis": "Describing two brain regions in 3 marks of recall-based written response.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-brm-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d",
+    "psychology-2024-e2-1a",
+    "psychology-2024-e2-1c"
+   ],
+   "basis": "Multi-part patient K scenario requiring consolidation and implicit memory reasoning over 4 marks.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-brm-8",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1a",
+    "psychology-2024-e2-1b"
+   ],
+   "basis": "Linking amygdala and hippocampus roles in one explanation; integrative 3-mark reasoning.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-br-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Mirror-drawing after hippocampal removal, requiring dissociation of explicit and procedural memory.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-ama-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q7"
+   ],
+   "basis": "Basic definition of autobiographical memory; low demand.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-ama-2",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16"
+   ],
+   "basis": "Definition of aphantasia among plausible distractors such as amnesia.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-ama-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16",
+    "psychology-2023-mc-q17"
+   ],
+   "basis": "Predicting autobiographical detail differences in aphantasia; requires applying research findings.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-ama-4",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16"
+   ],
+   "basis": "Identifying aphantasia from a described scenario; plausible distractors are other conditions.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-ama-5",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16"
+   ],
+   "basis": "Drawing a valid conclusion from aphantasia evidence; close match to the imagery-in-retrieval item.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-ama-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q7",
+    "psychology-2024-e2-1c"
+   ],
+   "basis": "Outline and name two explicit types in 3 marks; recall with some integration.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-ama-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16",
+    "psychology-2024-e2-1c"
+   ],
+   "basis": "Interpreting a two-group study to explain imagery's role; written inference over 3 marks.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-ama-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d",
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Naming a self-report limitation and a remedy; evaluative written response.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-am-c1",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16"
+   ],
+   "basis": "Best explanation for less vivid recall; plausible distractors about hippocampus and memory stores.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-alz-1",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic definition of Alzheimer's disease; low demand.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-alz-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising plaques and tangles among plausible distractors.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-alz-3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying the earliest symptom; recent-memory loss is the clear answer.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-alz-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining preserved piano skill in advanced Alzheimer's via region sparing; requires reasoning.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-alz-5",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Consequence of neocortical loss; the correct option is clear among simple distractors.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-alz-6",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two physical brain changes in 2 marks; recall-based written answer.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-alz-7",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining three observations in a patient scenario over 4 marks, with integration across memory systems.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-alz-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Implications for daily functioning and family in 3 marks; applied written reasoning.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-ad-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pairing plaques and tangles with their locations; swapped-location distractors are plausible.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-mne-1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "A sentence built from initial letters is an acrostic, but 'acronym' is a close distractor. The 2023 acronym-versus-loci item (64%) shows this distinction trips students.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-mne-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Identifying method of loci among plausible strategies.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-mne-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Splitting a number into groups is a familiar, recognisable example of chunking. The same-area mnemonic item (64%) sets the distractor difficulty.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-mne-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Explaining why mnemonics work; conceptual reasoning across four options.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-mne-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Identifying ROY G BIV as an acronym; close match to the acronym-vs-acrostic item.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-mne-6",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Two-mark definition plus example. The definition must cover encoding or retrieval support, which many students state loosely, so partial marks are common.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-mne-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19",
+    "psychology-2024-e2-1b",
+    "psychology-2024-e2-1d"
+   ],
+   "basis": "Describing a method of loci procedure and its mechanism over 4 marks; multi-step application.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-mne-8",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q18",
+    "psychology-2024-e2-1b"
+   ],
+   "basis": "Explaining chunking and STM capacity in 3 marks; requires linked reasoning.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-mn-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-5",
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Unfamiliar Songlines context; the correct option requires transferring the mnemonic concept.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-cms-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q25"
+   ],
+   "basis": "Basic definition of consciousness; the continuum item is harder, the definition is easy.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-cms-2",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q31",
+    "psychology-2023-mc-q27"
+   ],
+   "basis": "Direct identification of EEG as the brain-activity measure. Sleep key-knowledge items score 92%; the 2023 EEG item (53%) concerned sleep quantity, a harder skill, so it is only a partial match.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-cms-3",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q31"
+   ],
+   "basis": "The stem names the EOG and the answer is eye movement. Basic sleep-measure recall, close to the 92% sleep key-knowledge item.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-cms-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-5b",
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Recognising a subjective measure among physiological distractors.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-cms-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q33",
+    "psychology-2024-mc-q30"
+   ],
+   "basis": "Advantage of video monitoring; plausible distractors about EEG replacement.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-cms-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-5a",
+    "psychology-2022-e2-5b"
+   ],
+   "basis": "Defining NWC and ASC with an example in 3 marks; definitional but written.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-cms-7",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-6c"
+   ],
+   "basis": "Explaining EEG, EOG and EMG signatures of REM in 4 marks; close match to the EOG/EMG item.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     35,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-cms-8",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "The limitation half matches the 2023 questionnaire-limitation item (mean 1.5 of 2, about 75%). The extra advantage and sleep/dream context lower it slightly. The 2024 critical-evaluation item (0.7 of 2) is a harder skill, so it is not used.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-psych34-ms-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6c"
+   ],
+   "basis": "The correct option requires all three REM signatures (EEG, EOG, EMG) at once. The 2023 written item on EOG and EMG tracking of REM averaged 0.5 of 2, so this is a same-skill but different-format match.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-nrs-1",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q31",
+    "psychology-2024-mc-q29",
+    "psychology-2024-mc-q31"
+   ],
+   "basis": "Describing REM sleep; the correct option is clearly the feature set.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-nrs-2",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q29"
+   ],
+   "basis": "Delta waves as the stage 3 feature is a core fact, and the 'slow-wave' cue in the stem helps. The 2024 sleep key-knowledge item scored 87%. The 2021 entry cited by the other judge has no stem in the report, so it does not support a stage 3 claim.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-nrs-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "The stem names spindles and K-complexes, which are the stage 2 markers. Stage 1 and stage 3 are plausible distractors. The 2024 stage 2 item scored 54%, reflecting weaker stage 2 knowledge, though it tested data reading.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-nrs-4",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-mc-q24",
+    "psychology-2023-mc-q26"
+   ],
+   "basis": "Reading REM change across cycles; similar graph-based item scored 36 percent.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-nrs-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q31"
+   ],
+   "basis": "Vivid dream recall on waking from REM is a core fact. 'Unable to move or open their eyes' is a tempting distractor. The 2024 sleep key-knowledge item scored 92%, and the 2023 nap item (60%) is a weaker match.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych34a2-nrs-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5a",
+    "psychology-2022-e2-5c",
+    "psychology-2024-e2-7a"
+   ],
+   "basis": "Outlining NREM stage 1 characteristics in 2 marks; written recall with several features.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-nrs-7",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-7a"
+   ],
+   "basis": "Comparing REM and NREM 3 across three criteria in 4 marks; comparative written response.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych34a2-nrs-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5a",
+    "psychology-2024-e2-7a"
+   ],
+   "basis": "Explaining the cyclical structure with one cycle example in 3 marks.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-nr-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q24",
+    "psychology-2023-mc-q26",
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "Night-long REM and NREM 3 pattern with a near-reversed distractor; similar item scored 36 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

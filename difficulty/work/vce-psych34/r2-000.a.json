@@ -1,0 +1,582 @@
+{
+ "items": [
+  {
+   "id": "psych34a1-div-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q7",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Basic recall of the two divisions; nervous system MCQs run about 80-90% correct."
+  },
+  {
+   "id": "psych34a1-div-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q2",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Definition recall of somatic function; similar nervous system MCQs are high but distractors are plausible."
+  },
+  {
+   "id": "psych34a1-div-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q5",
+    "psychology-2022-mc-q2"
+   ],
+   "basis": "Scenario requires linking pupil, heart and digestion changes to the sympathetic division."
+  },
+  {
+   "id": "psych34a1-div-4",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-mc-q2"
+   ],
+   "basis": "Same parasympathetic-digestion skill; a known misconception (inhibiting digestion) drags the result down."
+  },
+  {
+   "id": "psych34a1-div-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4b",
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "Requires knowing afferent versus efferent roles in a spinal-nerve injury scenario."
+  },
+  {
+   "id": "psych34a1-div-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2024-e2-4b"
+   ],
+   "basis": "Short written distinction of CNS and PNS with examples; recall-level demand but written marks run low."
+  },
+  {
+   "id": "psych34a1-div-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7a",
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two-part explanation of sympathetic and parasympathetic roles applied to heart rate."
+  },
+  {
+   "id": "psych34a1-div-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7a"
+   ],
+   "basis": "Four marks needing two identifications with justification; justification is where marks are lost."
+  },
+  {
+   "id": "vce-psych34-dns-c1",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-mc-q2"
+   ],
+   "basis": "Negated sympathetic-effects MCQ; digestion versus sympathetic effect is a known confusion point."
+  },
+  {
+   "id": "psych34a1-con-1",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-mc-q1"
+   ],
+   "basis": "Blinking is a clear unconscious response; the same conscious-versus-unconscious skill is rated 40% but here the item is simpler."
+  },
+  {
+   "id": "psych34a1-con-2",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-mc-q1"
+   ],
+   "basis": "Spinal reflex processed without brain involvement; same skill, though the 2023 item scored 40%."
+  },
+  {
+   "id": "psych34a1-con-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2b",
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "Ordering four neural steps in a spinal reflex; the pathway is familiar but ordering errors are common."
+  },
+  {
+   "id": "psych34a1-con-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q1"
+   ],
+   "basis": "Adaptive advantage of speed is a direct inference from the reflex concept."
+  },
+  {
+   "id": "psych34a1-con-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q1"
+   ],
+   "basis": "Deliberate investigation is clearly conscious; the distractors are less plausible."
+  },
+  {
+   "id": "psych34a1-con-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-e2-2b"
+   ],
+   "basis": "Define a spinal reflex and explain lack of awareness, 3 marks; same skill as identifying a reflex, scored 60%."
+  },
+  {
+   "id": "psych34a1-con-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2b",
+    "psychology-2023-mc-q1"
+   ],
+   "basis": "Four-mark comparison of speed and brain role with examples; comparisons usually lose marks on one element."
+  },
+  {
+   "id": "psych34a1-con-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2b",
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "Four marks across identification, pathway and explanation of inability to stop the reflex."
+  },
+  {
+   "id": "vce-psych34-cu-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q1",
+    "psychology-2021-e2-2b"
+   ],
+   "basis": "Interneuron explanation of pre-pain withdrawal; the reflex skill is weaker than expected in the evidence."
+  },
+  {
+   "id": "psych34a1-ntm-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4a",
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Excitatory neurotransmitter effect is basic; the 80% naming item suggests strong recall."
+  },
+  {
+   "id": "psych34a1-ntm-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4a",
+    "psychology-2024-mc-q40"
+   ],
+   "basis": "Recall of GABA as the main CNS inhibitor; a straightforward factual MCQ."
+  },
+  {
+   "id": "psych34a1-ntm-3",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Neuromodulator characteristics; same skill, the 2023 item scored 45%."
+  },
+  {
+   "id": "psych34a1-ntm-4",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-mc-q5",
+    "psychology-2024-e2-4a"
+   ],
+   "basis": "Binding and crossing the gap is basic; the 2022 receptor-binding item scored 39% on a closer shape-based distractor."
+  },
+  {
+   "id": "psych34a1-ntm-5",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q40",
+    "psychology-2023-e2-7d"
+   ],
+   "basis": "Blocked GABA inference: the same GABA mechanism is tested at 48% and 72%; a one-step inference."
+  },
+  {
+   "id": "psych34a1-ntm-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4a",
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Three-mark contrast with one example each; the excitatory example is easy but the contrast is often underdeveloped."
+  },
+  {
+   "id": "psych34a1-ntm-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q5",
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "Four-mark sequential outline of synaptic transmission; multi-step recall with common omissions."
+  },
+  {
+   "id": "psych34a1-ntm-8",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Explain neuromodulator effect versus glutamate, 3 marks; same skill, scored 45% for two characteristics."
+  },
+  {
+   "id": "vce-psych34-nt-c1",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q40",
+    "psychology-2023-e2-7d"
+   ],
+   "basis": "GABA receptor block leads to excitation; the benzodiazepine distractor is plausible."
+  },
+  {
+   "id": "psych34a1-ltp-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q16",
+    "psychology-2024-e2-9"
+   ],
+   "basis": "Definition of synaptic plasticity; a learning key-knowledge MCQ scored 81%."
+  },
+  {
+   "id": "psych34a1-ltp-2",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-1d"
+   ],
+   "basis": "LTP definition; same LTP strengthening skill, but the linked written item scored only 40%."
+  },
+  {
+   "id": "psych34a1-ltp-3",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-3b"
+   ],
+   "basis": "Glutamate's role in LTP; the same skill scored 57% on a 4-mark item, the MCQ is easier."
+  },
+  {
+   "id": "psych34a1-ltp-4",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "LTD as a weakening of synapses; same concept, the 3-mark definition scored 47%, MCQ is more accessible."
+  },
+  {
+   "id": "psych34a1-ltp-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1d",
+    "psychology-2020-e2-3b"
+   ],
+   "basis": "Spaced repetition linked to LTP is an application; the linked written item scored 40%."
+  },
+  {
+   "id": "psych34a1-ltp-6",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Define LTP and state relevance to learning, 3 marks; same define-plus-link format scored 47%."
+  },
+  {
+   "id": "psych34a1-ltp-7",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-3b"
+   ],
+   "basis": "Explain glutamate's contribution to LTP, 3 marks; same skill scored 57% on a 4-mark item."
+  },
+  {
+   "id": "psych34a1-ltp-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a",
+    "psychology-2024-e2-1d"
+   ],
+   "basis": "Four-mark contrast of LTP and LTD plus network importance; contrast questions score low."
+  },
+  {
+   "id": "vce-psych34-sp-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1d",
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Application of LTP and LTD across practice and cessation; the stopping phase is a common trap."
+  },
+  {
+   "id": "psych34a1-gas-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q8",
+    "psychology-2023-mc-q10"
+   ],
+   "basis": "Basic definition of stress; stress key-knowledge MCQs score 87-94%."
+  },
+  {
+   "id": "psych34a1-gas-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q4",
+    "psychology-2024-mc-q14"
+   ],
+   "basis": "Eustress as positive stress is a definitional MCQ; stress MCQs score high."
+  },
+  {
+   "id": "psych34a1-gas-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q5"
+   ],
+   "basis": "Adrenaline from the adrenal medulla; the fight-flight-freeze MCQs score 69-71%."
+  },
+  {
+   "id": "psych34a1-gas-4",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q6",
+    "psychology-2023-mc-q3"
+   ],
+   "basis": "Exhaustion stage identification; burnout item scored 65%, terminology-mixing item 38%."
+  },
+  {
+   "id": "psych34a1-gas-5",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q5",
+    "psychology-2024-mc-q6"
+   ],
+   "basis": "Resistance stage with sustained cortisol; a GAS item scored 69% and the burnout item 65%."
+  },
+  {
+   "id": "psych34a1-gas-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-e2-1aii",
+    "psychology-2021-e2-1ai"
+   ],
+   "basis": "Describe the alarm stage with two phases, 3 marks; the GAS stage naming scored 70% and resistance sketch 40%."
+  },
+  {
+   "id": "psych34a1-gas-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q6",
+    "psychology-2023-e2-2a"
+   ],
+   "basis": "Compare cortisol and adrenaline, 3 marks; the cortisol-adrenaline confusion item scored 65% and cortisol effects 60% on a 1-mark item."
+  },
+  {
+   "id": "psych34a1-gas-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-e2-1c",
+    "psychology-2021-e2-1b"
+   ],
+   "basis": "Apply GAS to a multi-factor scenario with four marks; the exhaustion and resistance application items scored 57% and 47%."
+  },
+  {
+   "id": "vce-psych34-gas-c1",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q6"
+   ],
+   "basis": "Resistance-stage cortisol suppressing immunity; the burnout cortisol item scored 65%."
+  },
+  {
+   "id": "psych34a1-tmc-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q3"
+   ],
+   "basis": "Attribution of the transactional model; a names recall item where confusion with Selye is the risk."
+  },
+  {
+   "id": "psych34a1-tmc-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7b"
+   ],
+   "basis": "Transactional view of stress; the model-evaluation item scored only 25%, so the concept is shaky."
+  },
+  {
+   "id": "psych34a1-tmc-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-e2-3d"
+   ],
+   "basis": "Primary appraisal applied to a scenario, same skill scored 56% on a 5-mark item."
+  },
+  {
+   "id": "psych34a1-tmc-4",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-5bii"
+   ],
+   "basis": "Secondary appraisal question scored 80%; the definition is a direct recall."
+  },
+  {
+   "id": "psych34a1-tmc-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5bi",
+    "psychology-2024-e2-5bii",
+    "psychology-2022-e2-3d"
+   ],
+   "basis": "Two students' contrasting appraisals; applying appraisal concepts to a pair is a moderate step up."
+  },
+  {
+   "id": "psych34a1-tmc-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-e2-3d",
+    "psychology-2024-e2-5bi"
+   ],
+   "basis": "Distinguish primary and secondary appraisal, 3 marks; the appraisal application items scored 56% and 90%."
+  },
+  {
+   "id": "psych34a1-tmc-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-e2-3d",
+    "psychology-2024-e2-5bii"
+   ],
+   "basis": "Apply primary and secondary appraisal to Hannah, 4 marks; same skill scored 56% on a 5-mark item."
+  },
+  {
+   "id": "psych34a1-tmc-8",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-7b"
+   ],
+   "basis": "Strength and limitation of the transactional model, 3 marks; the evaluation item scored 25%."
+  },
+  {
+   "id": "vce-psych34-tm-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5bi",
+    "psychology-2022-e2-3d"
+   ],
+   "basis": "Two appraisals in one scenario; the primary-stressful and secondary-resource answer is recognisable."
+  },
+  {
+   "id": "psych34a1-gba-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Bidirectional gut-brain communication definition; the gut-brain item scored 42% but this is a basic definition."
+  },
+  {
+   "id": "psych34a1-gba-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Definition of the enteric nervous system; closely related gut-brain item scored 42%."
+  },
+  {
+   "id": "psych34a1-gba-3",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Vagus nerve as two-way signalling; same skill scored 42% on a 4-mark item."
+  },
+  {
+   "id": "psych34a1-gba-4",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-2b",
+    "psychology-2023-e2-9"
+   ],
+   "basis": "Microbiota influencing neurotransmitter production; the microbiota item scored 40% and the extended gut study 53%."
+  },
+  {
+   "id": "psych34a1-gba-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a",
+    "psychology-2023-e2-9"
+   ],
+   "basis": "Stress causing digestive discomfort applies the gut-brain axis to a scenario."
+  },
+  {
+   "id": "psych34a1-gba-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a",
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Explain bidirectional communication in 2 marks; the gut-brain items score 40-42%."
+  }
+ ]
+}

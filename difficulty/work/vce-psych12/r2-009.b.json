@@ -1,0 +1,471 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-hc-31",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5b"
+   ],
+   "basis": "One-mark definition of a single term; the closest pack item is a one-mark term-naming task near half correct."
+  },
+  {
+   "id": "psych12a2-hc-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-4c",
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Four-mark definition plus description applied to judgement; pack definitions and four-mark descriptions run around 40-60%."
+  },
+  {
+   "id": "psych12a2-hc-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two-mark explain-with-example; a comparable two-mark explain item is about 65%, discounted for the less familiar term."
+  },
+  {
+   "id": "psych12a2-hc-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2023-e2-4c"
+   ],
+   "basis": "Four-mark contrast of two heuristics with two new examples; distinguish items are easy but multi-part four-mark descriptions are harder."
+  },
+  {
+   "id": "vce-psych12-hb-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Scenario MCQ applying one bias term to a media-driven judgement; 4-option scenario items sit around two-thirds correct."
+  },
+  {
+   "id": "psych12a2-ob-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a basic definition; the most common distractor is compliance-style wording."
+  },
+  {
+   "id": "psych12a2-ob-2",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a specific Milgram figure; students often confuse it with other percentages."
+  },
+  {
+   "id": "psych12a2-ob-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of which variation reduced obedience; the answer is a single well-known change among plausible distractors."
+  },
+  {
+   "id": "psych12a2-ob-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the most-cited ethical concern in Milgram's study; psychological harm is a standard point."
+  },
+  {
+   "id": "psych12a2-ob-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a situational factor that raises obedience; legitimacy-style answers are standard but two options are plausible."
+  },
+  {
+   "id": "psych12a2-ob-9",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the learner's role as a confederate; widely taught."
+  },
+  {
+   "id": "psych12a2-ob-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of how teacher roles were allocated; the rigged draw is a specific detail that is often confused with volunteer assignment."
+  },
+  {
+   "id": "psych12a2-ob-11",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Numeric count of the switches (15 to 450 in 15-volt steps); students must work it out and may miscount."
+  },
+  {
+   "id": "psych12a2-ob-12",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the baseline sample; the answer is a specific description among similar options."
+  },
+  {
+   "id": "psych12a2-ob-13",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Hofling hospital finding; a specific result with a plausible contrasting distractor."
+  },
+  {
+   "id": "psych12a2-ob-14",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the agentic state description; the term is abstract, so the correct description is not guaranteed."
+  },
+  {
+   "id": "psych12a2-ob-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scenario identifying conformity to peers on a quiz; the everyday example is familiar."
+  },
+  {
+   "id": "psych12a2-ob-16",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the female-participant result; the finding is a specific detail among similar results."
+  },
+  {
+   "id": "psych12a2-ob-17",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Australian ethics approval body; a specific institutional name with similar options."
+  },
+  {
+   "id": "psych12a2-ob-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scenario applying the effect of a responsibility assurance on obedience; requires transferring the concept."
+  },
+  {
+   "id": "psych12a2-ob-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the stress signs reported by teachers; the observable signs are described in standard texts."
+  },
+  {
+   "id": "psych12a2-ob-20",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of how obedience was measured in the baseline study; the maximum shock level is the standard measure."
+  },
+  {
+   "id": "psych12a2-ob-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the individual-difference explanation proposed by Adorno and colleagues; the authoritarian personality idea is specific."
+  },
+  {
+   "id": "psych12a2-ob-22",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a strength of Milgram's procedure; standardisation and replicability are common points."
+  },
+  {
+   "id": "vce-psych12-ob-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Variation-based MCQ on what drove a large drop in obedience; requires remembering the specific condition."
+  },
+  {
+   "id": "psych12a2-ob-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1a"
+   ],
+   "basis": "Two-mark outline of factors from a study; a comparable three-mark outline item is about 53%."
+  },
+  {
+   "id": "psych12a2-ob-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b",
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Three-mark scenario application with two reasons; comparable three-mark scenario items run around 40-50%."
+  },
+  {
+   "id": "psych12a2-ob-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4e"
+   ],
+   "basis": "Three-mark ethics item needing a breach and a modern fix; a related two-mark explain-how-it-helps item is about 25%, so this sits somewhat higher."
+  },
+  {
+   "id": "psych12a2-ob-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two-mark explanation of why people kept going; a comparable two-mark explain item is about 65%, reduced for the conceptual demand."
+  },
+  {
+   "id": "psych12a2-ob-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2023-e2-4c"
+   ],
+   "basis": "Three-mark difference with one example each; distinguish items are easy but multi-part examples lower the expected mark."
+  },
+  {
+   "id": "psych12a2-ob-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b",
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Four-mark evaluation of strengths and limitations; comparable evaluate items run around 25-50%."
+  },
+  {
+   "id": "psych12a2-ob-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two-mark explanation of the purpose of a standard procedure; explain items sit near half to two-thirds."
+  },
+  {
+   "id": "psych12a2-ob-27",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-4c",
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Three-mark explanation of a replication stopped at a specific point; the stopping point and result must both be recalled."
+  },
+  {
+   "id": "psych12a2-ob-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5b"
+   ],
+   "basis": "One-mark definition of a term; the comparable one-mark term-naming item is about half."
+  },
+  {
+   "id": "psych12a2-ob-29",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Two-mark explanation of how a gradual change affects a response; a comparable three-mark explanation item is about 57%, reduced for the shorter answer."
+  },
+  {
+   "id": "psych12a2-ob-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3b"
+   ],
+   "basis": "Two-mark advantage and limitation of a method; a comparable reason-and-limitation item is about 45%."
+  },
+  {
+   "id": "psych12a2-ob-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-4c"
+   ],
+   "basis": "Three-mark explanation of situation versus personality; multi-part explanations with terminology typically sit around 40-60%."
+  },
+  {
+   "id": "psych12a2-cg-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a basic definition; the correct term is distinct from the close distractors."
+  },
+  {
+   "id": "psych12a2-cg-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Asch condition that produced conforming errors; the majority-wrong condition is central to the study."
+  },
+  {
+   "id": "psych12a2-cg-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scenario identifying conformity with private disagreement; some students may choose compliance."
+  },
+  {
+   "id": "psych12a2-cg-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Application of which condition reduces conformity; needs transfer from the Asch procedure."
+  },
+  {
+   "id": "psych12a2-cg-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the definition of social loafing; the effort-reduction idea is standard."
+  },
+  {
+   "id": "psych12a2-cg-9",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Application of the Sherif convergence result to informational influence; requires linking the result to a concept."
+  },
+  {
+   "id": "psych12a2-cg-10",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the cross-cultural finding on conformity rates; the direction of the cultural difference is a specific detail."
+  },
+  {
+   "id": "psych12a2-cg-11",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Latané result on group size and individual effort; the direction of the effect is the key point."
+  },
+  {
+   "id": "psych12a2-cg-12",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the definition of group polarisation; the shift to more extreme views is a standard point."
+  },
+  {
+   "id": "psych12a2-cg-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a groupthink symptom as described by Janis; the illusion of unanimity is one option among similar terms."
+  },
+  {
+   "id": "psych12a2-cg-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of conditions that favour deindividuation; anonymity and reduced self-awareness are the key features."
+  },
+  {
+   "id": "psych12a2-cg-15",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Application of an Asch variation; private responses reduce conformity, a result students can reason from."
+  },
+  {
+   "id": "psych12a2-cg-16",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of Moscovici's minority-influence conditions; the consistency condition is specific and easily confused."
+  },
+  {
+   "id": "psych12a2-cg-17",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the number of critical trials in Asch's design; a specific numeric detail."
+  },
+  {
+   "id": "psych12a2-cg-18",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step percentage calculation (4 of 12, one-third); the arithmetic is simple."
+  },
+  {
+   "id": "psych12a2-cg-19",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scenario identifying pluralistic ignorance; requires applying a less-familiar concept to a bystander case."
+  },
+  {
+   "id": "psych12a2-cg-20",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of why some Asch participants conformed in interviews; the self-doubt explanation is a specific finding."
+  },
+  {
+   "id": "psych12a2-cg-21",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a condition that reduces social loafing; identifiable individual contribution is a standard answer."
+  },
+  {
+   "id": "psych12a2-cg-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scenario identifying compliance (public behaviour without private agreement); compliance and conformity are close terms."
+  },
+  {
+   "id": "psych12a2-cg-23",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the second need in Deutsch and Gerard's model; normative social approval is the standard term."
+  },
+  {
+   "id": "psych12a2-cg-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3b"
+   ],
+   "basis": "Two-mark list of factors; a comparable two-mark give-and-limit item is about 45%."
+  },
+  {
+   "id": "psych12a2-cg-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Three-mark identification and two strategies in a group-work scenario; a comparable three-mark scenario item is about 50%."
+  },
+  {
+   "id": "psych12a2-cg-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2023-e2-4c"
+   ],
+   "basis": "Three-mark distinction with an example for each; distinguish items are easy but example-based multi-part answers are harder."
+  }
+ ]
+}

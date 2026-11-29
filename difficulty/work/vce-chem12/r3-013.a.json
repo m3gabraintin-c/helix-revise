@@ -1,0 +1,560 @@
+{
+ "items": [
+  {
+   "id": "chem12a3-cd-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Single-step ug/L to ppb equivalence; only same-area evidence is a 37% dilution calibration item."
+  },
+  {
+   "id": "chem12a3-cd-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Two-step mass to moles then divide by volume, with a mL-to-L trap; mass-to-mole evidence scored 70-77%."
+  },
+  {
+   "id": "chem12a3-cd-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "One-step dilution by volume ratio; the inverted-ratio distractor catches some students."
+  },
+  {
+   "id": "chem12a3-cd-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Ion concentration needs the formula ratio (two Cl- per CaCl2); a ratio-counting MCQ scored 30%."
+  },
+  {
+   "id": "chem12a3-cd-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Two-step dilution: final volume then subtract stock volume; the 80 mL distractor catches the common slip."
+  },
+  {
+   "id": "chem12a3-cd-14",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the volumetric flask for an accurately known final volume; no close pack match."
+  },
+  {
+   "id": "chem12a3-cd-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Two-step n = cV then m = nM; unit-slip distractors such as 26.5 g and 10.6 g are plausible."
+  },
+  {
+   "id": "chem12a3-cd-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Percentage v/v is a one-step ratio; a percentage-composition calculation scored 27% in Units 3 and 4."
+  },
+  {
+   "id": "chem12a3-cd-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Dilution factor is a single division; the inverse distractor 0.0400 is the main trap."
+  },
+  {
+   "id": "chem12a3-cd-18",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "ppm to mass across 5.0 L needs mg per L with a unit conversion; the 10 g distractor catches slips."
+  },
+  {
+   "id": "chem12a3-cd-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Single multiplication of molarity by molar mass; 10x and 1000x distractors catch unit slips."
+  },
+  {
+   "id": "chem12a3-cd-20",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual: moles of solute are conserved on dilution; the concentration distractor is the common misconception."
+  },
+  {
+   "id": "chem12a3-cd-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Mixing two solutions needs total moles over total volume; the sum-of-concentrations distractor is common."
+  },
+  {
+   "id": "chem12a3-cd-22",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mass concentration to molar concentration needs division by molar mass and a 1000x unit step."
+  },
+  {
+   "id": "chem12a3-cd-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Standard C1V1 = C2V2 rearrangement; moderate arithmetic with the 250 mL distractor as the trap."
+  },
+  {
+   "id": "chem12a3-cd-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Two-step n = cV then m = nM over 2 marks; close analogues scored 60 and 75 percent."
+  },
+  {
+   "id": "chem12a3-cd-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "mol/L to mg/L to ppm needs molar mass and unit scaling over 2 marks; a similar concentration item scored 27%."
+  },
+  {
+   "id": "chem12a3-cd-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Dissociation equation with ion charges plus two ion concentrations; the ratio step is the main risk."
+  },
+  {
+   "id": "chem12a3-cd-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Moles from c and V, then diluted concentration over the additive total volume across 3 marks."
+  },
+  {
+   "id": "chem12a3-cd-28",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining the volumetric flask and two-stage make-up needs two accurate ideas; no close pack match."
+  },
+  {
+   "id": "chem12a3-cd-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18",
+    "chem-2022-wr-Q8c"
+   ],
+   "basis": "ppm dilution with C1V1 = C2V2 plus pipette and make-up technique; the technique part has weaker match."
+  },
+  {
+   "id": "chem12a3-cd-30",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Dilution followed by an ion ratio; omitting the x2 for Cl- is a common loss across 3 marks."
+  },
+  {
+   "id": "chem12a3-cd-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Ppm from mg per litre with 1.5 L treated as 1.5 kg; the 4.5 ppm distractor reflects a wrong multiplication."
+  },
+  {
+   "id": "vce-chem12-cd-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Two unrelated calculations sharing one mark: dilution to 0.100 M and mg/L to ppm."
+  },
+  {
+   "id": "chem12a3-sl-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mass to moles, 1:1 ratio, then mass; the 11 g and 44 g distractors catch ratio slips."
+  },
+  {
+   "id": "chem12a3-sl-2",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Limiting reactant from mass-to-mole conversion and ratio; the mass-based intuition distractor is common."
+  },
+  {
+   "id": "chem12a3-sl-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Limiting reactant then H2 amount with a 2:1 HCl to Zn ratio; the 0.0500 mol distractor is a trap."
+  },
+  {
+   "id": "chem12a3-sl-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Percentage yield is one division; only the inverted 133 percent distractor is a real trap."
+  },
+  {
+   "id": "chem12a3-sl-5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Mole ratio 3:2 applied to a given Fe amount; the inverted-ratio distractor 0.40 mol is a common error."
+  },
+  {
+   "id": "chem12a3-sl-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Four marks: limiting reactant, precipitate mass and excess ion, with several chained conversions."
+  },
+  {
+   "id": "chem12a3-sl-7",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Four marks: limiting reactant then CO2 mass via a 1:2 ratio; several chained steps."
+  },
+  {
+   "id": "chem12a3-sl-8",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two valid reasons for a lower actual yield from common lab knowledge; any-two marking helps."
+  },
+  {
+   "id": "chem12a3-sl-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Mole ratio 3:2 from H2 to NH3; the 2.25 and 4.5 mol distractors reflect inverted or missing ratios."
+  },
+  {
+   "id": "chem12a3-sl-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Mass to moles for Mg, 1:2 ratio to MgO, then molar mass; the halving distractor 4.03 g is common."
+  },
+  {
+   "id": "chem12a3-sl-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2c",
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Mole ratio 2:1 and molar volume at SLC; the non-ratio 4.96 L distractor is plausible."
+  },
+  {
+   "id": "chem12a3-sl-12",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual definition of limiting reactant; the smaller-coefficient distractor is a known misconception."
+  },
+  {
+   "id": "chem12a3-sl-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Percentage of a theoretical yield is one multiplication; the inverted 29.8 g distractor is the main trap."
+  },
+  {
+   "id": "chem12a3-sl-14",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Limiting reactant among Al and Cl2 with a 2:3 ratio, then product amount; the 0.30 mol distractor uses a given amount."
+  },
+  {
+   "id": "chem12a3-sl-15",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Identify limiting O2 then the excess Mg remaining; two steps with a 2:1 ratio."
+  },
+  {
+   "id": "chem12a3-sl-16",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24",
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Titration with a 1:2 acid to base ratio then volume from n and c; the no-ratio 16.0 mL distractor is common."
+  },
+  {
+   "id": "chem12a3-sl-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Moles at 1:1 then mass via molar mass; the halving distractor 2.33 g is the main trap."
+  },
+  {
+   "id": "chem12a3-sl-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q17",
+    "chem-2018-wr-Q2c"
+   ],
+   "basis": "Gas volume ratio at constant T and P from the balanced equation; the 5:1 ratio is the trap."
+  },
+  {
+   "id": "chem12a3-sl-19",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Conceptual: a yield above 100 percent points to retained water or impurities; distractors are partly plausible."
+  },
+  {
+   "id": "chem12a3-sl-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Recalling that coefficients give mole ratios; the mass and volume distractors are common misconceptions."
+  },
+  {
+   "id": "chem12a3-sl-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q17",
+    "chem-2018-wr-Q2c"
+   ],
+   "basis": "Mass to moles at 1:1 then molar volume at SLC; the 2.48 L distractor reflects a doubling slip."
+  },
+  {
+   "id": "chem12a3-sl-22",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining that the limiting reactant stops product formation; short conceptual answer with no close pack match."
+  },
+  {
+   "id": "chem12a3-sl-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Mass to moles, a 4:2 ratio, then molar mass over 3 marks; a manageable chain."
+  },
+  {
+   "id": "chem12a3-sl-24",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Four marks: limiting reactant with a 6:2 ratio, then H2 volume at SLC; several chained steps."
+  },
+  {
+   "id": "chem12a3-sl-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii",
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "1:1 stoichiometry then percentage yield over 3 marks; the theoretical mass step is the main hurdle."
+  },
+  {
+   "id": "chem12a3-sl-26",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining why mass alone does not decide the limiting reactant; conceptual with no close pack match."
+  },
+  {
+   "id": "chem12a3-sl-27",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2018-wr-Q2c"
+   ],
+   "basis": "Mass to moles, a 3:1 O2 ratio, then molar volume over 3 chained steps."
+  },
+  {
+   "id": "chem12a3-sl-28",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Four marks: limiting ion with a 1:2 ratio, precipitate mass, and remaining ion over combined volume."
+  },
+  {
+   "id": "chem12a3-sl-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii",
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Backward calculation from percentage yield to theoretical mass; reversing the yield step is the main error."
+  },
+  {
+   "id": "chem12a3-sl-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Two reactants: limiting Na from a 2:1 ratio, then NaCl mass; the excess-Cl2 check is a common slip."
+  },
+  {
+   "id": "chem12a3-sl-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii",
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Equation with states, theoretical mass and percentage yield over 3 chained steps."
+  },
+  {
+   "id": "vce-chem12-sl-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Identify limiting O2 from a mole comparison, then water mass; one mark but two linked steps."
+  },
+  {
+   "id": "chem12a3-gl-1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Volume from n times molar volume at SLC; the 5.60 L distractor is the STP (22.4 L) trap."
+  },
+  {
+   "id": "chem12a3-gl-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii"
+   ],
+   "basis": "Boyle's law inverse proportion gives 400 kPa; the other options reflect direct-proportion or ratio slips."
+  },
+  {
+   "id": "chem12a3-gl-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q17",
+    "chem-2018-wr-Q8bii"
+   ],
+   "basis": "Ideal gas law needing kPa to Pa and L to m3 conversions; the unit trap is the main barrier."
+  },
+  {
+   "id": "chem12a3-gl-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Charles' law with kelvin conversion; the 2350 mL distractor from using Celsius is common."
+  }
+ ]
+}

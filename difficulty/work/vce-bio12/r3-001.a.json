@@ -1,0 +1,477 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-pe-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1bii"
+   ],
+   "basis": "Two-point explanation linking replication and mutation or plasmid transfer; written cell-structure items average about 55%."
+  },
+  {
+   "id": "bio12a1-pe-32",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Three-step chain (resistance gene, plasmid transfer, selection); the three-mark vesicle item averages 53%."
+  },
+  {
+   "id": "vce-bio12-pe-c1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguishing a prokaryote by DNA location; the cellulose and membrane distractors are easy to eliminate."
+  },
+  {
+   "id": "bio12a1-or-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that mitochondria produce most ATP; no close evidence."
+  },
+  {
+   "id": "bio12a1-or-2",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Organelle roles in secretion; the answer follows directly from the protein-secretion context."
+  },
+  {
+   "id": "bio12a1-or-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Secretory pathway sequence with several plausible orderings; the exocytosis organelle-role item averages 74%."
+  },
+  {
+   "id": "bio12a1-or-4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lysosome disruption leading to self-digestion is a direct consequence; distractors are clearly off-topic."
+  },
+  {
+   "id": "bio12a1-or-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Matching organelle to function; organelle items average about 71%, but the distractors are clearly wrong."
+  },
+  {
+   "id": "bio12a1-or-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q16",
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Three-part chloroplast structure and function; organelle-function written items average about 55%."
+  },
+  {
+   "id": "bio12a1-or-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3a"
+   ],
+   "basis": "Energy demand linked to ATP from mitochondria; the respiration-based explanation item averages 45%, but this reasoning is more direct."
+  },
+  {
+   "id": "bio12a1-or-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2b"
+   ],
+   "basis": "Nucleus control via DNA, mRNA and protein synthesis; comparable to the mRNA and tRNA roles item (45%)."
+  },
+  {
+   "id": "bio12a1-or-9",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Turgor from the vacuole is a common misconception trap; the cell wall distractor is plausible."
+  },
+  {
+   "id": "bio12a1-or-10",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plant-only cell wall; recall of a basic difference."
+  },
+  {
+   "id": "bio12a1-or-11",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Centriole role in spindle organisation; recall with distinct distractors."
+  },
+  {
+   "id": "bio12a1-or-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Golgi versus rough ER function contrast; the organelle-role item averages 74%."
+  },
+  {
+   "id": "bio12a1-or-13",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cytoskeleton role recall; distractors are clearly wrong."
+  },
+  {
+   "id": "bio12a1-or-14",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Identifying rough ER by its ribosomes; organelle identification items average around 71%."
+  },
+  {
+   "id": "bio12a1-or-15",
+   "p": 87,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lysosome as the digestive-enzyme organelle in phagocytosis; a direct recall item."
+  },
+  {
+   "id": "bio12a1-or-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q16"
+   ],
+   "basis": "Cristae increasing surface area for the ETC and ATP synthase; the respiration item averages 46%, this one is more direct recall."
+  },
+  {
+   "id": "bio12a1-or-17",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q16"
+   ],
+   "basis": "Chloroplast region location; the light-dependent site item averages 82%."
+  },
+  {
+   "id": "bio12a1-or-18",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Histone-bound DNA is basic recall with clearly wrong distractors."
+  },
+  {
+   "id": "bio12a1-or-19",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3c"
+   ],
+   "basis": "Shared features of mitochondria and chloroplasts; the chloroplast-origin item averages 65%."
+  },
+  {
+   "id": "bio12a1-or-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Golgi as the source of lysosomes; Golgi and ER are easily confused; organelle-origin items average 71%."
+  },
+  {
+   "id": "bio12a1-or-21",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2b"
+   ],
+   "basis": "One-mark ribosome function; the tRNA and mRNA item averages 45% over two marks, but this is more basic."
+  },
+  {
+   "id": "bio12a1-or-22",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nucleolar role in ribosomal subunit production; less commonly taught recall with no close evidence."
+  },
+  {
+   "id": "bio12a1-or-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b"
+   ],
+   "basis": "Two-point advantage of red blood cell structure; the red blood cell metabolism item averages 33%."
+  },
+  {
+   "id": "bio12a1-or-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Cell wall resisting turgor in two marks; the organelle function item averages 55%."
+  },
+  {
+   "id": "bio12a1-or-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Three-part lysosome description; the vesicle-based three-mark item averages 53%."
+  },
+  {
+   "id": "bio12a1-or-26",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Naming three mitochondrial parts is straightforward recall; the organelle function item averages 55%."
+  },
+  {
+   "id": "bio12a1-or-27",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "Four-step causal chain from nuclear pore block to protein loss; the four-mark RNA processing item averages 48%."
+  },
+  {
+   "id": "bio12a1-or-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3c"
+   ],
+   "basis": "Four-mark comparison needing both contrasts; the two-mark chloroplast item averages 65%."
+  },
+  {
+   "id": "bio12a1-or-29",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Evaluating the nucleus claim with a prokaryote example; a common Year 11 idea with no close evidence."
+  },
+  {
+   "id": "vce-bio12-or-c1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Secretory cell identified from organelle abundance; the organelle-role item averages 74%."
+  },
+  {
+   "id": "bio12a1-pm-1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mosaic meaning in the fluid mosaic model; a basic definition with a plausible fluidity distractor."
+  },
+  {
+   "id": "bio12a1-pm-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Amphipathic phospholipids forming a bilayer; a standard recall item."
+  },
+  {
+   "id": "bio12a1-pm-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cholesterol buffering fluidity is less familiar than the bilayer basics."
+  },
+  {
+   "id": "bio12a1-pm-4",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q22"
+   ],
+   "basis": "Glycoprotein self-recognition; the self/non-self immune item averages 90%."
+  },
+  {
+   "id": "bio12a1-pm-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unsaturated tails and fluidity at low temperature; the 'pack more tightly' distractor is a plausible trap."
+  },
+  {
+   "id": "bio12a1-pm-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Three-part membrane model description needs several components; the organelle item averages 55%."
+  },
+  {
+   "id": "bio12a1-pm-7",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Small non-polar molecule crossing by diffusion versus ions needing proteins; the same-type item averages 35%."
+  },
+  {
+   "id": "bio12a1-pm-8",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two membrane-protein functions; a state-two recall item with several accepted answers."
+  },
+  {
+   "id": "bio12a1-pm-9",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hydrophobic residues in the membrane-spanning region; a conceptual extension of the bilayer model."
+  },
+  {
+   "id": "bio12a1-pm-10",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glycolipid head group difference; the phosphate distractor is a near match."
+  },
+  {
+   "id": "bio12a1-pm-11",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Phospholipid flip-flop requires reasoning about the hydrophobic core."
+  },
+  {
+   "id": "bio12a1-pm-12",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fluorescent marker spread shows lateral movement; the answer is visible in the stem."
+  },
+  {
+   "id": "bio12a1-pm-13",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hydrophilic channel lining for Na+; a conceptual extension with a plausible hydrophobic distractor."
+  },
+  {
+   "id": "bio12a1-pm-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Short tails and fluidity; counterintuitive packing reasoning with a plausible distractor."
+  },
+  {
+   "id": "bio12a1-pm-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Carrier versus channel protein mechanisms; a standard definition item with one reversed distractor."
+  },
+  {
+   "id": "bio12a1-pm-16",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cellulose is absent from animal membranes; a recall item with a NOT stem."
+  },
+  {
+   "id": "bio12a1-pm-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Kinetic energy explanation for fluidity; the cholesterol distractor is plausible."
+  },
+  {
+   "id": "bio12a1-pm-18",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Receptor specificity by complementary shape; a basic recall item."
+  },
+  {
+   "id": "bio12a1-pm-19",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cholesterol orientation within the bilayer; a detailed structural item."
+  },
+  {
+   "id": "bio12a1-pm-20",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fluidity needed for vesicle budding and fusion; the correct answer is the only sensible option."
+  },
+  {
+   "id": "bio12a1-pm-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Asymmetry of glycoproteins and glycolipids requires recall of membrane sidedness."
+  },
+  {
+   "id": "bio12a1-pm-22",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Phospholipids as the main membrane lipid; a basic recall item."
+  },
+  {
+   "id": "bio12a1-pm-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4c"
+   ],
+   "basis": "Hydrophilic hormone acting through a surface receptor; the hydrophilic-signal item averages 60%, but this is a three-mark explanation."
+  },
+  {
+   "id": "bio12a1-pm-24",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Enzyme channelling in membranes; a less common idea with no close evidence."
+  },
+  {
+   "id": "bio12a1-pm-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tear resealing from hydrophobic exposure requires reasoning about energetics."
+  },
+  {
+   "id": "bio12a1-pm-26",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simplifying a ratio from molecule counts; arithmetic in a small number of steps."
+  },
+  {
+   "id": "bio12a1-pm-27",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Helix length from residue count and comparison to bilayer thickness; two simple steps."
+  }
+ ]
+}

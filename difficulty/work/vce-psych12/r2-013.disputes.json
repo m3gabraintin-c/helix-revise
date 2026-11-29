@@ -1,0 +1,87 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-013.json",
+ "disputes": [
+  {
+   "id": "psych12a3-smv-5",
+   "a": {
+    "id": "psych12a3-smv-5",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Classification study versus experiment with random allocation is a common confusion, no matching verified statistic."
+   },
+   "b": {
+    "id": "psych12a3-smv-5",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q37"
+    ],
+    "basis": "Classifying a study with no random allocation as a classification study rather than an experiment; the pack's non-manipulation item scored 61 percent, but the four method labels are easily confused."
+   }
+  },
+  {
+   "id": "psych12a3-sed-1",
+   "a": {
+    "id": "psych12a3-sed-1",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q19"
+    ],
+    "basis": "Random sampling versus other sampling labels; the analogous sampling item scored 28% from confusion with allocation."
+   },
+   "b": {
+    "id": "psych12a3-sed-1",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q19"
+    ],
+    "basis": "Identifying random sampling from a numbered list; the analogous sampling-versus-allocation item scored 28 percent, though this scenario names the method directly."
+   }
+  },
+  {
+   "id": "psych12a3-sed-12",
+   "a": {
+    "id": "psych12a3-sed-12",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q28"
+    ],
+    "basis": "Purpose of a placebo group in controlling expectations; the analogous control-group item scored 59%."
+   },
+   "b": {
+    "id": "psych12a3-sed-12",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q28"
+    ],
+    "basis": "Stating that a placebo group controls participant expectations; the analogous control-group choice item scored 59 percent, and this purpose is direct."
+   }
+  },
+  {
+   "id": "psych12a3-sed-21",
+   "a": {
+    "id": "psych12a3-sed-21",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q25"
+    ],
+    "basis": "Describing within- versus between-subjects designs; the analogous within-subjects item scored 45%."
+   },
+   "b": {
+    "id": "psych12a3-sed-21",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q25"
+    ],
+    "basis": "Describing within-subjects and between-subjects designs in two marks; the analogous within-subjects item scored 45 percent, but both definitions are standard."
+   }
+  }
+ ]
+}

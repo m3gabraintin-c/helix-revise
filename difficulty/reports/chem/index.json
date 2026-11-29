@@ -1,0 +1,22 @@
+{
+ "https://vcaa.vic.edu.au/Documents/exams/chemistry/2018/chemistryexamrep18.pdf": {
+  "file": "difficulty/reports/chem/chemistryexamrep18.pdf",
+  "fetched_from": "https://web.archive.org/web/20240725183810id_/https://vcaa.vic.edu.au/Documents/exams/chemistry/2018/chemistryexamrep18.pdf"
+ },
+ "https://vcaa.vic.edu.au/Documents/exams/chemistry/2020/2020VCEChemistry-exam-report.docx": {
+  "file": "difficulty/reports/chem/2020VCEChemistry-exam-report.txt",
+  "fetched_from": "https://web.archive.org/web/20240725184532id_/https://vcaa.vic.edu.au/Documents/exams/chemistry/2020/2020VCEChemistry-exam-report.docx"
+ },
+ "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2021/2021Chemistry-report.docx": {
+  "file": "difficulty/reports/chem/2021Chemistry-report.txt",
+  "fetched_from": "https://web.archive.org/web/20261105105035id_/https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2021/2021Chemistry-report.docx"
+ },
+ "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2022/2022chem-report.docx": {
+  "file": "difficulty/reports/chem/2022chem-report.txt",
+  "fetched_from": "https://web.archive.org/web/20261105105035id_/https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2022/2022chem-report.docx"
+ },
+ "https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2023/2023chemistry-report.docx": {
+  "file": "difficulty/reports/chem/2023chemistry-report.txt",
+  "fetched_from": "https://web.archive.org/web/20250416020721id_/https://www.vcaa.vic.edu.au/sites/default/files/Documents/exams/chemistry/2023/2023chemistry-report.docx"
+ }
+}

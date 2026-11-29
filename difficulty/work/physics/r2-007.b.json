@@ -1,0 +1,542 @@
+{
+ "items": [
+  {
+   "id": "physics-5-1-5",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q6"
+   ],
+   "basis": "Flux = BA with a cm-to-m trap, the same flux-calculation MCQ scored 59% in 2023."
+  },
+  {
+   "id": "physics-5-1-6",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5a",
+    "physics-2022-e1-Q6b"
+   ],
+   "basis": "Two-step N×ΔΦ/Δt emf; written emf-from-flux items scored 63-75%."
+  },
+  {
+   "id": "physics-5-1-7",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5a"
+   ],
+   "basis": "Two-step emf with turns and a uniform field fall, MCQ; distractors catch missing N."
+  },
+  {
+   "id": "physics-5-1-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q6"
+   ],
+   "basis": "One-step circular-loop flux, but written with radius squared and unit working."
+  },
+  {
+   "id": "physics-5-1-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Conceptual NOT-question; the constant-field case is a common misread."
+  },
+  {
+   "id": "physics-5-1-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q5a"
+   ],
+   "basis": "Direct recall of Faraday's law; flux vs rate-of-change is the main trap."
+  },
+  {
+   "id": "physics-5-1-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q5"
+   ],
+   "basis": "Proportional reasoning with two simultaneous changes; 'twice' is a common guess."
+  },
+  {
+   "id": "physics-5-1-12",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q5a"
+   ],
+   "basis": "Three-step written emf from flux change over a time; similar to a 63-75% item."
+  },
+  {
+   "id": "physics-5-1-13",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q4"
+   ],
+   "basis": "Rotation from perpendicular to parallel needs flux change and cos reasoning; induction calc MCQ scored 18%."
+  },
+  {
+   "id": "physics-5-1-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q4"
+   ],
+   "basis": "A 180 degree flip doubles the flux change, so the common answer of BA is a trap; induction calc MCQ scored 18%."
+  },
+  {
+   "id": "physics-5-1-15",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q6"
+   ],
+   "basis": "Flux with angle; sin/cos confusion gives the 0.052 Wb distractor."
+  },
+  {
+   "id": "physics-5-1-16",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q6a"
+   ],
+   "basis": "Short explanation that flux is constant so emf is zero; rotating-loop no-emf explanation scored about 45%."
+  },
+  {
+   "id": "physics-5-1-17",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q6a"
+   ],
+   "basis": "Conceptual comparison of fast and slow push; the larger total flux distractor is tempting."
+  },
+  {
+   "id": "physics-5-1-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5a"
+   ],
+   "basis": "Emf from flux change with mWb and ms prefix conversions and N; final-flux distractor trap."
+  },
+  {
+   "id": "physics-5-1-19",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Constant flux gives zero emf; the large-flux misconception is common but the item is conceptual."
+  },
+  {
+   "id": "physics-5-1-20",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q5d"
+   ],
+   "basis": "Listing ways to increase generator output; a similar suggest-changes item scored 85%."
+  },
+  {
+   "id": "physics-5-1-21",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit equivalence for the volt needs dimensional reasoning; no matching evidence."
+  },
+  {
+   "id": "physics-5-1-22",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5a"
+   ],
+   "basis": "Rearranging emf to find flux change with a 400-turn divide; forgetting N gives 1.8 Wb."
+  },
+  {
+   "id": "physics-5-1-23",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q6"
+   ],
+   "basis": "Compares several flux changes involving field and cos angle; multi-step with plausible distractors."
+  },
+  {
+   "id": "physics-5-1-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5a",
+    "physics-2022-e1-Q6b"
+   ],
+   "basis": "Three chained steps (flux, emf, current) in one mark; emf-from-flux written items scored 63-75%."
+  },
+  {
+   "id": "physics-5-1-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written distinction of B and flux with units; no matching evidence."
+  },
+  {
+   "id": "physics-5-1-c1",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q5a"
+   ],
+   "basis": "Two-step written emf from a uniform field fall; close to a 75% written emf item."
+  },
+  {
+   "id": "physics-5-2-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q6b"
+   ],
+   "basis": "Recall of the conservation principle behind Lenz's law; Lenz application items scored 43%."
+  },
+  {
+   "id": "physics-5-2-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5b"
+   ],
+   "basis": "Two-step pole-to-current-to-pole reasoning when pushing a north pole in."
+  },
+  {
+   "id": "physics-5-2-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5b"
+   ],
+   "basis": "Pulling a north pole out reverses the intuitive repel answer; attract distractor is tempting."
+  },
+  {
+   "id": "physics-5-2-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5b"
+   ],
+   "basis": "Short recall of Lenz's law wording; students often state it imprecisely."
+  },
+  {
+   "id": "physics-5-2-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Eddy-current explanation for a falling magnet in a copper pipe; distractors are plausible but weaker."
+  },
+  {
+   "id": "physics-5-2-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q5a",
+    "physics-2020-e1-Q6b"
+   ],
+   "basis": "Two-step field-to-induced-field-to-direction reasoning; clockwise is a common error."
+  },
+  {
+   "id": "physics-5-2-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q5a",
+    "physics-2020-e1-Q6b"
+   ],
+   "basis": "Mirror of the increasing-field case with the same two-step direction reasoning."
+  },
+  {
+   "id": "physics-5-2-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q6b"
+   ],
+   "basis": "Written energy-conservation argument; students often state it without linking work to electrical energy."
+  },
+  {
+   "id": "physics-5-2-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q6b"
+   ],
+   "basis": "Field out of page increasing needs two Lenz steps and a right-hand grip; clockwise guess is 50/50."
+  },
+  {
+   "id": "physics-5-2-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q6c"
+   ],
+   "basis": "Loop leaving field needs flux-direction reasoning; a similar two-position direction item scored 30%."
+  },
+  {
+   "id": "physics-5-2-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Conceptual comparison of force with and without a closed circuit; the opposing-force idea is standard."
+  },
+  {
+   "id": "physics-5-2-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q6b"
+   ],
+   "basis": "Written terminal-velocity mechanism requires eddy currents, speed-dependent force and balance of forces."
+  },
+  {
+   "id": "physics-5-2-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Jumping ring demonstration; the attracted-to-iron distractor is the main trap."
+  },
+  {
+   "id": "physics-5-2-14",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Cut ring has emf but no current, a reversed emf/current trap; requires reasoning about no closed path."
+  },
+  {
+   "id": "physics-5-2-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Energy transformation in eddy-current braking; no matching evidence."
+  },
+  {
+   "id": "physics-5-2-16",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q5b"
+   ],
+   "basis": "Direction of induced current with an explanation after a field switches off; Lenz direction item scored 50%."
+  },
+  {
+   "id": "physics-5-2-17",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5b"
+   ],
+   "basis": "Meaning of the negative sign in Faraday's law is recall-based; Lenz items show it is often confused."
+  },
+  {
+   "id": "physics-5-2-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q6b"
+   ],
+   "basis": "Pole-field reasoning about which action matches a deflection; several distractors are plausible."
+  },
+  {
+   "id": "physics-5-2-19",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Open-circuit coil gives no current and no drag; the emf-induced distractor is tempting."
+  },
+  {
+   "id": "physics-5-2-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Written jumping-ring explanation; must link changing flux to induced current and repulsion."
+  },
+  {
+   "id": "physics-5-2-21",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q6c"
+   ],
+   "basis": "Field around a wire plus flux change as the loop moves away; a multi-step direction item."
+  },
+  {
+   "id": "physics-5-2-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Slotted plate reduces eddy currents; conceptual with a clear correct answer."
+  },
+  {
+   "id": "physics-5-2-23",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Stationary loop near stationary magnet gives no induced current; steady-flux confusion is common."
+  },
+  {
+   "id": "physics-5-2-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q6a"
+   ],
+   "basis": "Regenerative braking needs Lenz's opposing torque, not just energy conversion; rotating-loop item scored 45%."
+  },
+  {
+   "id": "physics-5-2-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q6c"
+   ],
+   "basis": "Pole identification plus anticlockwise-from-magnet-side reasoning; direction items scored 30%."
+  },
+  {
+   "id": "physics-5-2-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5b"
+   ],
+   "basis": "Same pole-repel reasoning as 5-2-2 with an attracts distractor."
+  },
+  {
+   "id": "physics-5-3-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q6b"
+   ],
+   "basis": "Recall that alternators use slip rings; a similar written slip-ring item scored 60%."
+  },
+  {
+   "id": "physics-5-3-2",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "Split-ring commutator function; the same MCQ scored 51%."
+  },
+  {
+   "id": "physics-5-3-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q6"
+   ],
+   "basis": "Orientation of max emf in a rotating coil; the flux-max distractor is the usual trap."
+  },
+  {
+   "id": "physics-5-3-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q6a"
+   ],
+   "basis": "Written explanation that emf depends on rate of change of flux, not flux; no-emf rotating-loop item scored 45%."
+  },
+  {
+   "id": "physics-5-3-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q6"
+   ],
+   "basis": "Zero emf when flux is maximum; the flux-max-means-emf-max misconception is the trap."
+  },
+  {
+   "id": "physics-5-3-6",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q5"
+   ],
+   "basis": "Doubling rotation rate changes peak emf and frequency; the same MCQ scored 62%."
+  },
+  {
+   "id": "physics-5-3-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q5"
+   ],
+   "basis": "Peak = root2 times RMS recall; dividing by root2 or doubling are the distractors."
+  },
+  {
+   "id": "physics-5-3-8",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q5b"
+   ],
+   "basis": "Peak voltage and period from 230 V and 50 Hz; a written period/emf item scored 60%."
+  },
+  {
+   "id": "physics-5-3-9",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q5b"
+   ],
+   "basis": "Period from frequency; the 50 ms frequency-period swap is the main trap."
+  },
+  {
+   "id": "physics-5-3-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q5b"
+   ],
+   "basis": "Peak-to-peak needs peak doubled; the 325 V peak distractor is a likely misread."
+  },
+  {
+   "id": "physics-5-3-11",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4b"
+   ],
+   "basis": "Power to RMS current then root2 to peak; the 4.3 A RMS distractor catches many students."
+  },
+  {
+   "id": "physics-5-3-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q5"
+   ],
+   "basis": "Halving rotation speed halves both peak emf and frequency; written explanation of both."
+  }
+ ]
+}

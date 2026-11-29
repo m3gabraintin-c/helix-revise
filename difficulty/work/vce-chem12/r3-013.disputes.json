@@ -1,0 +1,46 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-013.json",
+ "disputes": [
+  {
+   "id": "chem12a3-sl-20",
+   "a": {
+    "id": "chem12a3-sl-20",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q23"
+    ],
+    "basis": "Recalling that coefficients give mole ratios; the mass and volume distractors are common misconceptions."
+   },
+   "b": {
+    "id": "chem12a3-sl-20",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that coefficients give mole ratios; the distractors are easy to reject."
+   }
+  },
+  {
+   "id": "chem12a3-sl-31",
+   "a": {
+    "id": "chem12a3-sl-31",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q6bii",
+     "chem-2018-wr-Q8cii"
+    ],
+    "basis": "Equation with states, theoretical mass and percentage yield over 3 chained steps."
+   },
+   "b": {
+    "id": "chem12a3-sl-31",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q8cii"
+    ],
+    "basis": "Equation, moles and percentage yield over 3 marks; the stoichiometry analogue scored 55%."
+   }
+  }
+ ]
+}

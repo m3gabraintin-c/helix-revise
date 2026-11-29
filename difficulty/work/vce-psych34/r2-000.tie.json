@@ -1,0 +1,43 @@
+{
+ "items": [
+  {
+   "id": "psych34a1-con-5",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-mc-q1"
+   ],
+   "basis": "Same conscious-versus-unconscious skill as the 2023 item (40% correct) and the same reflex/startle distractors; the cue word deliberately makes the answer clear, so 60 rather than 40."
+  },
+  {
+   "id": "vce-psych34-sp-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a",
+    "psychology-2024-e2-1d"
+   ],
+   "basis": "LTP/LTD is the same area, with no matching MCQ. Written strengthening and LTD items averaged about 40-47% of marks. The MCQ is easier than written recall, and the LTP/LTD reversal distractor is a real trap, so 55."
+  },
+  {
+   "id": "psych34a1-gas-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q14",
+    "psychology-2023-mc-q4"
+   ],
+   "basis": "Definitional stress MCQs in the same area scored 95% and 87%. No eustress-specific statistic exists, and the distractors are clearly wrong, so 85."
+  },
+  {
+   "id": "psych34a1-gba-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a",
+    "psychology-2023-e2-9"
+   ],
+   "basis": "Gut-brain axis skill: written items scored 42% (4 marks) and 53% (10 marks), but this is a one-step MCQ with two obviously wrong options. Judge b cited a stress-trend item that does not test causation, so judge a evidence is kept."
+  }
+ ]
+}

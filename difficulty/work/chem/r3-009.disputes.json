@@ -1,0 +1,175 @@
+{
+ "batch": "difficulty/batches/chem/r3-009.json",
+ "disputes": [
+  {
+   "id": "chem-5-3-25",
+   "a": {
+    "id": "chem-5-3-25",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q1a"
+    ],
+    "basis": "Bromine water test is a standard lab identification; needs both observation and reason."
+   },
+   "b": {
+    "id": "chem-5-3-25",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q10a"
+    ],
+    "basis": "Bromine water test for an alkene is standard, though students must state the colour change."
+   }
+  },
+  {
+   "id": "chem34a2-rxn-4",
+   "a": {
+    "id": "chem34a2-rxn-4",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-wr-Q1di"
+    ],
+    "basis": "Esterification condensation with H2SO4 catalyst; correct option is clear but other options are plausible."
+   },
+   "b": {
+    "id": "chem34a2-rxn-4",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q16"
+    ],
+    "basis": "Ester formation by condensation with H2SO4 is recalled, with water as the by-product."
+   }
+  },
+  {
+   "id": "chem-5-4-8",
+   "a": {
+    "id": "chem-5-4-8",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q15"
+    ],
+    "basis": "Hydrogen bonding in acids vs esters; the isomer and molar mass distractors are easy to reject."
+   },
+   "b": {
+    "id": "chem-5-4-8",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "chem-2020-mc-Q16"
+    ],
+    "basis": "Boiling point explained by hydrogen bonding in an isomer pair, same skill and format as the cited MCQ."
+   }
+  },
+  {
+   "id": "chem-5-4-12",
+   "a": {
+    "id": "chem-5-4-12",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-wr-Q1di"
+    ],
+    "basis": "Direct one-step ethanol to ethyl ethanoate needs an acid; the dichromate distractor is a common trap."
+   },
+   "b": {
+    "id": "chem-5-4-12",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q16"
+    ],
+    "basis": "Esterification reagents are recalled, with the other options clearly wrong for ester formation."
+   }
+  },
+  {
+   "id": "chem34a2-syn-8",
+   "a": {
+    "id": "chem34a2-syn-8",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-mc-Q27"
+    ],
+    "basis": "Atom economy calculation plus a suggestion to increase yield in an equilibrium; atom economy items score about 46%."
+   },
+   "b": {
+    "id": "chem34a2-syn-8",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q6bii"
+    ],
+    "basis": "Atom economy calculation plus one valid equilibrium yield improvement, across three marks."
+   }
+  },
+  {
+   "id": "chem34a2-phys-4",
+   "a": {
+    "id": "chem34a2-phys-4",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q1e"
+    ],
+    "basis": "Solubility decrease in alcohols from hydrogen bonding; the correct option is wordy."
+   },
+   "b": {
+    "id": "chem34a2-phys-4",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q15"
+    ],
+    "basis": "Alcohol solubility from the hydrocarbon chain, with three clearly wrong distractors."
+   }
+  },
+  {
+   "id": "chem-5-5-c1",
+   "a": {
+    "id": "chem-5-5-c1",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q6d"
+    ],
+    "basis": "Boiling point order of three compounds; hydrogen bonding in the alcohol and dispersion in the alkane."
+   },
+   "b": {
+    "id": "chem-5-5-c1",
+    "p": 35,
+    "confidence": "high",
+    "evidence": [
+     "chem-2020-mc-Q16"
+    ],
+    "basis": "Ranking three similar-mass compounds by boiling point, the same skill as the cited ranking MCQ."
+   }
+  },
+  {
+   "id": "chem-6-1-3",
+   "a": {
+    "id": "chem-6-1-3",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-wr-Q5ci",
+     "chem-2022-wr-Q5cii"
+    ],
+    "basis": "Chlorine isotope pattern at m/z 50 and 52; isotope written items score 3-10%, MCQ is easier."
+   },
+   "b": {
+    "id": "chem-6-1-3",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q5ci",
+     "chem-2022-wr-Q5cii"
+    ],
+    "basis": "Chlorine's 3:1 isotope peaks at m/z 50 and 52, with the cited isotope items much lower."
+   }
+  }
+ ]
+}

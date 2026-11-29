@@ -1,0 +1,261 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-003.json",
+ "disputes": [
+  {
+   "id": "psych12a1-natu-25",
+   "a": {
+    "id": "psych12a1-natu-25",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q35"
+    ],
+    "basis": "Applying the nature-nurture interaction idea to a talent scenario requires two steps and a plausible nurture-alone distractor."
+   },
+   "b": {
+    "id": "psych12a1-natu-25",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Interaction principle must be chosen over single-cause distractors; no comparable verified statistic."
+   }
+  },
+  {
+   "id": "psych12a1-natu-27",
+   "a": {
+    "id": "psych12a1-natu-27",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-3a"
+    ],
+    "basis": "Two-mark definition with a simple example; most students can define socialisation but may give a vague definition."
+   },
+   "b": {
+    "id": "psych12a1-natu-27",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-8c"
+    ],
+    "basis": "Two-mark explain-plus-example item; analogous to a 2-mark explanation with a worked example, which averages about 45 per cent."
+   }
+  },
+  {
+   "id": "psych12a1-natu-35",
+   "a": {
+    "id": "psych12a1-natu-35",
+    "p": 48,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-2a"
+    ],
+    "basis": "Four marks combine a biopsychosocial versus biological contrast with one factor per category, a multi-part demand."
+   },
+   "b": {
+    "id": "psych12a1-natu-35",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-2b"
+    ],
+    "basis": "Four-mark contrast of biopsychosocial and biological models with one factor per category; analogous 3-mark protective factor item averages about 40 per cent."
+   }
+  },
+  {
+   "id": "psych12a1-natu-38",
+   "a": {
+    "id": "psych12a1-natu-38",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q37",
+     "psychology-2024-mc-q10"
+    ],
+    "basis": "Three parts (classify, correlation versus causation, third variable) are familiar but the causation point is often stated loosely."
+   },
+   "b": {
+    "id": "psych12a1-natu-38",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-3c"
+    ],
+    "basis": "Three-mark item needing nature/nurture classification, a correlation-causation explanation and a third variable; analogous confounding item averages about 45 per cent."
+   }
+  },
+  {
+   "id": "psych12a1-emot-8",
+   "a": {
+    "id": "psych12a1-emot-8",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-2d"
+    ],
+    "basis": "Three marks need a classification, supporting behaviour and a limitation of a single observation, which is partly familiar."
+   },
+   "b": {
+    "id": "psych12a1-emot-8",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-1b"
+    ],
+    "basis": "Three-mark item identifying a pattern from a scenario plus a limitation; multi-step, analogous 3-mark evaluation averages about 50 per cent."
+   }
+  },
+  {
+   "id": "psych12a1-emot-11",
+   "a": {
+    "id": "psych12a1-emot-11",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q19"
+    ],
+    "basis": "Recall of the specific stage name for early indiscriminate attachment, with the specific-attachment distractor close in wording."
+   },
+   "b": {
+    "id": "psych12a1-emot-11",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the indiscriminate phase, a single named term among clearly different distractors."
+   }
+  },
+  {
+   "id": "psych12a1-emot-12",
+   "a": {
+    "id": "psych12a1-emot-12",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q34"
+    ],
+    "basis": "Recognising stranger anxiety from a short scenario, with a plausible disorganised-attachment distractor."
+   },
+   "b": {
+    "id": "psych12a1-emot-12",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Stranger anxiety recognised from an age and reaction scenario; the distractors are clearly different."
+   }
+  },
+  {
+   "id": "psych12a1-emot-14",
+   "a": {
+    "id": "psych12a1-emot-14",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q16"
+    ],
+    "basis": "Learning-theory reasoning about feeding association is recognisable, with a nature-based distractor to rule out."
+   },
+   "b": {
+    "id": "psych12a1-emot-14",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Learning theory explanation recalled as food association; the keyed option is the only learning-based one."
+   }
+  },
+  {
+   "id": "psych12a1-emot-16",
+   "a": {
+    "id": "psych12a1-emot-16",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q22"
+    ],
+    "basis": "Recall of the age for self-conscious emotions, with the later range being the only plausible-looking option."
+   },
+   "b": {
+    "id": "psych12a1-emot-16",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the age of self-conscious emotions; the age options are plausible and specific."
+   }
+  },
+  {
+   "id": "psych12a1-emot-17",
+   "a": {
+    "id": "psych12a1-emot-17",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q11"
+    ],
+    "basis": "Co-regulation in a caregiver-comforting scenario is a direct application with clearly distinct distractors."
+   },
+   "b": {
+    "id": "psych12a1-emot-17",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Co-regulation term recognised from a caregiver scenario; the self-regulation distractor is a plausible trap."
+   }
+  },
+  {
+   "id": "psych12a1-emot-19",
+   "a": {
+    "id": "psych12a1-emot-19",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q35"
+    ],
+    "basis": "Responsiveness predicting attachment strength is recalled against a feeding-based distractor that is easy to confuse."
+   },
+   "b": {
+    "id": "psych12a1-emot-19",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Responsiveness as the predictor of attachment strength; the keyed option matches the study theme."
+   }
+  },
+  {
+   "id": "psych12a1-emot-23",
+   "a": {
+    "id": "psych12a1-emot-23",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q8"
+    ],
+    "basis": "Display rules are a defined term with one clearly correct option and clearly wrong distractors."
+   },
+   "b": {
+    "id": "psych12a1-emot-23",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Display rules definition recall; the culturally learned option is the only matching one."
+   }
+  },
+  {
+   "id": "vce-psych12-ea-c1",
+   "a": {
+    "id": "vce-psych12-ea-c1",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q34"
+    ],
+    "basis": "Resistant attachment is identifiable from the contact-seeking and pushing-away description, but the disorganised option is a close distractor."
+   },
+   "b": {
+    "id": "vce-psych12-ea-c1",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Insecure-resistant pattern from a scenario with seek-and-push-away behaviour; the disorganised distractor is plausible but the keyed option matches the description."
+   }
+  }
+ ]
+}

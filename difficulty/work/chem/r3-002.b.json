@@ -1,0 +1,555 @@
+{
+ "items": [
+  {
+   "id": "chem-1-4-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q18",
+    "chem-2022-mc-Q2"
+   ],
+   "basis": "Multi-step: moles, q=mcΔT and endothermic sign; several steps lower demand."
+  },
+  {
+   "id": "chem-1-4-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1cii",
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Conceptual explanation of calibration; students know q=mcΔT is incomplete but must name the container."
+  },
+  {
+   "id": "chem-1-4-13",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Single-step q=mcΔT rearrangement with kJ to J conversion; distractors catch unit slips."
+  },
+  {
+   "id": "chem-1-4-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Conceptual comparison of specific heat capacities; the lower-c liquid rises more."
+  },
+  {
+   "id": "chem-1-4-15",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of what distinguishes a bomb calorimeter; no close statistic in the pack."
+  },
+  {
+   "id": "chem-1-4-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1cii",
+    "chem-2023-wr-Q8eii"
+   ],
+   "basis": "Two error sources with effects; heat loss is familiar but the effect direction and second error add demand."
+  },
+  {
+   "id": "chem-1-4-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q26"
+   ],
+   "basis": "Conceptual purpose of electrical calibration; other options are clearly off-topic."
+  },
+  {
+   "id": "chem-1-4-18",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "One-step rearrangement of q=mcΔT for c; the inverted-ratio distractor catches errors."
+  },
+  {
+   "id": "chem-1-4-19",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Calibration energy, mole conversion and sign; the omitted-mole distractor (A) is the main trap."
+  },
+  {
+   "id": "chem-1-4-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6b",
+    "chem-2021-wr-Q1ci"
+   ],
+   "basis": "Neutralisation ΔH: volume to moles, q=mcΔT, then sign; several steps for one mark."
+  },
+  {
+   "id": "chem-1-4-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Energy per gram from heat and mass; the 10.0 kJ/g distractor catches students who skip the per-gram step."
+  },
+  {
+   "id": "chem-1-4-22",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q2"
+   ],
+   "basis": "Exothermic from a temperature rise, so ΔH is negative; a standard sign-recognition item."
+  },
+  {
+   "id": "chem-1-4-23",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q22"
+   ],
+   "basis": "Percentage efficiency as a ratio; inverse (166%) and complement (39.9%) distractors trap students."
+  },
+  {
+   "id": "chem-1-4-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3ai",
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Methane energy from moles, then 70% efficiency, then ΔT; chained steps raise demand."
+  },
+  {
+   "id": "chem-1-4-25",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1cii"
+   ],
+   "basis": "Lid and stirrer explanation; heat loss and uniform temperature are standard calorimetry points."
+  },
+  {
+   "id": "chem34a1-cal-1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Electrical energy VIt then divide by ΔT; three steps with a forgotten-ΔT distractor."
+  },
+  {
+   "id": "chem34a1-cal-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q26"
+   ],
+   "basis": "Conceptual reason for electrical calibration; only one option is plausible."
+  },
+  {
+   "id": "chem34a1-cal-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6c",
+    "chem-2023-wr-Q3ai"
+   ],
+   "basis": "Energy from mass and ΔT, then moles and sign; the omit-moles distractor (-11.6) traps."
+  },
+  {
+   "id": "chem34a1-cal-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1cii",
+    "chem-2023-wr-Q8eii"
+   ],
+   "basis": "Most likely cause of a low result; heat loss and incomplete combustion are the expected reasoning and the other options are weak."
+  },
+  {
+   "id": "chem34a1-cal-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Two-step calibration energy divided by mass; the 50.0 distractor traps students who skip the mass division."
+  },
+  {
+   "id": "chem34a1-cal-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6b",
+    "chem-2021-wr-Q1ci"
+   ],
+   "basis": "Three-mark neutralisation ΔH with moles and sign; the sign and mole steps lower many answers."
+  },
+  {
+   "id": "chem34a1-cal-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q26"
+   ],
+   "basis": "Why calibration must be redone when water volume changes; conceptual, needs the total heat capacity idea."
+  },
+  {
+   "id": "chem34a1-cal-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q9"
+   ],
+   "basis": "Extrapolating a cooling curve to find ΔT; the pack shows weak results on temperature-time graph reading."
+  },
+  {
+   "id": "chem-1-4-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8ei",
+    "chem-2022-wr-Q4cii"
+   ],
+   "basis": "Experimental ΔH from mass and ΔT with an explanation; multi-step calculation."
+  },
+  {
+   "id": "chem34a1-ecs-1",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q30"
+   ],
+   "basis": "Strongest oxidising agent from a short list; Ag+ is the answer and Zn(s) is a reductant distractor."
+  },
+  {
+   "id": "chem34a1-ecs-2",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q18",
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Which solution nickel reacts with needs Pb2+ placed above Ni; Zn2+ and Mg2+ are traps."
+  },
+  {
+   "id": "chem34a1-ecs-3",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Copper is unreactive with dilute HCl; a very familiar fact."
+  },
+  {
+   "id": "chem34a1-ecs-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q30"
+   ],
+   "basis": "Limits of E° predictions (kinetics, non-standard conditions); the correct option is the only sensible one."
+  },
+  {
+   "id": "chem34a1-ecs-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q30"
+   ],
+   "basis": "Fe2+ as both oxidant and reductant needs both half-equations; the other pairs look plausible."
+  },
+  {
+   "id": "chem34a1-ecs-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii"
+   ],
+   "basis": "Three marks for observations, two half-equations and overall equation; a standard displacement task."
+  },
+  {
+   "id": "chem34a1-ecs-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q30"
+   ],
+   "basis": "Ranking reducing strength from displacement results and justifying it; two-step reasoning."
+  },
+  {
+   "id": "chem34a1-ecs-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q30",
+    "chem-2023-mc-Q30"
+   ],
+   "basis": "Explain bromine versus chlorine and iodide using E° values; reasoning from given potentials."
+  },
+  {
+   "id": "chem-2-1-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q30",
+    "chem-2023-mc-Q30"
+   ],
+   "basis": "Needs three couples ranked to find the metal between Fe3+/Fe2+ and Fe2+/Fe; zinc and silver are traps."
+  },
+  {
+   "id": "chem34a1-gc-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q6bi",
+    "chem-2022-mc-Q22"
+   ],
+   "basis": "Cathode and standard voltage of the Zn/Cu cell; textbook, but both polarity and voltage must be right."
+  },
+  {
+   "id": "chem34a1-gc-2",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q3"
+   ],
+   "basis": "Electron flow from anode to cathode through the external circuit; the pack reports strong results on this item type."
+  },
+  {
+   "id": "chem34a1-gc-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q3",
+    "chem-2022-mc-Q8"
+   ],
+   "basis": "Salt bridge ion migration needs charge-direction reasoning; the reversed option is a common trap."
+  },
+  {
+   "id": "chem34a1-gc-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q14",
+    "chem-2020-wr-Q4a"
+   ],
+   "basis": "Overall cell equation with correct direction and balancing; unbalanced and reversed options trap."
+  },
+  {
+   "id": "chem34a1-gc-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q28"
+   ],
+   "basis": "Measured voltage below prediction; non-standard conditions is the only sensible answer."
+  },
+  {
+   "id": "chem34a1-gc-6",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q6bii",
+    "chem-2023-mc-Q28"
+   ],
+   "basis": "Four marks: anode identity, two half-equations and E° sum; the multi-part demand lowers the expected mean."
+  },
+  {
+   "id": "chem34a1-gc-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q6c"
+   ],
+   "basis": "Why half-cells are separated; pack shows many students miss the external-circuit reasoning."
+  },
+  {
+   "id": "chem34a1-gc-8",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q6biv"
+   ],
+   "basis": "Mass and colour changes at electrodes over time; students often give mass changes but miss the Zn2+ and Cu2+ link."
+  },
+  {
+   "id": "chem-2-2-c1",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q28"
+   ],
+   "basis": "Zn/Ag cell voltage and balanced equation; the 2.36 V sum and 0.04 V difference distractors trap."
+  },
+  {
+   "id": "chem34a1-fc-1",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q24",
+    "chem-2022-mc-Q4"
+   ],
+   "basis": "Acidic H2-O2 cathode half-equation; the water and H+ form is the expected answer."
+  },
+  {
+   "id": "chem34a1-fc-2",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q6",
+    "chem-2023-mc-Q2"
+   ],
+   "basis": "Feature separating fuel cells from primary cells; options A to C are shared by both types, so they are plausible traps."
+  },
+  {
+   "id": "chem34a1-fc-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1fi",
+    "chem-2018-wr-Q8aii"
+   ],
+   "basis": "Alkaline anode half-equation with OH-; the pack shows alkaline half-equations are error-prone."
+  },
+  {
+   "id": "chem34a1-fc-4",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Purpose of porous catalysed electrodes; the catalyst-energy idea is familiar and other options are clearly wrong."
+  },
+  {
+   "id": "chem34a1-fc-5",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q24"
+   ],
+   "basis": "Methanol anode half-equation in acid; option A is the reduction form and is a common trap."
+  },
+  {
+   "id": "chem34a1-fc-6",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q1g"
+   ],
+   "basis": "Compare a hydrogen fuel cell with coal power for two advantages and one disadvantage; the answers are open and familiar."
+  },
+  {
+   "id": "chem34a1-fc-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q7d",
+    "chem-2023-mc-Q24"
+   ],
+   "basis": "Anode, cathode and overall equations for a methane fuel cell; electron balancing and CO2 make it demanding."
+  },
+  {
+   "id": "chem34a1-fc-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7c",
+    "chem-2022-mc-Q4"
+   ],
+   "basis": "Direction of H+ movement and why it is needed; conceptual but needs a charge-balance argument."
+  },
+  {
+   "id": "chem-2-3-c1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q24"
+   ],
+   "basis": "Methanol anode half-equation in acid, same skill as fc-5."
+  },
+  {
+   "id": "chem34a1-ghs-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the name for hydrogen from renewable electrolysis; no matching pack statistic."
+  },
+  {
+   "id": "chem34a1-ghs-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Recall of the steam methane reforming equation; equation writing is pack-supported but reforming itself is not."
+  },
+  {
+   "id": "chem34a1-ghs-3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Green chemistry principle recognition; the correct option is clearly the best fit."
+  },
+  {
+   "id": "chem34a1-ghs-4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Disadvantage of green hydrogen; the correct option is the only plausible one."
+  },
+  {
+   "id": "chem34a1-ghs-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ammonia export reason needs property recall; the non-toxic distractor is a trap."
+  },
+  {
+   "id": "chem34a1-ghs-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Describe the electrolysis route, give the overall equation and argue sustainability in three marks."
+  },
+  {
+   "id": "chem34a1-ghs-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Energy source versus energy carrier; conceptual, with the examples given in the prompt."
+  },
+  {
+   "id": "chem34a1-ghs-8",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Evaluate blue hydrogen against green; the pack shows comparisons of environmental effects of fuel sources are poorly answered."
+  },
+  {
+   "id": "chem-2-4-c1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q22"
+   ],
+   "basis": "Overall efficiency of two stages is a product of fractions; the 130% sum and 65% average distractors trap."
+  }
+ ]
+}

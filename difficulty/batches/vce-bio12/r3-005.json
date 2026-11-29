@@ -1,0 +1,781 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a1-pl-8",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Compare the structure and function of xylem and phloem. (3 marks)",
+   "model_answer": "Xylem consists of dead, hollow, lignified vessels while phloem consists of living sieve tube elements and companion cells; xylem transports water and minerals while phloem transports sugars (sucrose) and other organic compounds; xylem flow is upward only (from roots) while phloem transports sugars in both directions from sources to sinks.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-pl-9",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Stomata open in the light mainly because guard cells take up potassium ions (K⁺). This causes",
+   "options": [
+    "water to enter the guard cells by osmosis, increasing turgor and bowing the cells apart.",
+    "water to leave the guard cells, making them flaccid and opening the pore.",
+    "the guard cells to lose their chloroplasts and collapse inwards.",
+    "the xylem to pull the guard cells apart by cohesion."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-10",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Guttation, the loss of drops of liquid water from the leaf margins of some plants, usually occurs at night because",
+   "options": [
+    "transpiration is at its highest rate, forcing water out of the hydathodes.",
+    "root pressure pushes xylem sap out through hydathodes when transpiration is low and humidity is high.",
+    "phloem sieve tubes leak sugar solution onto the leaf surface.",
+    "stomata are fully open, so water is forced out through them."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-11",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Water moving through the cell walls and intercellular spaces of the root cortex, without crossing a plasma membrane, is following which pathway?",
+   "options": [
+    "Symplast pathway, through the cytoplasm linked by plasmodesmata.",
+    "Transpiration pathway, through the stomata of the leaf.",
+    "Apoplast pathway, through cell walls and intercellular spaces.",
+    "Phloem loading pathway, driven by active transport of sucrose."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-12",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Which set of conditions gives the fastest rate of transpiration?",
+   "options": [
+    "Cool, humid, still and dark.",
+    "Cool, dry, still and dark.",
+    "Warm, humid, still and dark.",
+    "Warm, dry, windy and bright."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-13",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Sucrose is moved into sieve tube elements at a leaf (the source). This loading is usually done by",
+   "options": [
+    "active transport, with companion cells using ATP.",
+    "diffusion down a concentration gradient from the xylem.",
+    "osmosis into the xylem vessels, pulled upward by transpiration.",
+    "root pressure forcing sugar into the phloem."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-14",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "In the pressure flow hypothesis, sap moves through phloem from a source to a sink because",
+   "options": [
+    "transpiration pulls sap up the sieve tubes from the roots.",
+    "loading sucrose at the source lowers water potential, water enters by osmosis and pressure rises; unloading at the sink lowers the pressure, so sap flows down the gradient.",
+    "sieve plates act as pumps, moving sap in both directions.",
+    "sucrose diffuses passively from the sink to the source."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-15",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Which feature allows water to move sideways between neighbouring xylem vessels?",
+   "options": [
+    "Sieve plates at the ends of the vessels.",
+    "Plasmodesmata linking companion cells.",
+    "Pits in the lignified walls, where the wall is thin and unlignified.",
+    "Living cytoplasm lining the vessel walls."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-16",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "A plant cell is placed in a solution with a lower water potential than the cell sap. The cell will",
+   "options": [
+    "gain water and become more turgid.",
+    "stay the same, because water potential does not affect movement of water.",
+    "gain solutes from the solution, increasing its water potential.",
+    "lose water and become flaccid."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-17",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "A leafy shoot takes up 4.5 mL of water in 3 hours. What is the average rate of water uptake?",
+   "options": [
+    "1.5 mL h⁻¹",
+    "7.5 mL h⁻¹",
+    "13.5 mL h⁻¹",
+    "0.67 mL h⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-18",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Which feature of root hair cells increases the rate at which they absorb water?",
+   "options": [
+    "Thick, lignified walls.",
+    "A large surface area from many long, thin extensions.",
+    "Many chloroplasts for photosynthesis.",
+    "A waxy cuticle over the cell surface."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-19",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Most water lost from a leaf on a typical sunny day is lost through",
+   "options": [
+    "the cuticle, as liquid water droplets.",
+    "lenticels in the stem.",
+    "root hairs.",
+    "stomata, as water vapour."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-20",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Stomata usually close at night because",
+   "options": [
+    "without light, guard cells stop actively taking in K⁺, so water leaves them and they lose turgor.",
+    "the xylem stops transporting water at night.",
+    "guard cells absorb sucrose and become rigid.",
+    "the leaf temperature rises sharply at night."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-21",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Which sequence correctly shows the pathway of water from the soil to the atmosphere?",
+   "options": [
+    "Soil → xylem → root hair → stomata → atmosphere.",
+    "Soil → root hair → root cortex → endodermis → xylem → leaf mesophyll → air spaces → stomata → atmosphere.",
+    "Soil → root hair → phloem → leaf mesophyll → stomata → atmosphere.",
+    "Soil → root cortex → phloem → xylem → stomata → atmosphere."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-22",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Define transpiration and state where most of it occurs in a plant. (2 marks)",
+   "model_answer": "Transpiration is the loss of water vapour from the aerial parts of a plant [1]; most of it occurs through the stomata in the leaves [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pl-23",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Explain why xylem vessels are described as dead at maturity, and state one consequence of this for water transport. (2 marks)",
+   "model_answer": "Xylem vessels lose their cytoplasm and nucleus at maturity, leaving hollow, lignified tubes [1]; with no living contents to obstruct flow, water moves continuously through the vessels as a column [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pl-24",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Explain why a plant growing in dry soil may have reduced rates of photosynthesis. (3 marks)",
+   "model_answer": "Dry soil reduces the water available for uptake by the roots, so less water reaches the leaves [1]; stomata close to conserve water, reducing the entry of CO₂ into the leaf [1]; the lower CO₂ concentration in the leaf reduces the rate of photosynthesis [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-pl-25",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Explain how the waxy cuticle reduces water loss from a leaf, and state what happens to the rate of transpiration if the cuticle is damaged. (3 marks)",
+   "model_answer": "The waxy cuticle is waterproof, so it reduces evaporation from the leaf epidermis [1]; most water loss therefore occurs through the stomata [1]; if the cuticle is damaged, water loss through the epidermis increases and the rate of transpiration rises [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-pl-26",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Name the cells that surround each stoma and control its opening. (1 mark)",
+   "model_answer": "Guard cells [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-27",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Explain why mineral ion uptake by root cells requires energy, while water uptake does not. (3 marks)",
+   "model_answer": "Mineral ions are often at a lower concentration in the soil than in root cells, so they must be moved against a concentration gradient [1]; this requires ATP from cellular respiration, as the process is active transport [1]; water moves down its water potential gradient by osmosis, which requires no energy input [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-pl-28",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Outline two advantages and two disadvantages to a plant of transpiration. (4 marks)",
+   "model_answer": "Advantage: the transpiration pull moves water and dissolved minerals up the xylem [1]; advantage: evaporation of water from the leaf cools the leaf [1]; disadvantage: water loss can cause wilting if uptake cannot keep pace [1]; disadvantage: stomata must be open for CO₂ uptake, so water is lost at the same time [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a1-pl-29",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Describe two adaptations of xerophytic plants that reduce water loss. (2 marks)",
+   "model_answer": "Small or needle-shaped leaves reduce the surface area available for transpiration [1]; sunken stomata in pits trap humid air around the pores, reducing water loss [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pl-30",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Explain how a potometer can be used to estimate the rate of transpiration, and state one assumption made. (3 marks)",
+   "model_answer": "The cut shoot takes up water, so the movement of an air bubble along the capillary tube measures water uptake [1]; the distance moved by the bubble per unit time gives the rate [1]; assumption: water taken up equals water lost by transpiration, so water used in photosynthesis or growth is negligible [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-ps-c1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "A complete ring of bark, including the phloem, is removed from a tree trunk. Over the following weeks:",
+   "options": [
+    "Water stops moving to the leaves at once, because the xylem is part of the bark",
+    "The leaves wilt within minutes, because sugars can no longer reach them",
+    "Sugars build up above the ring and the roots starve, although water still moves up the xylem",
+    "Nothing changes, because the phloem only carries water and minerals"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "In humans, most chemical digestion is completed and most nutrients are absorbed in the",
+   "options": [
+    "stomach.",
+    "small intestine.",
+    "large intestine.",
+    "oesophagus."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-2",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "The main function of the villi and microvilli lining the small intestine is to",
+   "options": [
+    "secrete hydrochloric acid to kill pathogens.",
+    "move food along by peristalsis.",
+    "store bile until it is needed.",
+    "increase the surface area available for absorption."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-3",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "A person has had their gallbladder removed. Which statement about bile is correct?",
+   "options": [
+    "Bile is produced by the liver, stored in the gallbladder and emulsifies lipids, increasing their surface area for lipase.",
+    "Bile is produced by the gallbladder and chemically breaks lipids into fatty acids and glycerol.",
+    "Bile is produced by the pancreas and neutralises acid in the stomach.",
+    "Bile is an enzyme that digests proteins in the duodenum."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-4",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Researchers measured the activity of a digestive enzyme at different pH values. Activity peaked at pH 2 and was negligible above pH 5. The enzyme is most likely",
+   "options": [
+    "salivary amylase, secreted in the mouth.",
+    "pancreatic lipase, active in the duodenum.",
+    "pepsin, secreted in the stomach.",
+    "maltase, located on the microvilli of the small intestine."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-5",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Which of the following is the main role of the large intestine?",
+   "options": [
+    "Absorbing water and some minerals and vitamins, and forming faeces",
+    "Digesting starch into maltose",
+    "Absorbing amino acids into the blood capillaries of villi",
+    "Producing bile salts"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-6",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "written",
+   "prompt": "Distinguish between mechanical digestion and chemical digestion, giving one example of each from the human digestive system. (2 marks)",
+   "model_answer": "Mechanical digestion physically breaks food into smaller pieces without changing its chemical make-up, e.g. chewing by teeth or churning in the stomach; chemical digestion uses enzymes to break the bonds in large molecules to form smaller molecules, e.g. amylase hydrolysing starch to maltose or pepsin breaking proteins into polypeptides.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-dig-7",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "written",
+   "prompt": "Explain how three structural features of the small intestine make it well suited to absorbing nutrients. (3 marks)",
+   "model_answer": "It is very long and folded, with villi and microvilli, giving a very large surface area for absorption; the epithelium of each villus is only one cell thick, so the diffusion distance into the blood is short; each villus has a dense capillary network (and a lacteal for lipids) that carries absorbed nutrients away, keeping a steep concentration gradient.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-dig-8",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "written",
+   "prompt": "In coeliac disease, an immune reaction to gluten damages and flattens the villi of the small intestine. Predict and explain the effect on a person with untreated coeliac disease. (3 marks)",
+   "model_answer": "Flattened villi greatly reduce the surface area of the small intestine; so the rate of absorption of nutrients such as glucose, amino acids, iron and vitamins decreases; the person may show malnutrition, weight loss, fatigue or anaemia even though they eat enough (undigested or unabsorbed material may also cause diarrhoea).",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-dig-9",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Which statement about salivary amylase is correct?",
+   "options": [
+    "It digests proteins into amino acids before food reaches the stomach.",
+    "It is secreted by the stomach and converts starch directly into glucose.",
+    "It begins starch digestion in the mouth, breaking starch into smaller sugars such as maltose.",
+    "It is a lipase that breaks triglycerides into fatty acids and glycerol."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-10",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "The pancreas secretes sodium hydrogencarbonate into the duodenum. What is the main purpose of this secretion?",
+   "options": [
+    "To neutralise acidic chyme so that pancreatic enzymes can work at their optimum pH.",
+    "To emulsify fats so that lipase can act on a larger surface area.",
+    "To kill bacteria by producing hydrochloric acid.",
+    "To convert pepsinogen into pepsin."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-11",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "What is the main protective function of the thick layer of mucus secreted by the stomach lining?",
+   "options": [
+    "It digests proteins into amino acids.",
+    "It protects the stomach wall from being damaged by hydrochloric acid and pepsin.",
+    "It absorbs vitamins and minerals into the blood.",
+    "It emulsifies fats so that lipase can act on them."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-12",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Which is a function of hydrochloric acid in the stomach?",
+   "options": [
+    "It emulsifies fats so that lipase can act on them.",
+    "It denatures food proteins, kills many ingested microorganisms and converts pepsinogen to pepsin.",
+    "It neutralises bile that flows back from the duodenum.",
+    "It hydrolyses starch into maltose."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-13",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Fatty acids and monoglycerides absorbed by a villus cell leave the small intestine mainly by which route?",
+   "options": [
+    "Lacteals, which drain into the lymphatic system before joining the blood.",
+    "The hepatic portal vein, directly to the liver.",
+    "Blood plasma as free fatty acids dissolved in the blood only.",
+    "The bile ducts, back to the gallbladder."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-14",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes the role of the hepatic portal vein in digestion?",
+   "options": [
+    "It carries oxygenated blood from the lungs to the small intestine.",
+    "It carries bile from the liver to the duodenum.",
+    "It carries nutrients absorbed by the small intestine, such as glucose and amino acids, to the liver.",
+    "It carries lipids from the lacteals directly to the heart."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-15",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Maltase breaks maltose into glucose but does not digest starch. Which explanation is correct?",
+   "options": [
+    "Starch denatures maltase, so the enzyme stops working when starch is present.",
+    "The active site of maltase fits maltose, but not the much larger starch molecule.",
+    "Maltase only works in the stomach, where starch is not present.",
+    "Starch contains no glucose units, so maltase cannot release any glucose from it."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-16",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Which row correctly pairs a digestive enzyme with its substrate and the products of its action?",
+   "options": [
+    "Lipase: triglycerides → amino acids.",
+    "Amylase: starch → amino acids.",
+    "Pepsin: proteins → glucose.",
+    "Lipase: triglycerides → fatty acids and glycerol."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-17",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Herbivores such as cows typically have a much longer intestinal tract than carnivores of similar body size. The most likely reason is that",
+   "options": [
+    "plant material is harder to digest, so a longer gut gives more time for digestion and absorption.",
+    "meat contains less protein than plant material, so carnivores need a smaller surface area for absorption.",
+    "herbivores produce more pepsin, which is only active in a long gut.",
+    "herbivores do not need to absorb water in the large intestine."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-18",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Which pair of teeth is correctly matched with its function?",
+   "options": [
+    "Molars cut food; incisors grind food.",
+    "Canines grind food; molars tear food.",
+    "Incisors cut food; molars grind food.",
+    "Premolars cut food; incisors crush food."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-19",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes the role of the pyloric sphincter?",
+   "options": [
+    "It prevents stomach contents from passing back into the oesophagus.",
+    "It controls the movement of chyme from the stomach into the duodenum.",
+    "It secretes hydrochloric acid into the stomach.",
+    "It stores bile before it enters the small intestine."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-20",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "A student heats an amylase solution to 90°C for 10 minutes, then cools it to 37°C and mixes it with starch. The starch will most likely",
+   "options": [
+    "be digested faster than before heating, because heat permanently activates the enzyme.",
+    "be digested at the same rate as before, because enzymes are not affected by heat.",
+    "be digested slowly at first, but its activity will recover once the enzyme is cooled to 37°C.",
+    "not be digested, because the enzyme's active site has been permanently changed by heat."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-21",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Excess glucose absorbed from the small intestine is stored in the liver and muscle cells as which polysaccharide?",
+   "options": [
+    "Glycogen.",
+    "Cellulose.",
+    "Starch.",
+    "Maltose."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-22",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "What is the main end product of the complete chemical digestion of proteins?",
+   "options": [
+    "Glucose.",
+    "Maltose.",
+    "Fatty acids and glycerol.",
+    "Amino acids."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-23",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "written",
+   "prompt": "Define the term peristalsis. (1 mark)",
+   "model_answer": "Rhythmic, wave-like contractions of the smooth muscle in the wall of the alimentary canal that push food along the gut. [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-dig-24",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "written",
+   "prompt": "A person has a blockage in the pancreatic duct that stops pancreatic juice reaching the duodenum. Explain why this person may have difficulty digesting lipids and proteins even though they eat a normal diet. (2 marks)",
+   "model_answer": "Pancreatic lipase, trypsin and other pancreatic enzymes cannot reach the duodenum, so lipids and proteins are not hydrolysed into smaller molecules that can be absorbed [1]; undigested fats and proteins pass into the large intestine, causing malabsorption and possibly fatty faeces [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-dig-25",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "written",
+   "prompt": "Explain how the muscular wall of the stomach assists digestion. (2 marks)",
+   "model_answer": "Contraction of the stomach's smooth muscle in several directions churns the food and mixes it with gastric juice [1]; this breaks the food into smaller pieces, increasing the surface area available for enzymes such as pepsin to act on [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-dig-26",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "written",
+   "prompt": "A student adds amylase to a starch solution at 37°C and tests a sample with iodine solution every minute. Describe the expected colour changes and explain what they show. (3 marks)",
+   "model_answer": "Early samples turn blue-black, showing that starch is still present [1]; later samples stay brown-orange, the colour of iodine alone, showing that no starch remains [1]; amylase has hydrolysed the starch into smaller sugars such as maltose, which do not give a blue-black colour with iodine [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-dig-27",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "written",
+   "prompt": "Describe the sequence of events that moves a food bolus from the mouth into the stomach, naming the structures involved. (3 marks)",
+   "model_answer": "The tongue pushes the bolus back into the pharynx and the swallowing reflex begins [1]; the epiglottis closes over the trachea so the bolus enters the oesophagus [1]; peristalsis moves the bolus down the oesophagus and the lower oesophageal sphincter relaxes to let it into the stomach [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-dig-28",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "written",
+   "prompt": "Trace the chemical digestion of a protein from the stomach to the small intestine, naming the enzyme(s) and the product(s) at each stage. (4 marks)",
+   "model_answer": "Stomach: hydrochloric acid activates pepsinogen to pepsin [1]; pepsin hydrolyses proteins into polypeptides [1]; small intestine: trypsin from the pancreas hydrolyses polypeptides into smaller peptides [1]; peptidases on the microvilli hydrolyse these into amino acids, which are absorbed [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a2-dig-29",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "written",
+   "prompt": "A student finds that amylase converts 6.0 g of starch into maltose in 4.0 minutes at 37°C. Calculate the average rate of starch digestion in g min⁻¹, and state one change that would increase the rate without changing the temperature. (2 marks)",
+   "model_answer": "Rate = 6.0 g ÷ 4.0 min = 1.5 g min⁻¹ [1]; increase the concentration of amylase in the mixture [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-dig-30",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "written",
+   "prompt": "Explain why the pancreas secretes trypsin as the inactive precursor trypsinogen rather than as active trypsin. (2 marks)",
+   "model_answer": "Active trypsin would digest the pancreas's own tissue, causing self-digestion [1]; trypsinogen is converted to active trypsin only in the duodenum, by the enzyme enterokinase, so proteins are digested in the correct place [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-dg-c1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Digestive system",
+   "type": "mcq",
+   "prompt": "Bile contains no digestive enzymes, yet it speeds up fat digestion because it:",
+   "options": [
+    "Breaks fats into fatty acids and glycerol, which are then absorbed in the ileum",
+    "Neutralises lipase so that it can work in the alkaline small intestine",
+    "Absorbs fats from the gut directly into the blood through the villi",
+    "Emulsifies fats into small droplets, increasing the surface area for lipase to act on"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "Hormones produced by endocrine glands reach their target cells by",
+   "options": [
+    "travelling along neurons as electrical impulses.",
+    "being carried in the bloodstream and binding to specific receptors on or in target cells.",
+    "moving through ducts directly into the target organ.",
+    "diffusing across the synapse between gland and target."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-2",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "The functional unit of the kidney, where urine is formed, is the",
+   "options": [
+    "ureter.",
+    "renal artery.",
+    "nephron.",
+    "bladder."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-3",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "In a healthy person, which substance would normally be absent from the filtrate in the Bowman's capsule?",
+   "options": [
+    "Glucose",
+    "Urea",
+    "Water",
+    "Plasma proteins"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-4",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "In a healthy person, glucose that is filtered at the glomerulus is",
+   "options": [
+    "completely reabsorbed into the blood, mainly in the proximal convoluted tubule.",
+    "secreted back into the filtrate in the collecting duct.",
+    "converted into urea by nephron cells.",
+    "excreted in small amounts in the urine at all times."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-5",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "The pancreas is described as both an endocrine and an exocrine gland because it",
+   "options": [
+    "produces bile and stores glycogen.",
+    "secretes hormones into the blood and digestive enzymes through a duct.",
+    "filters blood and produces urine.",
+    "secretes hormones that only act on the pancreas itself."
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "items": [
+  {
+   "id": "general-7-3-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-19"
+   ],
+   "basis": "Converting 1000 to 1050 into a yearly growth rate is a one-step percentage-to-factor calculation. Distractors 50% (absolute difference) and 1.05% (decimal slip) are real traps. Closest verified match is the 2024 rate-to-multiplying-factor item at 72%. The discount-to-factor item at 76% is the reverse direction, so judge B cites the closer evidence. Judge A at 78 is slightly high given the absolute-difference trap."
+  },
+  {
+   "id": "general-7-3-c1",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9c"
+   ],
+   "basis": "A Leslie matrix applied once to a state vector, plus a total. Same skill and similar demand as 2024 Exam 2 item 9c (applying a matrix rule to find a state, mean 0.7). Related product item 9b averaged 0.8. The extra total step pulls it slightly below 0.7. Judge A at 42 under-weights both verified matches."
+  },
+  {
+   "id": "general-7-4-18",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-30"
+   ],
+   "basis": "Recognising that a constant release of newborns is added to the first age group in S(n+1)=LS(n)+B. Distractors [0;0;15] (oldest group) and 15LS (multiplied) are common errors. Both judges cite the same 2024 Leslie-entry item at 78%, but that item tests meaning rather than building the recurrence, so the rating sits below it. Midpoint of judges is 61.5; 64 leans to judge B because this is a recognition task."
+  }
+ ]
+}

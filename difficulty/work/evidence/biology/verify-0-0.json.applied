@@ -1,0 +1,204 @@
+{
+ "patches": {
+  "biology-2020-mc-q1": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q2": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q3": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q4": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q5": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q6": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q7": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q8": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q9": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q10": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q11": {
+   "verified": false,
+   "verified_by": "haiku",
+   "verify_note": "Both A and C were accepted (report comment). Report prints A 55% and C 14%; entry pct_correct is null, so no printed % matches."
+  },
+  "biology-2020-mc-q12": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q13": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q14": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q15": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q16": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q17": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q18": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q19": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q20": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q21": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q22": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q23": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q24": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q25": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q26": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q27": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q28": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q29": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q30": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q31": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q32": {
+   "verified": false,
+   "verified_by": "haiku",
+   "key_unconfirmed": true,
+   "verify_note": "Report row prints A 6, B 4, C 113, D 77 (sums to 200; C 113 is impossible). Entry pct_correct 77 equals the D figure, but the report text does not state the key letter."
+  },
+  "biology-2020-mc-q33": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q34": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "biology-2020-mc-q35": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q36": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q37": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q38": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q39": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  },
+  "biology-2020-mc-q40": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true
+  }
+ }
+}

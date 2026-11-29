@@ -1,0 +1,805 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-6-4-3",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "Two ideal polarising filters are placed with their transmission axes at 90° to each other. Unpolarised light is shone through both. The light emerging is:",
+   "options": [
+    "zero",
+    "half the original intensity",
+    "a quarter of the original intensity",
+    "the same as the original intensity"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-4",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "Sound waves in air cannot be polarised because they are:",
+   "options": [
+    "too slow",
+    "longitudinal",
+    "mechanical waves with long wavelengths",
+    "unable to diffract"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-5",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "Polarised sunglasses reduce glare from the surface of Port Phillip Bay because:",
+   "options": [
+    "the lenses absorb all wavelengths equally",
+    "the lenses diffract the reflected light away from the eyes",
+    "reflected light is partly horizontally polarised and the lenses only transmit vertically polarised light",
+    "reflected light is vertically polarised and the lenses block vertical light"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-6",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "Plane-polarised light is light in which:",
+   "options": [
+    "all wavelengths are the same",
+    "the waves are all in phase",
+    "the magnetic field is zero",
+    "the electric field oscillates in only one plane"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-7",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "A polarising filter is rotated slowly through 360° in front of a beam of plane-polarised light. The transmitted intensity:",
+   "options": [
+    "goes from maximum to zero twice",
+    "stays constant",
+    "goes from maximum to zero once",
+    "goes from maximum to zero four times"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-8",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "A polarising filter is rotated in front of an unpolarised light source such as an incandescent globe. The transmitted intensity:",
+   "options": [
+    "varies between maximum and zero",
+    "stays constant at half the original",
+    "stays constant at the original intensity",
+    "drops to zero"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-9",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "A third polarising filter with its axis at 45° is placed between two crossed polarisers. Unpolarised light is shone through all three. What is observed?",
+   "options": [
+    "No light emerges, as before.",
+    "The full original intensity emerges.",
+    "Some light now emerges from the final filter.",
+    "The light emerges unpolarised."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-10",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "Which of these waves can be polarised?",
+   "options": [
+    "Sound waves in air",
+    "Ultrasound in body tissue",
+    "Seismic P-waves",
+    "Microwaves"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-11",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "By convention, the direction of polarisation of an electromagnetic wave is the direction of oscillation of its:",
+   "options": [
+    "electric field",
+    "magnetic field",
+    "wave velocity",
+    "energy transfer"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-12",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "A TV station broadcasts horizontally polarised signals. For best reception, the rods of a rooftop antenna should be:",
+   "options": [
+    "vertical",
+    "horizontal",
+    "at 45°",
+    "pointing directly at the transmitter along the line of travel"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-13",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "A student wearing polarised sunglasses looks at a laptop screen and tilts her head 90°. The screen becomes much darker. This shows that light from the screen is:",
+   "options": [
+    "unpolarised",
+    "longitudinal",
+    "polarised",
+    "coherent and monochromatic"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-14",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "Unpolarised light of intensity 80 W m⁻² passes through two ideal polarisers with parallel transmission axes. The final intensity is:",
+   "options": [
+    "80 W m⁻²",
+    "20 W m⁻²",
+    "0 W m⁻²",
+    "40 W m⁻²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-15",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "Huygens believed light was a longitudinal wave. Which observation is inconsistent with this belief?",
+   "options": [
+    "Light can be polarised.",
+    "Light can be diffracted.",
+    "Light can be refracted.",
+    "Light shows interference."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-16",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "A photographer uses a polarising filter to darken the blue sky in landscape photos. This works because:",
+   "options": [
+    "the filter changes the wavelength of blue light",
+    "scattered skylight is partly polarised",
+    "the filter refracts blue light away from the lens",
+    "sunlight is fully polarised before entering the atmosphere"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-17",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "An electromagnetic wave travels in the +x direction with its electric field oscillating along the y-axis. Its magnetic field oscillates along the:",
+   "options": [
+    "y-axis",
+    "x-axis",
+    "z-axis",
+    "y-axis and z-axis equally"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-18",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "Light from the Sun is described as unpolarised. This means that:",
+   "options": [
+    "its electric field oscillates parallel to its direction of travel",
+    "it contains no electric field",
+    "it contains only one wavelength",
+    "its electric field oscillates in all directions perpendicular to its direction of travel"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-19",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "written",
+   "prompt": "Explain why polarisation provides evidence that light is a transverse wave.",
+   "model_answer": "Polarisation means restricting the oscillation to a single plane. This is only possible for transverse waves, where oscillations can occur in many directions perpendicular to the direction of travel. In a longitudinal wave the oscillation is always along the direction of travel, so there is nothing to filter. Because light can be polarised, it must be transverse.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-20",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "written",
+   "prompt": "Explain how polarised sunglasses reduce glare from a wet road.",
+   "model_answer": "Light reflecting off a horizontal surface such as a wet road is largely horizontally polarised. The lenses have vertical transmission axes, so they block most of this horizontally polarised reflected light while still transmitting about half of the unpolarised light from other objects.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-21",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "written",
+   "prompt": "Unpolarised light of intensity 120 W m⁻² passes through a polariser, then through a second polariser whose axis is at 90° to the first. State the intensity after each filter.",
+   "model_answer": "After the first filter: 60 W m⁻² (half). After the second, crossed filter: 0 W m⁻².",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-22",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "written",
+   "prompt": "Describe a simple test to determine whether a light source is polarised.",
+   "model_answer": "Look at the light through a single polarising filter and rotate the filter through 180°. If the brightness stays constant, the light is unpolarised. If the brightness varies, dropping to (near) zero at one orientation, the light is plane-polarised.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-23",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "written",
+   "prompt": "Distinguish between polarised and unpolarised light.",
+   "model_answer": "In unpolarised light the electric field oscillates in all directions perpendicular to the direction of travel. In plane-polarised light the electric field oscillates in only one plane.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-24",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "written",
+   "prompt": "Explain why sound waves cannot be polarised.",
+   "model_answer": "Sound in air is a longitudinal wave: the air particles oscillate parallel to the direction of travel. There is only one possible oscillation direction, so it cannot be restricted to a particular plane perpendicular to the motion.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-25",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "written",
+   "prompt": "Maxwell's theory predicted that light is a transverse electromagnetic wave. Explain how the polarisation of light supports this prediction.",
+   "model_answer": "Maxwell's theory describes light as oscillating electric and magnetic fields perpendicular to the direction of travel, which is a transverse wave. Polarisation filters can select one direction of the electric field oscillation, which is only possible for a transverse wave, so polarisation is consistent with Maxwell's model.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-c1",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "Unpolarised light passes through two polarisers at 90° to each other, and no light emerges. A third polariser at 45° is placed between them. Now:",
+   "options": [
+    "Some light emerges, because the middle filter passes a component the last filter can transmit",
+    "Still no light emerges, because the first and last filters remain crossed at 90°",
+    "All the original light emerges, because the middle filter cancels out the crossing",
+    "Light emerges only around the middle filter's edges, because light diffracts around it"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-1",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "Using hc = 1.24 × 10^-6 eV m, what is the energy of a photon of wavelength 500 nm?",
+   "options": [
+    "2.48 eV",
+    "0.40 eV",
+    "3.98 × 10^-19 eV",
+    "6.20 eV"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-2",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "Sodium has a work function of 2.30 eV. Taking h = 4.14 × 10^-15 eV s, what is its threshold frequency?",
+   "options": [
+    "3.47 × 10^33 Hz",
+    "5.56 × 10^14 Hz",
+    "1.80 × 10^-15 Hz",
+    "5.56 × 10^15 Hz"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-3",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "Light of wavelength 400 nm falls on a metal with work function 2.30 eV. What is the maximum kinetic energy of the photoelectrons? (hc = 1.24 × 10^-6 eV m)",
+   "options": [
+    "3.10 eV",
+    "5.40 eV",
+    "0.80 eV",
+    "2.30 eV"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-4",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "written",
+   "prompt": "Explain why increasing the intensity of red light that is below the threshold frequency of a metal does not cause photoelectrons to be emitted.",
+   "model_answer": "Each red photon has energy hf less than the work function. Electrons absorb one photon at a time, so increasing intensity only increases the number of photons, not the energy of each, and no electron gains enough energy to escape.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-5",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "Photons of energy 4.0 eV eject electrons from a metal with work function 2.5 eV. What is the stopping voltage?",
+   "options": [
+    "4.0 V",
+    "6.5 V",
+    "2.5 V",
+    "1.5 V"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-6",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "A metal surface is illuminated with light above its threshold frequency. The intensity is doubled while the frequency is kept constant. Which statement is correct?",
+   "options": [
+    "The photocurrent increases but the maximum kinetic energy of the photoelectrons is unchanged.",
+    "The maximum kinetic energy of the photoelectrons doubles.",
+    "Both the photocurrent and the maximum kinetic energy double.",
+    "The stopping voltage doubles."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-7",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "Red light below the threshold frequency of a metal shines on it. The intensity is increased greatly. What happens?",
+   "options": [
+    "Photoelectrons are emitted after a time delay.",
+    "No photoelectrons are emitted at any intensity.",
+    "Photoelectrons are emitted with very low kinetic energy.",
+    "The work function of the metal decreases."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-8",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "written",
+   "prompt": "Ultraviolet light of wavelength 250 nm shines on zinc (work function 4.3 eV). Calculate the maximum kinetic energy of the photoelectrons in eV. (hc = 1.24 × 10^-6 eV m)",
+   "model_answer": "Photon energy = 1.24 × 10^-6/250 × 10^-9 = 4.96 eV. Ek max = 4.96 − 4.3 ≈ 0.66 eV (about 1.1 × 10^-19 J).",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-9",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "A graph of maximum kinetic energy of photoelectrons (y-axis) against frequency of incident light (x-axis) is a straight line. Its gradient equals:",
+   "options": [
+    "the work function",
+    "the threshold frequency",
+    "Planck's constant",
+    "the charge of an electron"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-10",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "On a graph of maximum kinetic energy of photoelectrons against frequency, the intercept on the energy axis (extrapolated) equals:",
+   "options": [
+    "the threshold frequency",
+    "Planck's constant",
+    "zero",
+    "the negative of the work function"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-11",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "Ek max versus frequency graphs are drawn for potassium and for zinc. Compared with each other, the two lines:",
+   "options": [
+    "are parallel but have different frequency-axis intercepts",
+    "have different gradients but the same intercepts",
+    "are identical",
+    "have gradients proportional to the work functions"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-12",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "written",
+   "prompt": "In a photocell, the photocurrent reaches a maximum (saturation) value as the anode is made more positive. Explain why.",
+   "model_answer": "Once the anode is positive enough, every photoelectron emitted from the cathode is collected. Further increasing the voltage cannot increase the current because the rate of emission is fixed by the number of photons arriving per second.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-13",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "Which observation of the photoelectric effect could NOT be explained by the wave model of light?",
+   "options": [
+    "The photocurrent increases with light intensity.",
+    "No electrons are emitted below a certain frequency, however intense the light.",
+    "Some light is reflected from the metal surface.",
+    "More intense light delivers more energy per second to the surface."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-14",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "What is the momentum of a photon of wavelength 600 nm? (h = 6.63 × 10^-34 J s)",
+   "options": [
+    "3.32 × 10^-19 kg m s^-1",
+    "9.05 × 10^26 kg m s^-1",
+    "1.11 × 10^-27 kg m s^-1",
+    "3.68 × 10^-36 kg m s^-1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-15",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "A 5.0 mW laser pointer emits light of wavelength 650 nm. Approximately how many photons does it emit per second? (h = 6.63 × 10^-34 J s, c = 3.00 × 10^8 m s^-1)",
+   "options": [
+    "1.6 × 10^19",
+    "1.6 × 10^13",
+    "6.1 × 10^-17",
+    "1.6 × 10^16"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-16",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "written",
+   "prompt": "A student measures stopping voltages of 0.50 V at 6.0 × 10^14 Hz and 1.33 V at 8.0 × 10^14 Hz. Determine Planck's constant in eV s and the work function of the metal.",
+   "model_answer": "h = Δ(eV₀)/Δf = 0.83 eV/2.0 × 10^14 Hz = 4.15 × 10^-15 eV s. W = hf − eV₀ = (4.15 × 10^-15)(6.0 × 10^14) − 0.50 ≈ 2.0 eV.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-17",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "Which change would increase the maximum kinetic energy of photoelectrons emitted from a given metal?",
+   "options": [
+    "Using light of shorter wavelength",
+    "Using brighter light of the same wavelength",
+    "Moving the light source closer to the metal",
+    "Increasing the area of the metal plate"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-18",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "A photon has an energy of 3.0 eV. What is its wavelength? (hc = 1.24 × 10^-6 eV m)",
+   "options": [
+    "41.4 nm",
+    "414 nm",
+    "4.14 μm",
+    "1.24 μm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-19",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "In a photoelectric experiment, the stopping voltage depends on:",
+   "options": [
+    "the intensity of the light only",
+    "the area of the illuminated metal",
+    "the frequency of the light and the work function of the metal",
+    "the distance between the light source and the cell"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-20",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "written",
+   "prompt": "Explain how the absence of a time delay in photoelectron emission supports the particle model of light.",
+   "model_answer": "The wave model predicts that with dim light, energy would spread over the surface and an electron would need time to accumulate enough to escape. In fact electrons are emitted instantly, consistent with each electron absorbing a whole photon's energy in one interaction.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-21",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "Photoelectrons are emitted with a range of kinetic energies up to a maximum value. The best explanation is that:",
+   "options": [
+    "photons have a range of energies even in monochromatic light",
+    "the work function varies randomly with time",
+    "some electrons absorb two photons",
+    "electrons further below the surface or more tightly bound lose extra energy escaping"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-22",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "A metal has a threshold wavelength of 540 nm. What is its work function? (hc = 1.24 × 10^-6 eV m)",
+   "options": [
+    "2.30 eV",
+    "0.435 eV",
+    "3.68 × 10^-19 eV",
+    "4.60 eV"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-23",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "mcq",
+   "prompt": "If the wavelength of monochromatic light is halved, the energy of each photon:",
+   "options": [
+    "halves",
+    "doubles",
+    "quadruples",
+    "stays the same"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-24",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "written",
+   "prompt": "Describe how the stopping voltage is measured in a photoelectric experiment.",
+   "model_answer": "A reverse voltage is applied so the anode is negative relative to the photoemissive cathode. The voltage is increased until the photocurrent just falls to zero; this voltage is the stopping voltage, where eV₀ equals the maximum kinetic energy of the photoelectrons.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-25",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "written",
+   "prompt": "A 1.0 W green light source emits only light of wavelength 530 nm. Calculate the number of photons emitted per second. (h = 6.63 × 10^-34 J s, c = 3.00 × 10^8 m s^-1)",
+   "model_answer": "E photon = hc/λ = (6.63 × 10^-34 × 3.00 × 10^8)/5.30 × 10^-7 = 3.75 × 10^-19 J. N = 1.0/3.75 × 10^-19 ≈ 2.7 × 10^18 photons per second.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-1-c1",
+   "topic": "Light & matter",
+   "subtopic": "Photoelectric effect and photons",
+   "type": "written",
+   "prompt": "Light of wavelength 400 nm falls on a metal with a work function of 2.3 eV. Find the maximum kinetic energy of the photoelectrons and the stopping voltage.",
+   "model_answer": "0.80 eV; 0.80 V",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-1",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "What is the de Broglie wavelength of an electron travelling at 2.0 × 10^6 m s^-1? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg)",
+   "options": [
+    "7.3 × 10^-10 m",
+    "1.8 × 10^-10 m",
+    "3.6 × 10^-10 m",
+    "2.7 × 10^9 m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-2",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "An electron is accelerated from rest through 100 V. What is its de Broglie wavelength? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg, e = 1.60 × 10^-19 C)",
+   "options": [
+    "1.74 × 10^-10 m",
+    "8.69 × 10^-11 m",
+    "4.14 × 10^-17 m",
+    "1.23 × 10^-10 m"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-3",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "An electron and a proton travel at the same speed. Compared with the electron, the proton's de Broglie wavelength is:",
+   "options": [
+    "much shorter",
+    "much longer",
+    "the same",
+    "longer by a factor of about 43"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-4",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "written",
+   "prompt": "In the Davisson–Germer experiment, electrons were accelerated through 54 V. Calculate their de Broglie wavelength. (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg, e = 1.60 × 10^-19 C)",
+   "model_answer": "Ek = 54 × 1.60 × 10^-19 = 8.64 × 10^-18 J; p = √(2mEk) = √(2 × 9.11 × 10^-31 × 8.64 × 10^-18) = 3.97 × 10^-24 kg m s^-1; λ = h/p = 1.67 × 10^-10 m (0.167 nm).",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-5",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "An electron and a proton have the same kinetic energy. Which statement is correct?",
+   "options": [
+    "The proton's wavelength is about 43 times longer than the electron's.",
+    "The electron's wavelength is about 43 times longer than the proton's.",
+    "The electron's wavelength is about 1836 times longer than the proton's.",
+    "They have equal wavelengths."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-6",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "The speed of an electron doubles (non-relativistic). Its de Broglie wavelength:",
+   "options": [
+    "doubles",
+    "quarters",
+    "halves",
+    "is unchanged"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-7",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "The accelerating voltage on an electron gun is increased by a factor of four. The de Broglie wavelength of the electrons:",
+   "options": [
+    "quarters",
+    "doubles",
+    "is unchanged",
+    "halves"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-8",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "written",
+   "prompt": "Explain how an electron diffraction pattern provides evidence for the wave nature of matter.",
+   "model_answer": "A diffraction pattern of bright and dark rings forms because electron waves scattered by regularly spaced atoms interfere constructively and destructively. Interference and diffraction are wave properties, and the ring spacing matches the de Broglie wavelength λ = h/p.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-9",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "An electron beam and an X-ray beam produce identical diffraction patterns when passed through the same crystal. The electrons and X-ray photons must have the same:",
+   "options": [
+    "wavelength",
+    "energy",
+    "speed",
+    "frequency"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-10",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "Electron microscopes can resolve much finer detail than optical microscopes mainly because:",
+   "options": [
+    "electrons travel faster than light",
+    "the electrons' de Broglie wavelength is much shorter than visible light wavelengths",
+    "electrons are not diffracted",
+    "electrons have no mass"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

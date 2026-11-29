@@ -1,0 +1,443 @@
+{
+ "items": [
+  {
+   "id": "chem12a1-ast-1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple neutron count from mass number minus atomic number, with a few distractors."
+  },
+  {
+   "id": "chem12a1-ast-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual link between electron arrangement and chemical properties; neutron count is a tempting distractor."
+  },
+  {
+   "id": "chem12a1-ast-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step ion analysis (electrons from charge, neutrons from A minus Z) where sign errors are likely."
+  },
+  {
+   "id": "chem12a1-ast-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Weighted average from given abundances in MCQ form with close distractors; isotope abundance skill evidence is weak."
+  },
+  {
+   "id": "chem12a1-ast-5",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Textbook recall of the Rutherford gold foil conclusion."
+  },
+  {
+   "id": "chem12a1-ast-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written definition plus reasoning that reactivity depends on electrons, not neutrons."
+  },
+  {
+   "id": "chem12a1-ast-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Two-step weighted average with rounding to three significant figures; isotope abundance evidence is weak."
+  },
+  {
+   "id": "chem12a1-ast-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three linked steps (element from protons, mass number, charge from electron count) in one written answer."
+  },
+  {
+   "id": "chem12a1-ast-9",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that atomic number equals the number of protons."
+  },
+  {
+   "id": "chem12a1-ast-10",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the mass number definition."
+  },
+  {
+   "id": "chem12a1-ast-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Weighted average of two isotopes in MCQ form with moderate arithmetic and close options."
+  },
+  {
+   "id": "chem12a1-ast-12",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electron count of an ion requires subtracting the charge; the distractor 12 traps students who ignore it."
+  },
+  {
+   "id": "chem12a1-ast-13",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Filling-order recall for calcium; the 2,8,8 distractor catches students who omit the last electrons."
+  },
+  {
+   "id": "chem12a1-ast-14",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7cii"
+   ],
+   "basis": "Separation of ions by mass-to-charge ratio; a close skill to naming the mass spectrum axis, which students found hard, but MCQ format is easier."
+  },
+  {
+   "id": "chem12a1-ast-15",
+   "p": 95,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of neutron mass and charge."
+  },
+  {
+   "id": "chem12a1-ast-16",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify isotopes by matching proton number; distractors are isobars and an identical pair."
+  },
+  {
+   "id": "chem12a1-ast-17",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Charge and mass number from counts, then matching the species; several near-miss options."
+  },
+  {
+   "id": "chem12a1-ast-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Link electron configuration to group and period requires reading the shells and valence count carefully."
+  },
+  {
+   "id": "chem12a1-ast-19",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual recall that relative atomic mass is a weighted average of isotopes."
+  },
+  {
+   "id": "chem12a1-ast-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Three-isotope weighted average in MCQ form with tight options (24.2 vs 24.3); isotope abundance evidence is weak."
+  },
+  {
+   "id": "chem12a1-ast-21",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Valence electron count read from the configuration of sulfur."
+  },
+  {
+   "id": "chem12a1-ast-22",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mass number and element symbol from proton and neutron counts."
+  },
+  {
+   "id": "chem12a1-ast-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Inferring the more abundant isotope from relative atomic mass is close to isotope abundance reasoning, which students found hard."
+  },
+  {
+   "id": "chem12a1-ast-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written comparison of two atomic models needing three distinct points."
+  },
+  {
+   "id": "chem12a1-ast-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Three-isotope weighted average with small abundances, written for 2 marks; isotope abundance evidence is weak."
+  },
+  {
+   "id": "chem12a1-ast-26",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Configurations of an atom and an ion plus an explanation of outer-shell loss."
+  },
+  {
+   "id": "chem12a1-ast-27",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three quantities from A, Z and charge in one multi-part answer."
+  },
+  {
+   "id": "chem12a1-ast-28",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Algebraic abundance calculation from a weighted mean; similar percentage-based calculation scored low."
+  },
+  {
+   "id": "chem12a1-ast-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7cii",
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Describing a mass spectrum and its use for relative atomic mass; instrumental-analysis written items scored low."
+  },
+  {
+   "id": "chem12a1-ast-30",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two specific Bohr improvements from recall, easily confused with Rutherford's model."
+  },
+  {
+   "id": "chem12a1-ast-31",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify isotopes from proton and neutron counts and write both symbols; a distractor proton count is present."
+  },
+  {
+   "id": "chem12a1-ast-32",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ion electron count, configuration and noble gas match in three linked steps."
+  },
+  {
+   "id": "chem12a1-ast-33",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Particle counts for 31P3- with the electron count depending on the sign of the charge."
+  },
+  {
+   "id": "vce-chem12-as-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Neutron count per atom; tempting near-match pairs such as 35Cl and 37Cl."
+  },
+  {
+   "id": "chem12a1-ec-1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Filling order for potassium; the 3d1 distractor catches students who fill 3d before 4s."
+  },
+  {
+   "id": "chem12a1-ec-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the subshell capacity for d."
+  },
+  {
+   "id": "chem12a1-ec-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Copper exception recalled as a special case with plausible distractors."
+  },
+  {
+   "id": "chem12a1-ec-4",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fe3+ requires removing 4s electrons before 3d, a common error."
+  },
+  {
+   "id": "chem12a1-ec-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Period and group from the outer subshell, with p-block and d-block distractors."
+  },
+  {
+   "id": "chem12a1-ec-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two full subshell configurations; the sulfide step is simple once sulfur is known."
+  },
+  {
+   "id": "chem12a1-ec-7",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining why 4s fills before 3d plus the orbital capacity, a reasoning-based written item."
+  },
+  {
+   "id": "chem12a1-ec-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Flame emission explanation with three linked ideas about excitation, photons and unique energy levels."
+  },
+  {
+   "id": "chem12a1-ec-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that a p subshell has three orbitals."
+  },
+  {
+   "id": "chem12a1-ec-10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the subshells present in the third shell."
+  },
+  {
+   "id": "chem12a1-ec-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the 2n2 capacity for shell 3; distractor 8 comes from misapplying the rule."
+  },
+  {
+   "id": "chem12a1-ec-12",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromium exception, a common error case with several similar options."
+  },
+  {
+   "id": "chem12a1-ec-13",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mg2+ configuration by removing the two outer electrons."
+  },
+  {
+   "id": "chem12a1-ec-14",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Zn2+ requires removing 4s electrons first, leaving a full 3d subshell."
+  },
+  {
+   "id": "chem12a1-ec-15",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Filling order recall with 3d as the next subshell after 4s."
+  },
+  {
+   "id": "chem12a1-ec-16",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hund's rule applied to the three p electrons of nitrogen."
+  },
+  {
+   "id": "chem12a1-ec-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ions isoelectronic with argon; the other options are neon-like."
+  },
+  {
+   "id": "chem12a1-ec-18",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the group 16 outer configuration."
+  },
+  {
+   "id": "chem12a1-ec-19",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify the element from its configuration by counting electrons."
+  },
+  {
+   "id": "chem12a1-ec-20",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ordering subshells by energy needs the 4s, 3d, 4p sequence; distractors are close."
+  },
+  {
+   "id": "chem12a1-ec-21",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cu+ configuration with the copper exception; students often write 3d9 4s1."
+  },
+  {
+   "id": "chem12a1-ec-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Count of 2p electrons in oxygen; the distractor 6 traps students who count a full subshell."
+  },
+  {
+   "id": "chem12a1-ec-23",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Pauli exclusion principle."
+  },
+  {
+   "id": "chem12a1-ec-24",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ni2+ requires removing 4s electrons first, then reasoning about d8."
+  },
+  {
+   "id": "chem12a1-ec-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two full configurations and a noble gas match in three linked parts."
+  },
+  {
+   "id": "chem12a1-ec-26",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two definitions plus the number of d orbitals, three linked recall parts."
+  }
+ ]
+}

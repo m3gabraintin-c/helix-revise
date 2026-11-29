@@ -1,0 +1,235 @@
+2017-mc-q1 | Functi | period and range of a sine function with vertical shift | mcq | 92
+2017-mc-q2 | Calcul | interval where derivative is negative, read from cubic graph with stationary points | mcq | 80
+2017-mc-q3 | Probab | probability of two different colours drawn without replacement | mcq | 83
+2017-mc-q4 | Functi | evaluate a composite function from a table of values | mcq | 75
+2017-mc-q5 | Probab | recover sample proportion from a given confidence interval | mcq | 47
+2017-mc-q6 | Functi | choose the graph of an inverse function from the original graph | mcq | 88
+2017-mc-q7 | Algebr | discriminant condition for no real roots of a parametric quadratic | mcq | 32
+2017-mc-q8 | Algebr | rearrange an exponential equation to make x the subject | mcq | 64
+2017-mc-q9 | Calcul | solve for interval endpoint given average rate of change of a quadratic | mcq | 78
+2017-mc-q10 | Functi | apply a dilation matrix transformation to a sine graph | mcq | 47
+2017-mc-q11 | Calcul | find cubic coefficients from a local maximum and local minimum | mcq | 72
+2017-mc-q12 | Algebr | choose endpoint so solutions of a trig equation sum to a given value | mcq | 45
+2017-mc-q13 | Functi | identify the false functional identity for a rational function | mcq | 46
+2017-mc-q14 | Probab | variance of a discrete distribution containing a parameter | mcq | 62
+2017-mc-q15 | Calcul | maximum area of rectangle inscribed under a cubic graph | mcq | 58
+2017-mc-q16 | Probab | sample proportion probability for samples of five | mcq | 41
+2017-mc-q17 | Calcul | area between an even function and the axis written as integrals | mcq | 21
+2017-mc-q18 | Probab | smallest binomial n when mean equals standard deviation and p is small | mcq | 38
+2017-mc-q19 | Probab | find parameter making a trigonometric probability density function valid | mcq | 59
+2017-mc-q20 | Calcul | ratio of area under two curves to a triangle area | mcq | 47
+2018-mc-q1 | Functi | period of a cosine function | mcq | 95
+2018-mc-q2 | Functi | choose a rule with a given maximal domain | mcq | 88
+2018-mc-q3 | Functi | range of a reciprocal function on a half-open interval | mcq | 48
+2018-mc-q4 | Functi | image of a point under dilation and translation | mcq | 48
+2018-mc-q5 | Calcul | find parameter from a stationary point of a rational function | mcq | 67
+2018-mc-q6 | Functi | compose functions where one is defined by a shifted argument | mcq | 58
+2018-mc-q7 | Functi | find constant in a log function from a given inverse value | mcq | 83
+2018-mc-q8 | Calcul | definite integral additivity with swapped limits | mcq | 41
+2018-mc-q9 | Calcul | y-intercept of a tangent to a log graph with given gradient | mcq | 57
+2018-mc-q10 | Algebr | identify a function satisfying a functional equation | mcq | 74
+2018-mc-q11 | Functi | find tan parameter from asymptote and x-intercept count | mcq | 26
+2018-mc-q12 | Probab | mean of a discrete distribution then probability below the mean | mcq | 58
+2018-mc-q13 | Probab | probability of a combined score from two random draws | mcq | 59
+2018-mc-q14 | Probab | solve for probability using independent events and union | mcq | 60
+2018-mc-q15 | Probab | equation satisfied by the median of a polynomial density function | mcq | 49
+2018-mc-q16 | Calcul | rectangle approximation as fraction of the exact area | mcq | 49
+2018-mc-q17 | Calcul | parabola turning point closest to the origin | mcq | 45
+2018-mc-q18 | Functi | deduce which statement about two power functions must be false | mcq | 14
+2018-mc-q19 | Calcul | integral expression for shaded area between two trig graphs | mcq | 41
+2018-mc-q20 | Functi | transformation mapping a density function so the derivative at the median changes | mcq | 20
+2019-mc-q1 | Functi | period and range of a sine function | mcq | 89
+2019-mc-q2 | Algebr | values of k giving two real solutions of a quadratic | mcq | 59
+2019-mc-q3 | Calcul | average rate of change of a hyperbola-type function | mcq | 80
+2019-mc-q4 | Calcul | definite integral of a linear combination of sine and cosine | mcq | 75
+2019-mc-q5 | Calcul | antiderivative of a quadratic derivative using a given point | mcq | 90
+2019-mc-q6 | Calcul | open-top box volume maximisation with given sheet dimensions | mcq | 63
+2019-mc-q7 | Probab | mean of a discrete distribution with an unknown parameter | mcq | 82
+2019-mc-q8 | Probab | conditional binomial probability of an exact count | mcq | 71
+2019-mc-q9 | Functi | find the point a matrix transformation sends to the origin | mcq | 57
+2019-mc-q10 | Functi | identify the true statement about x plus sin x | mcq | 55
+2019-mc-q11 | Probab | condition for independence given two conditional probabilities | mcq | 30
+2019-mc-q12 | Calcul | integral properties with a linear combination of integrands | mcq | 38
+2019-mc-q13 | Functi | find a point on a transformed graph | mcq | 65
+2019-mc-q14 | Probab | normal standard deviation from a percentage threshold | mcq | 67
+2019-mc-q15 | Calcul | derivative of an inverse function at a point | mcq | 55
+2019-mc-q16 | Calcul | choose the derivative graph from a function graph | mcq | 63
+2019-mc-q17 | Probab | probability two marbles drawn without replacement match in colour | mcq | 43
+2019-mc-q18 | Probab | use average value of a pdf piece to compute a tail probability | mcq | 27
+2019-mc-q19 | Algebr | sum of solutions of tan(2x) = d in terms of alpha | mcq | 25
+2019-mc-q20 | Algebr | simplify a sum of logarithms with different bases | mcq | 47
+2020-mc-q1 | Functi | evaluate a composite from point values | mcq | 84
+2020-mc-q2 | Algebr | use remainder theorem to find a polynomial parameter | mcq | 56
+2020-mc-q3 | Calcul | antiderivative of a power function with a given point | mcq | 86
+2020-mc-q4 | Algebr | general solutions of a trigonometric equation | mcq | 67
+2020-mc-q5 | Functi | asymptotes of a hyperbola-type function | mcq | 83
+2020-mc-q6 | Calcul | choose the graph of f from the graph of its derivative | mcq | 61
+2020-mc-q7 | Calcul | chain rule with an unspecified inner function | mcq | 70
+2020-mc-q8 | Probab | binomial tail probability when mean count is given | mcq | 50
+2020-mc-q9 | Calcul | definite integral with scaled and shifted integrand | mcq | 35
+2020-mc-q10 | Algebr | integer solutions from a logarithmic equation | mcq | 62
+2020-mc-q11 | Probab | find normal standard deviation from a probability statement | mcq | 60
+2020-mc-q12 | Functi | trigonometric model for height of a clock hand tip | mcq | 45
+2020-mc-q13 | Functi | matrix form of a transformation mapping cos(x) to cos(2x+4) | mcq | 26
+2020-mc-q14 | Probab | normal standard deviation when mean is twice the sd | mcq | 44
+2020-mc-q15 | Calcul | average value of a function read from a graph | mcq | 32
+2020-mc-q16 | Calcul | maximum area of a triangle under a parabola | mcq | 53
+2020-mc-q17 | Calcul | maximum y-intercept of tangents to a log graph | mcq | 42
+2020-mc-q18 | Functi | range of a transformed function over a split domain | mcq | 43
+2020-mc-q19 | Probab | probability function of failures from a binomial graph of successes | mcq | 15
+2020-mc-q20 | Functi | possible domain for a composite log-cosine with given range | mcq | 18
+2021-mc-q1 | Functi | period of a tangent function | mcq | 67
+2021-mc-q2 | Algebr | combine logarithm terms into a single log | mcq | 81
+2021-mc-q3 | Probab | confidence interval for a proportion from a sample | mcq | 72
+2021-mc-q4 | Calcul | maximum value of a product of polynomial and exponential on an interval | mcq | 58
+2021-mc-q5 | Functi | count which symmetry relations a function satisfies | mcq | 73
+2021-mc-q6 | Probab | exact-count binomial probability | mcq | 88
+2021-mc-q7 | Calcul | find parameter so tangent passes through the origin | mcq | 56
+2021-mc-q8 | Calcul | choose the derivative graph from a function graph | mcq | 40
+2021-mc-q9 | Functi | range of a composite function on a restricted domain | mcq | 56
+2021-mc-q10 | Functi | maximal domain of a sum of two functions | mcq | 70
+2021-mc-q11 | Calcul | definite integral with scaled and shifted integrand | mcq | 67
+2021-mc-q12 | Probab | smallest sample size for a sample proportion sd bound | mcq | 54
+2021-mc-q13 | Calcul | average rate of change of an exponential growth model | mcq | 80
+2021-mc-q14 | Calcul | equate average values of two trig functions to find k | mcq | 63
+2021-mc-q15 | Probab | conditional probability with four coin tosses | mcq | 48
+2021-mc-q16 | Algebr | exact trig values using quadrant information | mcq | 31
+2021-mc-q17 | Probab | smallest n for a binomial cumulative probability bound | mcq | 57
+2021-mc-q18 | Functi | maximum number of solutions when a cubic is shifted against a log graph | mcq | 39
+2021-mc-q19 | Calcul | identify the piecewise function differentiable everywhere | mcq | 35
+2021-mc-q20 | Probab | probability of a complement-union with independent events and a constraint | mcq | 39
+2022-mc-q1 | Functi | period of a cosine function | mcq | 91
+2022-mc-q2 | Functi | horizontal asymptote of a transformed reciprocal function | mcq | 78
+2022-mc-q3 | Calcul | gradient of an exponential at the y-intercept | mcq | 73
+2022-mc-q4 | Functi | identify which function is discontinuous on an interval | mcq | 68
+2022-mc-q5 | Functi | largest domain bound making a quadratic one-to-one | mcq | 74
+2022-mc-q6 | Functi | identify the pair that are not inverses | mcq | 47
+2022-mc-q7 | Calcul | choose the derivative graph from a function graph | mcq | 73
+2022-mc-q8 | Calcul | definite integral additivity with given values | mcq | 78
+2022-mc-q9 | Calcul | expression for distance from the origin to a point on a graph | mcq | 50
+2022-mc-q10 | Probab | approximate confidence interval for a percentage | mcq | 78
+2022-mc-q11 | Calcul | antiderivative deduced from a given derivative identity | mcq | 66
+2022-mc-q12 | Probab | probability of mixed colours drawn without replacement with an unknown count | mcq | 52
+2022-mc-q13 | Functi | maximal domain of a logarithm with absolute-type argument | mcq | 39
+2022-mc-q14 | Probab | expected value of a continuous random variable from its density | mcq | 75
+2022-mc-q15 | Functi | maximal domain of a square-root function of a quadratic | mcq | 88
+2022-mc-q16 | Calcul | find cubic coefficients from turning points and a point | mcq | 59
+2022-mc-q17 | Calcul | deduce function type from average and instantaneous rates of change | mcq | 39
+2022-mc-q18 | Probab | conditional binomial probability solving for the lower bound | mcq | 47
+2022-mc-q19 | Calcul | value of cut-out square maximising an open box with general dimensions | mcq | 34
+2022-mc-q20 | Probab | probability from a normal angle transformed through a trig distance formula | mcq | 30
+2022-e2-1a | Functi | equation of the axis of symmetry of a quadratic | written | 0.7/1
+2022-e2-1b | Functi | short calculation on the quadratic given in the stem | written | 1.0/1
+2022-e2-1c | Calcul | equation of a tangent line at a point given by a function value | written | 1.5/2
+2022-e2-1di | Calcul | equation of the perpendicular line to the curve | written | 0.7/1
+2022-e2-1dii | Calcul | area between the curve and the perpendicular line | written | 1.4/2
+2022-e2-1e | Calcul | parameter relationship from an area condition on a parameterised quadratic | written | 1.3/4
+2022-e2-2ai | Functi | state the central value of the rabbit trig model | written | 1.0/1
+2022-e2-2aii | Functi | minimum and maximum rabbit population from the model | written | 0.9/1
+2022-e2-2aiii | Functi | find a time parameter of the model | written | 0.9/1
+2022-e2-2b | Functi | show-that finding a and b of the population model | written | 1.5/2
+2022-e2-2c | Functi | largest combined population of two models | written | 0.4/1
+2022-e2-2d | Functi | exact time value from a model condition | written | 0.6/1
+2022-e2-2e | Calcul | average value of a transformed trig population function | written | 1.6/4
+2022-e2-2f | Calcul | average rate of change of the population between two times | written | 0.9/2
+2022-e2-2g | Calcul | time of greatest rate of decline using the second derivative | written | 0.5/2
+2022-e2-2h | Functi | evaluate the model at a stated condition | written | 0.6/1
+2022-e2-3ai | Probab | exact binomial probability for a small trial count | written | 0.9/1
+2022-e2-3aii | Probab | exact binomial probability of a stated event | written | 0.9/1
+2022-e2-3aiii | Probab | conditional binomial probability | written | 1.4/2
+2022-e2-3aiv | Probab | mean and standard deviation of a binomial variable, exact | written | 1.4/2
+2022-e2-3bi | Calcul | value of a definite integral required by a probability density function | written | 0.4/1
+2022-e2-3bii | Probab | find three parameters of a density function from integral conditions | written | 1.4/3
+2022-e2-3biii | Probab | identify bounds of the support of the density function | written | 0.1/1
+2022-e2-3ci | Probab | classify the random variable as discrete or continuous | written | 0.7/1
+2022-e2-3cii | Probab | confidence interval for a proportion using technology | written | 0.7/1
+2022-e2-3ciii | Probab | find a sample quantity from a confidence interval | written | 0.3/1
+2022-e2-4a | Functi | state the range of a logarithmic-based function | written | 0.8/1
+2022-e2-4bi | Calcul | derivative of the function evaluated at zero | written | 1.8/2
+2022-e2-4bii | Functi | maximal domain over which the function is strictly increasing | written | 0.6/1
+2022-e2-4c | Functi | show the function is odd by algebra | written | 0.7/1
+2022-e2-4d | Functi | inverse function rule and its domain | written | 2.2/3
+2022-e2-4ei | Functi | find a parameter value for a stated graph condition | written | 0.1/1
+2022-e2-5a | Functi | evaluate a composite function at a point | written | 0.6/1
+2022-e2-5b | Functi | show-that evaluation of a composite with trig and rational parts | written | 0.6/1
+2022-e2-5c | Calcul | equation of a tangent line to a composite function | written | 0.9/2
+2022-e2-5d | Calcul | average value of a function over a symmetric interval | written | 0.6/2
+2022-e2-5e | Calcul | solve for x-values using trig composite and derivative conditions | written | 0.9/3
+2023-mc-q1 | Functi | amplitude and period of a sine function | mcq | 77
+2023-mc-q2 | Functi | axis of symmetry of a parabola with general coefficients | mcq | 53
+2023-mc-q3 | Functi | domain of a sum of two functions with different domains | mcq | 47
+2023-mc-q4 | Algebr | parameter value giving infinitely many solutions to a linear system | mcq | 55
+2023-mc-q5 | Calcul | identify the function with a horizontal tangent at the origin | mcq | 62
+2023-mc-q6 | Calcul | definite integral with reversed and combined limits | mcq | 49
+2023-mc-q7 | Calcul | domain of the derivative of a composite log function | mcq | 60
+2023-mc-q8 | Probab | probability of at least one green in repeated draws with replacement | mcq | 49
+2023-mc-q9 | Calcul | parameter making a piecewise function continuous and smooth | mcq | 42
+2023-mc-q10 | Probab | find quantile k of a piecewise probability density function | mcq | 60
+2023-mc-q11 | Calcul | gradient of a product of two functions from point data | mcq | 22
+2023-mc-q12 | Probab | maximum mean of a discrete distribution with a parameter | mcq | 29
+2023-mc-q13 | Calcul | trace Newton's method algorithm for three iterations | mcq | 52
+2023-mc-q14 | Calcul | count tangents to a quartic passing through a given intercept | mcq | 29
+2023-mc-q15 | Probab | choose density curves for two normal distributions | mcq | 65
+2023-mc-q16 | Algebr | find a function from a product identity | mcq | 69
+2023-mc-q17 | Algebr | volume of a cylinder rolled from a rectangle in terms of its sides | mcq | 28
+2023-mc-q18 | Functi | number of local minima of sin(ax) on a symmetric interval | mcq | 29
+2023-mc-q19 | Algebr | parameter range for roots of opposite sign in a parametric quadratic | mcq | 32
+2023-mc-q20 | Functi | largest interval where two composites both exist | mcq | 30
+2023-e2-1a | Functi | axial intercepts of a cubic | written | 0.9/1
+2023-e2-1b | Calcul | stationary points of a cubic | written | 1.6/2
+2023-e2-1ci | Functi | intersections of a cubic with a line | written | 0.9/1
+2023-e2-1cii | Calcul | expression using definite integrals for area between cubic and line | written | 1.4/2
+2023-e2-1ciii | Calcul | total area between cubic and line to two decimals | written | 0.6/1
+2023-e2-1d | Functi | parameters of a cubic after a vertical shift so it has a repeated root | written | 1.0/4
+2023-e2-2a | Functi | show-that finding the b and c parameters of a trig height model | written | 1.5/2
+2023-e2-2b | Calcul | average height over a segment of the wheel's motion | written | 0.9/2
+2023-e2-2c | Calcul | average rate of change of height over the segment | written | 0.5/1
+2023-e2-2di | Functi | state speed and shift parameters of a piecewise model | written | 0.4/1
+2023-e2-2dii | Functi | possible values of n for continuity of a piecewise trig model | written | 0.4/2
+2023-e2-2diii | Functi | sketch the piecewise function with endpoints | written | 1.2/3
+2023-e2-3a | Calcul | limit of an exponential-based function at a point | written | 0.7/1
+2023-e2-3b | Calcul | derivative of an exponential written as a multiple of the function | written | 0.9/1
+2023-e2-3ci | Calcul | tangent equation in terms of a parameter | written | 0.5/1
+2023-e2-3cii | Calcul | tangent to the exponential passing through the origin | written | 0.6/2
+2023-e2-3d | Calcul | point of inflection of a function using technology | written | 0.6/1
+2023-e2-3e | Calcul | largest interval where the function is strictly decreasing | written | 0.4/1
+2023-e2-3f | Calcul | three iterations of Newton's method | written | 1.2/2
+2023-e2-3g | Calcul | explain why a stationary point cannot start Newton's method | written | 0.2/1
+2023-e2-3h | Calcul | find n so a parameterised function has a local minimum on the x-axis | written | 0.2/2
+2023-e2-4a | Probab | normal upper tail probability | written | 0.8/1
+2023-e2-4b | Probab | normal quantile for the 90th percentile | written | 0.6/1
+2023-e2-4c | Probab | normal probability below a threshold | written | 0.8/1
+2023-e2-4d | Probab | binomial probability of at least three of four | written | 1.3/2
+2023-e2-4e | Probab | conditional probability from a normal distribution | written | 1.2/2
+2023-e2-4f | Probab | find the standard deviation so more than 99 percent are in an interval | written | 0.7/2
+2023-e2-4g | Probab | find the confidence level from a given interval for a proportion | written | 0.5/2
+2023-e2-4h | Probab | probability from a sinusoidal density function | written | 0.6/1
+2023-e2-4i | Probab | exact mean of a continuous variable from its density | written | 0.6/1
+2023-e2-4j | Probab | find dilation and translation parameters of a density given a new mean | written | 0.2/2
+2023-e2-5a | Functi | sequence of transformations between two exponential-type functions | written | 1.2/2
+2023-e2-5b | Functi | domain and range of the inverse of the increasing branch | written | 1.0/2
+2023-e2-5ci | Functi | coordinates of intersections with the line y = x | written | 0.6/1
+2023-e2-5cii | Calcul | area bounded by a function and its two inverse branches | written | 0.6/2
+2023-e2-5d | Functi | exponent of the power curve containing the turning point | written | 0.1/1
+2023-e2-5e | Functi | smallest parameter value for a graph to meet an inverse | written | 0.0/1
+2023-e2-5f | Calcul | area between a function and its inverse for a given parameter | written | 0.3/2
+2024-mc-q1 | Functi | asymptote of a shifted logarithm | mcq | 74
+2024-mc-q2 | Calcul | evaluate function from its derivative and an initial value | mcq | 81
+2024-mc-q3 | Probab | conditional probability from a discrete distribution with parameter k | mcq | 67
+2024-mc-q4 | Calcul | definite integral with scaling and additive limits | mcq | 70
+2024-mc-q5 | Functi | range of a composite exponential on a restricted domain | mcq | 52
+2024-mc-q6 | Functi | inverse of a homographic function with its domain | mcq | 50
+2024-mc-q7 | Probab | smallest number of die rolls for at least one six exceeding a probability | mcq | 68
+2024-mc-q8 | Functi | common x-intercept of a difference of two functions from a table | mcq | 65
+2024-mc-q9 | Probab | reverse conditional probability from two-branch percentages | mcq | 66
+2024-mc-q10 | Calcul | deduce a necessary statement from derivative signs at two points | mcq | 38
+2024-mc-q11 | Probab | probability of exactly two from a group when choosing three | mcq | 40
+2024-mc-q12 | Functi | choose the graph of f(2x+1) from the graph of f | mcq | 47
+2024-mc-q13 | Functi | local minimum after dilation and translation of a reciprocal-sum function | mcq | 45
+2024-mc-q14 | Probab | probability from a piecewise linear density with parameter k | mcq | 53
+2024-mc-q15 | Functi | points of inflection of a transformed tangent function | mcq | 53
+2024-mc-q16 | Calcul | chain rule gradient of the square root of a function | mcq | 36
+2024-mc-q17 | Algebr | trace an algorithm that prints the roots of a cubic | mcq | 27
+2024-mc-q18 | Calcul | value maximising the area of a trapezium | mcq | 58
+2024-mc-q19 | Probab | normal probability from two given tail probabilities | mcq | 57
+2024-mc-q20 | Calcul | definite integral of a periodic function from its average value | mcq | 41

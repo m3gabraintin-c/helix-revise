@@ -1,0 +1,216 @@
+{
+ "batch": "difficulty/batches/vce-psych34/r2-002.json",
+ "disputes": [
+  {
+   "id": "psych34a2-mne-1",
+   "a": {
+    "id": "psych34a2-mne-1",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q19"
+    ],
+    "basis": "Recognising an acronym-style sentence as a mnemonic, a simple identification."
+   },
+   "b": {
+    "id": "psych34a2-mne-1",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2023-mc-q19"
+    ],
+    "basis": "Identifying an acrostic; close match to the acronym-vs-mnemonic distinction item."
+   }
+  },
+  {
+   "id": "psych34a2-mne-3",
+   "a": {
+    "id": "psych34a2-mne-3",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q18"
+    ],
+    "basis": "Chunking the number is applied; the strategy name is easy but the chunking idea needs care."
+   },
+   "b": {
+    "id": "psych34a2-mne-3",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q19"
+    ],
+    "basis": "Chunking example, a common term, though distractors are similar strategies."
+   }
+  },
+  {
+   "id": "psych34a2-mne-6",
+   "a": {
+    "id": "psych34a2-mne-6",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q19"
+    ],
+    "basis": "Two-mark definition plus one example, a standard recall task."
+   },
+   "b": {
+    "id": "psych34a2-mne-6",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q19"
+    ],
+    "basis": "Define a mnemonic and give an example in 2 marks; mostly recall."
+   }
+  },
+  {
+   "id": "psych34a2-cms-2",
+   "a": {
+    "id": "psych34a2-cms-2",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q27"
+    ],
+    "basis": "Identifying EEG as the brain-activity measure, with several recognisable distractors."
+   },
+   "b": {
+    "id": "psych34a2-cms-2",
+    "p": 90,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q31"
+    ],
+    "basis": "Identifying EEG among measures; basic recall."
+   }
+  },
+  {
+   "id": "psych34a2-cms-3",
+   "a": {
+    "id": "psych34a2-cms-3",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q27"
+    ],
+    "basis": "EOG measures eye movement; a direct recall of a sleep measure."
+   },
+   "b": {
+    "id": "psych34a2-cms-3",
+    "p": 90,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q31"
+    ],
+    "basis": "Identifying what EOG records; basic recall."
+   }
+  },
+  {
+   "id": "psych34a2-cms-8",
+   "a": {
+    "id": "psych34a2-cms-8",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2023-e2-2d"
+    ],
+    "basis": "One advantage and one limitation of self-report; questionnaire limitations score well."
+   },
+   "b": {
+    "id": "psych34a2-cms-8",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-7bi"
+    ],
+    "basis": "One advantage and one limitation of self-report; evaluative written response."
+   }
+  },
+  {
+   "id": "vce-psych34-ms-c1",
+   "a": {
+    "id": "vce-psych34-ms-c1",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-6c"
+    ],
+    "basis": "REM signal pattern as an MCQ; the matched written item shows students struggle with EOG and EMG."
+   },
+   "b": {
+    "id": "vce-psych34-ms-c1",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q31"
+    ],
+    "basis": "Combining EEG, EOG and EMG REM patterns in one item; the correct option is recognisable."
+   }
+  },
+  {
+   "id": "psych34a2-nrs-2",
+   "a": {
+    "id": "psych34a2-nrs-2",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q30"
+    ],
+    "basis": "NREM stage 3 feature, where stage 2 and stage 3 features are easily confused."
+   },
+   "b": {
+    "id": "psych34a2-nrs-2",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q29"
+    ],
+    "basis": "Identifying delta waves as characteristic of NREM stage 3."
+   }
+  },
+  {
+   "id": "psych34a2-nrs-3",
+   "a": {
+    "id": "psych34a2-nrs-3",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q27"
+    ],
+    "basis": "Reading an EEG pattern to identify stage 2 sleep, requiring interpretation of wave types."
+   },
+   "b": {
+    "id": "psych34a2-nrs-3",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q28",
+     "psychology-2024-mc-q29"
+    ],
+    "basis": "Identifying stage 2 from spindles and K-complexes; stage 1 and 3 are plausible distractors."
+   }
+  },
+  {
+   "id": "psych34a2-nrs-5",
+   "a": {
+    "id": "psych34a2-nrs-5",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q22"
+    ],
+    "basis": "Woken during REM, a recall of dream-related waking outcome with a plausible alternative."
+   },
+   "b": {
+    "id": "psych34a2-nrs-5",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q31"
+    ],
+    "basis": "Recall of dreaming on waking from REM; plausible distractors are less direct."
+   }
+  }
+ ]
+}

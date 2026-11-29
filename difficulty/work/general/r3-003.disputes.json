@@ -1,0 +1,89 @@
+{
+ "batch": "difficulty/batches/general/r3-003.json",
+ "disputes": [
+  {
+   "id": "general-2-4-4",
+   "a": {
+    "id": "general-2-4-4",
+    "p": 76,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-10"
+    ],
+    "basis": "Single reciprocal substitution; slightly harder than direct substitution."
+   },
+   "b": {
+    "id": "general-2-4-4",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-10"
+    ],
+    "basis": "Reciprocal substitution MCQ; distractor 260 from misplaced multiplication lowers the rate."
+   }
+  },
+  {
+   "id": "general-2-4-13",
+   "a": {
+    "id": "general-2-4-13",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-12"
+    ],
+    "basis": "Substitution then square root with y>0; distractor 49 is tempting."
+   },
+   "b": {
+    "id": "general-2-4-13",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-10"
+    ],
+    "basis": "Square-root step after substitution; distractor 49 catches students who forget the root."
+   }
+  },
+  {
+   "id": "general-2-4-16",
+   "a": {
+    "id": "general-2-4-16",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-12"
+    ],
+    "basis": "Comparing r² across three models is the same skill as the 48% reciprocal-transform comparison, but the answer is just the largest r²."
+   },
+   "b": {
+    "id": "general-2-4-16",
+    "p": 75,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-12"
+    ],
+    "basis": "Pick highest r-squared among fits; same comparison of fits as 48% item but a simpler selection."
+   }
+  },
+  {
+   "id": "general-3-1-12",
+   "a": {
+    "id": "general-3-1-12",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-4b"
+    ],
+    "basis": "Identifying the seasonal series among four plausible options."
+   },
+   "b": {
+    "id": "general-3-1-12",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-4b"
+    ],
+    "basis": "Only the monthly electricity series shows a within-year pattern; easy identification."
+   }
+  }
+ ]
+}

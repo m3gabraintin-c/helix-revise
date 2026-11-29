@@ -1,0 +1,811 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a2-idx-9",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "Simplify (a³)⁴.",
+   "options": [
+    "a⁷",
+    "a¹²",
+    "a⁸¹",
+    "4a³"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-10",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "The value of 5⁰ + 5⁻¹ is",
+   "options": [
+    "1/5",
+    "5",
+    "6/5",
+    "0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-11",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "The value of 16^(3/4) is",
+   "options": [
+    "12",
+    "64",
+    "4",
+    "8"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-12",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "Simplify (x⁵ × x⁻²) ÷ x⁴, writing the answer with a positive index.",
+   "options": [
+    "1/x",
+    "x³",
+    "x⁷",
+    "1/x³"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-13",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "2ˣ × 2^(x+1) is equal to",
+   "options": [
+    "4^(2x+1)",
+    "2^(2x+1)",
+    "2^(x²+x)",
+    "2^(2x) + 2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-14",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "√75 in simplest surd form is",
+   "options": [
+    "25√3",
+    "3√5",
+    "5√3",
+    "15√5"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-15",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "3√2 × 4√6 simplifies to",
+   "options": [
+    "12√3",
+    "7√12",
+    "24√12",
+    "24√3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-16",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "The solution of 4ˣ = 1/8 is",
+   "options": [
+    "−3/2",
+    "−2/3",
+    "3/2",
+    "−3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-17",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "The solution of 5^(2x−1) = 25 is",
+   "options": [
+    "1",
+    "3/2",
+    "3",
+    "1/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-18",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "(2/3)⁻² is equal to",
+   "options": [
+    "−4/9",
+    "4/9",
+    "9/4",
+    "−9/4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-19",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "5^(1/2) × 5^(3/2) is equal to",
+   "options": [
+    "10",
+    "5^(3/4)",
+    "5^(1/3)",
+    "25"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-20",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "∛(x²) written with a fractional index is",
+   "options": [
+    "x^(2/3)",
+    "x^(3/2)",
+    "x⁶",
+    "x^(1/6)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-21",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "(3 + √2)(3 − √2) equals",
+   "options": [
+    "11",
+    "9",
+    "7",
+    "7 + 6√2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-22",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "If 2ˣ = 5, then 2^(x+2) equals",
+   "options": [
+    "7",
+    "25",
+    "10",
+    "20"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-23",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "Simplify (6a⁴b⁻¹) ÷ (3a²b⁻³).",
+   "options": [
+    "2a²b⁻⁴",
+    "2a²b²",
+    "2a⁶b²",
+    "2a²/b²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-24",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "(x^(1/2) + x^(−1/2))² expands to",
+   "options": [
+    "x + 1/x",
+    "x + 2",
+    "x + 2 + 1/x",
+    "x² + 1/x²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-25",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "The value of 2⁻³ × 4² is",
+   "options": [
+    "2",
+    "1/2",
+    "−2",
+    "128"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-26",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Simplify (3x²y⁻¹)² × (x⁻³y)³, writing the answer with positive indices. (3 marks)",
+   "model_answer": "(3x²y⁻¹)² = 9x⁴y⁻² [1]; (x⁻³y)³ = x⁻⁹y³ [1]; product = 9x⁻⁵y = 9y/x⁵ [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-idx-27",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Evaluate 27^(2/3) − 16^(−1/2), giving an exact fraction. (2 marks)",
+   "model_answer": "27^(2/3) = (∛27)² = 9 [1]; 16^(−1/2) = 1/4, so the result is 9 − 1/4 = 35/4 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-idx-28",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Solve 2^(2x) − 5 × 2ˣ + 4 = 0. (4 marks)",
+   "model_answer": "Let u = 2ˣ so u² − 5u + 4 = 0 [1]; (u − 1)(u − 4) = 0 so u = 1 or u = 4 [1]; 2ˣ = 1 gives x = 0 [1]; 2ˣ = 4 gives x = 2 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-idx-29",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Simplify (√2)⁵ ÷ 2^(−1/2) and give its value. (2 marks)",
+   "model_answer": "(√2)⁵ = 2^(5/2) [1]; 2^(5/2) ÷ 2^(−1/2) = 2^(5/2 + 1/2) = 2³ = 8 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-idx-30",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Express 10/(3 − √5) in the form (a + b√5)/c with a, b, c positive integers and c as small as possible. (3 marks)",
+   "model_answer": "Multiply top and bottom by (3 + √5) [1]; denominator = 9 − 5 = 4 [1]; 10(3 + √5)/4 = (15 + 5√5)/2 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-idx-31",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Simplify √18 + √50 − √8. (2 marks)",
+   "model_answer": "√18 = 3√2, √50 = 5√2, √8 = 2√2 [1]; 3√2 + 5√2 − 2√2 = 6√2 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-idx-32",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Show that (√7 + 2)² − (√7 − 2)² = 8√7. (2 marks)",
+   "model_answer": "(√7 + 2)² = 11 + 4√7 and (√7 − 2)² = 11 − 4√7 [1]; difference = 8√7 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-idx-33",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Given 2ˣ = a, write 4ˣ + 2^(x+1) in terms of a. (2 marks)",
+   "model_answer": "4ˣ = (2ˣ)² = a² [1]; 2^(x+1) = 2 × 2ˣ = 2a, so the expression is a² + 2a [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-idx-34",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Solve 3^(x+1) = 1/81. (2 marks)",
+   "model_answer": "1/81 = 3⁻⁴ [1]; x + 1 = −4 so x = −5 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-idx-35",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Simplify (8a³)^(2/3) ÷ (a^(1/2))², giving your answer in simplest form. (3 marks)",
+   "model_answer": "(8a³)^(2/3) = 8^(2/3) a² = 4a² [1]; (a^(1/2))² = a [1]; 4a² ÷ a = 4a [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-idx-36",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Find integers a and b such that (2 + √3)/(2 − √3) = a + b√3. (3 marks)",
+   "model_answer": "Multiply top and bottom by (2 + √3) [1]; denominator = 4 − 3 = 1 [1]; numerator (2 + √3)² = 7 + 4√3, so a = 7, b = 4 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-idx-37",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "Written as a single power of 3, 9^(x − 1) ÷ 27^x equals",
+   "options": [
+    "3^(−x + 2)",
+    "3^(−x − 2)",
+    "3^(−x − 1)",
+    "3^(5x − 2)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-38",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "4/√6, with a rational denominator, equals",
+   "options": [
+    "2√6",
+    "4√6",
+    "2√6/3",
+    "2/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-idx-39",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "written",
+   "prompt": "Show that (√5 + √2)/(√5 − √2) = (7 + 2√10)/3. (3 marks)",
+   "model_answer": "Multiply top and bottom by (√5 + √2) [1]. Numerator (√5 + √2)² = 5 + 2√10 + 2 = 7 + 2√10 [1]. Denominator 5 − 2 = 3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-il-c1",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Index laws",
+   "type": "mcq",
+   "prompt": "Simplify (27a⁶b³)^(1/3) ÷ (9a²)^(1/2), for a, b > 0.",
+   "options": [
+    "3ab",
+    "a²b",
+    "a³b/3",
+    "ab"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-1",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The graph of f(x) = 3 × 2^x − 4 has",
+   "options": [
+    "horizontal asymptote y = 4 and y-intercept (0, −1)",
+    "horizontal asymptote y = −4 and y-intercept (0, −1)",
+    "horizontal asymptote y = −4 and y-intercept (0, 3)",
+    "horizontal asymptote y = 0 and y-intercept (0, −4)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-2",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = 2^x is translated 3 units to the right and 1 unit up. The equation of the image is",
+   "options": [
+    "y = 2^(x − 3) + 1",
+    "y = 2^(x − 3) − 1",
+    "y = 2^(x + 3) + 1",
+    "y = 2^(x + 3) − 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-3",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "Which statement about f(x) = (1/2)^x is correct?",
+   "options": [
+    "It is strictly increasing with asymptote y = 0.",
+    "It is strictly decreasing with y-intercept (0, 1/2).",
+    "It is strictly increasing with y-intercept (0, 1).",
+    "It is strictly decreasing with horizontal asymptote y = 0."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-4",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The graph of f(x) = a × b^x, where b > 0, passes through (1, 6) and (3, 54). The values of a and b are",
+   "options": [
+    "a = 2, b = 3",
+    "a = 3, b = 2",
+    "a = 6, b = 9",
+    "a = 2, b = 9"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-5",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The range of f(x) = −2^x + 5 is",
+   "options": [
+    "(−∞, 5)",
+    "(−∞, ∞)",
+    "(0, 5)",
+    "(5, ∞)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-6",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "written",
+   "prompt": "Let f(x) = 2^(x + 1) − 8. (a) State the equation of the horizontal asymptote. (b) Find the y-intercept. (c) Find the x-intercept. (d) State the range. (4 marks)",
+   "model_answer": "(a) y = −8; (b) f(0) = 2 − 8 = −6, so (0, −6); (c) 2^(x + 1) = 8 = 2³, so x + 1 = 3 and x = 2, giving (2, 0); (d) range (−8, ∞).",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-expg-7",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "written",
+   "prompt": "Describe, in order, a sequence of transformations that maps y = 2^x to y = −2^(x − 1) + 3. Hence state the asymptote and y-intercept of the image. (3 marks)",
+   "model_answer": "Translate 1 unit right, reflect in the x-axis, translate 3 units up; asymptote y = 3; y-intercept: −2⁻¹ + 3 = 5/2, i.e. (0, 2.5).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-expg-8",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "written",
+   "prompt": "The graph of y = a × 2^x + c has horizontal asymptote y = −2 and passes through (0, 1). Find a and c, and find y when x = 2. (3 marks)",
+   "model_answer": "Asymptote gives c = −2; at x = 0: a + c = 1 so a = 3; rule y = 3 × 2^x − 2; at x = 2: y = 3 × 4 − 2 = 10.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-expg-9",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "Which point lies on the graph of y = 5^x?",
+   "options": [
+    "(−1, 1/5)",
+    "(−1, −5)",
+    "(1, 1/5)",
+    "(0, 0)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-10",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The horizontal asymptote of the graph of y = 2^(x − 3) + 5 is",
+   "options": [
+    "y = 3",
+    "y = 5",
+    "y = −3",
+    "y = 0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-11",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = 3^x is reflected in the y-axis. The equation of the image is",
+   "options": [
+    "y = −3^x",
+    "y = −3^(−x)",
+    "y = 3^(−x)",
+    "y = 3^x − 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-12",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The range of f(x) = 4^x − 3 is",
+   "options": [
+    "(−∞, −3)",
+    "(3, ∞)",
+    "(0, ∞)",
+    "(−3, ∞)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-13",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The number of x-intercepts of the graph of y = 3^x + 2 is",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "1, at x = −2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-14",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The y-intercept of the graph of y = 5 − 2^x is",
+   "options": [
+    "(0, 5)",
+    "(0, 4)",
+    "(0, 3)",
+    "(0, −4)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-15",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "Which of the following functions is strictly decreasing?",
+   "options": [
+    "f(x) = 4^x",
+    "f(x) = (3/2)^x",
+    "f(x) = 2^(−x)",
+    "f(x) = 2^x + 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-16",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = a × b^x, where b > 0, passes through (0, 5) and (2, 20). The values of a and b are",
+   "options": [
+    "a = 5, b = 4",
+    "a = 4, b = 5",
+    "a = 20, b = 2",
+    "a = 5, b = 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-17",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = 2^(2x) is identical to the graph of",
+   "options": [
+    "y = 4^x",
+    "y = 2 × 2^x",
+    "y = 2^x + 2",
+    "y = (√2)^x"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-18",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "As x → ∞, the graph of f(x) = 2^(−x) − 3 approaches",
+   "options": [
+    "y = 0",
+    "y = −3",
+    "y = 3",
+    "y = −∞"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-19",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = 4 × 2^x can also be obtained from y = 2^x by translating",
+   "options": [
+    "4 units to the left",
+    "2 units to the right",
+    "2 units to the left",
+    "2 units up"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-20",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The graphs of y = 2^x and y = 2^(−x) intersect at",
+   "options": [
+    "(1, 2)",
+    "(−1, 1/2)",
+    "(0, 0)",
+    "(0, 1)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-21",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "If f(x) = 3^x, then f(x + 2) is equal to",
+   "options": [
+    "9f(x)",
+    "f(x) + 9",
+    "6f(x)",
+    "f(x) + 2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-22",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = (1/3)^x passes through the point",
+   "options": [
+    "(−2, 1/9)",
+    "(−2, 9)",
+    "(2, 9)",
+    "(−2, −9)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-23",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "An increasing exponential graph has horizontal asymptote y = −1 and y-intercept (0, 2). Its equation could be",
+   "options": [
+    "y = 2^x − 1",
+    "y = 2^x + 1",
+    "y = 3 × 2^x − 1",
+    "y = −3 × 2^x − 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-24",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The range of f(x) = 3^x + 1 for x ≥ 0 is",
+   "options": [
+    "(1, ∞)",
+    "(2, ∞)",
+    "[1, ∞)",
+    "[2, ∞)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-25",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "Which statement is true for every function f(x) = b^x, where b > 0 and b ≠ 1?",
+   "options": [
+    "Its graph passes through (0, 1).",
+    "Its graph has x-intercept (1, 0).",
+    "It is increasing.",
+    "Its graph has vertical asymptote x = 0."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-26",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = 2^x + k passes through (3, 10). The value of k is",
+   "options": [
+    "7",
+    "2",
+    "18",
+    "−2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-27",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "mcq",
+   "prompt": "The image of y = 2^x − 3 after reflection in the x-axis has equation",
+   "options": [
+    "y = 2^x + 3",
+    "y = −2^x − 3",
+    "y = −2^x + 3",
+    "y = 2^(−x) − 3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-expg-28",
+   "topic": "Exponential and logarithmic functions",
+   "subtopic": "Exponential graphs",
+   "type": "written",
+   "prompt": "State the horizontal asymptote and the y-intercept of y = 4 × 3^x + 2. (2 marks)",
+   "model_answer": "Horizontal asymptote y = 2 [1]; y-intercept: 4 × 1 + 2 = 6, so (0, 6) [1].",
+   "marks": 2
+  }
+ ]
+}

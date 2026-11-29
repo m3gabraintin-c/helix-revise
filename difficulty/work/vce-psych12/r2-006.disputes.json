@@ -1,0 +1,316 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-006.json",
+ "disputes": [
+  {
+   "id": "psych12a2-mw-5",
+   "a": {
+    "id": "psych12a2-mw-5",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q42"
+    ],
+    "basis": "Feature recall of dimensional rating; the distractors are simple to reject."
+   },
+   "b": {
+    "id": "psych12a2-mw-5",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Feature of dimensional approach needs contrast with categories; no matching pack entry."
+   }
+  },
+  {
+   "id": "psych12a2-mw-10",
+   "a": {
+    "id": "psych12a2-mw-10",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q38"
+    ],
+    "basis": "Comorbidity is a standard term and the stem supplies the definition in plain words."
+   },
+   "b": {
+    "id": "psych12a2-mw-10",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Comorbidity term recall with a two-disorder scenario; no pack entry."
+   }
+  },
+  {
+   "id": "psych12a2-mw-12",
+   "a": {
+    "id": "psych12a2-mw-12",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q36"
+    ],
+    "basis": "Recall of the functional-impairment requirement; the other options are clearly unlikely."
+   },
+   "b": {
+    "id": "psych12a2-mw-12",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Clinical significance requirement in DSM criteria; no matching pack entry."
+   }
+  },
+  {
+   "id": "psych12a2-mw-13",
+   "a": {
+    "id": "psych12a2-mw-13",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q18",
+     "psychology-2024-mc-q22"
+    ],
+    "basis": "Reliability definition; the pack shows students confuse repeatability with reproducibility, so a modest discount."
+   },
+   "b": {
+    "id": "psych12a2-mw-13",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q18",
+     "psychology-2024-mc-q22"
+    ],
+    "basis": "Consistency between raters; repeatability item scored 29%, reproducibility/validity item 55%."
+   }
+  },
+  {
+   "id": "psych12a2-mw-19",
+   "a": {
+    "id": "psych12a2-mw-19",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q36"
+    ],
+    "basis": "Stigma and self-fulfilling expectations as a negative label consequence; the other options are clearly unrealistic."
+   },
+   "b": {
+    "id": "psych12a2-mw-19",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Labelling consequences are familiar; no pack entry."
+   }
+  },
+  {
+   "id": "psych12a2-mw-20",
+   "a": {
+    "id": "psych12a2-mw-20",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q36"
+    ],
+    "basis": "Biopsychosocial view of wellbeing; the single-cause distractors are easy to reject."
+   },
+   "b": {
+    "id": "psych12a2-mw-20",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q35"
+    ],
+    "basis": "Classifying biological, psychological and social factors; similar factor-classification item scored 66%."
+   }
+  },
+  {
+   "id": "psych12a2-mw-24",
+   "a": {
+    "id": "psych12a2-mw-24",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q42"
+    ],
+    "basis": "Recognising a dimensional measure; the rating-scale option is the only continuum option."
+   },
+   "b": {
+    "id": "psych12a2-mw-24",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identifying a dimensional measure; no pack entry."
+   }
+  },
+  {
+   "id": "psych12a2-mw-27",
+   "a": {
+    "id": "psych12a2-mw-27",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q36"
+    ],
+    "basis": "Reason diagnostic criteria change is research evidence; the other options are clearly irrelevant."
+   },
+   "b": {
+    "id": "psych12a2-mw-27",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reasons criteria change across editions require inference; no relevant pack statistic."
+   }
+  },
+  {
+   "id": "psych12a2-pp-1",
+   "a": {
+    "id": "psych12a2-pp-1",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q38"
+    ],
+    "basis": "Definition of person perception; the correct option is the only description of forming impressions."
+   },
+   "b": {
+    "id": "psych12a2-pp-1",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Person perception definition; no person-perception entry in the pack."
+   }
+  },
+  {
+   "id": "psych12a2-pp-4",
+   "a": {
+    "id": "psych12a2-pp-4",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q37",
+     "psychology-2024-mc-q34"
+    ],
+    "basis": "Self-serving bias identified from a sport scenario with a clear pattern."
+   },
+   "b": {
+    "id": "psych12a2-pp-4",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Self-serving bias scenario; no person-perception entry in the pack."
+   }
+  },
+  {
+   "id": "psych12a2-pp-5",
+   "a": {
+    "id": "psych12a2-pp-5",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q37"
+    ],
+    "basis": "Identify an external attribution among four statements; the situational one is clearly marked."
+   },
+   "b": {
+    "id": "psych12a2-pp-5",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identifying an external attribution; no person-perception entry in the pack."
+   }
+  },
+  {
+   "id": "psych12a2-pp-6",
+   "a": {
+    "id": "psych12a2-pp-6",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-5a"
+    ],
+    "basis": "Three-mark distinction with examples; the analogous internal-versus-external distinction averaged 0.9 of 1 mark."
+   },
+   "b": {
+    "id": "psych12a2-pp-6",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Dispositional versus situational attribution contrast; no person-perception entry in the pack."
+   }
+  },
+  {
+   "id": "psych12a2-pp-10",
+   "a": {
+    "id": "psych12a2-pp-10",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q38"
+    ],
+    "basis": "Schema definition; the correct option is the only organised-knowledge framework."
+   },
+   "b": {
+    "id": "psych12a2-pp-10",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Schema definition; no person-perception entry in the pack."
+   }
+  },
+  {
+   "id": "psych12a2-pp-12",
+   "a": {
+    "id": "psych12a2-pp-12",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q38"
+    ],
+    "basis": "Self-fulfilling prophecy definition; direct recall."
+   },
+   "b": {
+    "id": "psych12a2-pp-12",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Self-fulfilling prophecy definition; no person-perception entry in the pack."
+   }
+  },
+  {
+   "id": "psych12a2-pp-20",
+   "a": {
+    "id": "psych12a2-pp-20",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q37"
+    ],
+    "basis": "Availability heuristic identified from a scenario; representativeness is a plausible but distinct distractor."
+   },
+   "b": {
+    "id": "psych12a2-pp-20",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Availability heuristic scenario; no person-perception entry in the pack."
+   }
+  },
+  {
+   "id": "psych12a2-pp-21",
+   "a": {
+    "id": "psych12a2-pp-21",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q38"
+    ],
+    "basis": "First-impression statement; the correct option is the only one matching the speed and persistence of first impressions."
+   },
+   "b": {
+    "id": "psych12a2-pp-21",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Accuracy of first-impression statements; no person-perception entry in the pack."
+   }
+  }
+ ]
+}

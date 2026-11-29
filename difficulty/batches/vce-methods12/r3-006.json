@@ -1,0 +1,799 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a3-ts-4",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "What is the gradient of the normal to y = x² at the point where x = 1?",
+   "options": [
+    "−1/2",
+    "2",
+    "−2",
+    "1/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-5",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The curve y = x² − 6x + k has its stationary point on the x-axis. The value of k is",
+   "options": [
+    "−9",
+    "6",
+    "3",
+    "9"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-6",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "Find the equations of the tangent and the normal to y = x³ − 2x + 1 at the point where x = 2. (4 marks)",
+   "model_answer": "y(2) = 8 − 4 + 1 = 5 (1 mark); dy/dx = 3x² − 2 = 10 at x = 2 (1 mark); tangent: y − 5 = 10(x − 2), so y = 10x − 15 (1 mark); normal gradient −1/10: y − 5 = −(1/10)(x − 2), so x + 10y = 52 (1 mark).",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-ts-7",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "For f(x) = x³ − 6x² + 9x, find the coordinates of the stationary points and determine their nature. (4 marks)",
+   "model_answer": "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3) = 0 gives x = 1 or x = 3 (1 mark); f(1) = 4 and f(3) = 0, so points (1, 4) and (3, 0) (1 mark); sign of f′: positive for x < 1, negative for 1 < x < 3, positive for x > 3 (1 mark); so (1, 4) is a local maximum and (3, 0) is a local minimum (1 mark).",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-ts-8",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "The tangent to y = x² + ax at the point where x = 1 is parallel to the line y = 4x + 3. Find a and the equation of the tangent. (3 marks)",
+   "model_answer": "dy/dx = 2x + a; at x = 1 this equals the line's gradient 4, so 2 + a = 4 and a = 2 (1 mark); y(1) = 1 + 2 = 3, so the point is (1, 3) (1 mark); tangent: y − 3 = 4(x − 1), so y = 4x − 1 (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ts-9",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The gradient of the tangent to y = x³ at the point where x = −2 is",
+   "options": [
+    "12",
+    "−12",
+    "−8",
+    "6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-10",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The x-coordinate of the stationary point of f(x) = x² − 4x + 7 is",
+   "options": [
+    "−2",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-11",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The equation of the tangent to y = x² + 1 at x = 1 is",
+   "options": [
+    "y = 2x + 2",
+    "y = x + 1",
+    "y = 2x",
+    "y = 2x − 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-12",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The equation of the normal to y = x² − 4x at the point where x = 3 is",
+   "options": [
+    "y = 2x − 9",
+    "y = −2x + 3",
+    "y = −½x + 3/2",
+    "y = −½x − 3/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-13",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The number of stationary points of y = x³ + 3x is",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-14",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The maximum value of f(x) = −x² + 6x is",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "18"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-15",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The tangent to y = x² − 2x is parallel to the line y = 6x − 1 at the point where x equals",
+   "options": [
+    "2",
+    "3",
+    "8",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-16",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The tangent to y = x² is perpendicular to the line y = −x/3 + 2 at the point where x equals",
+   "options": [
+    "3/2",
+    "3",
+    "−3/2",
+    "1/6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-17",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The tangent to y = x² at x = 3 crosses the x-axis at x =",
+   "options": [
+    "9",
+    "3/2",
+    "−3/2",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-18",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The x-values of the stationary points of f(x) = 2x³ − 9x² + 12x are",
+   "options": [
+    "x = −1 and x = −2",
+    "x = 1 and x = −2",
+    "x = 1 and x = 2",
+    "x = 2 only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-19",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The local maximum of y = x³ − 3x² is at the point",
+   "options": [
+    "(2, −4)",
+    "(0, −4)",
+    "(−2, 0)",
+    "(0, 0)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-20",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "A function has f′(2) = 0 and f′(x) > 0 on both sides of x = 2. The point where x = 2 is",
+   "options": [
+    "a stationary point of inflection",
+    "a local maximum",
+    "a local minimum",
+    "a point where the tangent is vertical"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-21",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The equation of the tangent to y = 1/x at the point where x = 2 is",
+   "options": [
+    "y = −x/4 + 1/2",
+    "y = −x/4 + 1",
+    "y = −¼x − 1",
+    "y = 4x − 15/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-22",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The curve y = ax² + 2x has gradient 10 at x = 2. The value of a is",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-23",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The curve y = x² + bx + c has a stationary point at (2, −1). The values of b and c are",
+   "options": [
+    "b = 4, c = 3",
+    "b = −4, c = −1",
+    "b = −2, c = 1",
+    "b = −4, c = 3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-24",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The minimum value of f(x) = x⁴ − 8x² is",
+   "options": [
+    "−8",
+    "0",
+    "−16",
+    "16"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-25",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The normal to y = x² − 4x + 1 at its stationary point is the line",
+   "options": [
+    "x = −3",
+    "x = 2",
+    "y = 2",
+    "y = −3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-26",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The tangent to y = x³ at x = 1 meets the curve again at x =",
+   "options": [
+    "−2",
+    "−1",
+    "3",
+    "2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-27",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "Find the equation of the tangent to y = x² + 3x at the point where x = −1. (3 marks)",
+   "model_answer": "y(−1) = 1 − 3 = −2 [1]; dy/dx = 2x + 3 = 1 at x = −1 [1]; tangent: y + 2 = 1(x + 1), so y = x − 1 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ts-28",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "Find the coordinates of the stationary point of y = x² − 8x + 5 and state its nature. (3 marks)",
+   "model_answer": "dy/dx = 2x − 8 = 0 gives x = 4 [1]; y(4) = 16 − 32 + 5 = −11, so the point is (4, −11) [1]; the gradient changes from negative to positive (or the parabola opens upwards), so it is a local minimum [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ts-29",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "For f(x) = x³ + 3x² − 9x, find the stationary points and determine their nature. (4 marks)",
+   "model_answer": "f′(x) = 3x² + 6x − 9 = 3(x + 3)(x − 1) = 0 gives x = −3 or x = 1 [1]; f(−3) = −27 + 27 + 27 = 27 and f(1) = 1 + 3 − 9 = −5 [1]; f′ is positive for x < −3, negative for −3 < x < 1 and positive for x > 1 [1]; so (−3, 27) is a local maximum and (1, −5) is a local minimum [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-ts-30",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "Find the point on the curve y = x² − 4x + 3 at which the tangent is parallel to the line y = 2x − 5, and find the equation of that tangent. (3 marks)",
+   "model_answer": "dy/dx = 2x − 4 = 2 gives x = 3 [1]; y(3) = 9 − 12 + 3 = 0, so the point is (3, 0) [1]; tangent: y − 0 = 2(x − 3), so y = 2x − 6 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ts-31",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "The tangent to y = x² − 2x + 3 at the point where x = 2 meets the axes at points A and B. Find the coordinates of A and B. (3 marks)",
+   "model_answer": "y(2) = 3 and dy/dx = 2x − 2 = 2 at x = 2 [1]; tangent: y − 3 = 2(x − 2), so y = 2x − 1 [1]; it meets the y-axis at A(0, −1) and the x-axis at B(1/2, 0) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ts-32",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "Show that the graph of y = x³ + x has no stationary points. (2 marks)",
+   "model_answer": "dy/dx = 3x² + 1 [1]; since 3x² ≥ 0, dy/dx ≥ 1 > 0 for all x, so dy/dx is never zero and there are no stationary points [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-ts-33",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "Find the equation of the normal to y = x² − x at the point where x = −1. (4 marks)",
+   "model_answer": "y(−1) = 1 + 1 = 2 [1]; dy/dx = 2x − 1 = −3 at x = −1 [1]; normal gradient = 1/3 [1]; y − 2 = (1/3)(x + 1), so x − 3y + 7 = 0 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-ts-34",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "The curve y = x³ − 12x + c has a local minimum that lies on the x-axis. Find the value of c. (3 marks)",
+   "model_answer": "dy/dx = 3x² − 12 = 0 gives x = 2 or x = −2 [1]; the gradient changes from negative to positive at x = 2, so the local minimum is at x = 2 [1]; y(2) = 8 − 24 + c = 0, so c = 16 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ts-35",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "The curve y = ax² + bx passes through the point (1, 3) and its tangent at this point has gradient 5. Find a and b. (4 marks)",
+   "model_answer": "Point (1, 3): a + b = 3 [1]; dy/dx = 2ax + b [1]; gradient 5 at x = 1: 2a + b = 5 [1]; subtracting gives a = 2 and b = 1 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-ts-36",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "Find the points on the curve y = x³ − 3x where the tangent is horizontal, and write down the equations of these tangents. (3 marks)",
+   "model_answer": "dy/dx = 3x² − 3 = 0 [1]; x = 1 or x = −1, giving y(1) = −2 and y(−1) = 2 so the points are (1, −2) and (−1, 2) [1]; the tangents are y = −2 and y = 2 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ts-37",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "Show that (0, 0) is a stationary point of inflection of y = x³ and not a local maximum or minimum. (3 marks)",
+   "model_answer": "dy/dx = 3x² = 0 at x = 0, so (0, 0) is stationary [1]; dy/dx > 0 for x < 0 and dy/dx > 0 for x > 0 [1]; the gradient does not change sign, so it is a stationary point of inflection, not a local maximum or minimum [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ts-38",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The local maximum of y = x³ − 3x² − 9x + 1 is at the point",
+   "options": [
+    "(3, −26)",
+    "(−1, −6)",
+    "(3, 6)",
+    "(−1, 6)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-ts-c1",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "written",
+   "prompt": "For y = x³ − 3x, find the equation of the tangent at x = 2, and the coordinates and nature of the stationary points.",
+   "model_answer": "Tangent y = 9x − 16; local maximum (−1, 2), local minimum (1, −2)",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-1",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "A rectangle has a perimeter of 40 m. The maximum possible area of the rectangle is",
+   "options": [
+    "400 m²",
+    "80 m²",
+    "200 m²",
+    "100 m²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-2",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "A particle has displacement x(t) = t³ − 6t² + 9t metres for t ≥ 0. It is momentarily at rest when",
+   "options": [
+    "t = 0 and t = 3",
+    "t = 3 only",
+    "t = 2",
+    "t = 1 and t = 3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-3",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "An open box is made from a square piece of cardboard of side 12 cm by cutting a square of side x cm from each corner and folding up the sides. The volume is V = x(12 − 2x)². The value of x giving the maximum volume is",
+   "options": [
+    "6 cm",
+    "1 cm",
+    "2 cm",
+    "4 cm"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-4",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The cost in dollars of producing q items is C(q) = 0.02q² + 5q + 300. The instantaneous rate of change of cost when q = 100 is",
+   "options": [
+    "$900 per item",
+    "$12 per item",
+    "$5 per item",
+    "$9 per item"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-5",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The greatest value of f(x) = x² − 4x on the closed interval 0 ≤ x ≤ 5 is",
+   "options": [
+    "0",
+    "2",
+    "5",
+    "−4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-6",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "A farmer has 100 m of fencing to make a rectangular paddock using a straight wall as one side, so only three sides need fencing. Find the dimensions that maximise the area and the maximum area. (4 marks)",
+   "model_answer": "Let the two sides perpendicular to the wall be x m, so the side parallel to the wall is 100 − 2x (1 mark); A = x(100 − 2x) = 100x − 2x² (1 mark); A′ = 100 − 4x = 0 gives x = 25 (1 mark); dimensions 25 m by 50 m, maximum area 1250 m² (1 mark).",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-ad-7",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "The profit in dollars from selling q units is P(q) = −2q² + 80q − 200. Find the number of units that maximises profit and the maximum profit. (3 marks)",
+   "model_answer": "P′(q) = −4q + 80 (1 mark); P′(q) = 0 gives q = 20, a maximum since the parabola opens downward (1 mark); P(20) = −800 + 1600 − 200 = $600 (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-ad-8",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "written",
+   "prompt": "A particle moves along a line with displacement x(t) = t³ − 9t² + 24t centimetres, t ≥ 0 seconds. (a) Find the velocity v(t). (b) Find the times when the particle is at rest and its positions then. (c) Describe the direction of motion in 0 < t < 2, 2 < t < 4 and t > 4. (4 marks)",
+   "model_answer": "(a) v(t) = 3t² − 18t + 24 = 3(t − 2)(t − 4) (1 mark); (b) at rest at t = 2 s and t = 4 s (1 mark); x(2) = 8 − 36 + 48 = 20 cm and x(4) = 64 − 144 + 96 = 16 cm (1 mark); (c) v > 0 for 0 < t < 2 (moving in the positive direction), v < 0 for 2 < t < 4 (moving in the negative direction), v > 0 for t > 4 (positive direction again) (1 mark).",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-ad-9",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The x-coordinates of the stationary points of f(x) = x³ − 3x are",
+   "options": [
+    "x = −1 and x = 1",
+    "x = 0 and x = 3",
+    "x = 0 only",
+    "x = −3 and x = 3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-10",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The gradient of the tangent to y = x² + 3x at x = 2 is",
+   "options": [
+    "10",
+    "7",
+    "4",
+    "2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-11",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The equation of the tangent to y = x² at x = 3 is",
+   "options": [
+    "y = 6x + 9",
+    "y = 3x − 9",
+    "y = 6x − 9",
+    "y = 9x − 18"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-12",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The area of a circle is A = πr². The rate of change of A with respect to r when r = 5 is",
+   "options": [
+    "10π",
+    "25π",
+    "5π",
+    "2π"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-13",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "A particle has displacement x(t) = t³ − 6t² + 9t metres. Its acceleration at t = 1 s is",
+   "options": [
+    "0 m s⁻²",
+    "−6 m s⁻²",
+    "4 m s⁻²",
+    "6 m s⁻²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-14",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The minimum value of f(x) = x² − 6x + 5 is",
+   "options": [
+    "3",
+    "5",
+    "−4",
+    "−9"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-15",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "Which function has a stationary point of inflection at the origin?",
+   "options": [
+    "f(x) = x³",
+    "f(x) = x²",
+    "f(x) = −x²",
+    "f(x) = x⁴"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-16",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The least value of f(x) = x³ − 3x on the interval 0 ≤ x ≤ 3 is",
+   "options": [
+    "0",
+    "−2",
+    "18",
+    "2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-17",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "Two numbers add to 10. The smallest possible value of the sum of their squares is",
+   "options": [
+    "100",
+    "25",
+    "50",
+    "0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-18",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The average rate of change of f(x) = x² between x = 1 and x = 3 is",
+   "options": [
+    "6",
+    "2",
+    "8",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-19",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The volume of a sphere is V = (4/3)πr³. The rate of change of V with respect to r when r = 2 is",
+   "options": [
+    "16π",
+    "32π/3",
+    "8π",
+    "64π"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-20",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The tangent to y = x² − 4x + 1 is horizontal at x =",
+   "options": [
+    "−3",
+    "2",
+    "4",
+    "1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-21",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The local maximum value of f(x) = −x³ + 3x is",
+   "options": [
+    "1",
+    "−2",
+    "2",
+    "−1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-22",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The tangent to y = x² is parallel to the line y = 4x + 1 at the point",
+   "options": [
+    "(4, 16)",
+    "(1, 1)",
+    "(2, 2)",
+    "(2, 4)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-23",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "A particle has displacement x(t) = t² − 6t metres for t ≥ 0. It changes direction when t =",
+   "options": [
+    "3",
+    "6",
+    "0",
+    "1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ad-24",
+   "topic": "Introductory calculus",
+   "subtopic": "Applications of differentiation",
+   "type": "mcq",
+   "prompt": "The cost of producing q items is C(q) = 500 + 20q + 0.1q² dollars. The marginal cost C′(50) is",
+   "options": [
+    "$25",
+    "$30",
+    "$1750",
+    "$20"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

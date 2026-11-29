@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/003.json",
+ "items": [
+  {
+   "id": "g04-syn-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall of motor neurone; distractors are other reflex arc parts but well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-syn-3",
+   "p": 69,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires understanding of synapse direction; distractor C is a plausible confusion.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-syn-4",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Effector identification; some pick receptor or relay neurone.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-syn-5",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very standard definition, clear distractors.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-syn-6",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard 3-mark description; many lose marks by omitting diffusion or new impulse.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-syn-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explanation needs short pathway and bypass of brain; common vague answers.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-syn-8",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A standard reflex arc sequence. Most Higher Triple students get receptor, sensory, relay and motor in order. Marks are lost for missing the effector or relay neurone, or mixing up the order.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "brn-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cerebellum recall, well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     87,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "brn-2",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Medulla recall; some choose cerebrum.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "brn-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MRI vs CT/PET; magnetic field cue helps.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "brn-4",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written with 1 mark for two reasons, needs both; vague answers common.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-brn-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cerebral cortex function recall; name less familiar than cerebrum.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-brn-2",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area reasoning; distractors plausible.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-brn-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Applied cerebellum, easy.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-brn-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "PET scan shows activity; other options contain 'only' cues.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-brn-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Medulla function applied.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-brn-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describe method evidence; students give vague answers.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-brn-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two advantages; non-invasive usually obtained, second less often.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-brn-8",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs risk of damage plus reason; fairly accessible but vague answers.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "eye-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Iris recall, very standard.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "eye-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cones for colour, well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "eye-3",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Concave vs convex confusion common.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "eye-4",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cataract definition, usually known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "eye-5",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single mark but explanation of lens change; direction muscle/ligament errors common.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-eye-1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Many students wrongly pick the lens, but the lens is not an option. Retina and iris are the remaining traps, so the cornea is reachable for more students than the lens misconception alone suggests.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g04-eye-2",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Circular vs radial muscles are commonly confused.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-eye-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Long-sight focus behind retina; confusion with short-sight.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-eye-4",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multi-feature row, distant accommodation commonly reversed.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-eye-5",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "NOT question with converging lens trap; reading negative and lens type confusion.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     52,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-eye-6",
+   "p": 51,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark accommodation; many reverse ligament/muscle states.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     52,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-eye-7",
+   "p": 44,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cause and correction; diverging lens often missing or wrong.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     48,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-eye-8",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Muscles and usefulness; radial/circular confusion.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "sar-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clones is core knowledge.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "sar-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall question. The other options are plainly advantages of asexual reproduction or false.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "sar-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Strawberry runners well taught, others clearly sexual.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "sar-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two advantages for 1 mark; typically obtainable.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-sar-1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamete definition, distractors reasonable.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-sar-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitosis recall, binary fission distractor.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-sar-3",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Variation source, clear answer.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-sar-4",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Malarial parasite is a specific recall; others clearly sexual only.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-sar-5",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Applied clones disease, clear answer.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-sar-6",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Several easy differences can score here: number of parents, variation versus clones, and meiosis versus mitosis. Marks are lost only when students fail to make a direct comparison.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g04-sar-7",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain chain needing survive and reproduce linkage.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-sar-8",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two disadvantages, usually two parent and time.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mei-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Meiosis outcome; distractor 2 different haploid is plausible.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mei-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall of 23, which a Higher Triple cohort knows well. 46 is the only real trap.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "mei-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gonads recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mei-4",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The mark needs a link to fertilisation restoring the diploid number. Many students only restate that gametes have half the chromosomes.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g04-mei-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Twice, standard fact.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-mei-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Most students know DNA is copied first, but 'halved' is a plausible trap for students who confuse this with the outcome of meiosis.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g04-mei-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple halving that matches the familiar fact of 23 chromosomes. The doubling distractor catches only a small minority.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g04-mei-4",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Random shuffling; plausible distractors.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-mei-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Compare mitosis meiosis, clear.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-mei-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students usually score the haploid and four-cells points. Copying of DNA and dividing twice are often left out, so the typical score is about 2 of 4 marks.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g04-mei-7",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The two numbers, 25 and 50, are easy marks. The explanation mark needs both halving in meiosis and restoration at fertilisation, and is often incomplete.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g04-mei-8",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The variation-from-meiosis point is commonly made. The point that fertilisation is random and the new combinations of alleles are often missing, so the typical score is about 1.5 of 3 marks.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "dna-1",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Double helix, very well known.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dna-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A-T pairing; uracil distractor.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dna-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gene definition recall with weak distractors. 'A whole chromosome' is the only tempting one.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "dna-4",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hydrogen bonds, some pick covalent.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

@@ -1,0 +1,805 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-4-2-25",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "written",
+   "prompt": "Differentiate y = (2x + 3)³(x − 1)² and fully factorise the result.",
+   "model_answer": "dy/dx = 6(2x + 3)²(x − 1)² + 2(2x + 3)³(x − 1) = 2(2x + 3)²(x − 1)[3(x − 1) + (2x + 3)] = 10x(2x + 3)²(x − 1).",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-c1",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "written",
+   "prompt": "Differentiate \\(y = x e^{-x^2}\\) and fully factorise the result.",
+   "model_answer": "\\(\\dfrac{dy}{dx} = e^{-x^2}\\left(1 - 2x^2\\right)\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-1",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "If y = e^(3x), then dy/dx equals:",
+   "options": [
+    "3e^(3x)",
+    "e^(3x)",
+    "(1/3)e^(3x)",
+    "3xe^(3x)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-2",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "If y = log_{e}(5x), x > 0, then dy/dx equals:",
+   "options": [
+    "5/x",
+    "1/x",
+    "1/(5x)",
+    "log_{e}(5)/x"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-3",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "If y = log_{e}(x² + 1), then dy/dx equals:",
+   "options": [
+    "1/(x² + 1)",
+    "2x·log_{e}(x² + 1)",
+    "2x/(x² + 1)",
+    "(x² + 1)/(2x)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-4",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "If y = sin(2x), then dy/dx equals:",
+   "options": [
+    "cos(2x)",
+    "−2cos(2x)",
+    "2sin(2x)",
+    "2cos(2x)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-5",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "If y = cos(3x), then dy/dx equals:",
+   "options": [
+    "−3sin(3x)",
+    "3sin(3x)",
+    "−sin(3x)",
+    "−3cos(3x)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-6",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "The derivative of tan(x) is:",
+   "options": [
+    "−1/sin²(x)",
+    "1/cos²(x)",
+    "sin(x)/cos(x)",
+    "1/sin²(x)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-7",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "The derivative of xe^x is:",
+   "options": [
+    "e^x",
+    "xe^x",
+    "(x + 1)e^x",
+    "(x − 1)e^x"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-8",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "If y = e^(x²), then dy/dx equals:",
+   "options": [
+    "e^(x²)",
+    "x²e^(x² − 1)",
+    "2e^(x²)",
+    "2xe^(x²)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-9",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "The derivative of log_{e}(x)/x, x > 0, is:",
+   "options": [
+    "(1 − log_{e} x)/x²",
+    "(log_{e} x − 1)/x²",
+    "1/x²",
+    "(1 + log_{e} x)/x²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-10",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "If f(x) = sin²(x), then f′(x) equals:",
+   "options": [
+    "2cos(x)",
+    "sin(2x)",
+    "cos²(x)",
+    "2sin(x)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-11",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "The derivative of e^(−x)sin(x) is:",
+   "options": [
+    "e^(−x)(cos x + sin x)",
+    "−e^(−x)cos x",
+    "e^(−x)(cos x − sin x)",
+    "e^(−x)(sin x − cos x)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-12",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "If f(x) = log_{e}(cos x), for 0 < x < π/2, then f′(x) equals:",
+   "options": [
+    "tan(x)",
+    "1/cos(x)",
+    "−cos(x)/sin(x)",
+    "−tan(x)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-13",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "The gradient of y = e^(2x) at x = 0 is:",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "e²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-14",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "If f(x) = 3sin(πx/2), then f′(1) equals:",
+   "options": [
+    "3π/2",
+    "0",
+    "3",
+    "−3π/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-15",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "For x > 1, the derivative of log_{e}((x − 1)/(x + 1)) is:",
+   "options": [
+    "−2/(x² − 1)",
+    "2x/(x² − 1)",
+    "2/(x² − 1)",
+    "1/(x² − 1)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-16",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "If y = tan(2x), the value of dy/dx at x = π/8 is:",
+   "options": [
+    "2",
+    "1",
+    "8",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-17",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "For y = e^x cos(x) with 0 ≤ x ≤ π, dy/dx = 0 when x equals:",
+   "options": [
+    "π/4",
+    "π/2",
+    "3π/4",
+    "0"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-18",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "The derivative of log_{e}(e^(3x) + 1) is:",
+   "options": [
+    "e^(3x)/(e^(3x) + 1)",
+    "3e^(3x)/(e^(3x) + 1)",
+    "1/(e^(3x) + 1)",
+    "3e^(3x)·log_{e}(e^(3x) + 1)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-19",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "written",
+   "prompt": "Differentiate y = x²e^(−2x) and find the x-values of its stationary points.",
+   "model_answer": "dy/dx = 2xe^(−2x) − 2x²e^(−2x) = 2x(1 − x)e^(−2x). Since e^(−2x) > 0, dy/dx = 0 when x = 0 or x = 1.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-20",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "written",
+   "prompt": "For y = log_{e}(x² − 4x + 5), find dy/dx and the value of x where the gradient is zero.",
+   "model_answer": "dy/dx = (2x − 4)/(x² − 4x + 5). This is zero when x = 2 (the denominator equals 1 there and is always positive).",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-21",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "written",
+   "prompt": "If f(x) = x sin(x), find f′(π).",
+   "model_answer": "f′(x) = sin(x) + x cos(x), so f′(π) = 0 + π(−1) = −π.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-22",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "written",
+   "prompt": "Find the values of k for which y = e^(kx) satisfies d²y/dx² − 5(dy/dx) + 6y = 0.",
+   "model_answer": "dy/dx = ke^(kx) and d²y/dx² = k²e^(kx). Substituting: e^(kx)(k² − 5k + 6) = 0, so (k − 2)(k − 3) = 0, giving k = 2 or k = 3.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-23",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "written",
+   "prompt": "Differentiate f(x) = cos³(x).",
+   "model_answer": "f′(x) = 3cos²(x) × (−sin(x)) = −3cos²(x)sin(x).",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-24",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "written",
+   "prompt": "For f(x) = log_{e}(√(2x + 1)), find f′(x) and f′(4).",
+   "model_answer": "f(x) = (1/2)log_{e}(2x + 1), so f′(x) = (1/2) × 2/(2x + 1) = 1/(2x + 1). f′(4) = 1/9.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-25",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "written",
+   "prompt": "If y = e^(sin x), find dy/dx and its value at x = 0.",
+   "model_answer": "dy/dx = cos(x)e^(sin x). At x = 0, dy/dx = 1 × e⁰ = 1.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-3-c1",
+   "topic": "Differentiation",
+   "subtopic": "Exponential, logarithmic and circular derivatives",
+   "type": "mcq",
+   "prompt": "\\(\\dfrac{d}{dx}\\log_e(\\cos x)\\) equals:",
+   "options": [
+    "\\(-\\tan x\\)",
+    "\\(\\tan x\\)",
+    "\\(\\dfrac{1}{\\cos x}\\)",
+    "\\(-\\dfrac{1}{\\sin x}\\)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-1",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "The equation of the tangent to y = x² at the point (3, 9) is:",
+   "options": [
+    "y = 6x − 9",
+    "y = 6x + 9",
+    "y = 2x + 3",
+    "y = 6x − 27"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-2",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "The gradient of the normal to y = x³ at x = 1 is:",
+   "options": [
+    "3",
+    "−1/3",
+    "1/3",
+    "−3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-3",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "The equation of the normal to y = √x at the point (4, 2) is:",
+   "options": [
+    "y = (1/4)x + 1",
+    "y = −4x + 6",
+    "y = −4x + 18",
+    "y = 4x − 14"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-4",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "The equation of the tangent to y = e^x at x = 0 is:",
+   "options": [
+    "y = x",
+    "y = ex",
+    "y = x − 1",
+    "y = x + 1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-5",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "The equation of the tangent to y = log_{e}(x) at x = e is:",
+   "options": [
+    "y = x/e",
+    "y = x/e + 1",
+    "y = x − e + 1",
+    "y = x/e − 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-6",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "At which point on y = x² − 4x + 1 is the tangent parallel to the line y = 2x + 5?",
+   "options": [
+    "(1, −2)",
+    "(3, −2)",
+    "(3, 4)",
+    "(2, −3)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-7",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "The equation of the tangent to y = sin(x) at x = π is:",
+   "options": [
+    "y = x − π",
+    "y = −x",
+    "y = −x + π",
+    "y = −x − π"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-8",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "The radius of a spherical balloon increases at 2 cm/s. Given V = (4/3)πr³, the rate of increase of volume when r = 5 cm is:",
+   "options": [
+    "100π cm³/s",
+    "50π cm³/s",
+    "(1000π/3) cm³/s",
+    "200π cm³/s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-9",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "The depth of water at a Port Phillip pier is h(t) = 3 + 2sin(πt/6) metres, t hours after midnight. The rate of change of depth at t = 2 is:",
+   "options": [
+    "π/6 m/h",
+    "π/3 m/h",
+    "√3π/6 m/h",
+    "1 m/h"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-10",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "A population of possums is modelled by P(t) = 500e^(0.04t), t in years. The rate of growth at t = 0 is:",
+   "options": [
+    "500 possums per year",
+    "20 possums per year",
+    "0.04 possums per year",
+    "520 possums per year"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-11",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "A particle has displacement x(t) = t³ − 6t² + 9t metres for t ≥ 0. Its velocity is zero when:",
+   "options": [
+    "t = 0 and t = 3",
+    "t = 3 only",
+    "t = 1 and t = 3",
+    "t = 2 only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-12",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "A particle has displacement x(t) = t³ − 6t² + 9t metres. Its velocity at t = 2 seconds is:",
+   "options": [
+    "3 m/s",
+    "2 m/s",
+    "0 m/s",
+    "−3 m/s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-13",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "The normal to y = x² at (1, 1) meets the curve again at:",
+   "options": [
+    "(−3/2, 9/4)",
+    "(3/2, 9/4)",
+    "(−1, 1)",
+    "(−2, 4)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-14",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "For a circle, A = πr². The rate of change of area with respect to radius when r = 3 cm is:",
+   "options": [
+    "9π cm²/cm",
+    "6π cm²/cm",
+    "3π cm²/cm",
+    "2π cm²/cm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-15",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "A tangent to y = x³ passes through the point (0, −2). The x-coordinate of the point of tangency is:",
+   "options": [
+    "−1",
+    "2",
+    "1",
+    "√2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-16",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "A Bendigo bakery's cost of making x loaves is C(x) = 0.02x² + 15x + 400 dollars. The marginal cost C′(100) is:",
+   "options": [
+    "$15 per loaf",
+    "$4 per loaf",
+    "$23 per loaf",
+    "$19 per loaf"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-17",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "The temperature of a coffee is T(t) = 20 + 70e^(−0.1t) °C after t minutes. The rate of change of temperature at t = 10 is:",
+   "options": [
+    "−7e^(−1) °C/min",
+    "7e^(−1) °C/min",
+    "−70e^(−1) °C/min",
+    "−0.1e^(−1) °C/min"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-18",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "mcq",
+   "prompt": "The equation of the tangent to y = 1/x at x = 2 is:",
+   "options": [
+    "y = −x/4 + 1/2",
+    "y = −x/4 + 1",
+    "y = x/4",
+    "y = −x/2 + 3/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-19",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "written",
+   "prompt": "Find the equations of the tangent and the normal to y = x³ − 2x at x = 1.",
+   "model_answer": "At x = 1, y = −1 and dy/dx = 3x² − 2 = 1. Tangent: y = x − 2. Normal (gradient −1): y = −x.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-20",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "written",
+   "prompt": "The side length of a square tile is increasing at 0.5 cm/s. Find the rate at which its area is increasing when the side length is 8 cm.",
+   "model_answer": "A = s², so dA/dt = 2s × ds/dt = 2(8)(0.5) = 8 cm²/s.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-21",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "written",
+   "prompt": "Find the equation of the tangent to y = 2e^(x − 1) at x = 1.",
+   "model_answer": "At x = 1, y = 2 and dy/dx = 2e^(x − 1) = 2. Tangent: y − 2 = 2(x − 1), so y = 2x.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-22",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "written",
+   "prompt": "A particle has displacement x(t) = 4t − t² metres. Find the average velocity over [0, 3] and the instantaneous velocity at t = 3.",
+   "model_answer": "Average velocity = (x(3) − x(0))/3 = (3 − 0)/3 = 1 m/s. v(t) = 4 − 2t, so v(3) = −2 m/s.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-23",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "written",
+   "prompt": "Find the coordinates of the point on y = x² + 3x − 4 where the tangent is perpendicular to the line y = −x/5 + 2.",
+   "model_answer": "The required tangent gradient is 5 (negative reciprocal of −1/5). 2x + 3 = 5 gives x = 1, and y = 1 + 3 − 4 = 0, so the point is (1, 0).",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-24",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "written",
+   "prompt": "Find the equation of the tangent to y = log_{e}(x) at x = e², and its x-intercept.",
+   "model_answer": "Point (e², 2), gradient 1/e². Tangent: y = x/e² + 1. Setting y = 0 gives x = −e².",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-25",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "written",
+   "prompt": "Water flows into a cylindrical tank of radius 2 m at 0.5 m³/min. Find the rate at which the water level rises.",
+   "model_answer": "V = π(2)²h = 4πh, so dV/dt = 4π dh/dt. Hence dh/dt = 0.5/(4π) = 1/(8π) ≈ 0.040 m/min.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-4-c1",
+   "topic": "Differentiation",
+   "subtopic": "Tangents, normals and rates of change",
+   "type": "written",
+   "prompt": "Find the points on \\(y = x^2\\) at which the tangent passes through the point \\((1, -3)\\).",
+   "model_answer": "\\((3, 9)\\) and \\((-1, 1)\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-1",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "Let f(x) = x³ − 3x. The stationary points of f occur at",
+   "options": [
+    "x = −1 and x = 1",
+    "x = 0 and x = √3",
+    "x = 1 only",
+    "x = −√3, x = 0 and x = √3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-2",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "Let f(x) = x³ − 3x. The coordinates of the local maximum are",
+   "options": [
+    "(1, −2)",
+    "(−1, 2)",
+    "(−1, −2)",
+    "(1, 2)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-3",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "For y = x⁴ − 4x³, the stationary point at x = 0 is a",
+   "options": [
+    "local minimum",
+    "local maximum",
+    "stationary point of inflection",
+    "point where the derivative is undefined"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-4",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "The local minimum value of y = x⁴ − 4x³ is",
+   "options": [
+    "0",
+    "−16",
+    "27",
+    "−27"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-5",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "The stationary point of f(x) = xe^(−x) is",
+   "options": [
+    "(1, 1/e)",
+    "(1, e)",
+    "(0, 0)",
+    "(−1, −e)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-6",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "For f(x) = x log_{e}(x), x > 0, the stationary point occurs at x =",
+   "options": [
+    "e",
+    "1/e",
+    "1",
+    "e²"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

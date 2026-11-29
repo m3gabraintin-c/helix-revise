@@ -1,0 +1,561 @@
+{
+ "items": [
+  {
+   "id": "methods-2-3-24",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "methods-2018-mc-q1",
+    "methods-2017-mc-q1"
+   ],
+   "basis": "One-step period 2pi/b in a contextual MCQ; the 2pi/b rule is well practised, distractors are simple."
+  },
+  {
+   "id": "methods-2-3-25",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-2aiii"
+   ],
+   "basis": "Solve a cosine height model for a time, with the first-solution trap; similar to the time-parameter item."
+  },
+  {
+   "id": "methods-2-3-c1",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Period and range of a sine with phase and vertical shift; both parts must be right, but the same skill scores about 92."
+  },
+  {
+   "id": "methods-2-4-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Recall of a standard exact value; the cited exact-value item is harder, so this is an easy recall."
+  },
+  {
+   "id": "methods-2-4-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact cosine in the second quadrant; the sign is the main trap."
+  },
+  {
+   "id": "methods-2-4-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact tangent at 3pi/4; sign and quadrant reasoning needed."
+  },
+  {
+   "id": "methods-2-4-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Written: four solutions over [0,2pi] from 2x in [0,4pi]; easy to miss the second cycle."
+  },
+  {
+   "id": "methods-2-4-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact sine in the third quadrant; sign and value both checked by distractors."
+  },
+  {
+   "id": "methods-2-4-6",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Cosine of a negative angle with the even property; a standard exact value."
+  },
+  {
+   "id": "methods-2-4-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2dii",
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Written general solution with a divided argument (3x); most students give only one family."
+  },
+  {
+   "id": "methods-2-4-8",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact tangent of a negative angle; sign is the main trap."
+  },
+  {
+   "id": "methods-2-4-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Sine shifted by pi with a given value; needs the sign identity, common error sin(pi+t)=sin t."
+  },
+  {
+   "id": "methods-2-4-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Cosine of 2pi minus theta with a given value; the even identity is needed."
+  },
+  {
+   "id": "methods-2-4-11",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Written: sin squared equation needs both signs of the root, giving four solutions on [0,2pi]."
+  },
+  {
+   "id": "methods-2-4-12",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact cos from sin with a quadrant II sign; same skill as the quadrant-information item (31)."
+  },
+  {
+   "id": "methods-2-4-13",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Two solutions of sin x = 1/2 on [0,2pi]; standard but needs both quadrants."
+  },
+  {
+   "id": "methods-2-4-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Written sum of two exact values with simplification to (1 minus root 2)/2."
+  },
+  {
+   "id": "methods-2-4-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Two solutions of cos x = -1/2 on [0,2pi]; the reference angle and quadrants are standard."
+  },
+  {
+   "id": "methods-2-4-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2019-mc-q19"
+   ],
+   "basis": "Tangent has two solutions in [0,2pi]; students often miss the second by period pi."
+  },
+  {
+   "id": "methods-2-4-17",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "General solution of sin x = 0 is a basic recall, with distractors on period."
+  },
+  {
+   "id": "methods-2-4-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19",
+    "methods-2023-e2-2dii"
+   ],
+   "basis": "Written tan(2x) on [0,pi] with a doubled argument; two solutions, often missed."
+  },
+  {
+   "id": "methods-2-4-19",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "General solution of cos x = root3/2 is standard; distractors test the 2k pi period."
+  },
+  {
+   "id": "methods-2-4-20",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "General solution of tan x = 1; distractors test the pi versus 2pi period."
+  },
+  {
+   "id": "methods-2-4-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Written: quadrant III sign for sin and tan given cos; two values from one stem."
+  },
+  {
+   "id": "methods-2-4-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "General solution of sin(2x) with a divided period; the k pi versus 2k pi trap is common."
+  },
+  {
+   "id": "methods-2-4-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Rearrange to cos x = -root2/2, then two solutions on [0,2pi]."
+  },
+  {
+   "id": "methods-2-4-24",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "sin x = cos x gives two solutions on [0,2pi]; sign error gives distractor 7pi/4."
+  },
+  {
+   "id": "methods-2-4-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2dii"
+   ],
+   "basis": "Written: convert to tan x = 1/root3 and give the general solution; general-solution demand."
+  },
+  {
+   "id": "methods-2-4-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2dii"
+   ],
+   "basis": "Written: double-angle general solution with a plus-minus family; one of the harder general-solution forms."
+  },
+  {
+   "id": "methods-3-1-1",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Maximal domain of a square-root linear function; direct, one step."
+  },
+  {
+   "id": "methods-3-1-2",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q13"
+   ],
+   "basis": "Maximal domain of a log of a shifted linear; strict inequality is the main trap."
+  },
+  {
+   "id": "methods-3-1-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q18"
+   ],
+   "basis": "Range of a quadratic by completing the square; a standard but multi-step MCQ."
+  },
+  {
+   "id": "methods-3-1-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q15",
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Written: domain and range of a semicircle-type root; both parts needed."
+  },
+  {
+   "id": "methods-3-1-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Range of an exponential shifted and reflected; the open-versus-closed bound is the trap."
+  },
+  {
+   "id": "methods-3-1-6",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Maximal domain of a reciprocal quadratic excludes two points; standard set notation."
+  },
+  {
+   "id": "methods-3-1-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q9",
+    "methods-2018-mc-q3"
+   ],
+   "basis": "Range of x squared on a closed restricted domain; the zero inside the interval is the trap."
+  },
+  {
+   "id": "methods-3-1-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5a"
+   ],
+   "basis": "Written: two composites plus a justified non-equality with a counterexample."
+  },
+  {
+   "id": "methods-3-1-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q1"
+   ],
+   "basis": "Symbolic composite expansion to a quadratic; algebra expansion is the main load."
+  },
+  {
+   "id": "methods-3-1-10",
+   "p": 84,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q1",
+    "methods-2017-mc-q4"
+   ],
+   "basis": "Two-step numeric composite evaluation; same skill as the point-value composite (84)."
+  },
+  {
+   "id": "methods-3-1-11",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q20"
+   ],
+   "basis": "Maximal domain of a composite with a root; the g(x) restriction must be solved."
+  },
+  {
+   "id": "methods-3-1-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q20",
+    "methods-2022-e2-5a"
+   ],
+   "basis": "Written: justify defined-ness, then rule, domain and range; multi-part reasoning in 1 mark."
+  },
+  {
+   "id": "methods-3-1-13",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q20"
+   ],
+   "basis": "Choose a domain making a composite defined; excluding 0 is the conceptual point, distractors plausible."
+  },
+  {
+   "id": "methods-3-1-14",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q1"
+   ],
+   "basis": "Composite of exponential and square; a direct substitution with one index law."
+  },
+  {
+   "id": "methods-3-1-15",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Range of a composite exponential over R; closed bound at 1 is the trap."
+  },
+  {
+   "id": "methods-3-1-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q3",
+    "methods-2021-mc-q10"
+   ],
+   "basis": "Written intersection of a log domain and a root domain; two conditions in one stem."
+  },
+  {
+   "id": "methods-3-1-17",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q13"
+   ],
+   "basis": "Maximal domain of a log of a quadratic needs a quadratic inequality; similar to the log-domain item (39)."
+  },
+  {
+   "id": "methods-3-1-18",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q5",
+    "methods-2018-mc-q3"
+   ],
+   "basis": "Range of a reflected root shifted down; the sign flip is the main trap."
+  },
+  {
+   "id": "methods-3-1-19",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3"
+   ],
+   "basis": "Range of a shifted reciprocal excludes its horizontal asymptote; standard but easily misread."
+  },
+  {
+   "id": "methods-3-1-20",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q1"
+   ],
+   "basis": "Written composite identification for a cube of a linear; one-step recognition."
+  },
+  {
+   "id": "methods-3-1-21",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q1"
+   ],
+   "basis": "Self-composition of a linear function; common error of adding rather than composing."
+  },
+  {
+   "id": "methods-3-1-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q5",
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Range of log on a half-open interval; the open-versus-closed endpoints are the trap."
+  },
+  {
+   "id": "methods-3-1-23",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Identify the one-to-one function from four; the cosine and square distractors are recognisable."
+  },
+  {
+   "id": "methods-3-1-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5b",
+    "methods-2022-e2-5a"
+   ],
+   "basis": "Written: log-exponential simplification with domain and range; several steps in one mark."
+  },
+  {
+   "id": "methods-3-1-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q18",
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Written range of a restricted quadratic; vertex inside the domain must be checked."
+  },
+  {
+   "id": "methods-3-1-c1",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q20"
+   ],
+   "basis": "Maximal domain of a root of a quadratic composite; several sign conditions, plausible distractors."
+  },
+  {
+   "id": "methods-3-2-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Inverse of a linear function is a standard rearrangement; swapping and solving for y."
+  },
+  {
+   "id": "methods-3-2-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Inverse of an exponential with a shift; log(x-2) versus log(x)-2 is the trap."
+  },
+  {
+   "id": "methods-3-2-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7",
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Inverse of a log with a scale factor; the 1/2 inside the exponential is the trap."
+  },
+  {
+   "id": "methods-3-2-4",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Written inverse of a restricted quadratic with its domain; domain is often omitted."
+  },
+  {
+   "id": "methods-3-2-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6",
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Inverse of a restricted quadratic; the sign choice and domain distractors are plausible."
+  }
+ ]
+}

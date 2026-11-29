@@ -1,0 +1,787 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-2-1-17",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "The unit N C⁻¹ for electric field strength is equivalent to:",
+   "options": [
+    "V m⁻¹",
+    "J C⁻¹",
+    "C m⁻¹",
+    "N m C⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-18",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "An electron is accelerated from rest through a potential difference of 500 V. What is its final speed? (mₑ = 9.1 × 10⁻³¹ kg)",
+   "options": [
+    "9.4 × 10⁶ m s⁻¹",
+    "1.3 × 10⁷ m s⁻¹",
+    "1.8 × 10¹⁴ m s⁻¹",
+    "3.1 × 10⁵ m s⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-19",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "written",
+   "prompt": "Calculate the magnitude of the electrostatic force between the electron and proton in a hydrogen atom, given their separation is 5.3 × 10⁻¹¹ m. State whether the force is attractive or repulsive.",
+   "model_answer": "F = k e²/r² = 8.99 × 10⁹ × (1.6 × 10⁻¹⁹)²/(5.3 × 10⁻¹¹)² ≈ 8.2 × 10⁻⁸ N, attractive.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-20",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "written",
+   "prompt": "Describe in words the electric field pattern around two equal positive point charges placed near each other.",
+   "model_answer": "Field lines radiate outwards from each charge and curve away from the region between them, so no lines connect the two charges. At the midpoint there is a neutral point where the field is zero. Lines never cross and are densest close to each charge.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-21",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "written",
+   "prompt": "An electron enters the region between two horizontal charged parallel plates travelling horizontally. Explain why its path between the plates is parabolic.",
+   "model_answer": "The uniform field exerts a constant vertical force (qE), so the electron has constant vertical acceleration, while its horizontal velocity is unchanged because there is no horizontal force. Constant velocity in one direction combined with constant acceleration in the perpendicular direction produces a parabola, like a projectile.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-22",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "written",
+   "prompt": "Two parallel plates are 5.0 mm apart. What potential difference must be applied to produce a uniform electric field of 4.0 × 10⁵ V m⁻¹ between them?",
+   "model_answer": "V = Ed = 4.0 × 10⁵ × 5.0 × 10⁻³ = 2.0 × 10³ V (2000 V).",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-23",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "written",
+   "prompt": "A small charged sphere experiences a force of 2.4 × 10⁻³ N at a point where the electric field strength is 8.0 × 10³ N C⁻¹. Calculate the magnitude of the charge on the sphere.",
+   "model_answer": "q = F/E = 2.4 × 10⁻³/8.0 × 10³ = 3.0 × 10⁻⁷ C (0.30 μC).",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-24",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "written",
+   "prompt": "Calculate the ratio of the electrostatic force to the gravitational force between two protons, and comment on the result. (k = 8.99 × 10⁹ N m² C⁻², G = 6.67 × 10⁻¹¹ N m² kg⁻², mₚ = 1.67 × 10⁻²⁷ kg)",
+   "model_answer": "Fₑ/F_{g} = ke²/(Gm²) = (8.99 × 10⁹ × (1.6 × 10⁻¹⁹)²)/(6.67 × 10⁻¹¹ × (1.67 × 10⁻²⁷)²) ≈ 1.2 × 10³⁶. The electric force is vastly larger, so gravity is negligible between subatomic particles.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-25",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "written",
+   "prompt": "Point charges of +3.0 nC and −3.0 nC are 0.20 m apart. Calculate the magnitude and direction of the electric field at the midpoint between them.",
+   "model_answer": "Each charge is 0.10 m away: E = kq/r² = 8.99 × 10⁹ × 3.0 × 10⁻⁹/0.010 ≈ 2.7 × 10³ N C⁻¹. Both fields point towards the negative charge, so E_{total} ≈ 5.4 × 10³ N C⁻¹ directed towards the −3.0 nC charge.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-1-c1",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Coulomb's law and electric fields",
+   "type": "mcq",
+   "prompt": "A +2 µC charge and a −8 µC charge are 0.30 m apart. Where is the electric field zero?",
+   "options": [
+    "Midway between the charges",
+    "0.30 m from the +2 µC charge, on the side away from the −8 µC charge",
+    "0.10 m from the +2 µC charge, between the charges",
+    "0.30 m from the −8 µC charge, on the side away from the +2 µC charge"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-1",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "A long straight wire lies horizontally on a bench and carries a current towards the north. What is the direction of the magnetic field at a point directly above the wire?",
+   "options": [
+    "West",
+    "North",
+    "East",
+    "Vertically upwards"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-2",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "Which description best matches the magnetic field around a long straight current-carrying wire?",
+   "options": [
+    "Straight lines radiating outward from the wire",
+    "Straight lines parallel to the wire",
+    "A uniform field directed along the wire",
+    "Concentric circles centred on the wire, in planes perpendicular to it"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-3",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "The distance from a long straight current-carrying wire is doubled. The magnetic field strength:",
+   "options": [
+    "halves",
+    "quarters",
+    "doubles",
+    "stays the same"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-4",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "Which statement best describes the magnetic field inside a long solenoid carrying a steady current?",
+   "options": [
+    "It is zero because fields from opposite sides cancel.",
+    "It is approximately uniform and parallel to the solenoid's axis.",
+    "It forms circles around the axis of the solenoid.",
+    "It is strongest close to the windings and zero on the axis."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-5",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "Looking at one end of a solenoid, the current is seen to flow anticlockwise. That end of the solenoid behaves as:",
+   "options": [
+    "a south pole",
+    "neither pole, because poles only form with an iron core",
+    "a north pole",
+    "a north or south pole depending on the number of turns"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-6",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "Which change would NOT increase the magnetic field strength inside a solenoid?",
+   "options": [
+    "Increasing the current",
+    "Winding more turns over the same length",
+    "Inserting a soft iron core",
+    "Stretching it to twice its length while keeping the same number of turns and current"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-7",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "Inside a bar magnet, the magnetic field lines are directed:",
+   "options": [
+    "from the south pole to the north pole",
+    "from the north pole to the south pole",
+    "radially outwards from the centre",
+    "nowhere, because the field inside is zero"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-8",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "Which statement correctly distinguishes magnetic field lines from electric field lines?",
+   "options": [
+    "Magnetic field lines begin on north monopoles and end on south monopoles.",
+    "Magnetic field lines always form closed loops, whereas electric field lines from static charges begin and end on charges.",
+    "Magnetic field lines can cross, but electric field lines cannot.",
+    "Electric field lines form closed loops around stationary charges."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-9",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "Two long parallel wires carry currents in the same direction. The wires will:",
+   "options": [
+    "repel each other",
+    "experience no force",
+    "attract each other",
+    "twist so that they become perpendicular"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-10",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "Two long parallel wires carry equal currents in the same direction. At the point midway between them, the magnetic field is:",
+   "options": [
+    "twice the field due to one wire",
+    "equal to the field due to one wire",
+    "directed parallel to the wires",
+    "zero"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-11",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "The tesla (T), the unit of magnetic field strength, is equivalent to:",
+   "options": [
+    "N A⁻¹ m⁻¹",
+    "N C⁻¹",
+    "V m⁻¹",
+    "A m N⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-12",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "The north pole of a compass needle points towards Earth's geographic North Pole. This means that near Earth's geographic North Pole there is:",
+   "options": [
+    "a magnetic north pole",
+    "a magnetic south pole",
+    "a region where Earth's magnetic field is zero",
+    "a magnetic pole that alternates between north and south daily"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-13",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "In a magnetic field diagram, a region of stronger magnetic field is shown by:",
+   "options": [
+    "field lines drawn further apart",
+    "field lines that cross each other",
+    "field lines drawn closer together",
+    "field lines that end at a point"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-14",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "The current in a solenoid is doubled and the number of turns per metre is halved. The magnetic field inside the solenoid:",
+   "options": [
+    "doubles",
+    "quadruples",
+    "halves",
+    "is unchanged"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-15",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "A long straight wire is vertical and carries current upwards. Viewed from above, the magnetic field lines around it circulate:",
+   "options": [
+    "anticlockwise",
+    "clockwise",
+    "radially outward",
+    "vertically upwards, parallel to the wire"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-16",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "A long vertical wire carries current upwards. What is the direction of the magnetic field at a point 2.0 cm due east of the wire?",
+   "options": [
+    "South",
+    "North",
+    "East",
+    "Vertically upwards"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-17",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "What is the fundamental source of magnetic fields?",
+   "options": [
+    "Stationary electric charges",
+    "Gravitational mass",
+    "Moving electric charges",
+    "Only permanent magnets"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-18",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "Iron filings are sprinkled around a current-carrying solenoid. The pattern outside the solenoid most closely resembles that of:",
+   "options": [
+    "concentric circles centred on the middle of the solenoid",
+    "straight lines radiating outward in all directions",
+    "nothing, because the entire field is confined inside the solenoid",
+    "a bar magnet, with poles at each end"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-19",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "written",
+   "prompt": "Describe the magnetic field around a long straight current-carrying wire and explain how its direction is found.",
+   "model_answer": "The field forms concentric circles around the wire in planes perpendicular to the current, getting weaker with distance from the wire. Its direction is found with the right-hand grip rule: point the right thumb in the direction of conventional current and the fingers curl in the direction of the field.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-20",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "written",
+   "prompt": "Explain why the magnetic field inside a long solenoid is strong and nearly uniform, while the field outside is relatively weak.",
+   "model_answer": "Inside, the fields from every loop point in the same direction along the axis and add together, giving a strong, nearly uniform field. Outside, the field lines spread out over a much larger region (and contributions from opposite sides of loops partly cancel), so the field is much weaker.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-21",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "written",
+   "prompt": "State two differences between magnetic field lines and electric field lines from static charges.",
+   "model_answer": "1. Magnetic field lines form closed loops, while electric field lines start on positive charges and end on negative charges. 2. The magnetic force on a moving charge is perpendicular to the field lines, whereas the electric force on a charge is along the field lines. (Also: magnetic fields exert no force on stationary charges.)",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-22",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "written",
+   "prompt": "A wire perpendicular to this page carries current into the page. Describe the direction of the magnetic field around it as seen by someone looking at the page.",
+   "model_answer": "The field forms circles around the wire that run clockwise as seen by the viewer. With the right thumb pointing into the page, the fingers curl clockwise.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-23",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "written",
+   "prompt": "Two long parallel wires 10 cm apart carry equal currents in opposite directions. Explain what the magnetic field is like at the point midway between them.",
+   "model_answer": "The field from each wire at the midpoint has the same magnitude, and because the currents are opposite, the right-hand grip rule shows both fields point in the same direction. They add, so the field is twice that of one wire, directed perpendicular to the plane containing the wires.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-24",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "written",
+   "prompt": "A solenoid produces a magnetic field of 4.0 mT inside it when the current is 2.0 A. What is the field when the current is increased to 5.0 A, with all else unchanged?",
+   "model_answer": "B ∝ I, so B = 4.0 × (5.0/2.0) = 10 mT (1.0 × 10⁻² T).",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-25",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "written",
+   "prompt": "Explain how the polarity of an electromagnet can be reversed and why a soft iron core is commonly used.",
+   "model_answer": "Reversing the direction of the current reverses the field, swapping the north and south poles. A soft iron core is easily magnetised, which greatly strengthens and concentrates the field, and it loses its magnetism quickly when the current is switched off.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-2-c1",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Magnetic fields of wires and solenoids",
+   "type": "mcq",
+   "prompt": "Two long parallel wires carry equal currents in the same direction. At the point midway between them, the magnetic field is:",
+   "options": [
+    "Zero, and the wires attract each other",
+    "Double that of one wire, and the wires repel",
+    "Zero, and the wires repel each other",
+    "Double that of one wire, and the wires attract"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-1",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A straight wire 0.50 m long carries a current of 3.0 A at right angles to a uniform magnetic field of 0.20 T. What is the magnitude of the force on the wire?",
+   "options": [
+    "0.30 N",
+    "0.030 N",
+    "3.0 N",
+    "7.5 N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-2",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A current-carrying wire is placed parallel to a uniform magnetic field. The magnetic force on the wire is:",
+   "options": [
+    "maximum",
+    "zero",
+    "equal to IlB, directed along the wire",
+    "equal to IlB, perpendicular to the wire"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-3",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A rectangular coil of 50 turns has a side of length 0.10 m perpendicular to a 0.40 T magnetic field. The coil carries 2.0 A. What is the force on that side?",
+   "options": [
+    "0.080 N",
+    "40 N",
+    "4.0 N",
+    "8.0 N"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-4",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A horizontal wire carries current towards the east in a magnetic field directed vertically downwards. What is the direction of the force on the wire?",
+   "options": [
+    "South",
+    "Vertically upwards",
+    "West",
+    "North"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-5",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "An electron travels north through a uniform magnetic field directed vertically upwards. What is the direction of the magnetic force on the electron when it enters the field?",
+   "options": [
+    "West",
+    "East",
+    "South",
+    "Vertically downwards"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-6",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A proton moves at 2.0 × 10⁶ m s⁻¹ perpendicular to a 0.50 T magnetic field. What is the magnitude of the magnetic force on it?",
+   "options": [
+    "6.4 × 10⁻¹³ N",
+    "1.6 × 10⁻¹³ N",
+    "3.2 × 10⁻¹³ N",
+    "1.6 × 10⁻¹⁹ N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-7",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "An electron travelling at 3.0 × 10⁶ m s⁻¹ enters a uniform magnetic field of 2.0 × 10⁻³ T at right angles. What is the radius of its circular path? (mₑ = 9.1 × 10⁻³¹ kg)",
+   "options": [
+    "4.3 mm",
+    "16 mm",
+    "8.5 mm",
+    "1.2 × 10² m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-8",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A charged particle moves in a circle in a uniform magnetic field. How much work does the magnetic force do on the particle during one revolution?",
+   "options": [
+    "qvB × 2πr, because the force acts all the way around the circle",
+    "A positive amount, because the particle is accelerating",
+    "A negative amount, because the force points towards the centre",
+    "Zero, because the force is always perpendicular to the velocity"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-9",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A charged particle moving perpendicular to a uniform magnetic field has its speed doubled. The radius of its circular path:",
+   "options": [
+    "doubles",
+    "halves",
+    "quadruples",
+    "is unchanged"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-10",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A proton and an electron enter the same uniform magnetic field with the same velocity, perpendicular to the field. Which statement is correct?",
+   "options": [
+    "Both have the same radius but curve in opposite senses.",
+    "The proton's path has a much larger radius and curves in the opposite sense to the electron's.",
+    "The electron's path has the larger radius and both curve in the same sense.",
+    "The proton's path has the larger radius and both curve in the same sense."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-11",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A charged particle passes undeflected through a region where a uniform electric field of 2.0 × 10⁴ V m⁻¹ is perpendicular to a uniform magnetic field of 0.10 T (both perpendicular to its velocity). What is the particle's speed?",
+   "options": [
+    "2.0 × 10³ m s⁻¹",
+    "5.0 × 10⁻⁶ m s⁻¹",
+    "2.0 × 10⁵ m s⁻¹",
+    "2.0 × 10⁴ m s⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-12",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A charged particle moves in the same direction as a uniform magnetic field. Its subsequent motion is:",
+   "options": [
+    "a circle in a plane perpendicular to the field",
+    "a parabola curving in the direction of the field",
+    "a decelerating straight line",
+    "a straight line at constant speed"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-13",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "In a simple DC motor, what is the purpose of the split-ring commutator?",
+   "options": [
+    "To reverse the current in the coil every half turn so the torque keeps acting in the same direction",
+    "To convert the DC supply into AC for the brushes",
+    "To increase the strength of the magnetic field",
+    "To keep the current in the coil flowing in the same direction at all times"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-14",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "In a DC motor, the coil sides that are parallel to the magnetic field at a given instant experience a force that is:",
+   "options": [
+    "maximum",
+    "zero",
+    "directed along the wire",
+    "directed parallel to the field"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-15",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "An alpha particle (charge +2e, mass 4 u) and a proton (charge +e, mass 1 u) enter the same magnetic field with the same speed, perpendicular to the field. What is the ratio of the radius of the alpha particle's path to the proton's?",
+   "options": [
+    "4",
+    "1/2",
+    "2",
+    "1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-16",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "For a current-carrying wire in a magnetic field, both the current direction and the magnetic field direction are reversed. The force on the wire:",
+   "options": [
+    "reverses direction",
+    "becomes zero",
+    "doubles in magnitude",
+    "stays in the same direction with the same magnitude"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-17",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A charged particle moves in a circle perpendicular to a uniform magnetic field. If its speed is increased, which statement is correct?",
+   "options": [
+    "The radius increases but the period stays the same.",
+    "The radius and the period both increase.",
+    "The radius decreases and the period increases.",
+    "The radius stays the same but the period decreases."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-18",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "mcq",
+   "prompt": "A singly charged positive ion travelling at 1.0 × 10⁵ m s⁻¹ follows a circular path of radius 0.10 m in a 0.50 T magnetic field. What is the mass of the ion?",
+   "options": [
+    "8.0 × 10⁻²⁵ kg",
+    "8.0 × 10⁻²⁶ kg",
+    "8.0 × 10⁻¹⁶ kg",
+    "8.0 × 10⁻²⁴ kg"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-19",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "written",
+   "prompt": "Show that a particle of mass m and charge q moving at speed v perpendicular to a uniform magnetic field B travels in a circle of radius r = mv/(qB).",
+   "model_answer": "The magnetic force qvB is always perpendicular to the velocity, so it provides the centripetal force: qvB = mv²/r. Rearranging gives r = mv/(qB).",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-20",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "written",
+   "prompt": "An electron travelling at 4.0 × 10⁶ m s⁻¹ is to move in a circle of radius 0.050 m. What magnetic field strength is required? (mₑ = 9.1 × 10⁻³¹ kg)",
+   "model_answer": "B = mv/(qr) = (9.1 × 10⁻³¹ × 4.0 × 10⁶)/(1.6 × 10⁻¹⁹ × 0.050) ≈ 4.6 × 10⁻⁴ T.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-21",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "written",
+   "prompt": "Explain why a magnetic field can change the direction of a moving charged particle but cannot change its speed.",
+   "model_answer": "The magnetic force is always perpendicular to the particle's velocity, so it has no component along the direction of motion and does no work. With no work done the kinetic energy, and therefore the speed, is constant; only the direction changes.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-22",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "written",
+   "prompt": "A 20-turn rectangular coil has a side 5.0 cm long perpendicular to a 0.30 T magnetic field. If the coil carries 1.5 A, calculate the force on that side.",
+   "model_answer": "F = nIlB = 20 × 1.5 × 0.050 × 0.30 = 0.45 N.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-23",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "written",
+   "prompt": "Explain the role of the split-ring commutator and brushes in a DC motor.",
+   "model_answer": "The brushes make a sliding electrical contact between the external DC supply and the rotating coil. The split-ring commutator reverses the direction of current in the coil every half rotation (when the coil plane is perpendicular to the field), so the forces on each side always produce torque in the same rotational direction and the motor keeps turning.",
+   "marks": 1
+  },
+  {
+   "id": "physics-2-3-24",
+   "topic": "Electric & magnetic fields",
+   "subtopic": "Forces on moving charges and currents",
+   "type": "written",
+   "prompt": "A horizontal wire of length 0.20 m and mass 6.0 g lies perpendicular to a horizontal magnetic field of 0.50 T. What current is needed in the wire for the magnetic force to support its weight? (g = 9.8 m s⁻²)",
+   "model_answer": "IlB = mg, so I = mg/(lB) = (6.0 × 10⁻³ × 9.8)/(0.20 × 0.50) ≈ 0.59 A.",
+   "marks": 1
+  }
+ ]
+}

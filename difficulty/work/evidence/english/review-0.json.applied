@@ -1,0 +1,201 @@
+{
+  "patches": {
+    "english-2022-eal-A2e": {
+      "verified": false,
+      "examiner_note": null,
+      "verify_note": "Printed Average is 0.1, but the Q2e mark distribution in 2022eal-report.txt (30% at 0, 44% at 1, 26% at 2) gives about 0.96, so the printed 0.1 is likely a typo and mean_mark is not confirmed. Examiner note dropped: it rests on the wrong average."
+    },
+    "english-2021-english-A": {
+      "verified": true,
+      "verified_by": "haiku",
+      "verify_note": "Checked against cached 2021english-exam-report.txt: the Section A mark table prints Average 5.8, matching mean_mark."
+    },
+    "english-2021-english-B": {
+      "verified": true,
+      "verified_by": "haiku",
+      "verify_note": "Checked against cached 2021english-exam-report.txt: the Section B mark table prints Average 5.5, matching mean_mark."
+    },
+    "english-2024-english-A": {
+      "area": "Analytical interpretation of a text"
+    },
+    "english-2024-english-C": {
+      "area": "Argument and persuasive language"
+    },
+    "english-2012-eal-A": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2012english-eal-assessrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Analytical interpretation of a text"
+    },
+    "english-2012-eal-B": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2012english-eal-assessrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Creating a text"
+    },
+    "english-2012-eal-Cpart1": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2012english-eal-assessrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Argument and persuasive language"
+    },
+    "english-2012-eal-Cpart2": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2012english-eal-assessrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Argument and persuasive language"
+    },
+    "english-2013-eal-A": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2013eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Analytical interpretation of a text"
+    },
+    "english-2013-eal-B": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2013eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Creating a text"
+    },
+    "english-2013-eal-Cpart1": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2013eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Argument and persuasive language"
+    },
+    "english-2013-eal-Cpart2": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2013eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Argument and persuasive language"
+    },
+    "english-2014-eal-A": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2014eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Analytical interpretation of a text"
+    },
+    "english-2014-eal-B": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2014eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Creating a text"
+    },
+    "english-2014-eal-Cpart1": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2014eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Argument and persuasive language"
+    },
+    "english-2014-eal-Cpart2": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2014eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Argument and persuasive language"
+    },
+    "english-2015-eal-A": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2015eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Analytical interpretation of a text"
+    },
+    "english-2015-eal-B": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2015eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Creating a text"
+    },
+    "english-2015-eal-Cpart1": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2015eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Argument and persuasive language"
+    },
+    "english-2015-eal-Cpart2": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2015eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Argument and persuasive language"
+    },
+    "english-2016-eal-A": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2016eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Analytical interpretation of a text"
+    },
+    "english-2016-eal-B": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2016eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Creating a text"
+    },
+    "english-2016-eal-Cpart1": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2016eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Argument and persuasive language"
+    },
+    "english-2016-eal-Cpart2": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2016eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it.",
+      "area": "Argument and persuasive language"
+    },
+    "english-2017-eal-A1a": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-A1b": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-A1c": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-A1d": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-A1e": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-A1f": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-A1g": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-A2a": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-A2b": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-A2c": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-A2d": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-A2e": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-B": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-C1a": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-C1b": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-C1c": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-C1d": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-C1e": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    },
+    "english-2017-eal-C2": {
+      "verified": false,
+      "verify_note": "Not citable yet: index.json has file=null and fetched_from=null for this report url, so the source is unrecorded. A local copy is likely reports/english/2017eal-examrep.pdf, but index.json does not link it. The printed mean has not been checked against it."
+    }
+  }
+}

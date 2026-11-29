@@ -1,0 +1,550 @@
+{
+ "items": [
+  {
+   "id": "general-6-4-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Matrix product with a permutation matrix; one multiplication by hand, four options."
+  },
+  {
+   "id": "general-6-4-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Identifying which permutation matrix swaps two rows; distractors look similar."
+  },
+  {
+   "id": "general-6-4-5",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Post-multiplying a row matrix by a permutation matrix requires reading columns; several steps."
+  },
+  {
+   "id": "general-6-4-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Reading what a communication-matrix entry means; the reversed-direction distractor is tempting."
+  },
+  {
+   "id": "general-6-4-7",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Conceptual recall of why the diagonal is 0; distractors are easy to reject."
+  },
+  {
+   "id": "general-6-4-8",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Counting the 1s in a 4x4 communication matrix; direct count, no algebra."
+  },
+  {
+   "id": "general-6-4-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-29"
+   ],
+   "basis": "Two-step count from A to D needs the C squared entry; the 1 and 3 distractors are close."
+  },
+  {
+   "id": "general-6-4-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Reading one column of a communication matrix; a short lookup."
+  },
+  {
+   "id": "general-6-4-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-29"
+   ],
+   "basis": "Meaning of C + C squared is a conceptual result that many students do not recall."
+  },
+  {
+   "id": "general-6-4-12",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Row sums of a dominance matrix give wins; same tournament-entry interpretation skill."
+  },
+  {
+   "id": "general-6-4-13",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-31",
+    "general-2024-e1-29"
+   ],
+   "basis": "Ranking by row sums of D + D squared is a multi-step calculation with four players."
+  },
+  {
+   "id": "general-6-4-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-31"
+   ],
+   "basis": "Two-step dominance score needs the D squared row sum for one player."
+  },
+  {
+   "id": "general-6-4-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Ten games in a round robin give ten 1s; needs the idea that each game gives one 1."
+  },
+  {
+   "id": "general-6-4-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Definition of a two-step dominance; the reversed-direction distractor is close."
+  },
+  {
+   "id": "general-6-4-17",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Symmetric matrix means two-way links; three distractors are easy to reject."
+  },
+  {
+   "id": "general-6-4-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Pre-multiplying by P rearranges rows; confused with column rearrangement after post-multiplying."
+  },
+  {
+   "id": "general-6-4-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-11a"
+   ],
+   "basis": "Defining a permutation matrix and giving a 3x3 example; written, one mark, no direct statistic."
+  },
+  {
+   "id": "general-6-4-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9b"
+   ],
+   "basis": "Computing PM for a 2x2 matrix then describing the effect; calculation plus description."
+  },
+  {
+   "id": "general-6-4-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-10bii",
+    "general-2024-e2-9c"
+   ],
+   "basis": "Two-step links from B to A and listing them; needs both paths found and written."
+  },
+  {
+   "id": "general-6-4-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9c"
+   ],
+   "basis": "Dominance scores for all four players and a ranking; long multi-step written working."
+  },
+  {
+   "id": "general-6-4-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9b"
+   ],
+   "basis": "Post-multiplying a row matrix by P to decode a word; column reading, one mark."
+  },
+  {
+   "id": "general-6-4-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-10bii"
+   ],
+   "basis": "Explaining diagonal zeros and d_ij + d_ji = 1; reasoning answers often incomplete."
+  },
+  {
+   "id": "general-6-4-25",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-10bi"
+   ],
+   "basis": "Writing a communication matrix from text, then a two-step link; two linked parts."
+  },
+  {
+   "id": "general-6-4-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9c"
+   ],
+   "basis": "Ranking a four-player round robin using one-step and two-step dominances; long working."
+  },
+  {
+   "id": "general-7-1-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Column sums of a transition matrix equal 1; a basic property with easy distractors."
+  },
+  {
+   "id": "general-7-1-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Reading the train-to-car proportion from the matrix; a single lookup, but the wrong column is common."
+  },
+  {
+   "id": "general-7-1-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32",
+    "general-2023-e1-27"
+   ],
+   "basis": "One-week state update with two terms; the 640 distractor skips the second term."
+  },
+  {
+   "id": "general-7-1-4",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "Two-week state needs two matrix-vector steps; the 700 distractor shows students stopping early."
+  },
+  {
+   "id": "general-7-1-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Solving for a missing entry using that the column sums to 1; one line of working."
+  },
+  {
+   "id": "general-7-1-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Meaning of row 2, column 1 depends on the from/to convention; direction is easy to reverse."
+  },
+  {
+   "id": "general-7-1-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "One-month state update for a 3-state system; a row-by-column product with three terms."
+  },
+  {
+   "id": "general-7-1-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "Movement from N to A is one matrix entry times N; distractors use the wrong entry."
+  },
+  {
+   "id": "general-7-1-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "Regular attenders who stay is one entry times A; the 185 distractor is the full next-month A."
+  },
+  {
+   "id": "general-7-1-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Finding the matrix whose column does not sum to 1; check each column of four matrices."
+  },
+  {
+   "id": "general-7-1-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "State after four steps is T to the fourth times S0; a recall of the power rule."
+  },
+  {
+   "id": "general-7-1-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "One-step update with equal starting values; the arithmetic is simple but the matrix form must be used."
+  },
+  {
+   "id": "general-7-1-13",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "Second-week value needs the two-term product with decimals; rounding to a whole number."
+  },
+  {
+   "id": "general-7-1-14",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32"
+   ],
+   "basis": "Two-step probability is the (1,1) entry of T squared; the 0.5625 distractor is one-step only."
+  },
+  {
+   "id": "general-7-1-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-8c"
+   ],
+   "basis": "Dimension of a 4-state column state matrix; row or column confusion was common."
+  },
+  {
+   "id": "general-7-1-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Locating a transition-diagram label in the matrix; the from/to convention reverses the answer."
+  },
+  {
+   "id": "general-7-1-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-32"
+   ],
+   "basis": "Closed population means total is conserved; the other three statements are easy to reject."
+  },
+  {
+   "id": "general-7-1-18",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32",
+    "general-2024-e1-32"
+   ],
+   "basis": "Meaning of the (i,j) entry of T squared is a conceptual two-step result; the one-step distractor is tempting."
+  },
+  {
+   "id": "general-7-1-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-11a"
+   ],
+   "basis": "Writing a 2x2 transition matrix from percentages; placement of entries is a common error."
+  },
+  {
+   "id": "general-7-1-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-32"
+   ],
+   "basis": "Finding S0 needs the inverse of T; a multi-step written calculation with decimals."
+  },
+  {
+   "id": "general-7-1-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-12a"
+   ],
+   "basis": "Interpreting one entry as a proportion moving between groups; direction must be stated."
+  },
+  {
+   "id": "general-7-1-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-12bi"
+   ],
+   "basis": "Switching from car to train is one entry times the car count; the question wording is easy to misread."
+  },
+  {
+   "id": "general-7-1-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-12bi"
+   ],
+   "basis": "Writing the matrix and computing both branch totals after one week; two linked parts."
+  },
+  {
+   "id": "general-7-1-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-12bi"
+   ],
+   "basis": "One-step update using proportions and converting to a percentage."
+  },
+  {
+   "id": "general-7-1-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9c"
+   ],
+   "basis": "Two-step update with decimals; the answer needs one decimal place."
+  },
+  {
+   "id": "general-7-1-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-32",
+    "general-2024-e1-32"
+   ],
+   "basis": "S2 requires two matrix-vector steps with a 2x2 matrix; the S1 distractor catches early stops."
+  },
+  {
+   "id": "general-7-2-1",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Long-term train share needs solving the steady-state equation; the 700 distractor is the current share."
+  },
+  {
+   "id": "general-7-2-2",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Long-term percentage for a 2x2 matrix needs solving steady state; several multi-step steps."
+  },
+  {
+   "id": "general-7-2-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Definition of a steady-state matrix as TS = S; the other options are close in form."
+  },
+  {
+   "id": "general-7-2-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-32"
+   ],
+   "basis": "Approximating steady state by a high power of T; the idea is conceptual, distractors are plausible."
+  },
+  {
+   "id": "general-7-2-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Steady state of a regular matrix depends only on T; the initial-state distractor is tempting."
+  },
+  {
+   "id": "general-7-2-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-12b"
+   ],
+   "basis": "Identifying the column for an absorbing state; a conceptual reading of the matrix."
+  },
+  {
+   "id": "general-7-2-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-12b"
+   ],
+   "basis": "Long-term outcome with an absorbing Mastered state; requires recognising the column of 1 and 0s."
+  },
+  {
+   "id": "general-7-2-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-32"
+   ],
+   "basis": "Multiply given steady-state proportion by 500 and round; the steady state is supplied."
+  },
+  {
+   "id": "general-7-2-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-27"
+   ],
+   "basis": "Solving steady state for a 2x2 matrix; the diagonal distractor 90% is a common slip."
+  },
+  {
+   "id": "general-7-2-10",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-32",
+    "general-2023-e1-27"
+   ],
+   "basis": "Recognising that a permutation matrix does not settle; needs understanding of oscillation."
+  }
+ ]
+}

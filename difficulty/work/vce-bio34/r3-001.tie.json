@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "id": "bio34a1-rpt-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10b"
+   ],
+   "basis": "Two reasons from a list of four expression failures; the cited 2-mark item (15 percent) tests reverse-engineering a gene from protein, a harder skill, so it only partly anchors this. Midpoint of the two judges, pulled toward the lower view."
+  },
+  {
+   "id": "bio34a2-inh-3",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q11"
+   ],
+   "basis": "Same skill: naming the factor that limits a rate at a plateau, 4-option MCQ. The stem says adding enzyme raises the plateau, a strong clue, so it sits above the cited 74 percent."
+  },
+  {
+   "id": "bio34a2-inh-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20"
+   ],
+   "basis": "3-mark written item needing two linked explanations: low kinetic energy and collisions at 10 C, and denaturation at 60 C. Denaturation is familiar (the cited MCQ on denaturation averaged 91 percent), but the low-temperature mechanism is often answered vaguely. Written base rate is 55 percent of marks."
+  },
+  {
+   "id": "vce-bio34-fe-c1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q11"
+   ],
+   "basis": "Competitive inhibition from substrate reversal is a standard one-step inference. The cited MCQ (66 percent) is about predicting an inhibitor drug effect, same format and area but not the same skill, so medium. The non-competitive distractor is tempting."
+  }
+ ]
+}

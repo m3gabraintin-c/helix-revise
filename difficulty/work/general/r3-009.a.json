@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "general-6-1-21",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9b"
+   ],
+   "basis": "Two matrix products to show non-commutativity; same product skill as a written item with no printed percentage."
+  },
+  {
+   "id": "general-6-1-22",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Conceptual post-multiplication by a column of ones; order-rule MCQ sat at 79%."
+  },
+  {
+   "id": "general-6-1-23",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-25"
+   ],
+   "basis": "Equal-matrices gives two one-step equations; arithmetic only."
+  },
+  {
+   "id": "general-6-1-24",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Same order-rule skill (79% MCQ); two-part answer with a not-defined check."
+  },
+  {
+   "id": "general-6-1-25",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9b"
+   ],
+   "basis": "Cube of a 2x2 needs two products; matrix product skill, written, unquantified."
+  },
+  {
+   "id": "general-6-1-c1",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Same order-rule MCQ skill at 79%; distractors are order-swap traps."
+  },
+  {
+   "id": "general-6-2-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-26"
+   ],
+   "basis": "Standard ad-bc determinant; matrices MCQ area sat near 90%."
+  },
+  {
+   "id": "general-6-2-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-26"
+   ],
+   "basis": "Determinant with negative entries; sign errors pull it down."
+  },
+  {
+   "id": "general-6-2-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Inverse by swap-and-sign with four close options; inverse statement item sat at 39%."
+  },
+  {
+   "id": "general-6-2-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Inverse with 1/det fractional entries and close distractors."
+  },
+  {
+   "id": "general-6-2-5",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Identify the singular matrix by checking determinants; same skill as the non-invertible item at 50%."
+  },
+  {
+   "id": "general-6-2-6",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Singular-parameter item, same skill as a report item at 50%."
+  },
+  {
+   "id": "general-6-2-7",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Same inverse-property skill; the basic A inverse A = I statement is easier than the 39% report item."
+  },
+  {
+   "id": "general-6-2-8",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-26"
+   ],
+   "basis": "Diagonal determinant is one multiplication with a sign."
+  },
+  {
+   "id": "general-6-2-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Order-sensitive matrix equation solved by inverse on the left; written evidence unquantified."
+  },
+  {
+   "id": "general-6-2-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Inverse on the right; distractors encode ordering errors, slightly harder than 6-2-9."
+  },
+  {
+   "id": "general-6-2-11",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Single inverse element with sign and swap distractors."
+  },
+  {
+   "id": "general-6-2-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-26"
+   ],
+   "basis": "Determinant with decimal entries, one step."
+  },
+  {
+   "id": "general-6-2-13",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-26"
+   ],
+   "basis": "Recognising AA inverse = I is a definitional fact."
+  },
+  {
+   "id": "general-6-2-14",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Reciprocal of diagonal entries; reciprocal misconception among distractors."
+  },
+  {
+   "id": "general-6-2-15",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Non-square matrices have no inverse; conceptual with plausible distractors."
+  },
+  {
+   "id": "general-6-2-16",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Determinant set to 10 gives a quadratic with two roots; same parameter skill at 50%."
+  },
+  {
+   "id": "general-6-2-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Zero determinant implies non-unique solution; conceptual."
+  },
+  {
+   "id": "general-6-2-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Inverse with sign swaps; determinant 1 so no scaling."
+  },
+  {
+   "id": "general-6-2-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Determinant and inverse by 1/det scaling; written, two steps."
+  },
+  {
+   "id": "general-6-2-20",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9b"
+   ],
+   "basis": "Verifying an inverse needs a 2x2 product; written, unquantified."
+  },
+  {
+   "id": "general-6-2-21",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Determinant equal to zero gives m squared minus 4m; same parameter skill."
+  },
+  {
+   "id": "general-6-2-22",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Explain zero determinant; same non-invertible skill, written explanation."
+  },
+  {
+   "id": "general-6-2-23",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Inverse then product for a matrix equation; report flagged a common wrong element on a similar item."
+  },
+  {
+   "id": "general-6-2-24",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Post-multiplication by an inverse; the order trap is the main difficulty."
+  },
+  {
+   "id": "general-6-2-25",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Linear equation from a determinant; simple but tied to determinant skill."
+  },
+  {
+   "id": "general-6-2-c1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Find k making the determinant zero; same skill as the report item at 50%."
+  },
+  {
+   "id": "general-6-3-1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-28"
+   ],
+   "basis": "Translating two equations into matrix form; sign and position distractors."
+  },
+  {
+   "id": "general-6-3-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-29"
+   ],
+   "basis": "Solve a 2x2 system; substitution check available for MCQ."
+  },
+  {
+   "id": "general-6-3-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "X = A inverse times B with two-element products; same matrix-equation skill."
+  },
+  {
+   "id": "general-6-3-4",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Identify the singular system; same non-unique-solution skill."
+  },
+  {
+   "id": "general-6-3-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-29"
+   ],
+   "basis": "Two-equation ticket word problem; multi-step context."
+  },
+  {
+   "id": "general-6-3-6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-31"
+   ],
+   "basis": "Three-unknown system solved by hand, several elimination steps."
+  },
+  {
+   "id": "general-6-3-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Order of a 3x1 column of unknowns; conceptual with a common 3x3 slip."
+  },
+  {
+   "id": "general-6-3-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-28"
+   ],
+   "basis": "Coefficient matrix needs rearranging into standard order; order trap."
+  },
+  {
+   "id": "general-6-3-9",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Find k making the determinant zero; same skill."
+  },
+  {
+   "id": "general-6-3-10",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Proportional equations; same non-unique skill, infinite-solutions option."
+  },
+  {
+   "id": "general-6-3-11",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Parallel lines give no solution; same non-unique skill, conceptual."
+  },
+  {
+   "id": "general-6-3-12",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-29"
+   ],
+   "basis": "Two-equation coffee and muffin word problem with decimals; four close options."
+  },
+  {
+   "id": "general-6-3-13",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "AX = B solve; same matrix-equation skill; x and y swap trap."
+  },
+  {
+   "id": "general-6-3-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-28"
+   ],
+   "basis": "Coefficient matrix with zero placement from three equations."
+  },
+  {
+   "id": "general-6-3-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-29"
+   ],
+   "basis": "Three-unknown canteen word problem, multi-step."
+  },
+  {
+   "id": "general-6-3-16",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-29"
+   ],
+   "basis": "Substitution check across four systems."
+  },
+  {
+   "id": "general-6-3-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-26"
+   ],
+   "basis": "Determinant of a coefficient matrix with a sign."
+  },
+  {
+   "id": "general-6-3-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-29"
+   ],
+   "basis": "Heads and legs two-equation classic with four options."
+  },
+  {
+   "id": "general-6-3-19",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Write as a matrix equation and solve; same matrix-equation skill, written."
+  },
+  {
+   "id": "general-6-3-20",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Set up and solve a two-equation ticket word problem; written."
+  },
+  {
+   "id": "general-6-3-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Show zero determinant and describe infinitely many solutions; written."
+  },
+  {
+   "id": "general-6-3-22",
+   "p": 32,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Find k for the parallel case then state no solutions; two stages, same skill."
+  },
+  {
+   "id": "general-6-3-23",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Three-unknown system solved by hand."
+  },
+  {
+   "id": "general-6-3-24",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Inverse-matrix method on a 2x2 system; same skill, written."
+  },
+  {
+   "id": "general-6-3-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Two-equation flour word problem with decimal coefficients; written."
+  },
+  {
+   "id": "general-6-3-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Same three-unknown system as 6-3-6, written out in full."
+  },
+  {
+   "id": "general-6-4-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-28"
+   ],
+   "basis": "Identify a binary matrix; definitional, distractors contain other entries."
+  },
+  {
+   "id": "general-6-4-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-28"
+   ],
+   "basis": "Permutation matrix definition; less familiar concept."
+  }
+ ]
+}

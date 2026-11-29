@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-em-10",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": ["physics-2023-mc-Q19"],
+   "basis": "Tie-break for judge B. Same skill and format as 2023 Q19 (MCQ, frequency from wavelength, 70%). Judge A's 2022-e1-Q17a is a 4-mark multi-step written item (42.5%), a weaker match. One c/f step after a nm-to-m conversion, with 10^6 and 10^-15 distractors catching prefix errors."
+  },
+  {
+   "id": "physics12a1-em-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": ["physics-2021-mc-Q14", "physics-2020-e1-Q5b"],
+   "basis": "Between the judges. Band recall for infrared comes from 2021 Q14 (EM types and uses MCQ, 70%). The micrometre-to-metre conversion trap is analogous to the mT-to-T conversion error in 2020 Q5b (60%). Judge B's 2023 Q19 tests frequency, not band recall, so it is weaker support."
+  },
+  {
+   "id": "physics12a1-em-24",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": ["physics-2021-mc-Q14"],
+   "basis": "Tie-break above judge A (55). The item needs band recognition with no calculation, so 2021 Q14 (band-to-use MCQ, 70%) is the closest evidence. Judge B's 2023 Q19 tests a calculation, not band identification. The radio/microwave boundary at 10 GHz is the main trap, so the answer stays below the 70% analogue."
+  },
+  {
+   "id": "physics12a1-em-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": ["physics-2022-mc-Q11", "physics-2021-e1-Q11"],
+   "basis": "Between the judges. Two shared properties and one differing property is recall, which 2022 Q11 (transverse vs longitudinal, 85%) supports. Three marks and the need to avoid generic answers match 2021 Q11 (2-mark written, 65%, generic-description note). Judge A's 65 is slightly high and judge B's 50 is low."
+  },
+  {
+   "id": "physics12a1-em-26",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": ["physics-2021-e1-Q11", "physics-2021-mc-Q14"],
+   "basis": "Between the judges, closer to judge B. A 2-mark explain-plus-name item; the application part is easy, but the explanation of thermal emission is often given superficially. 2021 Q11 (2-mark explanation, 65%) and 2021 Q14 (application recall, 70%) bracket it."
+  },
+  {
+   "id": "physics12a1-em-34",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": ["physics-2022-e1-Q12c", "physics-2020-e1-Q17b"],
+   "basis": "Tie-break for judge B, slightly lowered. 2022 Q12c (find wavelength from frequency, 55%) is the closest skill match; judge A's 2022 Q17a is a multi-step electron de Broglie item and a weaker analogue. Two lambda = c/f calculations with GHz and MHz prefixes; 2020 Q17b (photon energy, unit trap, 60%) supports the prefix-error risk."
+  },
+  {
+   "id": "physics12a1-ref-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": ["physics-2021-e1-Q12a", "physics-2023-e1-Q12a"],
+   "basis": "Tie-break toward judge B. One rearrangement, n = c/v, with clean values, and a distractor (0.75) catching the inverted ratio. The analogues are 2021 Q12a (Snell's law, 70%) and 2023 Q12a (Snell's law, 75%). Judge A's 65 is too low for a one-step MCQ."
+  },
+  {
+   "id": "physics12a1-ref-10",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": ["physics-2023-mc-Q12", "physics-2022-e1-Q12d"],
+   "basis": "Between the judges. Refraction MCQ analogue 2023 Q12 (71%). 2022 Q12d (45%) is relevant because its examiner note is about skipping the speed-wavelength link, the misconception behind 'frequency changes'. Judge B's 2023 Q19 tests calculation, not frequency invariance, so it is weaker."
+  },
+  {
+   "id": "physics12a1-ref-20",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": ["physics-2023-mc-Q12"],
+   "basis": "Tie-break for judge B. Normal incidence (no change of direction, slower speed) is a well-taught refraction case. The two plausible options differ on speed, so the trap is 'no change in speed'. 2023 Q12 (refraction MCQ, 71%) is the closest analogue. Judge A's Snell's-law written item does not test normal incidence."
+  },
+  {
+   "id": "physics12a1-ref-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": ["physics-2021-e1-Q12b", "physics-2023-e1-Q12b"],
+   "basis": "Between the judges, closer to the middle. Both critical-angle analogues scored about 40-45% (2021 Q12b 40%, 2023 Q12b 45%), supporting judge A. The item is a single inverse-sine step (sin^-1(1.33/1.50) = 62.5), which is easier than those written items, supporting judge B. The 48.8 and 41.8 distractors are other critical angles and catch wrong-pair errors."
+  }
+ ]
+}

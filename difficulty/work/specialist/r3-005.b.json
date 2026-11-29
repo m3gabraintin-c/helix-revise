@@ -1,0 +1,552 @@
+{
+ "items": [
+  {
+   "id": "specialist-3-4-15",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a",
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Basic compound-angle identity recall, 1 mark MCQ; the two-step identity simplifications score about 80%."
+  },
+  {
+   "id": "specialist-3-4-16",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7",
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Written sin(A+B) needs cos A and sin B from acute-angle triangles before applying the formula, a few steps but routine."
+  },
+  {
+   "id": "specialist-3-4-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Recognising 2sin cos as sin 2x and evaluating sin(pi/4) is a one-step reverse double-angle with plausible distractors."
+  },
+  {
+   "id": "specialist-3-4-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Maximum of sin x cos x requires rewriting as half sin 2x, a step of abstraction beyond direct identity use."
+  },
+  {
+   "id": "specialist-3-4-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Auxiliary-angle form needs the R and phase values; the sign distractor in option A is easy to pick."
+  },
+  {
+   "id": "specialist-3-4-20",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-9a",
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Short identity proof substituting the double-angle forms and cancelling; a 1-mark routine proof."
+  },
+  {
+   "id": "specialist-3-4-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-9a"
+   ],
+   "basis": "Simplifying with double-angle forms to tan squared needs a two-step rewrite, and the cot squared distractor is attractive."
+  },
+  {
+   "id": "specialist-3-4-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Solving cos 2x for cos squared x requires the half-angle rearrangement, a two-step use of the double-angle identity."
+  },
+  {
+   "id": "specialist-3-4-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7",
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "tan(A+B) evaluation is routine, but the denominator term 1 minus tanA tanB is a common omission (5/6 distractor)."
+  },
+  {
+   "id": "specialist-3-4-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-9a",
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Expanding cos(2x+x) and substituting cos 2x and sin 2x forms is a multi-line proof for only 1 mark."
+  },
+  {
+   "id": "specialist-3-4-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "sin 3x expansion must be recalled as a formula; the sign and coefficient distractors are close."
+  },
+  {
+   "id": "specialist-3-4-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Exact cos(pi/12) needs a difference-of-angles or half-angle construction, and the sin(pi/12) distractor is plausible."
+  },
+  {
+   "id": "specialist-4-1-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Reverse chain-rule substitution with a power is routine, though the 1/5 versus 1/10 coefficient choice trips some students."
+  },
+  {
+   "id": "specialist-4-1-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Substitution u = x squared gives a factor 1/2 that is often missed, a one-step routine integral."
+  },
+  {
+   "id": "specialist-4-1-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Substitution on sin cubed with cos x in the integrand is standard, but the sign and power choices create distractors."
+  },
+  {
+   "id": "specialist-4-1-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Written substitution with a fractional power and the 2/9 constant is routine but needs careful powers for 1 mark."
+  },
+  {
+   "id": "specialist-4-1-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Integral of tan x is a standard result that must be recalled with the correct sign, and sign distractors are plausible."
+  },
+  {
+   "id": "specialist-4-1-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Definite integral by substitution with a power, a routine multi-step evaluation where the 1/8 coefficient is easy to miss."
+  },
+  {
+   "id": "specialist-4-1-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Linear substitution with x replaced in terms of u needs the factor 1/4 and a mixed-power expansion, several error points."
+  },
+  {
+   "id": "specialist-4-1-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Definite integral of x over x squared plus one is routine, and the result is a log that students usually reach."
+  },
+  {
+   "id": "specialist-4-1-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Substitution for sin times cos squared is routine, but the limits and the cubic power evaluation add steps."
+  },
+  {
+   "id": "specialist-4-1-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Log-over-x integral is a standard substitution, with the 1/2 factor the main error point."
+  },
+  {
+   "id": "specialist-4-1-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Log-derivative pattern in the numerator gives a single log, with the 3 log distractor a common slip."
+  },
+  {
+   "id": "specialist-4-1-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Written substitution with two fractional powers and a rearrangement of x in terms of u, a multi-step route for 1 mark."
+  },
+  {
+   "id": "specialist-4-1-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Terminal change and the factor 1/2 must both be right, and the option with unchanged limits is an easy distractor."
+  },
+  {
+   "id": "specialist-4-1-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Recognising the tan derivative pattern gives a half tan squared, a one-step reverse chain rule."
+  },
+  {
+   "id": "specialist-4-1-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Substitution with the log of 1 plus e to the x is standard, but the reciprocal and inverse-tangent distractors compete."
+  },
+  {
+   "id": "specialist-4-1-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2",
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Definite integral with an exponential of sin x needs the substitution and new limits, a short but error-prone route."
+  },
+  {
+   "id": "specialist-4-1-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Definite integral of log squared over x needs the log substitution and cube evaluation, several steps for a MCQ."
+  },
+  {
+   "id": "specialist-4-1-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Power substitution with cos cubed is routine, but the sign and 2cos squared versus 4cos4 distractors are plausible."
+  },
+  {
+   "id": "specialist-4-1-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Choosing u = x cubed minus one is a recognition step that most students make once they see the derivative pattern."
+  },
+  {
+   "id": "specialist-4-1-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Written integral of sin cubed with the given rewrite is routine but requires the correct cos cubed coefficient."
+  },
+  {
+   "id": "specialist-4-1-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Definite integral with sin over cos squared needs the reciprocal-cosine antiderivative and limit evaluation, with sign traps."
+  },
+  {
+   "id": "specialist-4-1-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Terminal values for u = x squared minus one follow directly from the substitution, a common but routine step."
+  },
+  {
+   "id": "specialist-4-1-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Substitution with a squared denominator needs the negative reciprocal antiderivative, and the sign distractor is strong."
+  },
+  {
+   "id": "specialist-4-1-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Integral of cos squared uses the half-angle identity, a standard two-step result for 1 mark."
+  },
+  {
+   "id": "specialist-4-1-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Substitution u = 1 plus root x changes both the integrand and limits, and the log evaluation to 2 log(3/2) is multi-step."
+  },
+  {
+   "id": "specialist-4-1-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Linear substitution u = x minus 1 needs x written as u plus 1 and two fractional powers, a routine written step."
+  },
+  {
+   "id": "specialist-4-2-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Coefficient A from the cover-up or equating method is routine, with the sign distractor (-1/3) the main trap."
+  },
+  {
+   "id": "specialist-4-2-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Standard log form for 1/(x squared minus 1) needs the sign of the log ratio right, and the reciprocal form is a close distractor."
+  },
+  {
+   "id": "specialist-4-2-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-2"
+   ],
+   "basis": "Repeated linear factor form needs an extra term over the square, and weaker students pick the wrong partial-fraction form."
+  },
+  {
+   "id": "specialist-4-2-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Written partial fractions with a linear and an irreducible quadratic term requires solving for three constants, multi-step for 1 mark."
+  },
+  {
+   "id": "specialist-4-2-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-2"
+   ],
+   "basis": "Form recognition for a linear factor times an irreducible quadratic needs the Bx plus C numerator, a common wrong-form error."
+  },
+  {
+   "id": "specialist-4-2-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Definite integral of a partial-fraction pair needs the log evaluation and simplification to ln(4/3), with sign risks."
+  },
+  {
+   "id": "specialist-4-2-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Two-factor partial fractions with constants found by substitution are routine, with the swapped A and B distractor."
+  },
+  {
+   "id": "specialist-4-2-8",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Follow-on integration of the quadratic part gives log and arctan terms with a 9/10 coefficient, several steps for 1 mark."
+  },
+  {
+   "id": "specialist-4-2-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-1a",
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Division first to get a polynomial plus remainder over x minus 1 is a step students often skip, so the correct option is one of three close forms."
+  },
+  {
+   "id": "specialist-4-2-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "The coefficient 5 splits to a reciprocal log difference, and the log-ratio sign is the main error point."
+  },
+  {
+   "id": "specialist-4-2-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Three constants from a repeated factor need careful equating, and the sign of B is the common slip."
+  },
+  {
+   "id": "specialist-4-2-12",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Written definite integral needs partial fractions, two log evaluations and simplification to log(9/2), several steps."
+  },
+  {
+   "id": "specialist-4-2-13",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Antiderivative of the repeated-factor partial fractions gives a reciprocal term that is easy to sign wrong."
+  },
+  {
+   "id": "specialist-4-2-14",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Definite integral over a quadratic factorising to two linear factors, with a logarithmic simplification to 2 log(4/3)."
+  },
+  {
+   "id": "specialist-4-2-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-1a"
+   ],
+   "basis": "Recognising that the degree of the numerator is not less than the denominator and that division comes first is a conceptual check."
+  },
+  {
+   "id": "specialist-4-2-16",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-1a",
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Written division followed by partial fractions and an arctan-free log term, a two-stage route for 1 mark."
+  },
+  {
+   "id": "specialist-4-2-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Derivative-of-denominator pattern gives a single log with coefficient 1, the factor 2 distractor is the main trap."
+  },
+  {
+   "id": "specialist-4-2-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Partial fractions by cover-up for two distinct linear factors, with sign errors on each coefficient as the main trap."
+  },
+  {
+   "id": "specialist-4-2-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Integral of the partial-fraction pair gives coefficients 2 and -1 on the logs, and sign and coefficient swaps are common."
+  },
+  {
+   "id": "specialist-4-2-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Written definite integral of a partial-fraction pair needs the factor 4 split and log evaluation to 2 log(3/2), multi-step."
+  },
+  {
+   "id": "specialist-4-2-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Cover-up at x = -1 gives A = 4/5 directly, but the form and denominator value (1 + 4) need care."
+  },
+  {
+   "id": "specialist-4-2-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Definite integral of 1 over x squared minus 4 needs the 1/4 split and limit evaluation, with a sign trap in the ratio."
+  }
+ ]
+}

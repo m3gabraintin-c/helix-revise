@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "id": "chem34a3-carb-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2bii"
+   ],
+   "basis": "Judge b's evidence holds better: identifying the sugar units from a disaccharide is the closest verified skill (50%). Judge a's chem-2021-wr-Q3e concerns how glucose units are joined in polysaccharides, a looser match. Single-fact MCQ recall with a lactose-style distractor (glucose and galactose) keeps p above the 50% evidence."
+  },
+  {
+   "id": "chem-7-3-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q5",
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "Both judges rest on chem-2023-mc-Q5 (coenzyme properties, 42%), which shows the cofactor/coenzyme vocabulary confusion. Judge a adds chem-2022-mc-Q21 (66%), a same-area but weaker match. The item is a direct classification with coenzyme as a close distractor, so the midpoint of 50 and 65 is reasonable."
+  },
+  {
+   "id": "chem-7-3-16",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified statistic applies, so the estimate rests on the fact being common knowledge (UV exposure synthesises vitamin D). Distractors are implausible, so the item is easy. Judge a's 92 is too high given no evidence and the pack's weak vitamin items; judge b's 78 is too low for a clear recall item. 85 sits between them."
+  },
+  {
+   "id": "chem-7-3-18",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q3"
+   ],
+   "basis": "Judge b's evidence holds: chem-2021-mc-Q3 is an MCQ on the same skill (lactose intolerance as a failure to digest lactose) and scored 53%. Judge a's chem-2023-wr-Q2bii is a written sugar-identification item at 50%, a weaker match, and its 75 is not supported. This item is simpler than the 2021 item, so 60 is slightly above it."
+  }
+ ]
+}

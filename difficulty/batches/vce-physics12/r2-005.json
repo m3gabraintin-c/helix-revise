@@ -1,0 +1,775 @@
+{
+ "course": "vce-physics12",
+ "course_name": "Physics (VCE · Units 1 & 2)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics12a1-ref-22",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "A ray inside glass (n = 1.50) strikes a glass–air boundary at 30.0° to the normal. The angle of refraction in air is closest to",
+   "options": [
+    "19.5°",
+    "30.0°",
+    "41.8°",
+    "48.6°"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-23",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "A ray of light passes through a parallel-sided glass block and emerges into air on the opposite face. The emergent ray is",
+   "options": [
+    "parallel to the incident ray but displaced sideways",
+    "parallel to the incident ray and in line with it",
+    "bent towards the normal compared with the incident ray",
+    "at the critical angle to the normal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-24",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "A ray inside glass (n = 1.50) strikes a glass–air boundary at 45° to the normal. What happens?",
+   "options": [
+    "It refracts into air at 45° to the normal",
+    "It is totally internally reflected, leaving at 45° to the normal",
+    "It is totally internally reflected, leaving at 41.8° to the normal",
+    "It refracts into air at about 71° to the normal"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-25",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "No transparent material has a refractive index less than 1 because",
+   "options": [
+    "light would then bend away from the normal when entering it from air",
+    "the frequency would increase in the material",
+    "light travels fastest in a vacuum, so v is never greater than c",
+    "light cannot be refracted in gases"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-26",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "A ray of light in air strikes a glass surface (n = 1.52) at an angle of incidence of 35.0°. Calculate the angle of refraction. (2 marks)",
+   "model_answer": "sin θ₂ = (1.00 × sin 35.0°)/1.52 = 0.5736/1.52 = 0.3774 [1]; θ₂ = 22.2° [1]",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-ref-27",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "Yellow light of wavelength 589 nm in air enters glass of refractive index 1.52. Calculate (a) the speed of the light in the glass and (b) its wavelength in the glass. (c = 3.00 × 10⁸ m s⁻¹) (3 marks)",
+   "model_answer": "(a) v = c/n = 3.00 × 10⁸ / 1.52 = 1.97 × 10⁸ m s⁻¹ [1]; (b) frequency is unchanged, so λ = λ₀/n = 589/1.52 [1] = 388 nm [1]",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ref-28",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "Explain, in terms of the speed of light, why a ray bends towards the normal when it passes from air into glass at an oblique angle. (2 marks)",
+   "model_answer": "Light travels more slowly in glass than in air (higher refractive index) [1]; the part of the wavefront that enters the glass first slows down first, so the wavefront swings and the ray bends towards the normal [1]",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-ref-29",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "A glass has a refractive index of 1.60. (a) Calculate the critical angle for a glass–air boundary. (b) State the two conditions needed for total internal reflection at this boundary. (3 marks)",
+   "model_answer": "(a) sin θc = 1.00/1.60 = 0.625 [1], θc = 38.7° [1]; (b) light must travel from the higher-index glass towards air, and the angle of incidence must exceed the critical angle [1]",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ref-30",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "A ray in water (n = 1.33) strikes a boundary with glass (n = 1.50) at an angle of incidence of 40.0°. Calculate the angle of refraction in the glass. (2 marks)",
+   "model_answer": "sin θ₂ = 1.33 × sin 40.0° / 1.50 = 1.33 × 0.6428/1.50 = 0.5700 [1]; θ₂ = 34.7° [1]",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-ref-31",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "Describe an experiment, using a ray box and a rectangular glass block, to determine the refractive index of the glass. State what is measured and how the result is obtained. (4 marks)",
+   "model_answer": "Shine a narrow ray from the ray box into the block at several different angles of incidence, tracing the incident and emergent rays and the block outline on paper [1]; draw the normal and join the entry and exit points to find the refracted ray inside the block [1]; measure the angles of incidence and refraction with a protractor for each trial [1]; plot sin θ₁ against sin θ₂ (or calculate sin θ₁/sin θ₂ for each trial) and the gradient (average) gives the refractive index of the glass [1]",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-ref-32",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "Explain how an optical fibre transmits light along its length with very little loss through the sides. (3 marks)",
+   "model_answer": "The fibre has a core of higher refractive index surrounded by cladding of lower refractive index [1]; light enters the core and strikes the core–cladding boundary at an angle of incidence greater than the critical angle [1]; it is totally internally reflected repeatedly, so none escapes and it travels along the fibre [1]",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ref-33",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "A straw in a glass of water looks bent at the water surface when viewed from the side. Explain why. (2 marks)",
+   "model_answer": "Light from the submerged part of the straw bends away from the normal as it passes from water into air [1]; the eye traces these rays back in straight lines, so the submerged part appears at a different (shallower) position from the part in air, making the straw look bent [1]",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-ref-34",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "A ray in glass (n = 1.50) strikes a glass–water (n = 1.33) boundary at an angle of incidence of 55.0°. (a) Calculate the angle of refraction in the water. (b) State, with a reason, whether total internal reflection occurs. (3 marks)",
+   "model_answer": "(a) sin θ₂ = 1.50 × sin 55.0° / 1.33 = 1.50 × 0.8192/1.33 = 0.9238 [1], θ₂ = 67.5° [1]; (b) no, because the angle of incidence (55.0°) is less than the critical angle sin⁻¹(1.33/1.50) = 62.5° [1]",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ref-35",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "In an experiment, a ray in air strikes a clear plastic block. At an angle of incidence of 20.0° the angle of refraction is 13.0°, and at 40.0° the angle of refraction is 25.0°. Calculate the refractive index from each trial and state the average value. (3 marks)",
+   "model_answer": "Trial 1: n = sin 20.0°/sin 13.0° = 0.3420/0.2250 = 1.52 [1]; Trial 2: n = sin 40.0°/sin 25.0° = 0.6428/0.4226 = 1.52 [1]; average refractive index = 1.52 [1]",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ref-36",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "Light of frequency 5.00 × 10¹⁴ Hz travels from air into water (n = 1.33). Determine (a) its wavelength in air, (b) its speed in water, (c) its wavelength in water and (d) its frequency in water. (c = 3.00 × 10⁸ m s⁻¹) (4 marks)",
+   "model_answer": "(a) λ = c/f = 3.00 × 10⁸ / 5.00 × 10¹⁴ = 6.00 × 10⁻⁷ m [1]; (b) v = c/n = 3.00 × 10⁸ / 1.33 = 2.26 × 10⁸ m s⁻¹ [1]; (c) λ = v/f = 2.26 × 10⁸ / 5.00 × 10¹⁴ = 4.51 × 10⁻⁷ m [1]; (d) frequency is unchanged, 5.00 × 10¹⁴ Hz [1]",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-ref-37",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "Explain why a glass prism splits white light into a spectrum of colours. (3 marks)",
+   "model_answer": "The refractive index of glass is slightly different for different wavelengths, being larger for violet/blue light than for red light [1]; so on entering the prism each colour is refracted through a different angle (violet bends most, red least) [1]; the separation increases at the second face, producing a spectrum [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-rs-c1",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "Light in air strikes glass (n = 1.50) at an angle of incidence of 40°. Find the angle of refraction.",
+   "model_answer": "About 25°",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-tir-1",
+   "topic": "Unit 1: Light",
+   "subtopic": "Total internal reflection and dispersion",
+   "type": "mcq",
+   "prompt": "Light travels from glass (refractive index 1.50) into air. What is the critical angle for this boundary?",
+   "options": [
+    "48.2°",
+    "56.3°",
+    "33.7°",
+    "41.8°"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-tir-2",
+   "topic": "Unit 1: Light",
+   "subtopic": "Total internal reflection and dispersion",
+   "type": "mcq",
+   "prompt": "Which pair of conditions must BOTH be met for total internal reflection to occur at a boundary?",
+   "options": [
+    "Light moves from a less dense to a more dense medium, and the angle of incidence is less than the critical angle",
+    "Light moves from a more dense to a less dense medium, and the angle of incidence is greater than the critical angle",
+    "Light moves from a more dense to a less dense medium, and the angle of incidence is less than the critical angle",
+    "Light moves from a less dense to a more dense medium, and the angle of incidence is greater than the critical angle"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-tir-3",
+   "topic": "Unit 1: Light",
+   "subtopic": "Total internal reflection and dispersion",
+   "type": "mcq",
+   "prompt": "White light passes through a glass prism and spreads into a spectrum. Violet light is deviated more than red light because, in glass,",
+   "options": [
+    "glass has a higher refractive index for violet light than for red light",
+    "violet light has a longer wavelength than red light",
+    "violet light has a lower frequency than red light",
+    "violet light travels faster than red light"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-tir-4",
+   "topic": "Unit 1: Light",
+   "subtopic": "Total internal reflection and dispersion",
+   "type": "mcq",
+   "prompt": "A light ray in air strikes the surface of water (n = 1.33) at an angle of incidence of 40°. What is the angle of refraction?",
+   "options": [
+    "30.1°",
+    "58.8°",
+    "28.9°",
+    "25.4°"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-tir-5",
+   "topic": "Unit 1: Light",
+   "subtopic": "Total internal reflection and dispersion",
+   "type": "mcq",
+   "prompt": "An optical fibre has a core of refractive index 1.48 surrounded by cladding of refractive index 1.46. The cladding has a lower refractive index so that",
+   "options": [
+    "the light is dispersed into its colours along the fibre",
+    "light in the core undergoes total internal reflection at the core-cladding boundary",
+    "light travels faster in the core than in the cladding",
+    "light is refracted out of the core and into the cladding"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-tir-6",
+   "topic": "Unit 1: Light",
+   "subtopic": "Total internal reflection and dispersion",
+   "type": "written",
+   "prompt": "The refractive index of diamond is 2.42. (a) Calculate the critical angle for a diamond-air boundary. (b) Explain why a cut diamond sparkles. (3 marks)",
+   "model_answer": "(a) sin θc = 1/2.42 = 0.413, so θc ≈ 24.4°; (b) the critical angle is small, so most rays inside the diamond strike internal faces at angles greater than θc; they undergo total internal reflection several times before leaving through the top, giving bright sparkle (and dispersion adds colour).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-tir-7",
+   "topic": "Unit 1: Light",
+   "subtopic": "Total internal reflection and dispersion",
+   "type": "written",
+   "prompt": "Light in glass (n = 1.52) strikes a glass-water (n = 1.33) boundary. (a) Calculate the critical angle. (b) State what happens to a ray with an angle of incidence of 55° and to a ray with an angle of incidence of 65°. (3 marks)",
+   "model_answer": "(a) sin θc = 1.33/1.52 = 0.875, so θc ≈ 61°; (b) at 55° (< θc) the ray is partly refracted into the water, bending away from the normal, with a weak partial reflection; at 65° (> θc) there is total internal reflection, so no light enters the water.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-tir-8",
+   "topic": "Unit 1: Light",
+   "subtopic": "Total internal reflection and dispersion",
+   "type": "written",
+   "prompt": "Explain why a prism disperses white light into a spectrum, and why a rainbow shows red on the outer edge of the primary arc. (3 marks)",
+   "model_answer": "White light is a mixture of wavelengths; the refractive index of the glass or water depends on wavelength, being greater for shorter wavelengths; so each colour refracts by a different amount and separates (violet bends most, red least); in a raindrop the red light is deviated least, so it reaches the observer from the higher, outer part of the bow.",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-ti-c1",
+   "topic": "Unit 1: Light",
+   "subtopic": "Total internal reflection and dispersion",
+   "type": "mcq",
+   "prompt": "The critical angle for light going from glass (n = 1.50) into air is about:",
+   "options": [
+    "48°",
+    "24°",
+    "42°",
+    "90°"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nsi-1",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear stability and isotopes",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes isotopes of an element?",
+   "options": [
+    "They have the same number of nucleons but different numbers of electrons",
+    "They have the same number of neutrons but different numbers of protons",
+    "They have the same number of protons but different numbers of neutrons",
+    "They have the same mass number but different numbers of protons"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nsi-2",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear stability and isotopes",
+   "type": "mcq",
+   "prompt": "How many neutrons are in a nucleus of uranium-235 (atomic number 92)?",
+   "options": [
+    "235",
+    "327",
+    "143",
+    "92"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nsi-3",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear stability and isotopes",
+   "type": "mcq",
+   "prompt": "Protons in a nucleus repel each other electrostatically, yet most nuclei are stable. The main reason is",
+   "options": [
+    "the weak nuclear force, which binds protons to neutrons",
+    "the strong nuclear force, which acts attractively between nucleons over very short distances",
+    "the gravitational force between nucleons, which exceeds the electrostatic repulsion",
+    "the electrons orbiting the nucleus, which screen the repulsion"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nsi-4",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear stability and isotopes",
+   "type": "mcq",
+   "prompt": "For stable nuclei with a high atomic number, the ratio of neutrons to protons is",
+   "options": [
+    "exactly one",
+    "less than one",
+    "greater than one",
+    "zero"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nsi-5",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear stability and isotopes",
+   "type": "mcq",
+   "prompt": "On a graph of binding energy per nucleon against mass number, which of these nuclei lies closest to the maximum?",
+   "options": [
+    "Iron-56",
+    "Uranium-235",
+    "Hydrogen-2",
+    "Helium-4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nsi-6",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear stability and isotopes",
+   "type": "written",
+   "prompt": "A helium-4 nucleus has a mass defect of 0.0304 u. Taking 1 u to be equivalent to 931.5 MeV, calculate (a) the binding energy of the nucleus and (b) the binding energy per nucleon. (3 marks)",
+   "model_answer": "(a) E = 0.0304 × 931.5 ≈ 28.3 MeV; (b) 4 nucleons, so 28.3 / 4 ≈ 7.08 MeV per nucleon (≈ 7.1 MeV).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-nsi-7",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear stability and isotopes",
+   "type": "written",
+   "prompt": "Carbon has isotopes ¹²C, ¹³C and ¹⁴C (Z = 6). (a) State the number of protons and neutrons in each isotope. (b) ¹⁴C is radioactive while ¹²C and ¹³C are stable. Suggest why. (3 marks)",
+   "model_answer": "(a) each has 6 protons; neutrons 6, 7 and 8 respectively; (b) ¹⁴C has too many neutrons for its number of protons (N/Z above the stable band), so the nucleus is unstable; it changes by decay (beta-minus) to reach a more stable ratio.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-nsi-8",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear stability and isotopes",
+   "type": "written",
+   "prompt": "Explain why large stable nuclei contain more neutrons than protons. (3 marks)",
+   "model_answer": "The strong force is attractive but very short range, so each nucleon only attracts its near neighbours; the electrostatic repulsion between protons has a long range and acts between all proton pairs, so it grows faster with size; extra neutrons add strong-force attraction and spread the protons apart without adding repulsion; so heavy nuclei need N > Z to be stable.",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-ns-c1",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear stability and isotopes",
+   "type": "mcq",
+   "prompt": "Why do large nuclei need more neutrons than protons to be stable?",
+   "options": [
+    "Neutrons repel protons, which pushes the protons apart and spreads the charge",
+    "Neutrons have a small positive charge, which balances the electron cloud",
+    "Extra neutrons add strong-force attraction without adding electrostatic repulsion",
+    "Protons are heavier than neutrons, so more neutrons are needed to balance them"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-1",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Which radiation is stopped by a sheet of paper?",
+   "options": [
+    "Gamma radiation",
+    "All three types of radiation",
+    "Alpha radiation",
+    "Beta radiation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-2",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Radium-226 (Z = 88) undergoes alpha decay. The daughter nucleus is",
+   "options": [
+    "radon-222 (Z = 86)",
+    "radon-226 (Z = 86)",
+    "actinium-226 (Z = 89)",
+    "thorium-222 (Z = 90)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-3",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Cobalt-60 (Z = 27) decays by beta-minus emission. The daughter nucleus has",
+   "options": [
+    "A = 56 and Z = 25",
+    "A = 60 and Z = 28",
+    "A = 60 and Z = 26",
+    "A = 59 and Z = 27"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-4",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "A nucleus emits a gamma ray. As a result, the nucleus",
+   "options": [
+    "gains one proton and loses one neutron",
+    "changes neither its mass number nor its atomic number",
+    "changes its atomic number but not its mass number",
+    "loses two protons and two neutrons"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-5",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "The count rate from an unknown source is measured through different absorbers. Paper has almost no effect, 3 mm of aluminium reduces the count to near background, and adding lead causes no further change. The source emits",
+   "options": [
+    "alpha and gamma radiation",
+    "alpha radiation only",
+    "gamma radiation only",
+    "beta radiation only"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-6",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "written",
+   "prompt": "Write nuclear equations for (a) the alpha decay of americium-241 (Z = 95) to neptunium (Z = 93) and (b) the beta-minus decay of carbon-14 (Z = 6) to nitrogen (Z = 7). Show the particle emitted in each. (3 marks)",
+   "model_answer": "(a) ²⁴¹₉₅Am → ²³⁷₉₃Np + ⁴₂He; (b) ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + antineutrino (ν̄); mass numbers and atomic numbers balance on both sides in each equation.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-abg-7",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "written",
+   "prompt": "Compare alpha, beta and gamma radiation in terms of their ionising ability and their penetrating power. (3 marks)",
+   "model_answer": "Alpha: greatest ionising ability (large mass and +2 charge), least penetrating (stopped by paper or a few cm of air); beta: moderate ionising ability, moderate penetration (stopped by a few mm of aluminium); gamma: weakest ionising ability (no charge), most penetrating (needs thick lead or concrete); ionising ability and penetrating power are inversely related.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-abg-8",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "written",
+   "prompt": "Smoke detectors commonly contain a small americium-241 source that emits alpha particles. Explain why an alpha emitter is suitable for this use and why it is safe in normal use. (3 marks)",
+   "model_answer": "Alpha particles strongly ionise the air in the chamber, producing a steady current between the plates; smoke particles absorb or attach to the ions and reduce the current, triggering the alarm; alpha radiation is stopped by the detector casing and a few cm of air, so little escapes; the source is only dangerous if ingested or inhaled.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-abg-9",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "An alpha particle is identical to",
+   "options": [
+    "a helium-4 nucleus",
+    "a hydrogen nucleus",
+    "a fast-moving electron",
+    "a high-energy photon"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-10",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "A beta-minus particle is",
+   "options": [
+    "a helium nucleus",
+    "a high-speed electron emitted from the nucleus",
+    "an electromagnetic wave from the nucleus",
+    "a proton emitted from the nucleus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-11",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Gamma radiation consists of",
+   "options": [
+    "fast-moving neutrons",
+    "helium nuclei",
+    "high-energy electromagnetic radiation",
+    "electrons and positrons"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-12",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Uranium-238 (Z = 92) decays by alpha emission. The daughter nucleus is",
+   "options": [
+    "thorium-238 (Z = 90)",
+    "protactinium-234 (Z = 91)",
+    "uranium-234 (Z = 90)",
+    "thorium-234 (Z = 90)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-13",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Strontium-90 (Z = 38) decays by beta-minus emission. The daughter nucleus is",
+   "options": [
+    "yttrium-90 (Z = 39)",
+    "strontium-90 (Z = 39)",
+    "rubidium-90 (Z = 37)",
+    "krypton-86 (Z = 36)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-14",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Compared with an alpha particle, a beta-minus particle has",
+   "options": [
+    "the same charge but a smaller mass",
+    "the opposite sign of charge and a much smaller mass",
+    "the same sign of charge and a larger mass",
+    "no charge and a much smaller mass"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-15",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "A beam of alpha, beta and gamma radiation passes through a strong magnetic field. Which radiation continues in a straight line?",
+   "options": [
+    "Alpha radiation",
+    "Beta radiation",
+    "Gamma radiation",
+    "Alpha and beta radiation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-16",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Fluorine-18 (Z = 9) decays by beta-plus emission. The daughter nucleus is",
+   "options": [
+    "neon-18 (Z = 10)",
+    "fluorine-17 (Z = 9)",
+    "oxygen-17 (Z = 8)",
+    "oxygen-18 (Z = 8)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-17",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "An alpha-emitting source is most hazardous to a person when it is",
+   "options": [
+    "inhaled or swallowed",
+    "held 1 m away",
+    "behind a sheet of paper",
+    "covered by a layer of clothing"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-18",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Which material is most effective at reducing the intensity of gamma radiation?",
+   "options": [
+    "A sheet of paper",
+    "A thick block of lead",
+    "A thin sheet of aluminium foil",
+    "A few centimetres of air"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-19",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "When a nucleus emits an alpha particle, its neutron number",
+   "options": [
+    "increases by 2",
+    "decreases by 4",
+    "stays the same",
+    "decreases by 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-20",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "During beta-minus decay, the change inside the nucleus is that",
+   "options": [
+    "a neutron changes into a proton",
+    "a proton changes into a neutron",
+    "two protons and two neutrons are ejected",
+    "a neutron is ejected from the nucleus"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-21",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Gamma radiation is often emitted immediately after an alpha or beta decay because",
+   "options": [
+    "the nucleus has gained extra protons",
+    "the daughter nucleus is left in an excited state",
+    "the atom has too many electrons",
+    "the alpha or beta particle has been absorbed"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-22",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Alpha particles are more strongly ionising than beta particles mainly because they",
+   "options": [
+    "travel much faster",
+    "have no charge",
+    "have a larger charge and move more slowly",
+    "have a smaller mass"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-23",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "A factory monitors the thickness of paper as it is rolled by placing a radioactive source on one side and a detector on the other. The most suitable source is",
+   "options": [
+    "an alpha emitter, because it is the most ionising",
+    "a gamma emitter, because it is the most penetrating",
+    "a source with a very long half-life only",
+    "a beta emitter, because the count rate changes with small changes in thickness"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-24",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Thorium-232 (Z = 90) undergoes one alpha decay followed by two beta-minus decays. The final nucleus has",
+   "options": [
+    "A = 228 and Z = 90",
+    "A = 228 and Z = 88",
+    "A = 230 and Z = 90",
+    "A = 232 and Z = 92"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-25",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "The antineutrino is included in the equation for beta-minus decay because",
+   "options": [
+    "it carries away the proton's charge",
+    "it allows energy and momentum to be conserved",
+    "it is needed to balance the mass number",
+    "it is the particle that changes into a proton"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

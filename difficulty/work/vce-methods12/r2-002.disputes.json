@@ -1,0 +1,105 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-002.json",
+ "disputes": [
+  {
+   "id": "methods12a1-cq-10",
+   "a": {
+    "id": "methods12a1-cq-10",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1a"
+    ],
+    "basis": "Recall of the maximum number of intercepts of a cubic; a common slip is choosing 4."
+   },
+   "b": {
+    "id": "methods12a1-cq-10",
+    "p": 88,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the maximum intercept count for a cubic; no close pack statistic."
+   }
+  },
+  {
+   "id": "methods12a1-cq-11",
+   "a": {
+    "id": "methods12a1-cq-11",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1a"
+    ],
+    "basis": "Recall of the minimum number of intercepts of a cubic; 0 and 3 are tempting distractors."
+   },
+   "b": {
+    "id": "methods12a1-cq-11",
+    "p": 82,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the minimum intercept count for a cubic; no close pack statistic."
+   }
+  },
+  {
+   "id": "methods12a1-cq-16",
+   "a": {
+    "id": "methods12a1-cq-16",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q4"
+    ],
+    "basis": "A one-step translation to (x - 2)^3 - 1; reversing the signs of the shifts is the main error."
+   },
+   "b": {
+    "id": "methods12a1-cq-16",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q4",
+     "methods-2019-mc-q13"
+    ],
+    "basis": "Single translation of a cubic; pack transformation-of-point items score 48% and 65%."
+   }
+  },
+  {
+   "id": "methods12a1-cq-33",
+   "a": {
+    "id": "methods12a1-cq-33",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1d"
+    ],
+    "basis": "Solve a from a point on a product of squared factors; a common slip gives 9 by mishandling the squared factors."
+   },
+   "b": {
+    "id": "methods12a1-cq-33",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q16"
+    ],
+    "basis": "Substitute a point into a squared-factor quartic to find a; one-step parameter work with a cubic-type analog at 59%."
+   }
+  },
+  {
+   "id": "methods12a1-frt-18",
+   "a": {
+    "id": "methods12a1-frt-18",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q2"
+    ],
+    "basis": "Factor theorem reasoning from P(2) = 0 gives x - 2; the x + 2 distractor is the main error."
+   },
+   "b": {
+    "id": "methods12a1-frt-18",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that P(2) = 0 implies x minus 2 is a factor; no close pack statistic."
+   }
+  }
+ ]
+}

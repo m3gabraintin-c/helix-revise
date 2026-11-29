@@ -1,0 +1,811 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem34a3-ir-5",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "Which pair of compounds would be most difficult to distinguish using only the absorptions above 1500 cm⁻¹ in their IR spectra?",
+   "options": [
+    "ethanol and ethanoic acid",
+    "propanone and propan-2-ol",
+    "pentan-2-one and pentan-3-one",
+    "ethyl ethanoate and ethanol"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-ir-6",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "written",
+   "prompt": "A bottle is labelled either propanal, propan-1-ol or propanoic acid. Describe how IR spectroscopy could identify which compound it contains, referring to specific absorptions. (3 marks)",
+   "model_answer": "Propan-1-ol: broad O–H (alcohol) absorption around 3200–3600 cm⁻¹ and no C=O absorption; propanal: strong C=O absorption around 1700–1740 cm⁻¹ and no broad O–H band; propanoic acid: both a C=O absorption near 1700 cm⁻¹ and a very broad O–H (acid) absorption from about 2500–3300 cm⁻¹ overlapping the C–H region.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a3-ir-7",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "written",
+   "prompt": "Explain why the O–H absorption in the IR spectrum of a liquid alcohol is broad rather than sharp. (2 marks)",
+   "model_answer": "Alcohol molecules are hydrogen bonded to each other in the liquid; the strength of these hydrogen bonds varies between molecules, so O–H bonds vibrate over a range of frequencies (wavenumbers), producing a broad absorption band.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a3-ir-8",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "written",
+   "prompt": "An ester, ethyl ethanoate, is made from ethanol and ethanoic acid. A student says the IR spectrum of the purified product should contain no absorption between 3200 and 3600 cm⁻¹. Explain whether the student is correct and identify one absorption that should be present. (2 marks)",
+   "model_answer": "The student is correct: the ester has no O–H group, so a pure sample shows no broad O–H absorption (a band there would indicate unreacted ethanol, ethanoic acid or water); a strong C=O absorption around 1735–1750 cm⁻¹ should be present (C–O and C–H absorptions are also acceptable).",
+   "marks": 2
+  },
+  {
+   "id": "chem-6-2-c1",
+   "topic": "Instrumental analysis",
+   "subtopic": "Infrared spectroscopy",
+   "type": "mcq",
+   "prompt": "An IR spectrum shows a very broad absorption from 2500 to 3300 cm⁻¹ and a strong sharp absorption near 1710 cm⁻¹. The compound is most likely:",
+   "options": [
+    "An alcohol",
+    "A carboxylic acid",
+    "An ester",
+    "An alkene"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-1",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "Tetramethylsilane (TMS) is used as the reference in NMR spectroscopy because it:",
+   "options": [
+    "gives a single strong signal from 12 equivalent hydrogens and is chemically inert",
+    "contains no hydrogen atoms",
+    "has many different hydrogen environments to compare with",
+    "reacts with the sample to produce sharper peaks"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-2",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "How many different hydrogen environments are there in ethanol, CH₃CH₂OH?",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-3",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "In the high-resolution ¹H NMR spectrum of chloroethane (CH₃CH₂Cl), the CH₃ signal is split into a:",
+   "options": [
+    "quartet",
+    "doublet",
+    "triplet",
+    "singlet"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-4",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "How many peaks would appear in the ¹³C NMR spectrum of propan-2-ol, CH₃CH(OH)CH₃?",
+   "options": [
+    "3",
+    "1",
+    "4",
+    "2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-5",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "How many peaks would appear in the ¹³C NMR spectrum of butanone, CH₃COCH₂CH₃?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-6",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "What is the ratio of peak areas in the ¹H NMR spectrum of ethyl ethanoate, CH₃COOCH₂CH₃?",
+   "options": [
+    "3 : 5",
+    "3 : 2 : 3",
+    "1 : 1 : 1",
+    "4 : 4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-7",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "Deuterated solvents such as CDCl₃ are used in ¹H NMR spectroscopy because:",
+   "options": [
+    "they react with the sample to make it more soluble",
+    "they increase the splitting of peaks",
+    "they contain no ¹H atoms, so they produce no interfering signals",
+    "they act as the 0 ppm reference"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-8",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "Which compound shows only one signal in its ¹H NMR spectrum?",
+   "options": [
+    "propanal, CH₃CH₂CHO",
+    "propan-1-ol, CH₃CH₂CH₂OH",
+    "ethanol, CH₃CH₂OH",
+    "propanone, CH₃COCH₃"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-9",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "In the ¹H NMR spectrum of 2-methylpropane, (CH₃)₃CH, the signal for the CH₃ hydrogens is a:",
+   "options": [
+    "doublet with a relative area of 9",
+    "singlet with a relative area of 9",
+    "doublet with a relative area of 3",
+    "decet with a relative area of 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-10",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "Hydrogen atoms near an electronegative atom such as oxygen or chlorine appear at higher chemical shifts because they are:",
+   "options": [
+    "shielded by extra electron density",
+    "deshielded, as electron density is drawn away from them",
+    "not affected by the magnetic field",
+    "coupled to more neighbouring hydrogens"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-11",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "A ¹H NMR signal at about 9.7 ppm is most likely due to a hydrogen in:",
+   "options": [
+    "an alkane (R–CH₃)",
+    "a methyl group next to a ketone C=O",
+    "an aldehyde group (–CHO)",
+    "the TMS reference"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-12",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "How many peaks would appear in the ¹³C NMR spectrum of pentan-3-one, CH₃CH₂COCH₂CH₃?",
+   "options": [
+    "5",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-13",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "In the high-resolution ¹H NMR spectrum of 1-chloropropane (CH₃CH₂CH₂Cl), the signal for the middle CH₂ group is a:",
+   "options": [
+    "sextet",
+    "triplet",
+    "quartet",
+    "quintet"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-14",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "In VCE-level ¹H NMR analysis, the signal from the hydrogen of an alcohol O–H group is usually treated as a:",
+   "options": [
+    "triplet",
+    "singlet, because the O–H proton exchanges rapidly and does not split",
+    "quartet",
+    "doublet"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-15",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "NMR spectroscopy involves the absorption of which type of electromagnetic radiation?",
+   "options": [
+    "infrared radiation",
+    "ultraviolet radiation",
+    "radio waves",
+    "X-rays"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-16",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes how ¹³C NMR distinguishes propan-1-ol from propan-2-ol?",
+   "options": [
+    "propan-1-ol gives 2 peaks and propan-2-ol gives 3 peaks",
+    "both give 3 peaks",
+    "both give 1 peak",
+    "propan-1-ol gives 3 peaks and propan-2-ol gives 2 peaks"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-17",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "A compound with formula C₂H₄O₂ has a ¹H NMR spectrum with two singlets in a 3 : 1 ratio at 2.1 ppm and 11.5 ppm. The compound is:",
+   "options": [
+    "ethanoic acid",
+    "methyl methanoate",
+    "ethane-1,2-diol",
+    "ethanal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-18",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "How many hydrogen environments are there in methyl propanoate, CH₃CH₂COOCH₃?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-19",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "written",
+   "prompt": "Predict the number of signals, their splitting patterns and their relative areas in the high-resolution ¹H NMR spectrum of chloroethane, CH₃CH₂Cl.",
+   "model_answer": "Two signals: the CH₃ signal is a triplet (area 3) and the CH₂ signal is a quartet (area 2), with the CH₂ at the higher chemical shift because it is next to Cl.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-20",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "written",
+   "prompt": "State two reasons why tetramethylsilane (TMS) is a suitable reference substance for NMR spectroscopy.",
+   "model_answer": "Any two of: it gives one strong signal because all 12 H (and 4 C) are equivalent; its signal sits away from most organic signals (defined as 0 ppm); it is chemically inert; it is volatile, so it is easily removed; it is non-toxic.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-21",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "written",
+   "prompt": "How many peaks would be observed in the ¹³C NMR spectrum of butan-2-ol, CH₃CH(OH)CH₂CH₃? Explain.",
+   "model_answer": "Four peaks. Each of the four carbon atoms is in a different chemical environment because the molecule has no symmetry that makes any two carbons equivalent.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-22",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "written",
+   "prompt": "A ¹H NMR spectrum shows a triplet with area 3 and a quartet with area 2. What structural feature does this pattern indicate? Explain.",
+   "model_answer": "An ethyl group (–CH₂CH₃). The CH₃ is split into a triplet by the 2 neighbouring CH₂ hydrogens, and the CH₂ is split into a quartet by the 3 neighbouring CH₃ hydrogens.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-23",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "written",
+   "prompt": "A compound with formula C₃H₆O shows only one signal (a singlet) in its ¹H NMR spectrum. Identify the compound and explain your reasoning.",
+   "model_answer": "Propanone, CH₃COCH₃. All six hydrogens are equivalent (two identical CH₃ groups on either side of the C=O) and have no non-equivalent neighbouring hydrogens, so they give one singlet.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-24",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "written",
+   "prompt": "A compound C₃H₈O shows 2 peaks in its ¹³C NMR spectrum. Identify it and describe its expected high-resolution ¹H NMR spectrum (ignore chemical shift values).",
+   "model_answer": "Propan-2-ol, CH₃CH(OH)CH₃. ¹H NMR: a doublet (6H) for the two equivalent CH₃ groups, a septet (1H) for the CH, and a singlet (1H) for the OH.",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-3-25",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "written",
+   "prompt": "Explain how the ratio of peak areas in a ¹H NMR spectrum helps determine the structure of an organic compound.",
+   "model_answer": "The area under each signal is proportional to the number of hydrogen atoms in that environment. The area ratio therefore shows how many H are in each environment, for example 3 : 2 suggests CH₃ and CH₂ groups.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-nmr-1",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "Tetramethylsilane (TMS) is used as the reference in NMR spectroscopy. Which property is NOT a reason for choosing TMS?",
+   "options": [
+    "All its hydrogen atoms are in the same environment, giving a single peak",
+    "It is chemically inert and easily removed because it is volatile",
+    "Its signal appears at a higher chemical shift than most organic compounds",
+    "It gives a strong signal from a small amount"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-nmr-2",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "How many peaks would appear in the ¹³C NMR spectrum of pentan-3-one, CH₃CH₂COCH₂CH₃?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-nmr-3",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "In the high-resolution ¹H NMR spectrum of 1-chloropropane, CH₃CH₂CH₂Cl, the signal for the middle CH₂ group would be split into a",
+   "options": [
+    "triplet",
+    "quartet",
+    "quintet",
+    "sextet"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-nmr-4",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "A compound with molecular formula C₂H₄O₂ gives a ¹H NMR spectrum with two singlets, at about 2.1 ppm and about 11.5 ppm, in the area ratio 3 : 1. The compound is",
+   "options": [
+    "methyl methanoate",
+    "ethanoic acid",
+    "2-hydroxyethanal",
+    "ethane-1,2-diol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-nmr-5",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "The relative areas under the peaks in a ¹H NMR spectrum indicate the",
+   "options": [
+    "number of neighbouring hydrogen atoms for each environment",
+    "relative number of hydrogen atoms in each environment",
+    "number of carbon atoms bonded to each hydrogen",
+    "electronegativity of the atoms near each hydrogen"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-nmr-6",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "written",
+   "prompt": "Predict the high-resolution ¹H NMR spectrum of ethanol, CH₃CH₂OH. For each signal give the splitting pattern and relative peak area. Assume the O–H hydrogen does not couple with other hydrogens. (3 marks)",
+   "model_answer": "Three signals (three H environments); CH₃: triplet (split by 2 H on CH₂), relative area 3, about 1.2 ppm; CH₂: quartet (split by 3 H on CH₃), relative area 2, about 3.6 ppm (shifted downfield by the O); OH: singlet, relative area 1, variable shift (about 2–5 ppm).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a3-nmr-7",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "written",
+   "prompt": "Ethyl ethanoate (CH₃COOCH₂CH₃) and methyl propanoate (CH₃CH₂COOCH₃) are isomers. Describe two differences in their ¹H NMR spectra that would allow them to be distinguished. (2 marks)",
+   "model_answer": "Ethyl ethanoate has a CH₃ singlet near 2.0 ppm (CH₃ next to C=O), whereas methyl propanoate has a CH₃ singlet near 3.7 ppm (CH₃ bonded to O); in ethyl ethanoate the CH₂ quartet is near 4.1 ppm (CH₂ bonded to O), whereas in methyl propanoate the CH₂ quartet is near 2.3 ppm (CH₂ next to C=O). Both show a triplet/quartet/singlet pattern with areas 3 : 2 : 3, so chemical shift is the key difference.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a3-nmr-8",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "written",
+   "prompt": "An alcohol with molecular formula C₃H₈O gives a ¹³C NMR spectrum with only two peaks. Its ¹H NMR spectrum contains a doublet with relative area 6. Identify the alcohol and explain the evidence. (3 marks)",
+   "model_answer": "Propan-2-ol, CH₃CH(OH)CH₃; two ¹³C peaks show two carbon environments (the two equivalent CH₃ carbons and the CH carbon), whereas propan-1-ol would give three; the doublet with area 6 arises from 6 equivalent CH₃ hydrogens split by the single H on the adjacent CH carbon (n + 1 = 2).",
+   "marks": 3
+  },
+  {
+   "id": "chem-6-3-c1",
+   "topic": "Instrumental analysis",
+   "subtopic": "¹H and ¹³C NMR spectroscopy",
+   "type": "mcq",
+   "prompt": "The ¹H NMR spectrum of propan-2-ol, (CH₃)₂CHOH, shows peak areas in the ratio:",
+   "options": [
+    "3 : 3 : 1 : 1",
+    "6 : 2",
+    "6 : 1 : 1",
+    "3 : 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-1",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "In HPLC, the components of a mixture are separated because they:",
+   "options": [
+    "have different molar masses only",
+    "react with the mobile phase to form new compounds",
+    "differ in how strongly they adsorb to the stationary phase relative to how well they dissolve in the mobile phase",
+    "absorb different wavelengths of light in the column"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-2",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "Retention time in HPLC is defined as the time taken for a component to:",
+   "options": [
+    "dissolve in the mobile phase",
+    "be adsorbed onto the stationary phase",
+    "evaporate from the column",
+    "travel from the point of injection to the detector"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-3",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "In reversed-phase HPLC the stationary phase is non-polar and the mobile phase is polar. Which component of a mixture would generally have the shortest retention time?",
+   "options": [
+    "the most polar component",
+    "the least polar component",
+    "the component with the largest molar mass",
+    "the component present in the highest concentration"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-4",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "In quantitative HPLC analysis, the concentration of a component is determined from:",
+   "options": [
+    "the retention time compared with standards",
+    "the peak area compared with a calibration curve made from standards",
+    "the width of the solvent front",
+    "the number of peaks in the chromatogram"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-5",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "If the flow rate of the mobile phase in an HPLC column is increased with all other conditions unchanged, the retention times of the components will:",
+   "options": [
+    "increase",
+    "stay exactly the same",
+    "decrease",
+    "become identical for all components"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-6",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "An analyst suspects a sports drink contains caffeine. The best way to confirm this using HPLC is to:",
+   "options": [
+    "measure the height of the largest peak",
+    "increase the column temperature until one peak remains",
+    "compare the sample's peak area with the solvent peak",
+    "run a caffeine standard under identical conditions and compare retention times"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-7",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "A 25.00 mL aliquot of hydrochloric acid is titrated with 0.100 M sodium hydroxide. The average titre is 20.00 mL. What is the concentration of the hydrochloric acid?",
+   "options": [
+    "0.0800 M",
+    "0.125 M",
+    "0.100 M",
+    "0.0400 M"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-8",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "When ethanoic acid is titrated with sodium hydroxide, the pH at the equivalence point is:",
+   "options": [
+    "exactly 7, so any indicator is suitable",
+    "greater than 7, so phenolphthalein is a suitable indicator",
+    "less than 7, so methyl orange is a suitable indicator",
+    "less than 7, so phenolphthalein is a suitable indicator"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-9",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "Which substance is suitable for use as a primary standard?",
+   "options": [
+    "sodium hydroxide pellets",
+    "concentrated hydrochloric acid",
+    "anhydrous sodium carbonate",
+    "potassium permanganate solution left in the light"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-10",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "Before a titration, the burette should be rinsed with:",
+   "options": [
+    "deionised water only",
+    "the solution to be placed in the conical flask",
+    "ethanol, then allowed to dry",
+    "the solution it will contain"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-11",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "A 20.00 mL aliquot of 0.0500 M Na₂CO₃ reacts completely with 18.50 mL of HCl: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. What is the concentration of the HCl?",
+   "options": [
+    "0.108 M",
+    "0.0541 M",
+    "0.0925 M",
+    "0.216 M"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-12",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "A 25.00 mL aliquot of an Fe²⁺ solution needs 15.00 mL of 0.0200 M KMnO₄ to reach the end point: MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. What is the concentration of Fe²⁺?",
+   "options": [
+    "0.0120 M",
+    "0.0600 M",
+    "0.00240 M",
+    "0.100 M"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-13",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "A student leaves a few drops of deionised water in the conical flask before adding the aliquot. The effect on the calculated concentration is:",
+   "options": [
+    "it is too high, because the solution is diluted",
+    "it is too low, because the solution is diluted",
+    "no effect, because the number of moles in the aliquot is unchanged",
+    "it is too high, because the titre is smaller"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-14",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "A burette is rinsed with deionised water but not with the NaOH solution before an acid is titrated. The calculated concentration of the acid will be:",
+   "options": [
+    "too low, because the diluted NaOH gives a smaller titre",
+    "unaffected, because water is neutral",
+    "too low, because the indicator changes colour early",
+    "too high, because the diluted NaOH gives a larger titre"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-15",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "In VCE titrations, titres are usually regarded as concordant if they agree within:",
+   "options": [
+    "0.10 mL",
+    "1.0 mL",
+    "0.50 mL",
+    "5% of the mean"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-16",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "A 20.00 mL sample of vinegar is diluted to 250.0 mL in a volumetric flask. Titration shows the diluted solution is 0.0880 M ethanoic acid. What is the concentration of ethanoic acid in the original vinegar?",
+   "options": [
+    "0.00704 M",
+    "1.10 M",
+    "0.0880 M",
+    "0.704 M"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-17",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "The end point of a titration is best described as the point at which:",
+   "options": [
+    "the reactants have reacted in exact stoichiometric proportions",
+    "the pH is exactly 7",
+    "the indicator changes colour",
+    "the burette is empty"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-18",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "mcq",
+   "prompt": "Aqueous ammonia is titrated with hydrochloric acid. The most suitable indicator is:",
+   "options": [
+    "phenolphthalein, because the equivalence point is basic",
+    "phenolphthalein, because the equivalence point is exactly 7",
+    "no indicator, because the reaction is self-indicating",
+    "methyl orange, because the equivalence point is acidic"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-19",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "Standard solutions of caffeine give HPLC peak areas directly proportional to concentration, with a 20.0 mg/L standard giving a peak area of 3000 units. A diluted energy-drink sample gives a caffeine peak area of 4200 units. Calculate the caffeine concentration in the diluted sample.",
+   "model_answer": "c = (4200 ÷ 3000) × 20.0 = 28.0 mg/L",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-20",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "A 10.00 mL sample of vinegar was diluted to 100.0 mL. A 25.00 mL aliquot of the diluted solution needed 21.50 mL of 0.1000 M NaOH. Calculate the concentration of ethanoic acid in the original vinegar in % (w/v). M(CH₃COOH) = 60.05 g/mol.",
+   "model_answer": "n(NaOH) = 0.1000 × 0.02150 = 2.150 × 10⁻³ mol = n(CH₃COOH). Diluted c = 2.150 × 10⁻³ ÷ 0.02500 = 0.0860 M; original c = 0.0860 × 10 = 0.860 M. Mass in 100 mL = 0.0860 mol × 60.05 = 5.16 g, so 5.16% (w/v).",
+   "marks": 1
+  },
+  {
+   "id": "chem-6-4-21",
+   "topic": "Instrumental analysis",
+   "subtopic": "HPLC and volumetric analysis",
+   "type": "written",
+   "prompt": "Explain why sodium hydroxide is not suitable as a primary standard.",
+   "model_answer": "Solid NaOH is hygroscopic (it absorbs water from the air) and reacts with atmospheric CO₂. Its mass therefore does not reflect the true amount of NaOH, so a solution of accurately known concentration cannot be made by weighing it.",
+   "marks": 1
+  }
+ ]
+}

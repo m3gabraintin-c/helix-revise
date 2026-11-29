@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "g18-con-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "mcq",
+   "prompt": "Protecting a natural habitat from development is an example of:",
+   "options": [
+    "Genetic engineering",
+    "Eutrophication",
+    "Selective breeding",
+    "Habitat conservation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g18-con-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "mcq",
+   "prompt": "Reducing deforestation and carbon dioxide emissions helps biodiversity because it:",
+   "options": [
+    "Makes soil acidic",
+    "Slows habitat loss and climate change",
+    "Increases pollution",
+    "Removes all predators"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g18-con-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "mcq",
+   "prompt": "A challenge for conservation programmes is that:",
+   "options": [
+    "Conservation is never expensive",
+    "People may need land and resources and conflict with conservation aims",
+    "Species do not need protection",
+    "Habitats cannot be damaged"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g18-con-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "written",
+   "prompt": "Explain why it is important to maintain biodiversity. (3 marks)",
+   "model_answer": "Species depend on each other so loss of one affects food webs; stable ecosystems provide food/materials/pollination; potential source of new medicines and crops; ecotourism and aesthetic value.",
+   "marks": 3
+  },
+  {
+   "id": "g18-con-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "written",
+   "prompt": "Describe two ways scientists or governments can help to conserve endangered species. (2 marks)",
+   "model_answer": "Captive breeding programmes and release; protected nature reserves/national parks; legal protection/ban on hunting or trade; seed banks; replanting hedgerows or habitats; setting fishing quotas.",
+   "marks": 2
+  },
+  {
+   "id": "g18-con-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "written",
+   "prompt": "Suggest why some farmers may not agree with creating areas of wildlife conservation. (2 marks)",
+   "model_answer": "Land would be taken out of food production so reducing income; conservation measures cost money and time; some protected animals may damage crops or livestock.",
+   "marks": 2
+  },
+  {
+   "id": "fsc-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "mcq",
+   "prompt": "Food security means:",
+   "options": [
+    "Locking food away",
+    "Having enough affordable, nutritious food for everyone",
+    "Growing GM crops only",
+    "Eating less"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "fsc-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "mcq",
+   "prompt": "Which threatens food security?",
+   "options": [
+    "Increasing population",
+    "Reduced meat eating",
+    "Better pest control",
+    "New crop varieties"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "fsc-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "written",
+   "prompt": "Give two ways biotechnology could improve food security.",
+   "model_answer": "GM crops with higher yield or pest/drought resistance; crops with added nutrients; mycoprotein grown in fermenters; biological control of pests.",
+   "marks": 1
+  },
+  {
+   "id": "g19-food-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "mcq",
+   "prompt": "Which of the following is a biological factor that can reduce food security?",
+   "options": [
+    "Selective breeding for higher yield",
+    "New strains of pest or pathogen that damage crops",
+    "Improved crop storage",
+    "Use of fertilisers"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g19-food-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "mcq",
+   "prompt": "Rearing animals in small pens with restricted movement and a controlled temperature increases food production because:",
+   "options": [
+    "Animals gain more energy from the sun",
+    "Less energy is lost through movement and keeping warm, so more is used for growth",
+    "Animals eat less food overall",
+    "Animals respire faster"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g19-food-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "mcq",
+   "prompt": "Why are fish stocks in some areas at risk of collapse?",
+   "options": [
+    "Overfishing removes too many fish for the population to replace",
+    "Larger mesh nets let all fish escape",
+    "Fish eat too much plankton",
+    "Fish cannot reproduce in cold water"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g19-food-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "mcq",
+   "prompt": "Mycoprotein is produced by growing:",
+   "options": [
+    "Algae in the sea",
+    "GM wheat in fields",
+    "Bacteria in soil",
+    "A fungus in a fermenter using glucose syrup"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g19-food-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "mcq",
+   "prompt": "Why is eating plant crops directly usually more efficient for food security than feeding the crops to animals first?",
+   "options": [
+    "Meat is always more expensive to store",
+    "Plants contain more protein than meat",
+    "Energy is lost at each trophic level, so less food energy is produced per hectare from animals",
+    "Animals cannot digest plants"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g19-food-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "written",
+   "prompt": "Give three biological factors that have made it difficult to feed the human population sustainably. (3 marks)",
+   "model_answer": "Any three from: rising birth rate / growing population; changing diets in developing countries increasing demand for meat; new pests and pathogens affecting farming; environmental changes such as drought or flooding affecting yields; cost of agricultural inputs (fertiliser, pesticide); conflicts affecting food availability.",
+   "marks": 3
+  },
+  {
+   "id": "g19-food-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "written",
+   "prompt": "Explain how fish stocks in the oceans can be maintained at a sustainable level. (3 marks)",
+   "model_answer": "Fishing quotas limit the number or mass of fish that can be caught; nets with larger mesh sizes let young fish escape; so enough fish survive to breed and replace those caught; fishing banned in breeding areas or at breeding times.",
+   "marks": 3
+  },
+  {
+   "id": "g19-food-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "written",
+   "prompt": "Describe how a GM crop could help to increase food security. (3 marks)",
+   "model_answer": "Genes can be transferred into crops to give resistance to pests or disease; or tolerance of drought/herbicides; or higher yield / added nutrients; so less of the crop is lost and more food is produced per hectare.",
+   "marks": 3
+  },
+  {
+   "id": "crb-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "mcq",
+   "prompt": "Which process removes CO₂ from the atmosphere?",
+   "options": [
+    "Respiration",
+    "Combustion",
+    "Photosynthesis",
+    "Decomposition"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "crb-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "mcq",
+   "prompt": "Decomposers return carbon to the air by:",
+   "options": [
+    "Photosynthesis",
+    "Respiration",
+    "Condensation",
+    "Filtration"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "crb-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "mcq",
+   "prompt": "Burning fossil fuels:",
+   "options": [
+    "Removes CO₂",
+    "Releases stored carbon as CO₂",
+    "Has no effect",
+    "Produces glucose"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "crb-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "written",
+   "prompt": "Describe how carbon in a plant can end up in an animal and back in the atmosphere.",
+   "model_answer": "The animal eats the plant; carbon compounds become part of the animal's biomass; the animal respires releasing CO₂; when it dies decomposers respire, releasing more CO₂.",
+   "marks": 1
+  },
+  {
+   "id": "g19-carb-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "mcq",
+   "prompt": "Which process transfers carbon from the atmosphere into the biomass of living organisms?",
+   "options": [
+    "Decay",
+    "Combustion",
+    "Respiration",
+    "Photosynthesis"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g19-carb-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "mcq",
+   "prompt": "Which of these returns carbon to the atmosphere as carbon dioxide?",
+   "options": [
+    "Respiration by plants, animals and microorganisms",
+    "Photosynthesis in algae",
+    "Absorption of CO₂ by leaves",
+    "Formation of fossil fuels"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g19-carb-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "mcq",
+   "prompt": "Coal and oil formed from dead organisms because:",
+   "options": [
+    "Conditions prevented decay, so carbon was locked up and compressed over millions of years",
+    "They were burned in forest fires",
+    "They were dissolved in the sea",
+    "Decomposers broke them down quickly"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g19-carb-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "mcq",
+   "prompt": "Compared with the burning of fossil fuels, what is the effect of respiration by decomposers on the carbon cycle?",
+   "options": [
+    "It adds carbon that was locked up for millions of years",
+    "It produces oxygen",
+    "It releases carbon that was in recently living material",
+    "It removes carbon permanently from the cycle"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g19-carb-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "mcq",
+   "prompt": "Deforestation increases the concentration of atmospheric CO₂ because:",
+   "options": [
+    "Trees stop respiring",
+    "Trees release CO₂ in photosynthesis",
+    "Fewer trees remove CO₂ by photosynthesis, and burning or rotting wood releases CO₂",
+    "Soil absorbs less water"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g19-carb-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "written",
+   "prompt": "Describe how carbon in a dead leaf can return to the atmosphere. (3 marks)",
+   "model_answer": "Decomposers (bacteria and fungi) feed on the dead leaf; they break down carbon compounds and respire; releasing carbon dioxide into the atmosphere.",
+   "marks": 3
+  },
+  {
+   "id": "g19-carb-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "written",
+   "prompt": "Explain why the carbon cycle is described as a cycle with a balance between processes. (2 marks)",
+   "model_answer": "Carbon is removed from the air by photosynthesis and returned by respiration, combustion and decay; so the overall amount of CO₂ stays roughly constant when these are in balance.",
+   "marks": 2
+  },
+  {
+   "id": "g19-carb-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "written",
+   "prompt": "Explain how human activities have disturbed the balance of the carbon cycle. (3 marks)",
+   "model_answer": "Burning fossil fuels releases carbon locked away for millions of years as CO₂; deforestation reduces photosynthesis; so more CO₂ is released than removed, and atmospheric CO₂ rises.",
+   "marks": 3
+  },
+  {
+   "id": "wat-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "mcq",
+   "prompt": "Which process changes water vapour into liquid water in clouds?",
+   "options": [
+    "Evaporation",
+    "Condensation",
+    "Precipitation",
+    "Transpiration"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "wat-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "mcq",
+   "prompt": "Potable water is:",
+   "options": [
+    "Pure water",
+    "Water safe to drink",
+    "Sea water",
+    "Rain water only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "wat-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "mcq",
+   "prompt": "Desalination produces fresh water by:",
+   "options": [
+    "Adding chlorine",
+    "Removing salt by distillation or reverse osmosis",
+    "Filtering sand",
+    "Freezing it"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "wat-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "written",
+   "prompt": "Explain why desalination is not used widely.",
+   "model_answer": "It needs large amounts of energy, making it expensive; produces salty waste that can harm marine life.",
+   "marks": 1
+  },
+  {
+   "id": "g19-wat-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "mcq",
+   "prompt": "Which process moves water from the leaves of plants into the atmosphere?",
+   "options": [
+    "Transpiration",
+    "Precipitation",
+    "Filtration",
+    "Condensation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g19-wat-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "mcq",
+   "prompt": "What causes water to evaporate from the sea surface?",
+   "options": [
+    "Wind speed only",
+    "Salt in the water",
+    "Energy from the Sun",
+    "Cooling of the air"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g19-wat-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "mcq",
+   "prompt": "Which stage of water treatment kills microorganisms?",
+   "options": [
+    "Screening",
+    "Sedimentation",
+    "Filtration through gravel",
+    "Chlorination"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g19-wat-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "mcq",
+   "prompt": "Water vapour in rising warm air forms clouds because:",
+   "options": [
+    "The air gets hotter",
+    "The air cools, so water vapour condenses into droplets",
+    "Water vapour freezes into salt",
+    "Plants absorb the vapour"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g19-wat-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "mcq",
+   "prompt": "Which source of water needs the least treatment to make it potable?",
+   "options": [
+    "Sewage",
+    "Groundwater from a deep aquifer",
+    "Water from a polluted river",
+    "Sea water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g19-wat-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "written",
+   "prompt": "Describe the main steps used to produce potable water from fresh water. (3 marks)",
+   "model_answer": "Choose a suitable source of fresh water; pass it through filter beds to remove solid particles; sterilise using chlorine (or ozone or ultraviolet light) to kill microbes.",
+   "marks": 3
+  },
+  {
+   "id": "g19-wat-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "written",
+   "prompt": "Explain why rain is not considered potable water as soon as it falls, even though it is largely free of dissolved salts. (2 marks)",
+   "model_answer": "It may contain dissolved gases, dust or pollutants and microorganisms; potable water must have safe levels of dissolved substances and microbes.",
+   "marks": 2
+  },
+  {
+   "id": "g19-wat-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "written",
+   "prompt": "Explain how cutting down large areas of forest could change the water cycle locally. (3 marks)",
+   "model_answer": "Fewer trees means less transpiration; so less water vapour enters the air and less rainfall may occur; more water runs off the soil, which may increase erosion/flooding.",
+   "marks": 3
+  },
+  {
+   "id": "nit-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "mcq",
+   "prompt": "Which bacteria convert nitrogen gas into nitrogen compounds?",
+   "options": [
+    "Denitrifying",
+    "Nitrogen-fixing",
+    "Decomposers",
+    "Nitrifying"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "nit-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "mcq",
+   "prompt": "Nitrifying bacteria convert:",
+   "options": [
+    "Ammonia into nitrates",
+    "Nitrates into nitrogen gas",
+    "Nitrogen gas into ammonia",
+    "Proteins into glucose"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "nit-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "mcq",
+   "prompt": "Denitrifying bacteria are most active in:",
+   "options": [
+    "Well-aerated soil",
+    "Waterlogged (anaerobic) soil",
+    "Root nodules",
+    "Leaves"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "nit-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "written",
+   "prompt": "Why do farmers rotate crops including legumes?",
+   "model_answer": "Legumes have nitrogen-fixing bacteria in root nodules, adding nitrates to the soil, so less fertiliser is needed for the next crop.",
+   "marks": 1
+  },
+  {
+   "id": "g19-nit-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "mcq",
+   "prompt": "Why do plants need nitrates from the soil?",
+   "options": [
+    "To make glucose in photosynthesis",
+    "To make amino acids and then proteins",
+    "To make cellulose",
+    "To store starch"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g19-nit-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "mcq",
+   "prompt": "Which statement about nitrogen gas in the air is correct?",
+   "options": [
+    "It must be converted into nitrogen compounds before most organisms can use it",
+    "It is made by photosynthesis",
+    "It is produced only by lightning",
+    "Plants and animals can use it directly"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g19-nit-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "mcq",
+   "prompt": "What do decomposers release when they break down proteins and urea in dead matter?",
+   "options": [
+    "Glucose",
+    "Nitrates directly",
+    "Nitrogen gas",
+    "Ammonia"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g19-nit-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "mcq",
+   "prompt": "Where do nitrogen-fixing bacteria such as Rhizobium live?",
+   "options": [
+    "In the atmosphere",
+    "In root nodules of legumes",
+    "In leaves of cereals",
+    "In the bloodstream of animals"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g19-nit-5",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "mcq",
+   "prompt": "A farmer's field is waterlogged after heavy rain and the crop turns yellow with poor growth. Which explanation is most likely?",
+   "options": [
+    "Denitrifying bacteria convert soil nitrates into nitrogen gas in oxygen-poor conditions",
+    "Nitrifying bacteria are working faster",
+    "Decomposers have stopped respiring",
+    "Plants have too much oxygen"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g19-nit-6",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "written",
+   "prompt": "Describe how nitrogen in a protein from a dead animal could become nitrogen in a plant protein. (4 marks)",
+   "model_answer": "Decomposers break down the protein / urea into ammonia; nitrifying bacteria convert ammonia into nitrates; plant roots absorb nitrates from the soil; plants combine nitrates with glucose to make amino acids and then proteins.",
+   "marks": 4
+  },
+  {
+   "id": "g19-nit-7",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "written",
+   "prompt": "Give two ways in which nitrogen gas can be converted into nitrogen compounds that plants can absorb. (2 marks)",
+   "model_answer": "Nitrogen-fixing bacteria in the soil or in root nodules; lightning (high temperatures cause nitrogen to react with oxygen, forming nitrogen oxides that dissolve in rain); also the Haber process to make fertilisers.",
+   "marks": 2
+  },
+  {
+   "id": "g19-nit-8",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "written",
+   "prompt": "Explain why adding too much nitrate fertiliser to a field is harmful to a nearby lake. (3 marks)",
+   "model_answer": "Excess nitrates are washed into the lake (leaching/runoff); causing algal bloom; which blocks light so plants die; decomposers respire using up oxygen, so fish die (eutrophication).",
+   "marks": 3
+  },
+  {
+   "id": "dec-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "mcq",
+   "prompt": "Which conditions speed up decomposition?",
+   "options": [
+    "Cold and dry",
+    "Warm, moist and with oxygen",
+    "Freezing",
+    "No oxygen and dry"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "dec-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "mcq",
+   "prompt": "Why does food last longer in a fridge?",
+   "options": [
+    "Low temperature slows microbial growth and enzymes",
+    "It kills all bacteria",
+    "It removes oxygen",
+    "It adds salt"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "dec-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "mcq",
+   "prompt": "Rate of decay: 20 g of mass lost over 10 days. Rate?",
+   "options": [
+    "0.5 g/day",
+    "2 g/day",
+    "200 g/day",
+    "10 g/day"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "dec-4",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "written",
+   "prompt": "Explain why gardeners turn compost heaps.",
+   "model_answer": "Turning adds oxygen so decomposers can respire aerobically, speeding up decomposition.",
+   "marks": 1
+  },
+  {
+   "id": "g20-dec-1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "mcq",
+   "prompt": "Which organisms are mainly responsible for decomposition?",
+   "options": [
+    "Carnivores and omnivores",
+    "Producers and herbivores",
+    "Bacteria and fungi",
+    "Viruses and algae"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g20-dec-2",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "mcq",
+   "prompt": "Decomposers release enzymes onto dead material. What is the main benefit of this to the ecosystem?",
+   "options": [
+    "It increases the temperature of the soil",
+    "It returns mineral ions to the soil for plants to absorb",
+    "It produces glucose for animals",
+    "It stops other organisms feeding"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g20-dec-3",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "mcq",
+   "prompt": "Which change would speed up the rate of decay of leaf litter?",
+   "options": [
+    "Removing all oxygen",
+    "Keeping the litter warm and moist",
+    "Drying the litter",
+    "Lowering the temperature to 5 °C"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

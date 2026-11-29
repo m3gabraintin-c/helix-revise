@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "dia-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "mcq",
+   "prompt": "Type 2 diabetes is linked to:",
+   "options": [
+    "Obesity and lack of exercise",
+    "A lack of vitamin C",
+    "Bacteria",
+    "Smoking only"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "dia-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "mcq",
+   "prompt": "Type 1 diabetes is treated with:",
+   "options": [
+    "Antibiotics",
+    "Insulin injections",
+    "Statins",
+    "Vaccines"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "dia-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "written",
+   "prompt": "Give two ways type 2 diabetes can be controlled.",
+   "model_answer": "Low sugar/carbohydrate diet; regular exercise; weight loss; medication (e.g. metformin) or insulin.",
+   "marks": 1
+  },
+  {
+   "id": "g15-dia-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "mcq",
+   "prompt": "Which organ detects a rise in blood glucose concentration and releases insulin?",
+   "options": [
+    "Pituitary gland",
+    "Liver",
+    "Pancreas",
+    "Kidney"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g15-dia-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "mcq",
+   "prompt": "After a meal, insulin causes the liver to:",
+   "options": [
+    "Break glycogen down into glucose",
+    "Convert glucose into glycogen for storage",
+    "Convert glucose into protein",
+    "Release more glucagon"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g15-dia-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "mcq",
+   "prompt": "Glucagon is released when blood glucose concentration is too low. What is its effect?",
+   "options": [
+    "Glycogen is converted to glucose and released into the blood",
+    "More insulin is secreted",
+    "Glucose is excreted in urine",
+    "Glucose is converted to glycogen"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g15-dia-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "mcq",
+   "prompt": "A person with type 2 diabetes has a high blood glucose concentration even though their pancreas produces insulin. The most likely reason is:",
+   "options": [
+    "Their kidneys reabsorb too much water",
+    "They have no pancreas cells",
+    "Their body cells no longer respond properly to insulin",
+    "Their liver makes too much glucagon"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g15-dia-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "mcq",
+   "prompt": "Which of these is a negative feedback loop involving blood glucose?",
+   "options": [
+    "Low glucose, less glucagon, glucose stays low",
+    "High glucose, more insulin, glucose falls",
+    "High glucose, less insulin, glucose rises further",
+    "Low glucose, more insulin, glucose falls further"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g15-dia-6",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "written",
+   "prompt": "Explain how blood glucose concentration is brought back to normal after a meal rich in carbohydrate in a healthy person. (3 marks)",
+   "model_answer": "Blood glucose rises after the meal and is detected by the pancreas; pancreas secretes insulin into the blood; insulin makes liver (and muscle) cells take up glucose and convert it to glycogen, so blood glucose falls back to normal.",
+   "marks": 3
+  },
+  {
+   "id": "g15-dia-7",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "written",
+   "prompt": "A person with type 1 diabetes eats a large meal but does not inject insulin. Describe and explain what happens to their blood glucose concentration. (2 marks)",
+   "model_answer": "Blood glucose rises and stays high; the pancreas does not produce insulin so glucose is not taken up by cells or converted to glycogen in the liver.",
+   "marks": 2
+  },
+  {
+   "id": "g15-dia-8",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "written",
+   "prompt": "Suggest why a person with type 1 diabetes may inject insulin before a meal but should not take too large a dose. (3 marks)",
+   "model_answer": "Insulin lowers blood glucose / prevents it rising too high after eating; too much insulin removes too much glucose from the blood; blood glucose becomes dangerously low (hypoglycaemia) so brain cells lack glucose/may cause confusion or collapse.",
+   "marks": 3
+  },
+  {
+   "id": "kid-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "mcq",
+   "prompt": "Which hormone controls the amount of water reabsorbed by the kidneys?",
+   "options": [
+    "Insulin",
+    "ADH",
+    "FSH",
+    "Adrenaline"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "kid-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "mcq",
+   "prompt": "Urea is produced in the liver from:",
+   "options": [
+    "Glucose",
+    "Excess amino acids",
+    "Fats",
+    "Water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "kid-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "mcq",
+   "prompt": "Where does filtration (ultrafiltration) take place in a nephron?",
+   "options": [
+    "Loop of Henle",
+    "Glomerulus and Bowman's capsule",
+    "Collecting duct",
+    "Ureter"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "kid-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "mcq",
+   "prompt": "Which substance is completely reabsorbed in a healthy kidney?",
+   "options": [
+    "Urea",
+    "Glucose",
+    "Excess water",
+    "Salt"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "kid-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "written",
+   "prompt": "Explain what happens when blood water content is too low.",
+   "model_answer": "Detected by the hypothalamus; pituitary releases more ADH; collecting ducts become more permeable; more water reabsorbed into the blood; small volume of concentrated urine produced.",
+   "marks": 1
+  },
+  {
+   "id": "g15-kid-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "mcq",
+   "prompt": "Which of these is the correct order of the path of urine out of the body?",
+   "options": [
+    "Kidney, ureter, bladder, urethra",
+    "Kidney, urethra, bladder, ureter",
+    "Bladder, kidney, ureter, urethra",
+    "Kidney, bladder, ureter, urethra"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g15-kid-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "mcq",
+   "prompt": "Which substance would you NOT expect to find in the filtrate in the Bowman's capsule of a healthy person?",
+   "options": [
+    "Large protein molecules",
+    "Water",
+    "Glucose",
+    "Urea"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g15-kid-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "mcq",
+   "prompt": "A person runs a marathon on a hot day and sweats heavily. What happens to their urine?",
+   "options": [
+    "No change",
+    "Larger volume, more dilute",
+    "Smaller volume, more concentrated",
+    "Larger volume, more concentrated"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g15-kid-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "mcq",
+   "prompt": "Which hormone is released by the pituitary gland and acts on the kidney tubules?",
+   "options": [
+    "Insulin",
+    "Glucagon",
+    "ADH",
+    "Oestrogen"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g15-kid-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "mcq",
+   "prompt": "Glucose is found in the filtrate but not in the urine of a healthy person. This is because glucose is:",
+   "options": [
+    "Selectively reabsorbed into the blood",
+    "Converted into urea",
+    "Filtered out by the liver",
+    "Broken down in the nephron"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g15-kid-6",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "written",
+   "prompt": "Describe how the kidney produces urine from blood. (4 marks)",
+   "model_answer": "Blood is filtered under high pressure at the glomerulus/Bowman's capsule; small molecules (water, glucose, urea, ions) enter the filtrate; all glucose is reabsorbed (active transport) along with some ions and water; urea and excess water/ions pass out as urine.",
+   "marks": 4
+  },
+  {
+   "id": "g15-kid-7",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "written",
+   "prompt": "A person drinks a large volume of water. Explain how negative feedback returns the water content of their blood to normal. (4 marks)",
+   "model_answer": "Blood water content rises and is detected by the hypothalamus; the pituitary gland releases less ADH; kidney tubules become less permeable to water so less water is reabsorbed; more dilute urine is produced and water content falls back to normal.",
+   "marks": 4
+  },
+  {
+   "id": "g15-kid-8",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "written",
+   "prompt": "Explain why urea must be removed from the body. Where is it made? (2 marks)",
+   "model_answer": "Urea is toxic/harmful if it builds up in the blood; it is made in the liver from the breakdown of excess amino acids.",
+   "marks": 2
+  },
+  {
+   "id": "kft-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "mcq",
+   "prompt": "In dialysis, the dialysis fluid contains:",
+   "options": [
+    "No glucose",
+    "The same glucose and ion concentrations as healthy blood plasma",
+    "Lots of urea",
+    "Pure water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "kft-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "mcq",
+   "prompt": "A disadvantage of a kidney transplant is:",
+   "options": [
+    "Must be repeated weekly",
+    "Risk of rejection, needing immunosuppressant drugs",
+    "Can't be done",
+    "It's temporary"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "kft-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "written",
+   "prompt": "Compare dialysis and transplants as treatments for kidney failure.",
+   "model_answer": "Dialysis: available, but time-consuming (several sessions a week), restricts diet and costs a lot over time. Transplant: long-term cure and freedom, but shortage of donors, surgery risks and lifelong immunosuppressants.",
+   "marks": 1
+  },
+  {
+   "id": "g15-tkf-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "mcq",
+   "prompt": "During dialysis, urea moves from the patient's blood into the dialysis fluid by:",
+   "options": [
+    "Osmosis",
+    "Filtration through the skin",
+    "Active transport",
+    "Diffusion"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g15-tkf-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "mcq",
+   "prompt": "Why is the dialysis fluid kept flowing past the membrane rather than left still?",
+   "options": [
+    "To increase the pressure in the blood",
+    "To keep the fluid warm",
+    "To maintain a concentration gradient for urea",
+    "To stop blood clotting"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g15-tkf-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "mcq",
+   "prompt": "Why might the dialysis fluid contain glucose at the same concentration as normal blood plasma?",
+   "options": [
+    "To feed the patient",
+    "So that glucose does not diffuse out of the patient's blood",
+    "To make urea diffuse faster",
+    "To destroy bacteria"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g15-tkf-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "mcq",
+   "prompt": "Which of these makes a kidney transplant less likely to be rejected?",
+   "options": [
+    "A donor of a different species",
+    "Stopping all medication",
+    "Using a kidney from a much older donor only",
+    "A donor with a similar tissue type"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g15-tkf-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "mcq",
+   "prompt": "Patients with a transplanted kidney must take immunosuppressant drugs. A risk of this is that they:",
+   "options": [
+    "Lose the ability to make ADH",
+    "Produce too much insulin",
+    "Become allergic to urea",
+    "Are more likely to catch infections"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g15-tkf-6",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "written",
+   "prompt": "Explain why a patient with kidney failure needs dialysis. (3 marks)",
+   "model_answer": "Failed kidneys cannot filter blood / remove urea and excess ions and water; these would build up and become toxic; dialysis removes them from the blood.",
+   "marks": 3
+  },
+  {
+   "id": "g15-tkf-7",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "written",
+   "prompt": "Give two advantages of a kidney transplant compared with long-term dialysis. (2 marks)",
+   "model_answer": "No need for regular, time-consuming dialysis sessions; fewer dietary restrictions / greater freedom; cheaper in the long term; kidney works continuously.",
+   "marks": 2
+  },
+  {
+   "id": "g15-tkf-8",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "written",
+   "prompt": "Explain why a patient who receives a donor kidney is given immunosuppressant drugs. (3 marks)",
+   "model_answer": "The donor kidney has foreign antigens; the recipient's immune system recognises it as foreign and could attack it (rejection); immunosuppressants reduce this immune response so the kidney survives.",
+   "marks": 3
+  },
+  {
+   "id": "alv-1",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "mcq",
+   "prompt": "Which feature of alveoli does NOT help gas exchange?",
+   "options": [
+    "Large surface area",
+    "Thin walls",
+    "Good blood supply",
+    "Thick mucus lining"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "alv-2",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "mcq",
+   "prompt": "Which gas diffuses from the blood into the alveoli?",
+   "options": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Glucose"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "alv-3",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "written",
+   "prompt": "Explain why large organisms need specialised exchange surfaces.",
+   "model_answer": "They have a small surface area to volume ratio and long diffusion distances, so diffusion across the body surface alone is too slow to meet their needs.",
+   "marks": 1
+  },
+  {
+   "id": "g15-alv-1",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "mcq",
+   "prompt": "Which feature of the alveoli allows oxygen to diffuse into the blood quickly?",
+   "options": [
+    "Very low blood flow",
+    "A thick layer of mucus",
+    "Walls that are many cells thick",
+    "A wall that is one cell thick"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g15-alv-2",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "mcq",
+   "prompt": "Why is a good blood supply to the alveoli important for gas exchange?",
+   "options": [
+    "It makes the air moist",
+    "It keeps the lungs warm",
+    "It maintains a steep concentration gradient by removing oxygen and bringing carbon dioxide",
+    "It increases the surface area"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g15-alv-3",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "mcq",
+   "prompt": "Ventilation of the lungs helps gas exchange because it:",
+   "options": [
+    "Makes the alveoli bigger",
+    "Brings fresh air in and removes carbon dioxide, maintaining concentration gradients",
+    "Pumps blood to the lungs",
+    "Pushes gases across by active transport"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g15-alv-4",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "mcq",
+   "prompt": "In which direction does carbon dioxide diffuse at the alveoli?",
+   "options": [
+    "From the blood into the air in the alveoli",
+    "From the air into the red blood cells",
+    "It does not move",
+    "From the air into the blood"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g15-alv-5",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "mcq",
+   "prompt": "Compared with a single large sphere of the same total volume, many small alveoli give the lungs:",
+   "options": [
+    "A thicker exchange surface",
+    "Less oxygen uptake",
+    "Smaller surface area",
+    "A larger surface area to volume ratio"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g15-alv-6",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "written",
+   "prompt": "Describe four ways the alveoli are adapted for efficient gas exchange. (4 marks)",
+   "model_answer": "Large surface area (millions of alveoli); thin walls (one cell thick) so short diffusion distance; rich blood supply with capillaries; moist lining so gases dissolve; ventilation maintains concentration gradient.",
+   "marks": 4
+  },
+  {
+   "id": "g15-alv-7",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "written",
+   "prompt": "Explain how the diffusion of oxygen across the alveolar wall is affected by emphysema, where alveolar walls break down. (3 marks)",
+   "model_answer": "Alveoli walls break down so surface area is reduced; less oxygen can diffuse into the blood; the patient is breathless/less oxygen reaches respiring cells.",
+   "marks": 3
+  },
+  {
+   "id": "g15-alv-8",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "written",
+   "prompt": "Explain why a person exercising breathes faster and more deeply, in terms of the concentration gradients at the alveoli. (3 marks)",
+   "model_answer": "Muscles respire faster so more carbon dioxide is produced and more oxygen is needed; faster, deeper breathing brings fresh air to alveoli and removes carbon dioxide; this keeps the concentration gradients steep so diffusion is faster.",
+   "marks": 3
+  },
+  {
+   "id": "bld-1",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "mcq",
+   "prompt": "Which part of the blood carries oxygen?",
+   "options": [
+    "Plasma",
+    "Platelets",
+    "Red blood cells",
+    "White blood cells"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bld-2",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "mcq",
+   "prompt": "Why do red blood cells have no nucleus?",
+   "options": [
+    "To make more room for haemoglobin",
+    "To help them clot",
+    "To produce antibodies",
+    "To divide faster"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bld-3",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "mcq",
+   "prompt": "What is the role of platelets?",
+   "options": [
+    "Carry carbon dioxide",
+    "Help blood clot",
+    "Engulf pathogens",
+    "Transport hormones"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bld-4",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "written",
+   "prompt": "Name three substances transported in blood plasma.",
+   "model_answer": "Any three: glucose, amino acids, carbon dioxide, urea, hormones, antibodies, mineral ions.",
+   "marks": 1
+  },
+  {
+   "id": "g16-bld-1",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "mcq",
+   "prompt": "Which component of blood is a fragment of a cell rather than a whole cell?",
+   "options": [
+    "Phagocyte",
+    "Lymphocyte",
+    "Red blood cell",
+    "Platelet"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g16-bld-2",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes the shape of a red blood cell and why it is useful?",
+   "options": [
+    "Long and thin, to carry nerve impulses",
+    "Spherical, to reduce surface area",
+    "Biconcave disc, to give a large surface area for absorbing oxygen",
+    "Irregular, to engulf pathogens"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g16-bld-3",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "mcq",
+   "prompt": "What is the main function of white blood cells?",
+   "options": [
+    "Transport oxygen",
+    "Defend the body against pathogens",
+    "Carry dissolved glucose",
+    "Form clots"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g16-bld-4",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "mcq",
+   "prompt": "Which pair correctly matches a blood component with a substance it transports?",
+   "options": [
+    "Red blood cells and hormones",
+    "Platelets and oxygen",
+    "White blood cells and glucose",
+    "Plasma and urea"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g16-bld-5",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "mcq",
+   "prompt": "Oxygen binds to haemoglobin in the lungs to form which substance?",
+   "options": [
+    "Fibrin",
+    "Antibody",
+    "Deoxyhaemoglobin",
+    "Oxyhaemoglobin"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g16-bld-6",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "written",
+   "prompt": "Describe how platelets help prevent pathogens entering the body after a cut. (3 marks)",
+   "model_answer": "Platelets collect at the wound; they trigger formation of a network of fibres (fibrin); this traps red blood cells to form a clot/scab that seals the wound.",
+   "marks": 3
+  },
+  {
+   "id": "g16-bld-7",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "written",
+   "prompt": "Describe two ways in which red blood cells are adapted for transporting oxygen. (2 marks)",
+   "model_answer": "They contain haemoglobin, which binds to oxygen; no nucleus, so more room for haemoglobin; biconcave shape gives a large surface area for diffusion (any two).",
+   "marks": 2
+  },
+  {
+   "id": "g16-bld-8",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "written",
+   "prompt": "Explain the difference between the role of phagocytes and the role of lymphocytes. (3 marks)",
+   "model_answer": "Phagocytes engulf and digest pathogens; lymphocytes produce antibodies; that bind to specific antigens on pathogens (and also produce antitoxins).",
+   "marks": 3
+  },
+  {
+   "id": "bv-1",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood vessels",
+   "type": "mcq",
+   "prompt": "Which blood vessel has valves to stop backflow?",
+   "options": [
+    "Artery",
+    "Vein",
+    "Capillary",
+    "Aorta"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bv-2",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood vessels",
+   "type": "mcq",
+   "prompt": "Why do arteries have thick, muscular, elastic walls?",
+   "options": [
+    "To withstand high pressure from the heart",
+    "To allow diffusion",
+    "To store blood",
+    "To carry blood to the heart"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

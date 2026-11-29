@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "id": "methods12a2-expm-12",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Quadratic in 2^x needs substitution, factoring and back-substitution to both roots; the 2020 log-equation item (62%) is a simpler skill, so judge A's 35 is too low and judge B's 50 too high. 4 options with plausible pairs."
+  },
+  {
+   "id": "methods12a2-expm-13",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Divide by 3 then write as log base 2; the 2017 rearrange-to-x item (64%) is the closest skill but Units 1&2 students are less fluent with log bases, so kept below it. Judge A's 40 is too low for a direct isolation step."
+  },
+  {
+   "id": "methods12a2-expm-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Reading a decay factor 0.9 as a fall of 10% of the current value; the flat-dollar and 90% distractors are tempting. The 2022 cite is about exact-value answer form, not this skill, so dropped. The 2021 model-reading item (80%) is the nearest same-area evidence, so the midpoint of judges A and B is set lower."
+  },
+  {
+   "id": "methods12a2-uc-2",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Degree conversion of 7 pi/9 with pi = 180 gives 140 degrees, one arithmetic step; distractors 135 and 150 are near. No verified pack entry tests this, so low confidence. Judge A's 55 is too low."
+  },
+  {
+   "id": "methods12a2-uc-5",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Arc length r times theta with theta = 2 pi/3 and r = 6 gives 4 pi; the 12 pi distractor is a missed division by 3. Direct formula with a fractional angle. No verified pack entry tests this, so low confidence."
+  },
+  {
+   "id": "methods12a2-uc-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Product of two exact values (sqrt2/2 times 1/2); the 2021 exact-trig item with quadrant reasoning (31%) is the same skill type. This one needs no quadrant step, so it sits above that, but the close distractors and Units 1&2 cohort keep it in the 4-star band."
+  },
+  {
+   "id": "methods12a2-uc-24",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rearranging s = r theta to theta = s/r gives 2 radians; a one-step formula. The 50 and 1/2 distractors are common reversal slips, which keeps it near the 2-star boundary. No verified pack entry tests this, so low confidence."
+  }
+ ]
+}

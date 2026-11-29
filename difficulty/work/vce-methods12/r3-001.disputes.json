@@ -1,0 +1,69 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-001.json",
+ "disputes": [
+  {
+   "id": "methods12a2-tan-13",
+   "a": {
+    "id": "methods12a2-tan-13",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q1"
+    ],
+    "basis": "Odd symmetry of tan is standard recall, though the distractors catch students who mix it up with cosine."
+   },
+   "b": {
+    "id": "methods12a2-tan-13",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q5"
+    ],
+    "basis": "Symmetry class of tan (odd, not even); one-step recognition with a plausible even distractor; symmetry-count analogue at 73 percent."
+   }
+  },
+  {
+   "id": "methods12a2-tan-30",
+   "a": {
+    "id": "methods12a2-tan-30",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-2e",
+     "methods-2021-mc-q1"
+    ],
+    "basis": "Four linked parts (period, asymptotes, two intercept sets, y-intercept) over a restricted interval, so students lose marks on range."
+   },
+   "b": {
+    "id": "methods12a2-tan-30",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q15"
+    ],
+    "basis": "Four marks covering period, two asymptotes, two x-intercepts and y-intercept over [-pi, pi]; multi-part with moderate demand."
+   }
+  },
+  {
+   "id": "methods12a2-sol-1",
+   "a": {
+    "id": "methods12a2-sol-1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q4"
+    ],
+    "basis": "Basic sine solve on [0, 2π] with a standard reference angle, though two solutions must both be found."
+   },
+   "b": {
+    "id": "methods12a2-sol-1",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q4"
+    ],
+    "basis": "Basic sine equation on [0, 2pi] with pi/3 reference; standard recall, easier than the general-solutions analogue at 67 percent."
+   }
+  }
+ ]
+}

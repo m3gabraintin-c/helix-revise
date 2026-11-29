@@ -1,0 +1,581 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-fdr-22",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vocabulary recall of the term range; no close statistic in the pack."
+  },
+  {
+   "id": "methods12a1-fdr-23",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Many-to-one classification of a parabola; no matching verified entry."
+  },
+  {
+   "id": "methods12a1-fdr-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Maximal domain of a square root of a quadratic; same skill, sign analysis needed."
+  },
+  {
+   "id": "methods12a1-fdr-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q18",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Range of a quadratic on a closed domain; needs vertex and endpoints."
+  },
+  {
+   "id": "methods12a1-fdr-26",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2021-mc-q9"
+   ],
+   "basis": "Range of a transformed square root; same area, no close match."
+  },
+  {
+   "id": "methods12a1-fdr-27",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2023-e2-5b"
+   ],
+   "basis": "Multi-part domain, range and asymptotes of a reciprocal; 4 marks."
+  },
+  {
+   "id": "methods12a1-fdr-28",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bii"
+   ],
+   "basis": "Interval notation and complement of a set; same area, short written item."
+  },
+  {
+   "id": "methods12a1-fdr-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Quadratic range on R and on a closed domain; 4 marks."
+  },
+  {
+   "id": "methods12a1-fdr-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5b"
+   ],
+   "basis": "Vertical line test argument and domain and range of a root function."
+  },
+  {
+   "id": "methods12a1-fdr-31",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2020-mc-q16"
+   ],
+   "basis": "Modelling area as a function with physical domain; common domain errors."
+  },
+  {
+   "id": "methods12a1-fdr-32",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2diii"
+   ],
+   "basis": "Piecewise form of an absolute value and its range; 3 marks."
+  },
+  {
+   "id": "methods12a1-fdr-33",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3"
+   ],
+   "basis": "Range of a linear function on a half-open interval; open endpoint is the trap."
+  },
+  {
+   "id": "methods12a1-fdr-34",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Show not one-to-one and choose a restricted domain for a quadratic."
+  },
+  {
+   "id": "methods12a1-fdr-35",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q18",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Range of a downward quadratic on a closed domain; vertex must be included."
+  },
+  {
+   "id": "methods12a1-fdr-36",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2020-mc-q18"
+   ],
+   "basis": "Range of a quadratic on a half-open domain; vertex and open endpoint."
+  },
+  {
+   "id": "vce-methods12-fd-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q10",
+    "methods-2023-mc-q3"
+   ],
+   "basis": "Maximal domain combining a root and a reciprocal; two restrictions."
+  },
+  {
+   "id": "methods12a1-quad-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Turning point of a quadratic by completing the square."
+  },
+  {
+   "id": "methods12a1-quad-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7",
+    "methods-2023-mc-q19"
+   ],
+   "basis": "No real roots for a parametric quadratic; discriminant inequality."
+  },
+  {
+   "id": "methods12a1-quad-3",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1b"
+   ],
+   "basis": "Factorising a quadratic with integer roots; routine."
+  },
+  {
+   "id": "methods12a1-quad-4",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16",
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Equation from vertex and a point; dilation factor found by substitution."
+  },
+  {
+   "id": "methods12a1-quad-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q16",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Maximum of a downward quadratic; vertex value."
+  },
+  {
+   "id": "methods12a1-quad-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1b"
+   ],
+   "basis": "Exact solutions via the quadratic formula with a surd; 2 marks."
+  },
+  {
+   "id": "methods12a1-quad-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Sketch with all intercepts and turning point labelled; 4 marks."
+  },
+  {
+   "id": "methods12a1-quad-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7",
+    "methods-2023-mc-q19"
+   ],
+   "basis": "Tangency and two-intersection conditions for a line and parabola; 3 marks."
+  },
+  {
+   "id": "methods12a1-quad-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a",
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Axis of symmetry from b and a; sign error is the common trap."
+  },
+  {
+   "id": "methods12a1-quad-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "y-intercept of a shifted parabola; substitute x = 0."
+  },
+  {
+   "id": "methods12a1-quad-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1b"
+   ],
+   "basis": "Solve a quadratic with leading coefficient 2 by factorising."
+  },
+  {
+   "id": "methods12a1-quad-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7",
+    "methods-2023-mc-q19"
+   ],
+   "basis": "Discriminant evaluation with a negative result."
+  },
+  {
+   "id": "methods12a1-quad-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Number of solutions from a repeated root."
+  },
+  {
+   "id": "methods12a1-quad-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2020-mc-q18"
+   ],
+   "basis": "Range of an upward quadratic by completing the square."
+  },
+  {
+   "id": "methods12a1-quad-15",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13",
+    "methods-2018-mc-q4",
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Ordered sequence of reflection, dilation and translation."
+  },
+  {
+   "id": "methods12a1-quad-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q12"
+   ],
+   "basis": "Sum of roots from a quadratic with leading coefficient 2."
+  },
+  {
+   "id": "methods12a1-quad-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16",
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Equation from x-intercepts and a point; solve for dilation factor."
+  },
+  {
+   "id": "methods12a1-quad-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7",
+    "methods-2019-mc-q2"
+   ],
+   "basis": "Repeated-root condition gives two values of m."
+  },
+  {
+   "id": "methods12a1-quad-19",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2017-mc-q15"
+   ],
+   "basis": "Maximum height of a projectile model via vertex."
+  },
+  {
+   "id": "methods12a1-quad-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Intersections of a parabola with a horizontal line via discriminant."
+  },
+  {
+   "id": "methods12a1-quad-21",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1b"
+   ],
+   "basis": "Solutions of x squared equals 5x; zero root is often dropped."
+  },
+  {
+   "id": "methods12a1-quad-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9",
+    "methods-2023-mc-q19"
+   ],
+   "basis": "Quadratic inequality solution set from factored roots."
+  },
+  {
+   "id": "methods12a1-quad-23",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q2",
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Turning point of a downward quadratic with a non-unit leading coefficient."
+  },
+  {
+   "id": "methods12a1-quad-24",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13",
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Translation direction from a completed-square form; sign trap."
+  },
+  {
+   "id": "methods12a1-quad-25",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2017-mc-q15"
+   ],
+   "basis": "Maximum area with fixed perimeter; square is the optimum."
+  },
+  {
+   "id": "methods12a1-quad-26",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a",
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Recall of the axis of symmetry formula."
+  },
+  {
+   "id": "methods12a1-quad-27",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1b"
+   ],
+   "basis": "Solve 2x squared minus 5x minus 3 by factorising; 2 marks."
+  },
+  {
+   "id": "methods12a1-quad-28",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a",
+    "methods-2022-e2-1b"
+   ],
+   "basis": "Completing the square and turning point; 2 marks."
+  },
+  {
+   "id": "methods12a1-quad-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16",
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Equation from x-intercepts and a point; 3 marks."
+  },
+  {
+   "id": "methods12a1-quad-30",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q19",
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Two distinct roots: quadratic inequality in k from the discriminant."
+  },
+  {
+   "id": "methods12a1-quad-31",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2aii",
+    "methods-2022-e2-2d"
+   ],
+   "basis": "Ground return by factoring and maximum by vertex; 3 marks."
+  },
+  {
+   "id": "methods12a1-quad-32",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a",
+    "methods-2023-e2-1b",
+    "methods-2023-e2-2diii"
+   ],
+   "basis": "Sketch of a downward quadratic with intercepts and turning point; 4 marks."
+  },
+  {
+   "id": "methods12a1-quad-33",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci",
+    "methods-2023-e2-1cii"
+   ],
+   "basis": "Intersection of a parabola and a line; 3 marks."
+  },
+  {
+   "id": "methods12a1-quad-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Fenced area against a wall; model then maximise; 3 marks."
+  },
+  {
+   "id": "methods12a1-quad-35",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a",
+    "methods-2022-e2-1b"
+   ],
+   "basis": "Completing the square to exact surd solutions; 2 marks."
+  },
+  {
+   "id": "methods12a1-quad-36",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Sequence of transformations plus a y-intercept; 4 marks."
+  },
+  {
+   "id": "methods12a1-quad-37",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7",
+    "methods-2023-mc-q19"
+   ],
+   "basis": "Show no x-intercepts via discriminant and find minimum; 3 marks."
+  },
+  {
+   "id": "methods12a1-quad-38",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Axis of symmetry from factored form; midpoint of roots."
+  },
+  {
+   "id": "vce-methods12-qf-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q19",
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Tangency condition gives a discriminant equal to zero."
+  },
+  {
+   "id": "methods12a1-cq-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Multiplicity of a repeated root and behaviour at intercept; distractors are close."
+  },
+  {
+   "id": "methods12a1-cq-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "y-intercept of a factored cubic; sign of product."
+  },
+  {
+   "id": "methods12a1-cq-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Maximum turning points of a quartic from its degree."
+  },
+  {
+   "id": "methods12a1-cq-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Leading coefficient from a point on a factored cubic."
+  },
+  {
+   "id": "methods12a1-cq-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a",
+    "methods-2021-mc-q18"
+   ],
+   "basis": "Factor a biquadratic and count real roots."
+  }
+ ]
+}

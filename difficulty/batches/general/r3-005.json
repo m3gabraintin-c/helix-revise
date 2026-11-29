@@ -1,0 +1,799 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-3-4-15",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "Using a trend line fitted to quarterly data up to the end of 2025, which forecast is likely to be the most reliable?",
+   "options": [
+    "A forecast for the first quarter of 2026",
+    "A forecast for the first quarter of 2030",
+    "A forecast for the last quarter of 2035",
+    "All forecasts are equally reliable"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-16",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "A forecast made from a trend line fitted to deseasonalised data is converted into a forecast of actual values by",
+   "options": [
+    "dividing by the seasonal index",
+    "multiplying by the seasonal index",
+    "adding the seasonal index",
+    "subtracting the seasonal index"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-17",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "For the trend line visitors = 1250 + 35t, where t = 1 represents 2015, the intercept 1250 represents the predicted number of visitors in",
+   "options": [
+    "2015",
+    "2016",
+    "2014",
+    "2050"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-18",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "Deseasonalised quarterly sales are modelled by deseasonalised sales = 520 + 8t, where t = 1 is quarter 1 of 2020. The first quarter in which deseasonalised sales are predicted to reach at least 700 is",
+   "options": [
+    "quarter 2 of 2025",
+    "quarter 4 of 2025",
+    "quarter 3 of 2026",
+    "quarter 3 of 2025"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-19",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "written",
+   "prompt": "The annual sales (in thousands) of a product are modelled by sales = 52.4 + 3.1t, where t = 1 represents 2016. Predict the sales in 2027.",
+   "model_answer": "2027 corresponds to t = 12. Sales = 52.4 + 3.1 × 12 = 52.4 + 37.2 = 89.6 thousand.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-20",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "written",
+   "prompt": "Deseasonalised quarterly sales are modelled by deseasonalised sales = 150 + 4t, where t = 1 is quarter 1 of 2023. The quarter 2 seasonal index is 1.08. Forecast the actual sales for quarter 2 of 2027.",
+   "model_answer": "Q2 2027 is t = 18. Deseasonalised = 150 + 4 × 18 = 222. Actual = 222 × 1.08 = 239.76 (about 240).",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-21",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "written",
+   "prompt": "State two limitations of using a least squares trend line to forecast future values of a time series.",
+   "model_answer": "Forecasting beyond the data is extrapolation and assumes the trend continues unchanged. Future structural changes, outliers or changing seasonal patterns may make forecasts inaccurate, and reliability falls the further ahead you forecast.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-22",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "written",
+   "prompt": "Deseasonalised monthly electricity use (kWh) for a Bendigo business is modelled by deseasonalised use = 4280 − 36.5t, where t is the month number. Interpret the slope.",
+   "model_answer": "On average, deseasonalised electricity use decreases by 36.5 kWh per month.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-23",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "written",
+   "prompt": "Explain why a forecast obtained from a trend line fitted to deseasonalised data must be reseasonalised.",
+   "model_answer": "The trend line predicts deseasonalised values, which have had seasonal effects removed. Multiplying by the seasonal index restores the seasonal effect to give a forecast of the actual value.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-24",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "written",
+   "prompt": "The number of electric vehicles registered in Victoria (in thousands) is modelled by EVs = 12.6 + 0.85t, where t = 1 represents 2010. In which year does the model first predict at least 30 thousand EVs?",
+   "model_answer": "12.6 + 0.85t ≥ 30 gives t ≥ 20.47, so t = 21, which is 2030. (t = 20 gives 29.6; t = 21 gives 30.45.)",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-25",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "written",
+   "prompt": "A forecast of actual winter sales is 2.7 million using a winter seasonal index of 0.9. What was the deseasonalised forecast?",
+   "model_answer": "Deseasonalised = actual ÷ SI = 2.7 ÷ 0.9 = 3 million.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-c1",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "Deseasonalised quarterly sales follow y = 200 + 5t. The seasonal index for Q4 is 1.1. If t = 12 is a Q4, the forecast actual sales are:",
+   "options": [
+    "260",
+    "236",
+    "264",
+    "286"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-1",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A sequence is defined by u₀ = 5, uₙ₊₁ = uₙ + 3. What is the value of u₄?",
+   "options": [
+    "17",
+    "14",
+    "20",
+    "15"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-2",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A sequence is defined by u₀ = 2, uₙ₊₁ = 3uₙ. What is the value of u₃?",
+   "options": [
+    "18",
+    "54",
+    "162",
+    "11"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-3",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A sequence is defined by u₀ = 10, uₙ₊₁ = 2uₙ − 4. What is the value of u₃?",
+   "options": [
+    "28",
+    "100",
+    "52",
+    "44"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-4",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "Which recurrence relation generates the sequence 7, 11, 15, 19, …?",
+   "options": [
+    "V₀ = 7, Vₙ₊₁ = 4Vₙ",
+    "V₀ = 4, Vₙ₊₁ = Vₙ + 7",
+    "V₀ = 11, Vₙ₊₁ = Vₙ + 4",
+    "V₀ = 7, Vₙ₊₁ = Vₙ + 4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-5",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A sequence is defined by u₀ = 12, uₙ₊₁ = uₙ − 1.5. What is the value of u₁₀?",
+   "options": [
+    "−3",
+    "−1.5",
+    "1.5",
+    "−4.5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-6",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A sequence is defined by V₀ = 800, Vₙ₊₁ = 0.9Vₙ. Which rule gives the nth term?",
+   "options": [
+    "Vₙ = 800 − 0.9n",
+    "Vₙ = 800 × 0.9ⁿ",
+    "Vₙ = 0.9 × 800ⁿ",
+    "Vₙ = 800 × 0.1ⁿ"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-7",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "Which recurrence relation models geometric decay?",
+   "options": [
+    "Vₙ₊₁ = Vₙ − 85",
+    "Vₙ₊₁ = 1.15Vₙ",
+    "Vₙ₊₁ = 0.85Vₙ",
+    "Vₙ₊₁ = Vₙ + 0.85"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-8",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "An account is modelled by V₀ = 4000, Vₙ₊₁ = 1.05Vₙ − 200. Which statement describes the value of Vₙ over time?",
+   "options": [
+    "It increases by $200 each step",
+    "It decreases by $200 each step",
+    "It increases by 5% each step",
+    "It stays constant at 4000"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-9",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A sequence is defined by u₀ = 2, uₙ₊₁ = 0.5uₙ + 6. In the long term, the values of uₙ approach",
+   "options": [
+    "12",
+    "6",
+    "0",
+    "24"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-10",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "The recurrence relation V₀ = 20 000, Vₙ₊₁ = Vₙ − 1500 could be used to model",
+   "options": [
+    "reducing-balance depreciation at 15% per year",
+    "flat-rate depreciation of $1500 per year",
+    "compound interest at 15% per year",
+    "simple interest of $1500 per year"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-11",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A lake contains 2000 fish. Each year the population decreases by 8% and then 150 fish are added by restocking. Which recurrence relation models the number of fish, Pₙ, after n years?",
+   "options": [
+    "P₀ = 2000, Pₙ₊₁ = 1.08Pₙ + 150",
+    "P₀ = 2000, Pₙ₊₁ = 0.08Pₙ + 150",
+    "P₀ = 2000, Pₙ₊₁ = 0.92Pₙ + 150",
+    "P₀ = 2000, Pₙ₊₁ = 0.92Pₙ − 150"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-12",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "Using P₀ = 2000, Pₙ₊₁ = 0.92Pₙ + 150, the number of fish after 2 years is closest to",
+   "options": [
+    "1990",
+    "1840",
+    "2300",
+    "1981"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-13",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A sequence is defined by u₀ = 3, uₙ₊₁ = −2uₙ. What is the value of u₄?",
+   "options": [
+    "48",
+    "−48",
+    "24",
+    "−24"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-14",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "Which recurrence relation generates the sequence 64, 48, 36, 27, …?",
+   "options": [
+    "V₀ = 64, Vₙ₊₁ = Vₙ − 16",
+    "V₀ = 64, Vₙ₊₁ = 0.75Vₙ",
+    "V₀ = 64, Vₙ₊₁ = 0.25Vₙ",
+    "V₀ = 64, Vₙ₊₁ = 1.25Vₙ"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-15",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A sequence is defined by u₀ = 50, uₙ₊₁ = uₙ − 4. What is the smallest value of n for which uₙ is negative?",
+   "options": [
+    "12",
+    "14",
+    "13",
+    "50"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-16",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A sequence is defined by u₀ = 100, uₙ₊₁ = 1.2uₙ. What is the smallest value of n for which uₙ exceeds 300?",
+   "options": [
+    "6",
+    "5",
+    "10",
+    "7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-17",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "For a recurrence relation of the form uₙ₊₁ = uₙ + d (d ≠ 0), a graph of uₙ against n shows points that",
+   "options": [
+    "lie on a straight line",
+    "lie on an exponential curve",
+    "lie on a horizontal line",
+    "lie on a parabola"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-18",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A sequence is defined by V₀ = 500, Vₙ₊₁ = 0.8Vₙ. Which statement is true?",
+   "options": [
+    "The terms decrease by 100 each step and reach zero after 5 steps",
+    "The terms decrease, getting closer to zero but never reaching zero",
+    "The terms increase without limit",
+    "The terms decrease in a straight line"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-19",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "written",
+   "prompt": "A sequence is defined by u₀ = 4, uₙ₊₁ = 3uₙ − 2. Find u₁, u₂ and u₃.",
+   "model_answer": "u₁ = 10, u₂ = 28, u₃ = 82.",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-20",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "written",
+   "prompt": "A sequence is defined by V₀ = 250, Vₙ₊₁ = Vₙ + 35. Write a rule for Vₙ in terms of n and use it to find V₂₀.",
+   "model_answer": "Vₙ = 250 + 35n, so V₂₀ = 250 + 35 × 20 = 950.",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-21",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "written",
+   "prompt": "A reservoir holds 12 000 ML. Each month 5% of the water is lost through use and evaporation, and then 300 ML flows in. Write a recurrence relation for the volume Vₙ after n months and find V₁.",
+   "model_answer": "V₀ = 12 000, Vₙ₊₁ = 0.95Vₙ + 300; V₁ = 0.95 × 12 000 + 300 = 11 700 ML.",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-22",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "written",
+   "prompt": "The sequence 2, 6, 18, 54, … is generated by a recurrence relation with u₀ = 2. Write the recurrence relation and a rule for uₙ, then find u₈.",
+   "model_answer": "u₀ = 2, uₙ₊₁ = 3uₙ; uₙ = 2 × 3ⁿ; u₈ = 2 × 6561 = 13 122.",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-23",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "written",
+   "prompt": "Explain the difference between the recurrence relations that model linear growth and geometric growth, giving an example of each.",
+   "model_answer": "Linear growth adds a constant each step, e.g. Vₙ₊₁ = Vₙ + 50; geometric growth multiplies by a constant greater than 1 each step, e.g. Vₙ₊₁ = 1.05Vₙ.",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-24",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "written",
+   "prompt": "A sequence is defined by u₀ = 80, uₙ₊₁ = 0.5uₙ + 20. Find u₁ and u₂, and state the value the sequence approaches in the long term.",
+   "model_answer": "u₁ = 60, u₂ = 50; the sequence approaches 40.",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-25",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "written",
+   "prompt": "A sequence is defined by u₀ = −7, uₙ₊₁ = uₙ + 2.5. For what value of n is uₙ = 43?",
+   "model_answer": "n = 20.",
+   "marks": 1
+  },
+  {
+   "id": "general-4-1-c1",
+   "topic": "Recursion & depreciation",
+   "subtopic": "First-order linear recurrence relations",
+   "type": "mcq",
+   "prompt": "A quantity follows V₀ = 1000, Vₙ₊₁ = 0.9Vₙ + 200. In the long term, V approaches:",
+   "options": [
+    "2000",
+    "1000",
+    "1800",
+    "It increases without limit"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-1",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "Kiara invests $5000 in an account paying simple interest at 4% per annum. How much interest does she earn in 3 years?",
+   "options": [
+    "$600",
+    "$5600",
+    "$624.32",
+    "$200"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-2",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "Which recurrence relation models the value of $8000 invested at 3.5% per annum simple interest, with Vₙ the value after n years?",
+   "options": [
+    "V₀ = 8000, Vₙ₊₁ = 1.035Vₙ",
+    "V₀ = 8000, Vₙ₊₁ = Vₙ + 280",
+    "V₀ = 8000, Vₙ₊₁ = Vₙ + 0.035",
+    "V₀ = 8000, Vₙ₊₁ = Vₙ + 2800"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-3",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "$10 000 is invested at 6% per annum, compounding annually. The value of the investment after 5 years, to the nearest cent, is",
+   "options": [
+    "$13 000.00",
+    "$13 488.50",
+    "$13 382.26",
+    "$3382.26"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-4",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "An investment earns 6% per annum, compounding monthly. Which recurrence relation models its value Vₙ after n months?",
+   "options": [
+    "Vₙ₊₁ = 1.06Vₙ",
+    "Vₙ₊₁ = 1.5Vₙ",
+    "Vₙ₊₁ = 1.05Vₙ",
+    "Vₙ₊₁ = 1.005Vₙ"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-5",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "$2000 invested at simple interest grows to $2360 after 4 years. The annual interest rate is",
+   "options": [
+    "4.5%",
+    "18%",
+    "4%",
+    "3.6%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-6",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "The effective annual interest rate for a loan at 6% per annum compounding monthly is closest to",
+   "options": [
+    "6.00%",
+    "6.17%",
+    "6.14%",
+    "6.50%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-7",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "$15 000 is invested at 5% per annum. Which option gives the greatest value after 3 years?",
+   "options": [
+    "Compounding quarterly",
+    "Compounding annually",
+    "Compounding weekly",
+    "Simple interest"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-8",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "The value of an investment is modelled by V₀ = 15 000, Vₙ₊₁ = 1.0025Vₙ, where n is the number of months. The annual interest rate is",
+   "options": [
+    "0.25%",
+    "2.5%",
+    "0.3%",
+    "3%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-9",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "Jack invests $12 000 at 5% per annum simple interest for 18 months. The interest earned is",
+   "options": [
+    "$900",
+    "$600",
+    "$1080",
+    "$50"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-10",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "$4000 is invested at 8% per annum, compounding quarterly. After how many quarters does the value first exceed $8000?",
+   "options": [
+    "35",
+    "36",
+    "50",
+    "25"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-11",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "$4000 is invested at 4.8% per annum, compounding monthly. The value after one month is",
+   "options": [
+    "$4192.00",
+    "$4048.00",
+    "$4016.00",
+    "$4004.80"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-12",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "A graph of the value of an investment earning simple interest plotted against time is",
+   "options": [
+    "an increasing curve that gets steeper",
+    "a decreasing straight line",
+    "a horizontal line",
+    "an increasing straight line"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-13",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "How much must be invested now at 5% per annum, compounding annually, to have $20 000 in 4 years? (nearest cent)",
+   "options": [
+    "$16 454.05",
+    "$16 666.67",
+    "$16 000.00",
+    "$24 310.13"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-14",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "An investment is modelled by V₀ = 6000, Vₙ₊₁ = 1.012Vₙ, where n is in quarters. Its value after 2 quarters, to the nearest cent, is",
+   "options": [
+    "$6144.00",
+    "$6144.86",
+    "$6072.00",
+    "$7440.00"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-15",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "$7500 is invested at 4% per annum, compounding annually. The total interest earned after 3 years is",
+   "options": [
+    "$900.00",
+    "$8436.48",
+    "$936.48",
+    "$975.00"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-16",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "$3000 is invested at 2.4% per annum simple interest, with interest added monthly. Which recurrence relation models the value Vₙ after n months?",
+   "options": [
+    "Vₙ₊₁ = Vₙ + 72",
+    "Vₙ₊₁ = 1.002Vₙ",
+    "Vₙ₊₁ = Vₙ + 0.2",
+    "Vₙ₊₁ = Vₙ + 6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-17",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "$5000 grows to $5800 in 3 years with interest compounding annually. The annual interest rate is closest to",
+   "options": [
+    "5.07%",
+    "5.33%",
+    "16%",
+    "5.00%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-18",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "mcq",
+   "prompt": "Bank A offers 4.5% per annum compounding annually. Bank B offers 4.4% per annum compounding monthly. Which statement is correct?",
+   "options": [
+    "Bank B is better, as monthly compounding always gives more",
+    "Bank A is better, as its effective annual rate (4.50%) is higher than Bank B's (about 4.49%)",
+    "Both banks give exactly the same return",
+    "Bank B is better, as its effective annual rate is about 4.60%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-19",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "written",
+   "prompt": "Sam invests $9000 at 3.2% per annum simple interest for 5 years. Find the interest earned and the final value.",
+   "model_answer": "Interest = 9000 × 0.032 × 5 = $1440; final value = $10 440.",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-20",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "written",
+   "prompt": "$25 000 is invested at 4.2% per annum, compounding monthly. Write a recurrence relation for the value Vₙ after n months and find the value after 3 months (nearest cent).",
+   "model_answer": "V₀ = 25 000, Vₙ₊₁ = 1.0035Vₙ; V₃ = 25 000 × 1.0035³ ≈ $25 263.42.",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-21",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "written",
+   "prompt": "Explain why an investment at 6% per annum compounding monthly earns more than one at 6% per annum compounding annually.",
+   "model_answer": "With monthly compounding, interest is added each month and then itself earns interest for the rest of the year, so the effective annual rate (about 6.17%) is higher than 6%.",
+   "marks": 1
+  },
+  {
+   "id": "general-4-2-22",
+   "topic": "Recursion & depreciation",
+   "subtopic": "Simple and compound interest",
+   "type": "written",
+   "prompt": "$12 000 is invested at 5.5% per annum, compounding annually. After how many whole years will the value first exceed $16 000?",
+   "model_answer": "6 years.",
+   "marks": 1
+  }
+ ]
+}

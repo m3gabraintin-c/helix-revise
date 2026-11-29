@@ -1,0 +1,23 @@
+{
+ "items": [
+  {
+   "id": "methods-5-3-15",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Factored cubic derivative, sign chart over three roots, four options with sign-flip distractors. The cited 2017 item (80%) reads the negative interval from a graph, which is easier than the algebraic sign analysis here, so it is same-area rather than same-demand. Judge A (52) underweights the cue; judge B (72) overstates the match. Lands in the 3-star band."
+  },
+  {
+   "id": "methods-6-1-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q9"
+   ],
+   "basis": "Integrate a linear rate and apply V(0)=50 in an unfamiliar farm context, then evaluate over 0 to 5. Two-step; distractors 75 (drops the 50 L) and 150 (drops the -t^2 term) are common errors. 2019 q5 (90%) tests the same initial-condition antiderivative skill but with easier demand; 2020 q9 (35%) is a different skill, so only same-area. Judge B (68) is closer than judge A (55). Both judges land in the 3-star band."
+  }
+ ]
+}

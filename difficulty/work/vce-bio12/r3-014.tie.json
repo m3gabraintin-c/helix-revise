@@ -1,0 +1,180 @@
+{
+ "items": [
+  {
+   "id": "bio12a3-adapt-15",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Recall of a plant structure's function. Judge A's analogue (describe a cell's defence function, 69%) is the closer demand; Judge B's q16 is an identify-from-action item. The salt-excretion and anchoring distractors are plausible for Year 11."
+  },
+  {
+   "id": "bio12a3-adapt-16",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Classify a behaviour among four categories. Same skill type as q31 (78%). The movement is an obvious action; Judge A's 60 underrates it. Reproductive is the only weak distractor."
+  },
+  {
+   "id": "bio12a3-adapt-26",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Four marks for two physiological mechanisms, each explained. Closest analogues are 4-mark explain items at 45% (2021-e1-q3b) and 33% (2023-e1-q4b). Judge B's 55 is above both."
+  },
+  {
+   "id": "bio12a3-adapt-27",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4b"
+   ],
+   "basis": "Two-mark explanation of a conceptual mechanism. Closest analogue is a 2-mark explain item at 65% (2021-e1-q4b). Latent heat is often stated without the energy-transfer link, so pull below that."
+  },
+  {
+   "id": "bio12a3-aus-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q17"
+   ],
+   "basis": "Best-combination item with several adaptations per option, so students must check multiple claims. Closest verified MCQ is a role-identification item at 70%. Wordy stem and combined options lower it a little."
+  },
+  {
+   "id": "bio12a3-aus-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Specialised vocabulary (proteoid roots, phosphorus) is unfamiliar, so Judge A's 45 is too low. The item is an identify-from-description MCQ, same skill type as q16 (79%). Set between the two judges."
+  },
+  {
+   "id": "bio12a3-aus-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Classify a water-collecting mechanism. Judge B's classification analogue (q31, 78%) fits the skill type, but the mechanism is unfamiliar and the partial-trap options lower it. Set between the two judges."
+  },
+  {
+   "id": "bio12a3-aus-13",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q34"
+   ],
+   "basis": "Transfer of cushion-plant microclimate function to an alpine context. Judge B's q34 (judgement among options, 71%) is a reasonable skill-type match. The wind distractor is plausible, so set between the judges."
+  },
+  {
+   "id": "bio12a3-aus-16",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Classify basking as behavioural temperature regulation. Same skill type as q31 (78%). Students confuse behavioural and physiological control, so set slightly below that."
+  },
+  {
+   "id": "bio12a3-aus-19",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q24"
+   ],
+   "basis": "Choose the advantage of a heat-avoiding migration. Closest analogue is an advantage-reasoning MCQ at 72% (q24). Judge B's q34 is a weaker match, and the cost-saving reasoning is moderately demanding."
+  },
+  {
+   "id": "bio12a3-aus-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Three classifications in one item, all of which must be right. Judge B's 1-mark written identify item (80%) is a different format and does not reflect the combined demand. Closest analogue is a classification MCQ at 74%, reduced for the combined errors."
+  },
+  {
+   "id": "bio12a3-aus-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b",
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Four features, each explained, for four marks. Analogues sit either side: a 4-mark explain at 45% (q3b) and a 5-mark describe at 58% (q4a). Set at the midpoint."
+  },
+  {
+   "id": "bio12a3-aus-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a",
+    "biology-2023-e1-q7b"
+   ],
+   "basis": "Two-mark explanation of a cocoon's water-loss mechanism. Analogues are a 2-mark explain at 35% (q1a, needed a described situation) and a 2-mark explain at 50% (2023-e1-q7b). Specific to this frog, so set at their midpoint."
+  },
+  {
+   "id": "bio12a3-aus-29",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Classify hairs and leaf shape as structural. Same skill type as q31 (78%). The reflection and humid-air layer add a small extra step, so set below that."
+  },
+  {
+   "id": "vce-bio12-au-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q24"
+   ],
+   "basis": "Fire-triggered seed release as an advantage. Closest analogue is an advantage-reasoning MCQ at 72% (q24). The correct option is clear and the Australian context is familiar, so set slightly above that."
+  },
+  {
+   "id": "bio12a3-inter-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q33"
+   ],
+   "basis": "Definition discrimination. Same skill type as q33 (89%). The keystone-as-abundance misconception is a known trap, so set below that. Judge A's low confidence is not needed because a same-skill-type analogue exists."
+  },
+  {
+   "id": "bio12a3-inter-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7"
+   ],
+   "basis": "Trophic cascade as a multi-step chain of predicted effects. Closest analogue is a prediction MCQ at 47% (q7). Judge B's q23 is a term-meaning item, a weaker match for the chain demand. Set slightly above q7 for the term recall."
+  },
+  {
+   "id": "bio12a3-inter-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c",
+    "biology-2020-e1-q8b"
+   ],
+   "basis": "Compare two concepts over 3 marks with two Australian examples. Closest analogues are a 3-mark compare at 63% (q4c) and a 2-mark explain at 60% (2020-e1-q8b). The example requirement pulls it down."
+  },
+  {
+   "id": "bio12a3-inter-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Predict a population change through a food-web link and justify it in 2 marks. Prediction analogue is 47% (q7). Justification analogue is 45% (q3b). The simple food-loss chain is familiar, so set above both."
+  }
+ ]
+}

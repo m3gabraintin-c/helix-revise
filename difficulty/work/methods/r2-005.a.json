@@ -1,0 +1,591 @@
+{
+ "items": [
+  {
+   "id": "methods-4-2-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Product and chain rule with heavy factorisation for one mark; multi-step calculus written items sit around 30-36%."
+  },
+  {
+   "id": "methods-4-2-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Product of x and a chain-rule exponential, then factorising; moderate two-part demand."
+  },
+  {
+   "id": "methods-4-3-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Single chain-rule step on an exponential; routine, with the 3 factor the main slip."
+  },
+  {
+   "id": "methods-4-3-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "One-step chain rule on ln(5x); the 5/x distractor catches students who skip the inner derivative."
+  },
+  {
+   "id": "methods-4-3-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q7",
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Log of a quadratic needs chain rule and a numerator/denominator read-off."
+  },
+  {
+   "id": "methods-4-3-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Standard sine chain rule; the factor 2 is the common slip."
+  },
+  {
+   "id": "methods-4-3-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Standard cosine chain rule; sign and factor distractors catch careless work."
+  },
+  {
+   "id": "methods-4-3-6",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the tan derivative; no verified statistic on trig-function recall in the pack."
+  },
+  {
+   "id": "methods-4-3-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Basic product rule on xe^x; the distractors are close to the correct answer."
+  },
+  {
+   "id": "methods-4-3-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Exponential of x squared needs one chain step; the factor 2x is easy to omit."
+  },
+  {
+   "id": "methods-4-3-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Quotient rule with a logarithm numerator; the sign and log term confuse many."
+  },
+  {
+   "id": "methods-4-3-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Derivative of sin squared needs chain plus a double-angle simplification to match the option."
+  },
+  {
+   "id": "methods-4-3-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11",
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Product of an exponential and sine with chain factor; sign error is the main trap."
+  },
+  {
+   "id": "methods-4-3-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Log of cosine: chain rule gives -tan x, and the -cos/sin distractor is tempting."
+  },
+  {
+   "id": "methods-4-3-13",
+   "p": 73,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Gradient of an exponential at a point, the same skill and format as the verified 2022 item."
+  },
+  {
+   "id": "methods-4-3-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Chain rule then evaluation at pi/2; the 3pi/2 distractor catches those who ignore cos(pi/2)=0."
+  },
+  {
+   "id": "methods-4-3-15",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11",
+    "methods-2023-mc-q7"
+   ],
+   "basis": "Log of a quotient needs simplification or quotient rule, then factorising the denominator."
+  },
+  {
+   "id": "methods-4-3-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Tangent derivative with chain factor 2 and sec squared, then evaluation at pi/8."
+  },
+  {
+   "id": "methods-4-3-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q5",
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Product rule on e^x cos x, then solving tan x = 1 on a restricted domain."
+  },
+  {
+   "id": "methods-4-3-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q7",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Log of exponential plus one: double chain rule with a 3 factor."
+  },
+  {
+   "id": "methods-4-3-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Product rule then factorising and solving; the 1-mark item still needs several steps."
+  },
+  {
+   "id": "methods-4-3-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q16",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Chain rule on log of a quadratic, then solving the numerator for x = 2."
+  },
+  {
+   "id": "methods-4-3-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi",
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Product rule then substitution of pi; sin(pi)=0 keeps the arithmetic short."
+  },
+  {
+   "id": "methods-4-3-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3b"
+   ],
+   "basis": "Derivatives of an exponential then a quadratic in k; the algebra is short but the setup is unfamiliar."
+  },
+  {
+   "id": "methods-4-3-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2023-e2-3b"
+   ],
+   "basis": "Power of cosine needs chain rule with the inner -sin factor; a common sign slip."
+  },
+  {
+   "id": "methods-4-3-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q16",
+    "methods-2023-mc-q7"
+   ],
+   "basis": "Needs a log law to simplify the square root before differentiating, then evaluation at 4."
+  },
+  {
+   "id": "methods-4-3-25",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2023-e2-3b"
+   ],
+   "basis": "Exponential of sine chain rule, then evaluation at 0 where e^0 = 1."
+  },
+  {
+   "id": "methods-4-3-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Same skill as the log-of-cosine item: chain rule giving -tan x."
+  },
+  {
+   "id": "methods-4-4-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2018-mc-q9"
+   ],
+   "basis": "Tangent to a parabola at a point: gradient then point-slope; the sign distractor catches slips."
+  },
+  {
+   "id": "methods-4-4-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di",
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Normal gradient is the negative reciprocal of the tangent gradient at x = 1; the 3 distractor is common."
+  },
+  {
+   "id": "methods-4-4-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Normal to a square-root curve needs a root derivative, reciprocal and point-slope form."
+  },
+  {
+   "id": "methods-4-4-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Tangent to e^x at x = 0 with gradient 1 and y-intercept 1; routine."
+  },
+  {
+   "id": "methods-4-4-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q9",
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Tangent to ln x at x = e: gradient 1/e then point-slope; the algebra is short."
+  },
+  {
+   "id": "methods-4-4-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Find the point where the gradient equals 2 and evaluate y; two-step with a clear distractor set."
+  },
+  {
+   "id": "methods-4-4-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q9",
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Tangent to sin x at pi: gradient -1 and y = 0 at pi; sign distractors are plausible."
+  },
+  {
+   "id": "methods-4-4-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Related rates for a sphere: needs dV/dr then chain with dr/dt; several steps."
+  },
+  {
+   "id": "methods-4-4-9",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q16",
+    "methods-2022-e2-2e"
+   ],
+   "basis": "Rate of depth from a sine model: chain factor pi/6 and cos(pi/3) evaluation, many distractors."
+  },
+  {
+   "id": "methods-4-4-10",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Growth rate of an exponential model at t = 0 is 500 x 0.04; the 500 and 520 distractors catch slips."
+  },
+  {
+   "id": "methods-4-4-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Velocity from displacement then factorising a quadratic for its zeros; t = 0 distractor is tempting."
+  },
+  {
+   "id": "methods-4-4-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Velocity at t = 2 needs differentiation then substitution; a sign slip gives the -3 distractor."
+  },
+  {
+   "id": "methods-4-4-13",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q14",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Normal to a parabola then solving a quadratic for the second intersection; several steps."
+  },
+  {
+   "id": "methods-4-4-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "dA/dr = 2 pi r at r = 3 is one step; the 9 pi and 3 pi distractors are the traps."
+  },
+  {
+   "id": "methods-4-4-15",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q14",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Tangent through an external point needs a parameter equation and solving a cubic in a; many miscount."
+  },
+  {
+   "id": "methods-4-4-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Marginal cost from a quadratic in context: one derivative and substitution; the economic wording adds load."
+  },
+  {
+   "id": "methods-4-4-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Chain rule with a negative exponent and evaluation at t = 10; the sign and -0.1 factor catch slips."
+  },
+  {
+   "id": "methods-4-4-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7",
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Tangent to 1/x at x = 2: gradient -1/4 and y = 1/2 then point-slope, many arithmetic routes."
+  },
+  {
+   "id": "methods-4-4-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Tangent and normal at x = 1 from a cubic; two equations for one mark with a routine derivative."
+  },
+  {
+   "id": "methods-4-4-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Related rates for a square: dA/dt = 2s ds/dt; a standard but written-form related-rates item."
+  },
+  {
+   "id": "methods-4-4-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2023-e2-3cii"
+   ],
+   "basis": "Tangent to a scaled exponential at x = 1: value, gradient and point-slope simplify to y = 2x."
+  },
+  {
+   "id": "methods-4-4-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Average velocity from displacement and instantaneous velocity at t = 3 from the derivative."
+  },
+  {
+   "id": "methods-4-4-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5c",
+    "methods-2023-e2-3cii"
+   ],
+   "basis": "Perpendicular tangent: negative reciprocal gradient 5, solve 2x+3=5, then find y."
+  },
+  {
+   "id": "methods-4-4-24",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3cii",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Tangent to a log at x = e^2 then an x-intercept; the algebra with e^2 is error-prone."
+  },
+  {
+   "id": "methods-4-4-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Tank filling related rate: V = 4 pi h and dh/dt = 0.5/(4 pi); the pi cancellation trips some students."
+  },
+  {
+   "id": "methods-4-4-c1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q14",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Tangent to y = x^2 through (1,-3) gives a quadratic in a; both points needed for one mark."
+  },
+  {
+   "id": "methods-5-1-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Set f'(x) = 0 for a cubic and solve; the x-only answers are a standard routine."
+  },
+  {
+   "id": "methods-5-1-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q15",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Identify the local maximum and evaluate f there; the (1,2) and (-1,-2) distractors catch sign errors."
+  },
+  {
+   "id": "methods-5-1-3",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "x = 0 is a stationary point of inflection since f'' also vanishes; sign-change analysis is needed."
+  },
+  {
+   "id": "methods-5-1-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q5",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Solve f'(x) = 0 for x = 3 (not 0) and evaluate the quartic; the 0 distractor is common."
+  },
+  {
+   "id": "methods-5-1-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4",
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Product rule on x e^(-x) gives x = 1 and y = 1/e; the exponential sign is the trap."
+  },
+  {
+   "id": "methods-5-1-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4",
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Derivative ln x + 1 then solving gives x = 1/e; the log form makes it harder than a polynomial."
+  }
+ ]
+}

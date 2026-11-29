@@ -1,0 +1,1243 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-014.json",
+ "items": [
+  {
+   "id": "bio12a3-adapt-13",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Single structure-function match with clearly wrong distractors; no same-area Units 1&2 statistic, anchored to the MCQ identify-function items (79%).",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-14",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15",
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Structure-function match where the panting distractor is plausible; anchored to function-matching MCQ items.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-15",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Recall of a plant structure's function. Judge A's analogue (describe a cell's defence function, 69%) is the closer demand; Judge B's q16 is an identify-from-action item. The salt-excretion and anchoring distractors are plausible for Year 11.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-adapt-16",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Classify a behaviour among four categories. Same skill type as q31 (78%). The movement is an obvious action; Judge A's 60 underrates it. Reproductive is the only weak distractor.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-adapt-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15",
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Must judge both type (structural) and function (cracking seeds); two distractors are structural with wrong function.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36",
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Physiological versus behavioural/structural confusion; shivering is recognised but the category is easily mixed.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-19",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15",
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Salt glands are a standard example; the other options are clearly wrong.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36",
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Behavioural versus physiological classification with the timing of foraging as the cue; two physiological distractors are plausible.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-21",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36",
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Stomatal closure is a regulated physiological response, but the structural distractor is tempting.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-22",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q17",
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Correction of a misclassification requires knowing uric acid conserves water and that kidney function is physiological.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-23",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bi",
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "Definition plus example, 2 marks; the cell signalling definition scored 40%, but this concept is more accessible to Year 11.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-24",
+   "p": 83,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bi",
+    "biology-2021-e1-q9a"
+   ],
+   "basis": "One-word classification of a body covering; the transgenic identification item scored 80% on 1 mark.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-25",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3b",
+    "biology-2023-e1-q2b"
+   ],
+   "basis": "Three linked physical steps (reflection, less absorption, less evaporative cooling); the light-colour explanation scored 45%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-26",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Four marks for two physiological mechanisms, each explained. Closest analogues are 4-mark explain items at 45% (2021-e1-q3b) and 33% (2023-e1-q4b). Judge B's 55 is above both.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-adapt-27",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4b"
+   ],
+   "basis": "Two-mark explanation of a conceptual mechanism. Closest analogue is a 2-mark explain item at 65% (2021-e1-q4b). Latent heat is often stated without the energy-transfer link, so pull below that.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-adapt-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b",
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Two behavioural examples each with mechanism over 4 marks; the compare item scored 63%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-29",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3a",
+    "biology-2023-e1-q2b"
+   ],
+   "basis": "Three-mark multi-concept explanation (light capture, diffusion path, water loss); the light-colour explanation scored 45%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-adapt-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bi",
+    "biology-2023-e1-q10a"
+   ],
+   "basis": "1-mark recall of a specific physiological mechanism (chloride cells); the name-sources item scored 75% but the mechanism is less familiar.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-sa-c1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Identify a physiological example from four options; three distractors are clearly structural or behavioural, but kangaroo licking is a close call.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-1",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q24"
+   ],
+   "basis": "Explain the advantage of serotinous fruit after fire; the explanation item scored 72% and the plausible avoidance distractor lowers it.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-2",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Term recall between two similar regrowth structures (epicormic buds vs lignotubers).",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q17"
+   ],
+   "basis": "Best-combination item with several adaptations per option, so students must check multiple claims. Closest verified MCQ is a role-identification item at 70%. Wordy stem and combined options lower it a little.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-aus-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Specialised vocabulary (proteoid roots, phosphorus) is unfamiliar, so Judge A's 45 is too low. The item is an identify-from-description MCQ, same skill type as q16 (79%). Set between the two judges.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-aus-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Classify a water-collecting mechanism. Judge B's classification analogue (q31, 78%) fits the skill type, but the mechanism is unfamiliar and the partial-trap options lower it. Set between the two judges.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-aus-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bi",
+    "biology-2020-e1-q8b",
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Three adaptations each needing a type label, one per category; multi-part describe items scored about 58%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-7",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a",
+    "biology-2023-e1-q4b"
+   ],
+   "basis": "Mechanistic explanation of elastic energy storage over 2 marks; the mechanism is not in Year 11 material and the explain item scored 33%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q8b",
+    "biology-2021-e1-q3a"
+   ],
+   "basis": "Two linked 1-point explanations (less midday heat, less water loss); explain items on 2 marks scored about 45%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-9",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13",
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Sensory receptor identification; electroreception is a memorable fact but the lateral line distractor is plausible.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13",
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Salt-removal mechanism in mangroves; the salt-gland option is correct but the aerial-root distractor is close.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-11",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13",
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Organ identification; the urinary bladder is the only reasonable storage site from four options but the specific adaptation is less familiar.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-12",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q24"
+   ],
+   "basis": "Explain the advantage of a seed bank strategy; the correct option is clear and the wind-dispersal distractor is weak.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-13",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q34"
+   ],
+   "basis": "Transfer of cushion-plant microclimate function to an alpine context. Judge B's q34 (judgement among options, 71%) is a reasonable skill-type match. The wind distractor is plausible, so set between the judges.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-aus-14",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15",
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Drip tip function; the shade-light-absorption distractor is attractive for a rainforest context.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-15",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15",
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Lungfish air-breathing; the aestivation distractor is tempting for a species from seasonal waterholes.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-16",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Classify basking as behavioural temperature regulation. Same skill type as q31 (78%). Students confuse behavioural and physiological control, so set slightly below that.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-aus-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Spines as modified hair is a mammal-specific fact; the other options are reptile or bird categories a student can rule out.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15",
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Nitrogen fixation by nodule bacteria is a familiar function; the correct option is the only one that describes conversion.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-19",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q24"
+   ],
+   "basis": "Choose the advantage of a heat-avoiding migration. Closest analogue is an advantage-reasoning MCQ at 72% (q24). Judge B's q34 is a weaker match, and the cost-saving reasoning is moderately demanding.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-aus-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7",
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Surface-area-to-volume scaling for a 3x linear ratio; the 9x and 27x distractors catch students who assume squared or cubed scaling.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-21",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3b",
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Two named adaptations of different types over 2 marks; the compare item scored 63%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Three classifications in one item, all of which must be right. Judge B's 1-mark written identify item (80%) is a different format and does not reflect the combined demand. Closest analogue is a classification MCQ at 74%, reduced for the combined errors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-aus-23",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Three-mark explanation linking energy saving, food reach and predator avoidance; the predict-and-justify item scored about 45%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a",
+    "biology-2021-e1-q3a"
+   ],
+   "basis": "Inference about embryo warmth and timing of birth over 2 marks; requires reasoning beyond recall and the explain item scored 45%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-25",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bi",
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "1-mark definition of ectotherm; the definition item on cell signalling scored only 40%, but this is a more familiar term.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-26",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q8b",
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Three described adaptations each needing a type label; the multi-part describe item scored about 58%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b",
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Four features, each explained, for four marks. Analogues sit either side: a 4-mark explain at 45% (q3b) and a 5-mark describe at 58% (q4a). Set at the midpoint.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-aus-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a",
+    "biology-2023-e1-q7b"
+   ],
+   "basis": "Two-mark explanation of a cocoon's water-loss mechanism. Analogues are a 2-mark explain at 35% (q1a, needed a described situation) and a 2-mark explain at 50% (2023-e1-q7b). Specific to this frog, so set at their midpoint.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-aus-29",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Classify hairs and leaf shape as structural. Same skill type as q31 (78%). The reflection and humid-air layer add a small extra step, so set below that.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-aus-30",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15",
+    "biology-2021-mc-q17"
+   ],
+   "basis": "Ear function for heat loss is the most plausible option; the owl-predator distractor is attractive.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-aus-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3a",
+    "biology-2023-e1-q4b"
+   ],
+   "basis": "Two-mark explanation of torpor (lower metabolic rate, energy from stored fat); the explain item scored 45%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-au-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q24"
+   ],
+   "basis": "Fire-triggered seed release as an advantage. Closest analogue is an advantage-reasoning MCQ at 72% (q24). The correct option is clear and the Australian context is familiar, so set slightly above that.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-inter-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q33"
+   ],
+   "basis": "Definition discrimination. Same skill type as q33 (89%). The keystone-as-abundance misconception is a known trap, so set below that. Judge A's low confidence is not needed because a same-skill-type analogue exists.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-inter-2",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q20",
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Classify a two-way benefit relationship; commensalism is a common confusion because the anemone benefit is less obvious.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7"
+   ],
+   "basis": "Trophic cascade as a multi-step chain of predicted effects. Closest analogue is a prediction MCQ at 47% (q7). Judge B's q23 is a term-meaning item, a weaker match for the chain demand. Set slightly above q7 for the term recall.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-inter-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q20",
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Mistletoe extracting water from the host is a textbook parasitism example; the other options are clearly wrong.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7",
+    "biology-2022-mc-q37"
+   ],
+   "basis": "Infer an indirect predator-prey interaction from the pattern; the competition distractor is plausible.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c",
+    "biology-2020-e1-q8b"
+   ],
+   "basis": "Compare two concepts over 3 marks with two Australian examples. Closest analogues are a 3-mark compare at 63% (q4c) and a 2-mark explain at 60% (2020-e1-q8b). The example requirement pulls it down.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-inter-7",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a",
+    "biology-2023-e1-q9bii"
+   ],
+   "basis": "Apply the keystone definition to flying foxes over 3 marks; the explain item on speciation scored 50%.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Predict a population change through a food-web link and justify it in 2 marks. Prediction analogue is 47% (q7). Justification analogue is 45% (q3b). The simple food-loss chain is familiar, so set above both.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-inter-9",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q20",
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Commensalism with one partner unaffected; students often pick parasitism because the barnacles attach to the whale.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "batch": "difficulty/batches/physics/r2-010.json",
+ "disputes": [
+  {
+   "id": "physics-7-1-2",
+   "a": {
+    "id": "physics-7-1-2",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q16"
+    ],
+    "basis": "Threshold frequency from work function, one rearrangement, with powers-of-ten options."
+   },
+   "b": {
+    "id": "physics-7-1-2",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q16"
+    ],
+    "basis": "Threshold frequency from work function needs unit conversion and division; multiplicative distractors are easy to avoid."
+   }
+  },
+  {
+   "id": "physics-7-1-20",
+   "a": {
+    "id": "physics-7-1-20",
+    "p": 48,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q16"
+    ],
+    "basis": "Explanation of absence of time delay with a 1-mark allocation; wording demand."
+   },
+   "b": {
+    "id": "physics-7-1-20",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "physics-2022-e1-Q14f"
+    ],
+    "basis": "Same photoelectric evidence-for-particle-model skill; absence of time delay needs a short explanation."
+   }
+  },
+  {
+   "id": "physics-7-1-c1",
+   "a": {
+    "id": "physics-7-1-c1",
+    "p": 42,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q15c"
+    ],
+    "basis": "Two linked outputs (Ek and stopping voltage) for a single mark; multi-step."
+   },
+   "b": {
+    "id": "physics-7-1-c1",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q15c",
+     "physics-2023-e1-Q15d"
+    ],
+    "basis": "Two-part photoelectric calculation (Ek and stopping voltage) with an identical numerical step; moderate demand."
+   }
+  },
+  {
+   "id": "physics-7-2-5",
+   "a": {
+    "id": "physics-7-2-5",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q14c"
+    ],
+    "basis": "Equal-KE comparison needs p = sqrt(2mE) reasoning and the mass ratio."
+   },
+   "b": {
+    "id": "physics-7-2-5",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q14c"
+    ],
+    "basis": "Equal kinetic energy requires the square-root mass ratio (about 43), a reasoning step students often miss."
+   }
+  },
+  {
+   "id": "physics-7-2-7",
+   "a": {
+    "id": "physics-7-2-7",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q17b"
+    ],
+    "basis": "Wavelength scales inversely with square root of voltage; one extra step beyond speed."
+   },
+   "b": {
+    "id": "physics-7-2-7",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q17"
+    ],
+    "basis": "Voltage quadrupled gives wavelength halved; the square-root relation is the trap (quarters distractor)."
+   }
+  }
+ ]
+}

@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "psych34a1-gba-7",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Three-mark recall of microbiota-brain links, where examiners report vague mechanisms."
+  },
+  {
+   "id": "psych34a1-gba-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-9"
+   ],
+   "basis": "Four-mark interpretation of a probiotic study; gut-brain extended response averaged about 53%."
+  },
+  {
+   "id": "vce-psych34-gb-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-9"
+   ],
+   "basis": "Single MCQ on bidirectional gut-brain signalling; the stem is short but the concept is abstract."
+  },
+  {
+   "id": "psych34a1-cop-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Definitional recall of approach coping, with no strong distractor."
+  },
+  {
+   "id": "psych34a1-cop-2",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Example identification of avoidance coping; a sibling item on avoidance being adaptive scored only 45%."
+  },
+  {
+   "id": "psych34a1-cop-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-5c"
+   ],
+   "basis": "Defining coping flexibility is less familiar than the basic strategy types and written evidence is weak."
+  },
+  {
+   "id": "psych34a1-cop-4",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Context-specific effectiveness is an abstract concept, and the matching MCQ scored 55%."
+  },
+  {
+   "id": "psych34a1-cop-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Scenario needing recognition that a shift from distraction to planning is flexibility, with plausible distractors."
+  },
+  {
+   "id": "psych34a1-cop-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Two definitions plus two examples in three marks; students usually get the distinction but lose examples."
+  },
+  {
+   "id": "psych34a1-cop-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Explaining context-specific effectiveness with an example matches a 3-mark evaluation that averaged 50%."
+  },
+  {
+   "id": "psych34a1-cop-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-5c"
+   ],
+   "basis": "Describing coping flexibility and its wellbeing benefit; the matched 3-mark item averaged about 27%."
+  },
+  {
+   "id": "vce-psych34-cf-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5c"
+   ],
+   "basis": "Choosing the best coping flexibility example in an MCQ; the written form of this skill is weak."
+  },
+  {
+   "id": "psych34a1-cc-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q16"
+   ],
+   "basis": "Recall of the historical figure behind classical conditioning, a near-universal key fact."
+  },
+  {
+   "id": "psych34a1-cc-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2ci"
+   ],
+   "basis": "Recall of UCR definition; students sometimes confuse it with the CR."
+  },
+  {
+   "id": "psych34a1-cc-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-3"
+   ],
+   "basis": "Single-step taste-aversion scenario applied to conditioning, similar to a 4-mark item averaging about 58%."
+  },
+  {
+   "id": "psych34a1-cc-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2cii"
+   ],
+   "basis": "Definition of extinction; the related spontaneous recovery item averaged 50%."
+  },
+  {
+   "id": "psych34a1-cc-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1a"
+   ],
+   "basis": "Stimulus generalisation scenario; the Little Albert fear item averaged about 53%."
+  },
+  {
+   "id": "psych34a1-cc-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2ci"
+   ],
+   "basis": "Five terms to identify from one scenario, where UCS/UCR and CS/CR are commonly swapped."
+  },
+  {
+   "id": "psych34a1-cc-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-e2-2ci"
+   ],
+   "basis": "Three-mark description of acquisition with timing, matching a three-phase classical conditioning item at about 60%."
+  },
+  {
+   "id": "psych34a1-cc-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-e2-2cii"
+   ],
+   "basis": "Naming and explaining spontaneous recovery after extinction, where the matched item averaged 50%."
+  },
+  {
+   "id": "vce-psych34-cc-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1c"
+   ],
+   "basis": "Identifying the UCS in a food-poisoning scenario, where the sushi and bacteria roles are easily confused."
+  },
+  {
+   "id": "psych34a1-oc-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q16"
+   ],
+   "basis": "Definition of operant conditioning, a basic key-knowledge recall."
+  },
+  {
+   "id": "psych34a1-oc-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13"
+   ],
+   "basis": "Recall of the three phases of the model; the distractors are not strong."
+  },
+  {
+   "id": "psych34a1-oc-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5b"
+   ],
+   "basis": "Negative reinforcement scenario where students often choose punishment; the written naming item averaged 50%."
+  },
+  {
+   "id": "psych34a1-oc-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5c"
+   ],
+   "basis": "Taking away pocket money as a punishment type, where positive and negative punishment are confused."
+  },
+  {
+   "id": "psych34a1-oc-5",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-mc-q13"
+   ],
+   "basis": "Identifying the antecedent rather than the consequence, a distinction the matched MCQ found hard at 47%."
+  },
+  {
+   "id": "psych34a1-oc-6",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-e2-5a"
+   ],
+   "basis": "Four-mark analysis of a sticker scenario in the three-phase model, where the matched parent scenario averaged 53%."
+  },
+  {
+   "id": "psych34a1-oc-7",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2021-e2-5b"
+   ],
+   "basis": "Distinguishing and exemplifying positive and negative reinforcement, a common student weakness."
+  },
+  {
+   "id": "psych34a1-oc-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q15"
+   ],
+   "basis": "Two reasons why a delayed detention fails; the matched MCQ on delayed consequences scored 55%."
+  },
+  {
+   "id": "vce-psych34-oc-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5b"
+   ],
+   "basis": "Seatbelt beep scenario requires recognising negative reinforcement rather than punishment."
+  },
+  {
+   "id": "psych34a1-obs-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q16"
+   ],
+   "basis": "Recall of the researcher behind observational learning, a basic key fact."
+  },
+  {
+   "id": "psych34a1-obs-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q14"
+   ],
+   "basis": "Ordering four to five stages from memory, with plausible reversed-order distractors."
+  },
+  {
+   "id": "psych34a1-obs-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Definition of the model, a direct recall item with limited distractor strength."
+  },
+  {
+   "id": "psych34a1-obs-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Vicarious reinforcement scenario, a model-then-imitation case that most students can identify."
+  },
+  {
+   "id": "psych34a1-obs-5",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-mc-q14"
+   ],
+   "basis": "Identifying the retention stage in a scenario, where the matched item scored only 31%."
+  },
+  {
+   "id": "psych34a1-obs-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-4b"
+   ],
+   "basis": "Five-stage outline is demanding recall, and the matched observational learning item averaged about 60%."
+  },
+  {
+   "id": "psych34a1-obs-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-4b"
+   ],
+   "basis": "Describing the Bobo doll study with its link to observational learning, where students give partial answers."
+  },
+  {
+   "id": "psych34a1-obs-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1d"
+   ],
+   "basis": "Four-mark scenario requiring stage identification and justification; the matched retention item averaged 40%."
+  },
+  {
+   "id": "vce-psych34-ol-c1",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-mc-q14"
+   ],
+   "basis": "Stage confusion between retention and reproduction, matching an MCQ that scored 31%."
+  },
+  {
+   "id": "psych34a2-atsi-1",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-mc-q11"
+   ],
+   "basis": "Role of Country in learning is a matched key-knowledge MCQ that scored 77%, with distractors that are plausible."
+  },
+  {
+   "id": "psych34a2-atsi-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-5"
+   ],
+   "basis": "Scenario requiring recognition of a songline-style mnemonic; the matched written item averaged about 44%."
+  },
+  {
+   "id": "psych34a2-atsi-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q11"
+   ],
+   "basis": "Common feature of First Nations learning approaches, with a matched key-knowledge MCQ at 77%."
+  },
+  {
+   "id": "psych34a2-atsi-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-5"
+   ],
+   "basis": "Why story, art, dance and song preserve knowledge, a conceptual MCQ linked to songline mnemonics."
+  },
+  {
+   "id": "psych34a2-atsi-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8a"
+   ],
+   "basis": "Relevance of kinship to learning; the matched written kinship item averaged only 25%."
+  },
+  {
+   "id": "psych34a2-atsi-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8b"
+   ],
+   "basis": "Two-mark description of Country supporting memory, a written item where the matched version averaged 43%."
+  },
+  {
+   "id": "psych34a2-atsi-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Suggesting two culturally consistent classroom strategies is applied and open, and the matched item averaged 45%."
+  },
+  {
+   "id": "psych34a2-atsi-8",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-5"
+   ],
+   "basis": "Explaining songlines' memory mechanism in three marks, matched by a five-mark songline item at 44%."
+  },
+  {
+   "id": "vce-psych34-at-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q11"
+   ],
+   "basis": "Role of Country in learning MCQ, a matched key-knowledge item at 77%."
+  },
+  {
+   "id": "psych34a2-asm-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-4a"
+   ],
+   "basis": "Ordering sensory, short-term and long-term stores; the matched written item averaged 60%."
+  },
+  {
+   "id": "psych34a2-asm-2",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-mc-q18"
+   ],
+   "basis": "Capacity and duration of short-term memory, where the matched MCQ on capacity versus rehearsal scored 40%."
+  },
+  {
+   "id": "psych34a2-asm-3",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Inattention preventing transfer from sensory memory, matching a sensory memory MCQ at 59%."
+  },
+  {
+   "id": "psych34a2-asm-4",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-mc-q17"
+   ],
+   "basis": "Primacy explained by rehearsal transfer to long-term memory, a serial position MCQ that scored 34%."
+  },
+  {
+   "id": "psych34a2-asm-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q18"
+   ],
+   "basis": "Recognising a limitation of the multi-store model, a conceptual item with plausible distractors."
+  },
+  {
+   "id": "psych34a2-asm-6",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-1b"
+   ],
+   "basis": "Distinguishing iconic and echoic memory with durations in three marks, matching a 2-mark memory-store item at 40%."
+  },
+  {
+   "id": "psych34a2-asm-7",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-1b"
+   ],
+   "basis": "Multi-step explanation of rehearsal and retention for a phone number, matching a memory-store item at 40%."
+  },
+  {
+   "id": "psych34a2-asm-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q17"
+   ],
+   "basis": "Using serial position to argue for two stores is demanding reasoning; the matched item scored 34%."
+  },
+  {
+   "id": "vce-psych34-as-c1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Echoic memory replay scenario; the sensory memory MCQ averaged 59%."
+  },
+  {
+   "id": "psych34a2-eim-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Identifying an implicit memory example; the matched item on implicit memory and habit scored 64%."
+  },
+  {
+   "id": "psych34a2-eim-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q7"
+   ],
+   "basis": "Definition of semantic memory, a basic recall item; the related semantic-episodic item scored 39%."
+  },
+  {
+   "id": "psych34a2-eim-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Word-fragment priming shows implicit memory without explicit recall, which is subtle for many students."
+  }
+ ]
+}

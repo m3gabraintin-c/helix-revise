@@ -1,0 +1,478 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-tkp-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1"
+   ],
+   "basis": "Simple Celsius-to-kelvin addition with an obvious distractor; recall-type MCQ."
+  },
+  {
+   "id": "physics12a1-tkp-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Single-concept definition MCQ, though students confuse temperature with internal energy."
+  },
+  {
+   "id": "physics12a1-tkp-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "Single conceptual step linking temperature rise to collision force; the distractors are weak."
+  },
+  {
+   "id": "physics12a1-tkp-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "Common mass-versus-temperature misconception; the distractor about faster particles is tempting."
+  },
+  {
+   "id": "physics12a1-tkp-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Two-quantity proportional scaling after a kelvin conversion; many students double the speed factor wrongly."
+  },
+  {
+   "id": "physics12a1-tkp-6",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three short conversions and a difference, with a negative Celsius result that students can find confusing."
+  },
+  {
+   "id": "physics12a1-tkp-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Three-mark distinction needing both definitions and an example; students often blur the two."
+  },
+  {
+   "id": "physics12a1-tkp-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Three-mark kinetic-model explanation with three linked steps; partial answers are common."
+  },
+  {
+   "id": "physics12a1-tkp-9",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of 0 °C as 273 K with an obvious answer among four options."
+  },
+  {
+   "id": "physics12a1-tkp-10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of absolute zero in Celsius, with the distractors clearly separated."
+  },
+  {
+   "id": "physics12a1-tkp-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A temperature change in kelvin equals the same change in Celsius; the distractors invite conversion errors."
+  },
+  {
+   "id": "physics12a1-tkp-12",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Recall-level explanation of Brownian motion in the particle model."
+  },
+  {
+   "id": "physics12a1-tkp-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Requires realising equal temperature means equal average KE, then applying speed reasoning from mass."
+  },
+  {
+   "id": "physics12a1-tkp-14",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of absolute zero as minimum random KE, with one clearly wrong distractor."
+  },
+  {
+   "id": "physics12a1-tkp-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Students who use Celsius values get twelvefold; the correct kelvin doubling is less intuitive."
+  },
+  {
+   "id": "physics12a1-tkp-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Thermal equilibrium meaning same average KE per particle, with a plausible mass-based distractor."
+  },
+  {
+   "id": "physics12a1-tkp-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direction of net energy flow from temperature difference, with a mass-based distractor."
+  },
+  {
+   "id": "physics12a1-tkp-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Explaining pressure rise in a compressed gas; the distractor about greater force per collision is also tempting."
+  },
+  {
+   "id": "physics12a1-tkp-19",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of an ideal gas assumption, with the correct option distinct but wording is dense."
+  },
+  {
+   "id": "physics12a1-tkp-20",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of particle motion in a solid as temperature rises."
+  },
+  {
+   "id": "physics12a1-tkp-21",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the two Celsius fixed points, with distractors that mix scale endpoints."
+  },
+  {
+   "id": "physics12a1-tkp-22",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual explanation of uniform pressure; the random-motion option is recognisable."
+  },
+  {
+   "id": "physics12a1-tkp-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q16"
+   ],
+   "basis": "Multi-step: convert to kelvin, double the KE, convert back; the Celsius-doubling distractor is common."
+  },
+  {
+   "id": "physics12a1-tkp-24",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Speed scales with the square root of kelvin temperature, a multi-step ratio that students often miss."
+  },
+  {
+   "id": "physics12a1-tkp-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Melting at constant temperature goes into potential energy; the distractors are plausible."
+  },
+  {
+   "id": "physics12a1-tkp-26",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two routine conversions in both directions, two marks."
+  },
+  {
+   "id": "physics12a1-tkp-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Three-mark explanation of Brownian motion needing unbalanced collisions and a net force."
+  },
+  {
+   "id": "physics12a1-tkp-28",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Three marks combining equal KE with a square-root speed ratio; students often invert the ratio."
+  },
+  {
+   "id": "physics12a1-tkp-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Three-mark explanation of thermal equilibrium with three linked points."
+  },
+  {
+   "id": "physics12a1-tkp-30",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q2"
+   ],
+   "basis": "Three-mark comparison of particle arrangements, mostly recall."
+  },
+  {
+   "id": "physics12a1-tkp-31",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Kelvin conversions plus a temperature difference; students often write -273 K as the change."
+  },
+  {
+   "id": "physics12a1-tkp-32",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4c"
+   ],
+   "basis": "Explaining evaporative cooling needs three linked steps; students often omit the escape of above-average particles."
+  },
+  {
+   "id": "physics12a1-tkp-33",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Evaluating a claim with a ratio of kelvin temperatures; the calculation is short but the reasoning is easy to skip."
+  },
+  {
+   "id": "vce-physics12-tk-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Same doubling-versus-twelvefold trap as the kelvin scaling items."
+  },
+  {
+   "id": "physics12a1-shc-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Two-step energy calculation Q = mcΔT with a unit-free but multi-term arithmetic."
+  },
+  {
+   "id": "physics12a1-shc-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Qualitative use of c to compare temperature rises for equal energy and mass."
+  },
+  {
+   "id": "physics12a1-shc-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the meaning of specific heat capacity, with a clear correct option."
+  },
+  {
+   "id": "physics12a1-shc-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Power-to-energy then energy-to-temperature in two steps; a common error is omitting the mass factor."
+  },
+  {
+   "id": "physics12a1-shc-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Qualitative application of high specific heat to coastal climate."
+  },
+  {
+   "id": "physics12a1-shc-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Four-mark energy-balance calculation with unequal masses and algebra to solve for final temperature."
+  },
+  {
+   "id": "physics12a1-shc-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q5c"
+   ],
+   "basis": "Four-mark multi-step calculation: energy, time, then time with 85 % efficiency."
+  },
+  {
+   "id": "physics12a1-shc-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q10dii"
+   ],
+   "basis": "Three-mark experimental analysis requiring a calculation plus reasons for heat loss and an improvement."
+  },
+  {
+   "id": "physics12a1-shc-9",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the SI unit of specific heat capacity; the distractors are close but distinguishable."
+  },
+  {
+   "id": "physics12a1-shc-10",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step Q = mcΔT with a correct substitution of a ΔT of 50 K."
+  },
+  {
+   "id": "physics12a1-shc-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rearrangement of Q = mcΔT to find ΔT with one multiplication and division."
+  },
+  {
+   "id": "physics12a1-shc-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14e"
+   ],
+   "basis": "Identifying a graph gradient as mc; the link to the equation is an abstraction step."
+  },
+  {
+   "id": "physics12a1-shc-13",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mixing with a mass-weighted energy balance; the 40 °C option is the intuitive midpoint trap."
+  },
+  {
+   "id": "physics12a1-shc-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Qualitative comparison of energy needs from specific heat capacity, with a plausible conductivity distractor."
+  },
+  {
+   "id": "physics12a1-shc-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Energy released Q = mcΔT with a sign-free magnitude and close numerical distractors."
+  },
+  {
+   "id": "physics12a1-shc-16",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall-style application of water's high specific heat in engine cooling."
+  },
+  {
+   "id": "physics12a1-shc-17",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inferring lower specific heat from faster heating for equal masses and heaters."
+  },
+  {
+   "id": "physics12a1-shc-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rearranging c = Q/(mΔT) with a single calculation; the distractors come from arithmetic slips."
+  },
+  {
+   "id": "physics12a1-shc-19",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Experimental technique: stirring for uniform temperature, a conceptual reason."
+  },
+  {
+   "id": "physics12a1-shc-20",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Qualitative prediction of a mixed final temperature; students often pick the midpoint 60 °C."
+  },
+  {
+   "id": "physics12a1-shc-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Qualitative explanation of sand heating faster via lower specific heat; the correct option is the longest."
+  },
+  {
+   "id": "physics12a1-shc-22",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ratio of temperature rises for equal energy and different masses; inverting the ratio is common."
+  },
+  {
+   "id": "physics12a1-shc-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Efficiency, power and time combined in one calculation; several steps with many numeric options."
+  },
+  {
+   "id": "physics12a1-shc-24",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising a Celsius change equals the same kelvin change."
+  },
+  {
+   "id": "physics12a1-shc-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit conversion from g to kg with a multi-factor calculation; the 10^6 distractor is a common unit slip."
+  },
+  {
+   "id": "physics12a1-shc-26",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark recall of a definition and its SI unit."
+  }
+ ]
+}

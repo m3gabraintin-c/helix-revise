@@ -1,0 +1,781 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "g01-fea-8",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "written",
+   "prompt": "Explain why the rate of reaction levels off when the enzyme concentration is increased but the substrate concentration is low. (2 marks)",
+   "model_answer": "Substrate becomes the limiting factor; there are not enough substrate molecules to occupy all the active sites.",
+   "marks": 2
+  },
+  {
+   "id": "esb-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "mcq",
+   "prompt": "Which enzyme breaks down starch?",
+   "options": [
+    "Protease",
+    "Lipase",
+    "Amylase",
+    "Catalase"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "esb-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "mcq",
+   "prompt": "What are proteins broken down into?",
+   "options": [
+    "Fatty acids",
+    "Amino acids",
+    "Glucose",
+    "Glycerol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "esb-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "mcq",
+   "prompt": "Lipids are broken down by lipase into:",
+   "options": [
+    "Fatty acids and glycerol",
+    "Amino acids",
+    "Simple sugars",
+    "Starch"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "esb-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "written",
+   "prompt": "Give one example of an enzyme involved in synthesis and say what it makes.",
+   "model_answer": "Glycogen synthase joins glucose molecules to make glycogen (or DNA polymerase builds DNA, or enzymes building proteins from amino acids).",
+   "marks": 1
+  },
+  {
+   "id": "g02-esb-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "mcq",
+   "prompt": "Which enzyme is found in saliva and begins the digestion of starch in the mouth?",
+   "options": [
+    "Amylase",
+    "Lipase",
+    "Maltase",
+    "Protease"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g02-esb-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "mcq",
+   "prompt": "Where in the body is bile produced, and what is its role in lipid digestion?",
+   "options": [
+    "Made in the pancreas; it neutralises stomach acid",
+    "Made in the stomach; it breaks lipids into fatty acids",
+    "Made in the gall bladder; it is an enzyme that digests lipids",
+    "Made in the liver; it emulsifies fats to give a larger surface area for lipase"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g02-esb-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "mcq",
+   "prompt": "Which row correctly matches an enzyme with its product(s)?",
+   "options": [
+    "Amylase: glycerol",
+    "Lipase: amino acids",
+    "Protease: fatty acids and glycerol",
+    "Carbohydrase: simple sugars"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g02-esb-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "mcq",
+   "prompt": "Why are large food molecules such as starch broken down during digestion?",
+   "options": [
+    "They are too large to be absorbed into the blood",
+    "They are toxic to cells",
+    "They cannot be stored",
+    "They have too little energy"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g02-esb-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "mcq",
+   "prompt": "Which of these is an example of an enzyme being used in synthesis?",
+   "options": [
+    "Lipase digesting fat in the small intestine",
+    "Enzymes joining glucose molecules to make starch in a plant",
+    "Amylase producing maltose in the mouth",
+    "Protease breaking down a protein in the stomach"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g02-esb-6",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "written",
+   "prompt": "Explain why the stomach and the small intestine need different conditions for their digestive enzymes to work. (3 marks)",
+   "model_answer": "Stomach protease (pepsin) works best in acidic conditions (about pH 2) provided by hydrochloric acid; enzymes in the small intestine work best in alkaline conditions (about pH 8); bile (made in the liver) neutralises stomach acid and provides the alkaline conditions; each enzyme has an optimum pH and is denatured if the pH is wrong.",
+   "marks": 3
+  },
+  {
+   "id": "g02-esb-7",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "written",
+   "prompt": "Describe the roles of the pancreas and the small intestine in the digestion of proteins. (3 marks)",
+   "model_answer": "Pancreas makes protease (and other digestive enzymes) and releases it into the small intestine; protease breaks proteins into amino acids; small intestine also makes protease and is where digestion is completed and the amino acids are absorbed into the blood.",
+   "marks": 3
+  },
+  {
+   "id": "g02-esb-8",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes in synthesis and breakdown",
+   "type": "written",
+   "prompt": "Explain why bile increases the rate of lipid digestion even though it is not an enzyme. (3 marks)",
+   "model_answer": "Bile emulsifies lipids, breaking large droplets into smaller ones; this increases the surface area for lipase to work on; so lipids are broken down faster into fatty acids and glycerol; bile is also alkaline, giving the optimum pH for the lipase.",
+   "marks": 3
+  },
+  {
+   "id": "tbm-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "mcq",
+   "prompt": "Which reagent turns blue-black in the presence of starch?",
+   "options": [
+    "Biuret",
+    "Benedict's",
+    "Iodine solution",
+    "Ethanol"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "tbm-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "mcq",
+   "prompt": "A positive Biuret test for protein gives which colour?",
+   "options": [
+    "Brick red",
+    "Purple/lilac",
+    "Blue-black",
+    "Cloudy white"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "tbm-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "written",
+   "prompt": "Describe how to test a food sample for reducing sugars.",
+   "model_answer": "Add Benedict's reagent and heat in a water bath (about 80 °C) for a few minutes. A colour change from blue to green, yellow or brick red shows reducing sugar is present.",
+   "marks": 1
+  },
+  {
+   "id": "g02-tbm-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "mcq",
+   "prompt": "A food sample is tested with Benedict's reagent and heated. It stays blue. What can be concluded?",
+   "options": [
+    "Reducing sugar is present in high concentration",
+    "Starch is present",
+    "No reducing sugar is present",
+    "Protein is absent"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g02-tbm-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "mcq",
+   "prompt": "Which reagent is used to test for lipids, and what is a positive result?",
+   "options": [
+    "Iodine; blue-black colour",
+    "Biuret; purple colour",
+    "Benedict's; brick-red precipitate",
+    "Ethanol; a cloudy white emulsion forms"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g02-tbm-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "mcq",
+   "prompt": "Why must the Benedict's test mixture be heated in a water bath rather than held over a Bunsen flame?",
+   "options": [
+    "A Bunsen flame would change the colour of the reagent",
+    "Water is needed in the reaction",
+    "The reagent only works when boiling violently",
+    "A water bath gives a controlled, safe temperature and avoids spitting"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g02-tbm-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "mcq",
+   "prompt": "A student adds iodine solution to a food sample and then Biuret reagent to a second portion. The first stays orange-brown and the second turns purple. What does the food contain?",
+   "options": [
+    "Lipid and protein",
+    "Starch only",
+    "Protein but no starch",
+    "Both starch and protein"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g02-tbm-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "mcq",
+   "prompt": "Which colour sequence shows increasing concentration of reducing sugar in the Benedict's test?",
+   "options": [
+    "Brick red, orange, yellow, green, blue",
+    "Blue, green, yellow, orange, brick red",
+    "Green, blue, yellow, red, orange",
+    "Blue, yellow, green, red, orange"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g02-tbm-6",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "written",
+   "prompt": "Describe how you would test a sample of food to find out whether it contains protein. (3 marks)",
+   "model_answer": "Crush the food and mix it with water (shake/filter); add a few drops of Biuret reagent (or sodium hydroxide then copper sulfate) and mix; protein present if the colour changes from blue to purple/lilac; stays blue if no protein.",
+   "marks": 3
+  },
+  {
+   "id": "g02-tbm-7",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "written",
+   "prompt": "A student tests a sample for starch by adding iodine solution to it. Describe the positive result and explain how the student could make the test more reliable. (3 marks)",
+   "model_answer": "Positive result is orange-brown to blue-black; repeat the test and compare results; use a control (e.g. water or a known starch sample) for comparison; use the same volume of iodine each time.",
+   "marks": 3
+  },
+  {
+   "id": "g02-tbm-8",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Testing for biological molecules",
+   "type": "written",
+   "prompt": "Describe how you would test for lipids in a solid food sample, and state the result that shows lipid is present. (3 marks)",
+   "model_answer": "Grind the food and shake it with ethanol; filter or decant the liquid into a test tube of water; a cloudy white emulsion forms if lipid is present; the liquid stays clear if no lipid.",
+   "marks": 3
+  },
+  {
+   "id": "cal-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Calorimetry",
+   "type": "mcq",
+   "prompt": "A burning food sample raises the temperature of 20 g of water by 10 °C. Using 4.2 J/g/°C, how much energy was transferred?",
+   "options": [
+    "84 J",
+    "840 J",
+    "420 J",
+    "8400 J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cal-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Calorimetry",
+   "type": "written",
+   "prompt": "Suggest one reason why calorimetry with a boiling tube underestimates the energy in food.",
+   "model_answer": "Heat is lost to the surroundings (air, the tube, the needle) rather than to the water; or the food does not burn completely.",
+   "marks": 1
+  },
+  {
+   "id": "g02-cal-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Calorimetry",
+   "type": "mcq",
+   "prompt": "A nut heats 25 g of water from 20 °C to 48 °C. Using 4.2 J/g/°C, how much energy was transferred to the water?",
+   "options": [
+    "2100 J",
+    "2940 J",
+    "1200 J",
+    "525 J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g02-cal-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Calorimetry",
+   "type": "mcq",
+   "prompt": "In calorimetry, which quantity is measured to calculate the energy released by a burning food sample?",
+   "options": [
+    "The change in mass of the water",
+    "The change in temperature of the water",
+    "The colour of the flame",
+    "The time taken to burn"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g02-cal-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Calorimetry",
+   "type": "mcq",
+   "prompt": "A 2.0 g sample of food transfers 8400 J to water. What is the energy content per gram?",
+   "options": [
+    "420 J/g",
+    "4200 J/g",
+    "8400 J/g",
+    "16800 J/g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g02-cal-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Calorimetry",
+   "type": "mcq",
+   "prompt": "Which change would make a calorimetry experiment more accurate?",
+   "options": [
+    "Starting with hot water",
+    "Using a bigger piece of food each time",
+    "Using a larger volume of water",
+    "Placing a draught shield around the apparatus and the boiling tube"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g02-cal-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Calorimetry",
+   "type": "mcq",
+   "prompt": "Why is the same mass of water used when comparing different foods in a calorimetry experiment?",
+   "options": [
+    "It stops the water boiling",
+    "It is a control variable so the temperature rise can be fairly compared",
+    "It makes the food burn faster",
+    "It increases the energy in the food"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g02-cal-6",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Calorimetry",
+   "type": "written",
+   "prompt": "A 1.5 g piece of food heats 30 g of water by 25 °C. Calculate the energy released per gram of food. Use 4.2 J/g/°C. Show your working. (3 marks)",
+   "model_answer": "Energy = 30 × 4.2 × 25; = 3150 J; per gram = 3150 ÷ 1.5 = 2100 J/g.",
+   "marks": 3
+  },
+  {
+   "id": "g02-cal-7",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Calorimetry",
+   "type": "written",
+   "prompt": "Explain why the value for energy in a food sample found using a simple calorimeter is lower than the value on the food label. (2 marks)",
+   "model_answer": "Heat is lost to the surroundings/air/apparatus so not all energy transfers to the water; the food may not burn completely, so not all its energy is released.",
+   "marks": 2
+  },
+  {
+   "id": "g02-cal-8",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Calorimetry",
+   "type": "written",
+   "prompt": "Describe how you would investigate which of two foods releases more energy when burned. (4 marks)",
+   "model_answer": "Measure a fixed volume/mass of water in a boiling tube and record starting temperature; weigh a sample of each food (same mass); set the food alight and hold under the tube until it stops burning; record the highest temperature and calculate the temperature rise (then energy = mass of water × 4.2 × rise); repeat with the other food using the same water volume; compare energy per gram.",
+   "marks": 4
+  },
+  {
+   "id": "dif-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "mcq",
+   "prompt": "What is diffusion?",
+   "options": [
+    "Net movement of particles from low to high concentration using energy",
+    "Net movement of particles from high to low concentration",
+    "Movement of water across a membrane only",
+    "Movement of particles against a gradient"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "dif-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "mcq",
+   "prompt": "Which change would increase the rate of diffusion?",
+   "options": [
+    "Lower temperature",
+    "Smaller surface area",
+    "Steeper concentration gradient",
+    "Thicker membrane"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "dif-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "mcq",
+   "prompt": "A cube has sides of 2 cm. What is its surface area to volume ratio?",
+   "options": [
+    "1:1",
+    "3:1",
+    "6:1",
+    "2:1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g02-dif-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "mcq",
+   "prompt": "Which substance moves by diffusion from the air into the blood in the lungs?",
+   "options": [
+    "Oxygen",
+    "Glucose",
+    "Carbon dioxide",
+    "Urea"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g02-dif-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "mcq",
+   "prompt": "How are alveoli adapted for efficient gas exchange?",
+   "options": [
+    "A dry lining and few capillaries",
+    "Thick walls and a small surface area",
+    "Thin walls, a large surface area and a good blood supply",
+    "Thick walls and no blood supply"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g02-dif-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "mcq",
+   "prompt": "A cube has sides of 4 cm. What is its surface area to volume ratio?",
+   "options": [
+    "1.5 : 1",
+    "6 : 1",
+    "4 : 1",
+    "3 : 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g02-dif-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "mcq",
+   "prompt": "Why do large multicellular organisms need specialised exchange surfaces and transport systems?",
+   "options": [
+    "They have a lower rate of respiration",
+    "They have thinner cell membranes",
+    "Diffusion does not occur in large organisms",
+    "Their surface area to volume ratio is small, so diffusion alone is too slow"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g02-dif-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "mcq",
+   "prompt": "A drop of purple dye is placed in a beaker of water. Which description of its movement is correct?",
+   "options": [
+    "The dye moves only downwards due to gravity",
+    "The dye moves only if the water is heated",
+    "The dye moves from low to high concentration using energy",
+    "The dye particles move from where they are more concentrated to where they are less concentrated"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g02-dif-6",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "written",
+   "prompt": "Explain how the structure of the small intestine villi makes diffusion of digested food into the blood efficient. (3 marks)",
+   "model_answer": "Villi give a large surface area; thin walls (one cell thick) give a short diffusion distance; a rich blood supply (capillaries) removes absorbed molecules, maintaining a steep concentration gradient.",
+   "marks": 3
+  },
+  {
+   "id": "g02-dif-7",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "written",
+   "prompt": "Explain why a single-celled organism does not need a transport system, but a large animal does. (3 marks)",
+   "model_answer": "A single-celled organism has a large surface area to volume ratio; diffusion distances are short so substances reach all parts quickly by diffusion; a large animal has a small surface area to volume ratio and long diffusion distances, so diffusion alone is too slow and a transport system is needed.",
+   "marks": 3
+  },
+  {
+   "id": "g02-dif-8",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Diffusion",
+   "type": "written",
+   "prompt": "Cube A has sides of 1 cm and cube B has sides of 3 cm. Calculate the surface area to volume ratio of each cube and state which would allow faster diffusion into its centre. (4 marks)",
+   "model_answer": "A: surface area 6 cm², volume 1 cm³, ratio 6:1; B: surface area 54 cm², volume 27 cm³, ratio 2:1; cube A has the larger ratio; so diffusion into the centre is faster for A (shorter distance relative to volume).",
+   "marks": 4
+  },
+  {
+   "id": "osm-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "mcq",
+   "prompt": "Osmosis is the movement of water across a partially permeable membrane from:",
+   "options": [
+    "a concentrated solution to a dilute solution",
+    "a dilute solution to a concentrated solution",
+    "any solution using energy",
+    "a cell to its cell wall"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "osm-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "mcq",
+   "prompt": "A potato cylinder goes from 2.0 g to 2.5 g after soaking. What is the percentage change in mass?",
+   "options": [
+    "+20%",
+    "+25%",
+    "+50%",
+    "−25%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "osm-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "written",
+   "prompt": "Explain what happens to a plant cell placed in pure water.",
+   "model_answer": "Water enters by osmosis because the cell contents are more concentrated. The vacuole swells and pushes against the cell wall, so the cell becomes turgid. The cell wall stops it bursting.",
+   "marks": 1
+  },
+  {
+   "id": "g02-osm-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "mcq",
+   "prompt": "A plant cell is placed in a concentrated sugar solution. What happens?",
+   "options": [
+    "Water leaves by osmosis and the cell becomes flaccid or plasmolysed",
+    "Sugar enters by osmosis",
+    "It becomes turgid",
+    "It bursts"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g02-osm-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "mcq",
+   "prompt": "Why does an animal cell burst when placed in pure water, while a plant cell does not?",
+   "options": [
+    "Plant cells are not permeable to water",
+    "Animal cells absorb solutes faster",
+    "Plant cells have a cell wall that resists expansion",
+    "Plant cells do not have a membrane"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g02-osm-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "mcq",
+   "prompt": "A potato cylinder has an initial mass of 4.0 g and a final mass of 3.4 g after soaking in a solution. What is the percentage change in mass?",
+   "options": [
+    "−15%",
+    "+15%",
+    "−17.6%",
+    "−0.6%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g02-osm-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "mcq",
+   "prompt": "Potato cylinders are placed in sucrose solutions of different concentrations. The cylinder in 0.4 mol/dm³ shows no change in mass. What does this show?",
+   "options": [
+    "The solution has the same water concentration as the potato cells",
+    "Osmosis has stopped permanently",
+    "The cylinders are dead",
+    "The potato cells have no water"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g02-osm-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "mcq",
+   "prompt": "Which of these is NOT a control variable in an investigation of osmosis using potato cylinders in sugar solutions?",
+   "options": [
+    "Size and surface area of the cylinders",
+    "Time left in the solution",
+    "Volume of solution",
+    "Concentration of the solution"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g02-osm-6",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "written",
+   "prompt": "Describe how you would find the concentration of the potato cell contents using a set of sucrose solutions. (4 marks)",
+   "model_answer": "Cut identical potato cylinders and measure initial mass; place one in each of several sucrose concentrations for the same time; remove, blot dry and reweigh; calculate percentage change in mass and plot against concentration; the concentration where the line crosses zero (no change) equals the concentration of the potato cell contents.",
+   "marks": 4
+  },
+  {
+   "id": "g02-osm-7",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "written",
+   "prompt": "A potato cylinder gains mass in a dilute solution. Explain why. (3 marks)",
+   "model_answer": "The solution has a higher water concentration than the potato cells; water moves into the cells by osmosis through the partially permeable membrane; so the mass of the cylinder increases.",
+   "marks": 3
+  },
+  {
+   "id": "g02-osm-8",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Osmosis",
+   "type": "written",
+   "prompt": "Explain why a plant that is not watered wilts, using the term turgor. (3 marks)",
+   "model_answer": "Less water enters the plant cells by osmosis; the cells lose turgor as the vacuole shrinks and the cell contents press less on the cell walls; so the cells become flaccid and the plant loses support and wilts.",
+   "marks": 3
+  },
+  {
+   "id": "act-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Active transport",
+   "type": "mcq",
+   "prompt": "How is active transport different from diffusion?",
+   "options": [
+    "It moves substances down a concentration gradient",
+    "It needs energy from respiration and moves substances against a gradient",
+    "It only moves water",
+    "It only happens in animal cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "act-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Active transport",
+   "type": "written",
+   "prompt": "Explain why root hair cells need many mitochondria.",
+   "model_answer": "They absorb mineral ions from the soil by active transport, which needs energy released by respiration in mitochondria.",
+   "marks": 1
+  },
+  {
+   "id": "g03-act-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Active transport",
+   "type": "mcq",
+   "prompt": "Root hair cells absorb mineral ions from soil water by active transport. Why can they not rely on diffusion alone?",
+   "options": [
+    "The soil has a higher ion concentration than the cell",
+    "The cell has a higher ion concentration than the soil water, so ions must move against the gradient",
+    "Ions are too large to pass through the cell wall",
+    "Diffusion only works for gases"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g03-act-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Active transport",
+   "type": "mcq",
+   "prompt": "Which organelle supplies the energy for active transport?",
+   "options": [
+    "Mitochondrion",
+    "Vacuole",
+    "Nucleus",
+    "Ribosome"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,769 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a2-tan-13",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "Which statement about y = tan x is correct?",
+   "options": [
+    "It is an even function, symmetric about the y-axis",
+    "It is an odd function, with rotational symmetry about the origin",
+    "It is both even and odd",
+    "It is neither even nor odd"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-14",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The vertical asymptotes of y = tan(x + π/3) are at",
+   "options": [
+    "x = π/6 + kπ",
+    "x = π/3 + kπ",
+    "x = −π/3 + kπ",
+    "x = 5π/6 + 2kπ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-15",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "Compared with the graph of y = tan x, the graph of y = 3 tan x has",
+   "options": [
+    "period 3π and the same asymptotes",
+    "period π/3 and different asymptotes",
+    "period π and the same asymptotes, but steeper branches",
+    "period π and asymptotes at x = π/6 + kπ/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-16",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "If sin x = 3/5 and π/2 < x < π, then tan x equals",
+   "options": [
+    "3/4",
+    "−4/3",
+    "4/3",
+    "−3/4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-17",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The period of y = tan(πx) is",
+   "options": [
+    "π",
+    "1",
+    "π²",
+    "1/π"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-18",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "On the interval −π/2 < x < π/2, the graph of y = −tan x is",
+   "options": [
+    "decreasing and passes through the origin",
+    "increasing and passes through the origin",
+    "decreasing with a y-intercept of −1",
+    "increasing with an asymptote at x = 0"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-19",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The number of x-intercepts of y = tan(2x) for 0 ≤ x ≤ π is",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-20",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The period of y = 2 tan(3x) + 1 is",
+   "options": [
+    "2π/3",
+    "π",
+    "π/3",
+    "3π"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-21",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "A tangent graph passes through the origin and has consecutive asymptotes at x = −π/6 and x = π/6. Its equation is",
+   "options": [
+    "y = tan(x/3)",
+    "y = tan(3x)",
+    "y = tan(6x)",
+    "y = tan(3x/2)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-22",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The value of tan(3π/2) is",
+   "options": [
+    "0",
+    "1",
+    "−1",
+    "undefined"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-23",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The domain of y = tan x is",
+   "options": [
+    "all real x except x = π/2 + kπ, k ∈ Z",
+    "all real x except x = kπ, k ∈ Z",
+    "all real x except x = π/2 + 2kπ, k ∈ Z",
+    "−π/2 < x < π/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-24",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The solutions of tan x = 1/√3 for −π ≤ x ≤ π are",
+   "options": [
+    "π/6 and 5π/6",
+    "−π/6 and 5π/6",
+    "π/6 and −5π/6",
+    "−π/6 and −5π/6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-25",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The y-intercept of y = tan(x/2 + π/4) + 1 is",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "π/4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-26",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "State the period of y = 3 tan(4x) and find its vertical asymptotes for 0 ≤ x ≤ π/2. (3 marks)",
+   "model_answer": "Period = π/4 [1]. Asymptotes where 4x = π/2 + kπ, so x = π/8 + kπ/4 [1]. In the interval these are x = π/8 and x = 3π/8 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-tan-27",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Solve tan x = −√3 for 0 ≤ x ≤ 2π. (2 marks)",
+   "model_answer": "Reference angle is π/3, and tan is negative in quadrants 2 and 4 [1]. x = π − π/3 = 2π/3 and x = 2π − π/3 = 5π/3 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-tan-28",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Solve tan(x − π/6) = 1 for 0 ≤ x ≤ 2π. (3 marks)",
+   "model_answer": "Let u = x − π/6, so −π/6 ≤ u ≤ 11π/6 [1]. tan u = 1 gives u = π/4 or u = 5π/4 [1]. x = u + π/6, so x = 5π/12 or x = 17π/12 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-tan-29",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Using sin(−x) = −sin x and cos(−x) = cos x, show that tan(−x) = −tan x. (2 marks)",
+   "model_answer": "tan(−x) = sin(−x) / cos(−x) [1] = −sin x / cos x = −tan x, so tan is an odd function [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-tan-30",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Let f(x) = tan(x + π/4) for −π ≤ x ≤ π. State the period, the equations of the asymptotes, the x-intercepts and the y-intercept. (4 marks)",
+   "model_answer": "Period π [1]. Asymptotes where x + π/4 = π/2 + kπ, so x = π/4 + kπ: x = −3π/4 and x = π/4 [1]. x-intercepts where x + π/4 = kπ, so x = −π/4 + kπ: x = −π/4 and x = 3π/4 [1]. y-intercept f(0) = tan(π/4) = 1 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-tan-31",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "A function of the form y = a tan(bx), where a and b are positive, has period π/2 and passes through the point (π/8, 3). Find a and b. (3 marks)",
+   "model_answer": "Period π/b = π/2, so b = 2 [1]. Substitute: 3 = a tan(2 × π/8) = a tan(π/4) = a [1]. So a = 3 and b = 2 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-tan-32",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "If sin x = −5/13 and π < x < 3π/2, find the exact value of tan x. (2 marks)",
+   "model_answer": "In the third quadrant cos x is negative, so cos x = −√(1 − 25/169) = −12/13 [1]. tan x = sin x / cos x = (−5/13) ÷ (−12/13) = 5/12 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-tan-33",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Explain, using the unit circle, why the period of y = tan x is π. (3 marks)",
+   "model_answer": "tan x = sin x / cos x, where (cos x, sin x) is the point on the unit circle at angle x [1]. Adding π moves to the diametrically opposite point (−cos x, −sin x), so sine and cosine both change sign [1]. The ratio is unchanged, so tan(x + π) = tan x, and π is the smallest such shift [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-tan-34",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Solve tan(3x) = −1 for 0 ≤ x ≤ π. (3 marks)",
+   "model_answer": "Let u = 3x, so 0 ≤ u ≤ 3π [1]. tan u = −1 gives u = 3π/4, 7π/4, 11π/4 [1]. x = u/3, so x = π/4, 7π/12, 11π/12 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-tan-35",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Solve √3 tan x + 1 = 0 for −π ≤ x ≤ π. (3 marks)",
+   "model_answer": "tan x = −1/√3 [1]. Reference angle π/6, with tan negative in quadrants 2 and 4 [1]. x = 5π/6 and x = −π/6 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-tan-36",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Describe a sequence of transformations that maps the graph of y = tan x onto the graph of y = 2 tan(x/3) − 1, and state the period of the new graph. (4 marks)",
+   "model_answer": "Dilation by factor 2 from the x-axis [1]. Dilation by factor 3 from the y-axis [1]. Translation 1 unit down [1]. Period = π ÷ (1/3) = 3π [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-tan-37",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The value of y = −2 tan(x) at x = 3π/4 is",
+   "options": [
+    "2",
+    "−2",
+    "1",
+    "−1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-38",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Solve tan(x) = 2 for 0 ≤ x ≤ 2π, giving answers correct to two decimal places. (2 marks)",
+   "model_answer": "The calculator gives the reference solution x = tan⁻¹(2) ≈ 1.11. [1] Tangent has period π, so the second solution is x = 1.11 + π ≈ 4.25. [1]",
+   "marks": 2
+  },
+  {
+   "id": "vce-methods12-tf-c1",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The graph of y = tan(2x) has period and asymptotes:",
+   "options": [
+    "Period 2π; asymptotes at x = π/2 + kπ",
+    "Period π/2; asymptotes at x = π/4 + kπ/2",
+    "Period π; asymptotes at x = π/4 + kπ",
+    "Period π/2; asymptotes at x = kπ/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-1",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of 2 sin x = √3 for 0 ≤ x ≤ 2π are",
+   "options": [
+    "π/3 and 4π/3",
+    "π/3 and 2π/3",
+    "2π/3 and 5π/3",
+    "π/6 and 5π/6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-2",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of cos(2x) = −1/2 for 0 ≤ x ≤ π are",
+   "options": [
+    "π/3 and 4π/3",
+    "π/6 and 5π/6",
+    "π/3 and 2π/3",
+    "2π/3 and 4π/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-3",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The number of solutions of 2 sin(3x) = 1 for 0 ≤ x ≤ 2π is",
+   "options": [
+    "3",
+    "12",
+    "6",
+    "2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-4",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of tan x = −1 for 0 ≤ x ≤ 2π are",
+   "options": [
+    "π/4 and 3π/4",
+    "5π/4 and 7π/4",
+    "3π/4 and 7π/4",
+    "π/4 and 5π/4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-5",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The complete solution set of 2cos²x − cos x = 0 for 0 ≤ x ≤ 2π is",
+   "options": [
+    "{π/2, 3π/2}",
+    "{π/3, π/2, 3π/2, 5π/3}",
+    "{0, π/3, 5π/3, π}",
+    "{π/3, π/2, 3π/2, 2π/3}"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-6",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve 2sin²x + sin x − 1 = 0 for 0 ≤ x ≤ 2π. (4 marks)",
+   "model_answer": "Factorise: (2 sin x − 1)(sin x + 1) = 0; sin x = 1/2 gives x = π/6, 5π/6; sin x = −1 gives x = 3π/2; solutions x = π/6, 5π/6, 3π/2.",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sol-7",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve √2 cos(2x − π/3) = 1 for 0 ≤ x ≤ π. (4 marks)",
+   "model_answer": "cos(2x − π/3) = 1/√2 = √2/2; let θ = 2x − π/3 ∈ [−π/3, 5π/3]; θ = −π/4 or π/4 (7π/4 is outside the interval); x = (θ + π/3)/2, so x = π/24 or x = 7π/24.",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sol-8",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "The temperature in a greenhouse is T(t) = 20 − 6cos(πt/12) °C, where t is hours after midnight, 0 ≤ t ≤ 24. Find when T = 23 and for how many hours T exceeds 23 °C. (4 marks)",
+   "model_answer": "T = 23: −6cos(πt/12) = 3, cos(πt/12) = −1/2; πt/12 = 2π/3 or 4π/3 so t = 8 or t = 16; T > 23 when cos is less than −1/2, i.e. 8 < t < 16: for 8 hours.",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sol-9",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of sin x = 1/2 for 0 ≤ x ≤ 2π are",
+   "options": [
+    "π/6 and 5π/6",
+    "π/6 and 7π/6",
+    "π/3 and 2π/3",
+    "5π/6 and 7π/6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-10",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of cos x = √2/2 for 0 ≤ x ≤ 2π are",
+   "options": [
+    "π/4 and 3π/4",
+    "π/4 and 5π/4",
+    "3π/4 and 5π/4",
+    "π/4 and 7π/4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-11",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of cos x = −1 for −2π ≤ x ≤ 2π are",
+   "options": [
+    "−π and π",
+    "π only",
+    "−2π, 0 and 2π",
+    "−π, 0 and π"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-12",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of sin(2x) = √3/2 for 0 ≤ x ≤ π are",
+   "options": [
+    "π/3 and 2π/3",
+    "π/6 and 5π/6",
+    "π/12 and 5π/12",
+    "π/6 and π/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-13",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of tan(2x) = 1 for 0 ≤ x ≤ π are",
+   "options": [
+    "π/4 and 5π/4",
+    "π/8 and 9π/8",
+    "π/8 and 5π/8",
+    "π/8, 3π/8, 5π/8 and 7π/8"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-14",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of 2cos(x/2) = 1 for 0 ≤ x ≤ 4π are",
+   "options": [
+    "π/3 and 5π/3",
+    "2π/3 and 10π/3",
+    "2π/3 and 4π/3",
+    "π/6 and 5π/6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-15",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of 2sin²x = 1 for 0 ≤ x ≤ 2π are",
+   "options": [
+    "π/4, 3π/4, 5π/4, 7π/4",
+    "π/4 and 3π/4",
+    "π/4 and 5π/4",
+    "π/6, 5π/6, 7π/6, 11π/6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-16",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The complete solution set of sin²x = sin x for 0 ≤ x ≤ 2π is",
+   "options": [
+    "{π/2}",
+    "{0, π, 2π}",
+    "{π/2, π}",
+    "{0, π/2, π, 2π}"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-17",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of 2cos²x + cos x − 1 = 0 for 0 ≤ x ≤ 2π are",
+   "options": [
+    "π/3, π, 5π/3",
+    "π/3 and 5π/3",
+    "π/6, π, 11π/6",
+    "π/3, 2π/3, π"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-18",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The number of solutions of tan x = 2 for 0 ≤ x ≤ 3π is",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-19",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of sin x = −√3/2 for 0 ≤ x ≤ 2π are",
+   "options": [
+    "4π/3 and 5π/3",
+    "π/3 and 2π/3",
+    "2π/3 and 4π/3",
+    "7π/6 and 11π/6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-20",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of cos x = 1/2 for −π ≤ x ≤ π are",
+   "options": [
+    "π/3 and 5π/3",
+    "π/3 only",
+    "±π/3",
+    "±2π/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-21",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of 2sin x + 1 = 0 for −π ≤ x ≤ π are",
+   "options": [
+    "π/6 and 5π/6",
+    "−π/6 and −5π/6",
+    "−π/6 and 7π/6",
+    "−π/3 and −2π/3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-22",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The number of solutions of cos(2x) = 0.3 for 0 ≤ x ≤ 2π is",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-23",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of sin(x − π/6) = 1/2 for 0 ≤ x ≤ 2π are",
+   "options": [
+    "π/6 and 5π/6",
+    "π/3 and 2π/3",
+    "0 and 2π/3",
+    "π/3 and π"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-24",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "A student solves 2sin x cos x = sin x by dividing both sides by sin x to get cos x = 1/2. What is wrong with this method?",
+   "options": [
+    "Nothing, the method is valid for all x",
+    "Solutions where sin x = 0 are lost",
+    "Solutions where cos x = 0 are lost",
+    "The equation has no solutions"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-25",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The number of solutions of sin x = −3/2 for 0 ≤ x ≤ 2π is",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-26",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve 2cos x = −1 for 0 ≤ x ≤ 2π. (2 marks)",
+   "model_answer": "cos x = −1/2 [1]; cosine is negative in quadrants 2 and 3 with reference angle π/3, so x = 2π/3 and 4π/3 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-sol-27",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve 2sin(2x) = −√2 for 0 ≤ x ≤ π. (3 marks)",
+   "model_answer": "sin(2x) = −√2/2 with 2x ∈ [0, 2π] [1]; 2x = 5π/4 or 7π/4 [1]; x = 5π/8 or 7π/8 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-sol-28",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve 2cos²x − 3cos x + 1 = 0 for 0 ≤ x ≤ 2π. (4 marks)",
+   "model_answer": "Factorise: (2cos x − 1)(cos x − 1) = 0 [1]; cos x = 1/2 gives x = π/3 [1] and x = 5π/3 [1]; cos x = 1 gives x = 0 and x = 2π [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sol-29",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve sin x = √3 cos x for 0 ≤ x ≤ 2π. (3 marks)",
+   "model_answer": "Divide by cos x (cos x = 0 is not a solution since it would force sin x = 0, which is impossible) to give tan x = √3 [1]; x = π/3 [1]; x = π + π/3 = 4π/3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-sol-30",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve 2cos²x + sin x = 1 for 0 ≤ x ≤ 2π. (4 marks)",
+   "model_answer": "Use cos²x = 1 − sin²x: 2 − 2sin²x + sin x = 1, so 2sin²x − sin x − 1 = 0 [1]; factorise: (2sin x + 1)(sin x − 1) = 0 [1]; sin x = −1/2 gives x = 7π/6 and 11π/6 [1]; sin x = 1 gives x = π/2 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sol-31",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve 2sin(x + π/4) = √3 for −π ≤ x ≤ π. (3 marks)",
+   "model_answer": "sin(x + π/4) = √3/2 [1]; let θ = x + π/4 ∈ [−3π/4, 5π/4], so θ = π/3 or 2π/3 [1]; x = θ − π/4 = π/12 or 5π/12 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-sol-32",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "The height of the tide in a harbour is h(t) = 2 + 1.5 sin(πt/6) metres, where t is hours after 6 am, 0 ≤ t ≤ 12. Find when h = 2.75 and for how many hours the height is greater than 2.75 metres. (4 marks)",
+   "model_answer": "h = 2.75: 1.5 sin(πt/6) = 0.75, so sin(πt/6) = 1/2 [1]; πt/6 ∈ [0, 2π] so πt/6 = π/6 or 5π/6 [1]; t = 1 or t = 5 [1]; h > 2.75 when 1 < t < 5, which is 4 hours [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sol-33",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Without finding them, determine the number of solutions of 3 tan x = 5 for 0 ≤ x ≤ 4π, giving a reason. (2 marks)",
+   "model_answer": "The equation is tan x = 5/3, and tan x has period π and takes each real value once per period [1]; 4π/π = 4 periods, so there are 4 solutions [1].",
+   "marks": 2
+  }
+ ]
+}

@@ -1,0 +1,1188 @@
+{
+ "batch": "difficulty/batches/physics/r2-000.json",
+ "items": [
+  {
+   "id": "physics-1-1-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Single-step inverse-square scaling of a standard MCQ; field-strength item in the same area (86%) is the nearest match.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-2",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Two simultaneous changes (mass and distance) cancel; same Coulomb inverse-square scaling skill (55%); 'doubles' is the common trap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-3",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One substitution into GMm/R² with a final multiplication by mass; the 2020 moon field item (86%) is the same skill but one step shorter, and the 6.87 N and 70 N distractors catch power-of-ten and unit slips.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-1-1-4",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-e1-Q2a"
+   ],
+   "basis": "Direct substitution into GMm/R² by hand with scientific notation, written 1 mark; surface-gravity item in same area (60%).",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-e1-Q2a"
+   ],
+   "basis": "Direct GMm/r² with very small result and powers-of-ten distractors; same area as a surface-gravity written item (60%).",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-6",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q7"
+   ],
+   "basis": "Newton's third law pair between two bodies, same skill as the 2022 MCQ (47%); the apple context is familiar.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-7",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the SI units of G from F = Gm1m2/r²; no verified statistic, and the N m kg⁻² distractor catches students who forget the squared metre.",
+   "judges": {
+    "a": [
+     58,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-1-1-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q4",
+    "physics-2022-mc-Q7"
+   ],
+   "basis": "Written explanation that equal forces give unequal accelerations via a = F/m; same third-law area (47%) but written.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-9",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-e1-Q2b"
+   ],
+   "basis": "Multi-step scientific-notation calculation with close order-of-magnitude distractors; moon orbit calculation in same area (53%).",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-10",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Single inverse-square ratio (tripled distance gives 1/9); same scaling skill and format as the 2023 MCQ (55%).",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Halving mass and distance gives a doubled force; two-variable inverse-square scaling, same skill as 2023 Q2 (55%).",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-12",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-e1-Q2a"
+   ],
+   "basis": "Direct GMm/r² substitution with large powers of ten, written 1 mark; same area as surface-gravity item (60%).",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-13",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-e1-Q2a"
+   ],
+   "basis": "Direct GMm/r² substitution with large Sun-Earth values; distractors differ by orders of magnitude.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-14",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Null point needs a 9:1 distance ratio from the square root of the mass ratio; halfway is a strong distractor. Combining field contributions item (35%) is the nearest match.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-15",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual recall that gravity is always attractive along the centre line; no matching evidence entry.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-16",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written conceptual explanation of G's size versus Earth's mass; no matching verified evidence.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q2b",
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Satellite at altitude R needs r = 2R before substitution, a common trap; orbit-calculation item in same area (53%).",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-18",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Single inverse-square ratio (doubling distance gives 1/4); same scaling skill as 2023 Q2 (55%).",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-19",
+   "p": 69,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual MCQ: acceleration GM/r² is independent of falling mass; no matching verified evidence.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-20",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q4",
+    "physics-2022-mc-Q9"
+   ],
+   "basis": "Written evaluation of a Newton's third law claim (Earth pulls Moon harder); same area as 2022 Q9 (52%) but written and evaluative.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-21",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Rearranging g = GM/R² to get M with squared radius; field-strength item in same area (86%) is a direct but simpler use.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-22",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q3"
+   ],
+   "basis": "Recognising a linear F against 1/r² graph through the origin; graph-selection MCQ in same area (56%).",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-23",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Direct F = Gm²/r² with the radius squared, a trap that Judge A's 55 weighs more heavily; the 3.3 × 10⁻⁹ N distractor (radius not squared) is a common slip, so it sits between the two judges.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-1-1-24",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Two-step: radius ratio of 6 then square for factor 36; field-reduction item in same area (39%) needs more work.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-25",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-e1-Q2b"
+   ],
+   "basis": "Rearranging F = Gm1m2/r² and taking a square root; orbit calculation in same area (53%).",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-1-c1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Combined distance (1/9) and mass (x2) scaling gives 2/9; same scaling skill as 2023 Q2 (55%) with an extra variable.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-1",
+   "p": 84,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Same skill as the 2020 moon surface field-strength MCQ (86%); Earth values are familiar.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     85,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit algebra from N = kg m s⁻² to N kg⁻¹ = m s⁻²; no verified statistic, and the m s⁻¹ and kg m s⁻¹ distractors are plausible for students who divide incompletely.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-1-2-3",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Field strength at altitude 400 km needs the radius (surface plus altitude) before substitution; same skill as 2023 Q3 (39%).",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-4",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Written g = GM/R² at a planet surface with powers of ten; same skill as the 2020 MCQ (86%) but written with more steps.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Forward field calculation at altitude R (r = 2R, g = g0/4) rather than the inverse altitude problem in 2023 Q3 (39%), so it is medium not high; the 4.9 N distractor catches the forgot-to-add-radius error the examiner flagged.",
+   "judges": {
+    "a": [
+     66,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-1-2-6",
+   "p": 83,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Same skill and format as the 2020 moon surface field-strength MCQ (86%).",
+   "judges": {
+    "a": [
+     84,
+     "high"
+    ],
+    "b": [
+     82,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q4"
+   ],
+   "basis": "Surface g ratio from mass and radius ratios (2/4 = half); same skill as 2021 Q4 (44%).",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-8",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written conceptual distinction of mass and weight with a Moon example; no matching verified evidence.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-9",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q4"
+   ],
+   "basis": "Requires density step (M proportional to R cubed) before g proportional to R; same area as 2021 Q4 (44%).",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-10",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual recall that field points towards the planet's centre of mass; no matching verified evidence.",
+   "judges": {
+    "a": [
+     78,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-11",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Two steps: g on Mars then weight W = mg with a 80 kg mass; surface field item in same area (86%).",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-12",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q4"
+   ],
+   "basis": "Written proportional reasoning with mass and radius ratios (4/2² = 1); same area as 2021 Q4 (44%).",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-13",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reading field-line density as field strength; same field-diagram reading skill as 2021 Q2 (92%).",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-14",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the definition of field strength as force per unit mass; no matching verified evidence.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-15",
+   "p": 39,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Solve for altitude where g is half the surface value (r = R root 2); same skill as 2023 Q3 (39%).",
+   "judges": {
+    "a": [
+     38,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-16",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q3"
+   ],
+   "basis": "Written derivation of g = GM/r² by equating force and field definition; same derive-by-equating skill as 2021 Q3 (67%).",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-17",
+   "p": 59,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Net field at midpoint is zero because equal and opposite contributions cancel; vector combination item in same area (35%).",
+   "judges": {
+    "a": [
+     58,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-18",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual: uniform field lines are parallel and equally spaced; no matching verified evidence.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-19",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual: astronauts are in free fall with the station; common 'no gravity' distractor. No matching verified evidence.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-20",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Written rearrangement M = gR²/G with powers of ten; same area as 2020 surface-field item (86%).",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-21",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual: mass is independent of location; no matching verified evidence.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Direct substitution of a large radius into g = GM/r² with a close distractor; same skill as 2023 Q3 (39%).",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Field at 3R from centre is 1/9 of surface value; same inverse-square scaling as 1-2-5, without the altitude trap. Raised to resolve the 1-2-5 conflict.",
+   "judges": {
+    "a": [
+     66,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-24",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written one-reason explanation of g variation (Earth's shape and rotation); no matching verified evidence.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-25",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two field contributions from Earth and Moon with opposite directions, subtracted with vector direction; combining fields item (35%).",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-2-c1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q4"
+   ],
+   "basis": "Twice mass and twice radius gives half surface g (4.9 N kg-1); same skill as 2021 Q4 (44%).",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q2c"
+   ],
+   "basis": "Orbital speed from v = sqrt(GM/r); same skill as 2022 Q2c (63%), with a square-root trap (5.88e7 distractor).",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-2",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4b"
+   ],
+   "basis": "Orbital period from speed and radius with unit conversion to minutes; same orbit-period skill as 2020 Q4b (65%), with an extra step.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-3",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q2b"
+   ],
+   "basis": "Geostationary radius needs cube root and hour-to-second conversion; orbit-radius skill as 2022 Q2b (62%).",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-4",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q3"
+   ],
+   "basis": "Written derivation of Kepler's third law by equating gravity with centripetal force; same skill as 2021 Q3 (67%).",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-5",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q2c",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "T² proportional to r³ gives 8x for 4x radius; same scaling area but a power law rather than inverse-square.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-6",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual: orbital speed and period are independent of satellite mass; no matching verified evidence.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4c"
+   ],
+   "basis": "Conceptual: net force on a circular-orbit satellite is gravity toward the centre; same stable-orbit reasoning as 2020 Q4c (20%).",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-8",
+   "p": 54,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q2b"
+   ],
+   "basis": "Altitude from a 100 min period needs cube root, unit conversion and subtraction of Earth's radius; same skill as 2022 Q2b (62%).",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

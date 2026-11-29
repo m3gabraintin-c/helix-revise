@@ -1,0 +1,516 @@
+{
+ "items": [
+  {
+   "id": "physics-1-1-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Inverse-square scaling in one step; same area, no close match; F/2 is the common slip."
+  },
+  {
+   "id": "physics-1-1-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Two quantities change and cancel; the two-factor reasoning adds a step."
+  },
+  {
+   "id": "physics-1-1-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Single substitution of mass and radius; distractors 70 N and 6.87 N catch unit and power errors."
+  },
+  {
+   "id": "physics-1-1-4",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Written substitution with Mars data; same area, one mark."
+  },
+  {
+   "id": "physics-1-1-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Small-value scientific notation with four close options."
+  },
+  {
+   "id": "physics-1-1-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q7"
+   ],
+   "basis": "Same Newton's third law concept and MCQ format; the mass-based distractor is the error seen in 2022 Q7."
+  },
+  {
+   "id": "physics-1-1-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit recall of G; no verified statistic."
+  },
+  {
+   "id": "physics-1-1-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q4"
+   ],
+   "basis": "Explaining equal forces with unequal accelerations; same area reaction-pair reasoning, written."
+  },
+  {
+   "id": "physics-1-1-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Three-value calculation with scientific notation; same area."
+  },
+  {
+   "id": "physics-1-1-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Inverse-square ratio in one step; the 1/3 distractor is the usual slip."
+  },
+  {
+   "id": "physics-1-1-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Mass halved and distance halved, so the net factor must be combined."
+  },
+  {
+   "id": "physics-1-1-12",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Written calculation with large exponents; same area."
+  },
+  {
+   "id": "physics-1-1-13",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Sun-Earth calculation with four close numerical options."
+  },
+  {
+   "id": "physics-1-1-14",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Net-zero point needs the mass-ratio square root; 'halfway' is the common guess; no verified statistic."
+  },
+  {
+   "id": "physics-1-1-15",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual recall of the force's direction and sign; no verified statistic."
+  },
+  {
+   "id": "physics-1-1-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written conceptual explanation of G's size against Earth's mass; no verified statistic."
+  },
+  {
+   "id": "physics-1-1-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Altitude equal to one radius means r = 2R; same altitude trap as 2023 Q3."
+  },
+  {
+   "id": "physics-1-1-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Inverse-square scaling from given force; one step."
+  },
+  {
+   "id": "physics-1-1-19",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q8"
+   ],
+   "basis": "Mass-independence of falling acceleration; same concept and MCQ format as 2023 Q8."
+  },
+  {
+   "id": "physics-1-1-20",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q4"
+   ],
+   "basis": "Evaluating a Newton's third law claim; same skill as 2021 Q4 (mean 10%), written."
+  },
+  {
+   "id": "physics-1-1-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Back-calculate mass from g and R; a rearrangement step is needed."
+  },
+  {
+   "id": "physics-1-1-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q3"
+   ],
+   "basis": "Reading an inverse relation from a graph in the field area."
+  },
+  {
+   "id": "physics-1-1-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Calculation with small masses in scientific notation; same area."
+  },
+  {
+   "id": "physics-1-1-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Ratio of radii squared, written; same area."
+  },
+  {
+   "id": "physics-1-1-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Rearrange for r with a square root and small force; written."
+  },
+  {
+   "id": "physics-1-1-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Combined change in mass and distance; two factors to track."
+  },
+  {
+   "id": "physics-1-2-1",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Same skill (g = GM/R^2 from mass and radius), MCQ format."
+  },
+  {
+   "id": "physics-1-2-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit equivalence N/kg = m s^-2; no verified statistic."
+  },
+  {
+   "id": "physics-1-2-3",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Field at altitude; the altitude-versus-radius trap appears in 2023 Q3."
+  },
+  {
+   "id": "physics-1-2-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Same skill as 2020 MCQ Q2 but written; one mark."
+  },
+  {
+   "id": "physics-1-2-5",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Altitude equal to R gives r = 2R; the 9.8 and 4.9 distractors catch the altitude and square errors."
+  },
+  {
+   "id": "physics-1-2-6",
+   "p": 84,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Same skill and MCQ format: Moon surface g from mass and radius."
+  },
+  {
+   "id": "physics-1-2-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q4"
+   ],
+   "basis": "Relative planet g from mass and radius; same area."
+  },
+  {
+   "id": "physics-1-2-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mass versus weight distinction, written; no verified statistic."
+  },
+  {
+   "id": "physics-1-2-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q4"
+   ],
+   "basis": "Density-based scaling; the fourfold misconception is common."
+  },
+  {
+   "id": "physics-1-2-10",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direction of gravitational field; conceptual, no verified statistic."
+  },
+  {
+   "id": "physics-1-2-11",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Two steps: g for Mars, then weight; 784 N is the Earth-weight trap."
+  },
+  {
+   "id": "physics-1-2-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q4"
+   ],
+   "basis": "Ratio reasoning for g with changed mass and radius, written."
+  },
+  {
+   "id": "physics-1-2-13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reading field-line density; conceptual, no verified statistic."
+  },
+  {
+   "id": "physics-1-2-14",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of field strength; no verified statistic."
+  },
+  {
+   "id": "physics-1-2-15",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Altitude where field is reduced; same skill and MCQ; the common error is forgetting to subtract R."
+  },
+  {
+   "id": "physics-1-2-16",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q3"
+   ],
+   "basis": "Algebraic derivation from Newton's law; related derivation skill, written."
+  },
+  {
+   "id": "physics-1-2-17",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Net field at midpoint of identical stars; no verified statistic."
+  },
+  {
+   "id": "physics-1-2-18",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Field-line picture of a uniform field; no verified statistic."
+  },
+  {
+   "id": "physics-1-2-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q8"
+   ],
+   "basis": "Free-fall concept in a new context; same area."
+  },
+  {
+   "id": "physics-1-2-20",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Back-calculate mass from g and R, written."
+  },
+  {
+   "id": "physics-1-2-21",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mass is unchanged by location; conceptual, no verified statistic."
+  },
+  {
+   "id": "physics-1-2-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "g at geostationary radius; the 9.8 distractor is the surface value."
+  },
+  {
+   "id": "physics-1-2-23",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Field at 3R is 1/9 of surface value; same inverse-square reasoning as 1-2-5."
+  },
+  {
+   "id": "physics-1-2-24",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written reason for g variation with latitude; no verified statistic."
+  },
+  {
+   "id": "physics-1-2-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vector net field of two bodies, written; no verified statistic."
+  },
+  {
+   "id": "physics-1-2-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q4"
+   ],
+   "basis": "Planet with doubled mass and radius; computed g, same area."
+  },
+  {
+   "id": "physics-1-3-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q2c"
+   ],
+   "basis": "Orbital speed from radius; same skill as 2022 Q2c, MCQ format."
+  },
+  {
+   "id": "physics-1-3-2",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4b"
+   ],
+   "basis": "Period from speed; the 2 pi step and the 46-minute half-period trap."
+  },
+  {
+   "id": "physics-1-3-3",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q2b"
+   ],
+   "basis": "Radius from period; the altitude-versus-radius trap (3.58e7 m) appears in 2022 Q2b."
+  },
+  {
+   "id": "physics-1-3-4",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q3"
+   ],
+   "basis": "Derivation of Kepler's third law from equating gravity with circular motion; same skill, written."
+  },
+  {
+   "id": "physics-1-3-5",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q2c"
+   ],
+   "basis": "Period-radius scaling; the T proportional to r squared misconception is common."
+  },
+  {
+   "id": "physics-1-3-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q8"
+   ],
+   "basis": "Mass-independence in orbit; same concept as 2023 Q8."
+  },
+  {
+   "id": "physics-1-3-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4c"
+   ],
+   "basis": "Net force on an orbiting satellite; the 2020 written item shows the centripetal misconception."
+  },
+  {
+   "id": "physics-1-3-8",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q2b"
+   ],
+   "basis": "Altitude from period using gravitation and circular motion; same skill, written, one mark."
+  }
+ ]
+}

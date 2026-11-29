@@ -1,0 +1,68 @@
+{
+ "batch": "difficulty/batches/general/r3-009.json",
+ "disputes": [
+  {
+   "id": "general-6-1-22",
+   "a": {
+    "id": "general-6-1-22",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-25"
+    ],
+    "basis": "Conceptual post-multiplication by a column of ones; order-rule MCQ sat at 79%."
+   },
+   "b": {
+    "id": "general-6-1-22",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-9b"
+    ],
+    "basis": "Choosing the side and the column-of-ones matrix is conceptual with no close statistic."
+   }
+  },
+  {
+   "id": "general-6-2-7",
+   "a": {
+    "id": "general-6-2-7",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "general-2023-e1-30"
+    ],
+    "basis": "Same inverse-property skill; the basic A inverse A = I statement is easier than the 39% report item."
+   },
+   "b": {
+    "id": "general-6-2-7",
+    "p": 42,
+    "confidence": "high",
+    "evidence": [
+     "general-2023-e1-30"
+    ],
+    "basis": "Same skill (judging truth of statements about inverses) at 39%; the true statement is A inverse times A equals I."
+   }
+  },
+  {
+   "id": "general-6-2-22",
+   "a": {
+    "id": "general-6-2-22",
+    "p": 58,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-27"
+    ],
+    "basis": "Explain zero determinant; same non-invertible skill, written explanation."
+   },
+   "b": {
+    "id": "general-6-2-22",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-27"
+    ],
+    "basis": "Calculate the zero determinant and explain it; the explanation step lowers the score."
+   }
+  }
+ ]
+}

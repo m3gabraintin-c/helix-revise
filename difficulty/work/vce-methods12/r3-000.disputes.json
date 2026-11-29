@@ -1,0 +1,240 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-000.json",
+ "disputes": [
+  {
+   "id": "methods12a2-uc-30",
+   "a": {
+    "id": "methods12a2-uc-30",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q16"
+    ],
+    "basis": "Multi-step exact values summed; the pack's exact-value item is 31%, but these angles are standard recall."
+   },
+   "b": {
+    "id": "methods12a2-uc-30",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q16"
+    ],
+    "basis": "Exact trig values with a product and a tan term; same skill family, no close match."
+   }
+  },
+  {
+   "id": "methods12a2-uc-31",
+   "a": {
+    "id": "methods12a2-uc-31",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q4"
+    ],
+    "basis": "Two-solution trig equation; students often give only pi/3, so the expected mean is about half."
+   },
+   "b": {
+    "id": "methods12a2-uc-31",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q4"
+    ],
+    "basis": "Solve a sine equation on a closed interval; two solutions to find in a standard way."
+   }
+  },
+  {
+   "id": "methods12a2-sc-4",
+   "a": {
+    "id": "methods12a2-sc-4",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q1",
+     "methods-2023-mc-q1"
+    ],
+    "basis": "Reverse-engineer amplitude, midline and period from the graph features; several steps."
+   },
+   "b": {
+    "id": "methods12a2-sc-4",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q1"
+    ],
+    "basis": "Build a sine rule from max, min and period; multi-step with a tempting distractor set."
+   }
+  },
+  {
+   "id": "methods12a2-sc-9",
+   "a": {
+    "id": "methods12a2-sc-9",
+    "p": 84,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q1"
+    ],
+    "basis": "Period of sine with a divisor; same skill as the cosine period item."
+   },
+   "b": {
+    "id": "methods12a2-sc-9",
+    "p": 70,
+    "confidence": "high",
+    "evidence": [
+     "methods-2019-mc-q1"
+    ],
+    "basis": "Period of a sine with x over a constant; close match, common error of 3pi."
+   }
+  },
+  {
+   "id": "methods12a2-sc-17",
+   "a": {
+    "id": "methods12a2-sc-17",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q1",
+     "methods-2019-mc-q1"
+    ],
+    "basis": "Period from a 4pi coefficient; one step with a small amplitude distractor."
+   },
+   "b": {
+    "id": "methods12a2-sc-17",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "methods-2019-mc-q1"
+    ],
+    "basis": "Period of a sine with coefficient 4pi; same skill with a larger coefficient."
+   }
+  },
+  {
+   "id": "methods12a2-sc-21",
+   "a": {
+    "id": "methods12a2-sc-21",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q4"
+    ],
+    "basis": "Count solutions of sin x = 0.3 over two periods; needs unit-circle reasoning."
+   },
+   "b": {
+    "id": "methods12a2-sc-21",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q4"
+    ],
+    "basis": "Count solutions of a sine equation over two periods; a common error is counting one period."
+   }
+  },
+  {
+   "id": "methods12a2-sc-23",
+   "a": {
+    "id": "methods12a2-sc-23",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q1"
+    ],
+    "basis": "First positive maximum after dividing the argument by 2; the pi/2 distractor is common."
+   },
+   "b": {
+    "id": "methods12a2-sc-23",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q1"
+    ],
+    "basis": "First maximum of a scaled sine requires solving x/2 = pi/2."
+   }
+  },
+  {
+   "id": "methods12a2-sc-24",
+   "a": {
+    "id": "methods12a2-sc-24",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q1"
+    ],
+    "basis": "Reverse problem: find the function with period 2, which needs the period formula run backwards."
+   },
+   "b": {
+    "id": "methods12a2-sc-24",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q1"
+    ],
+    "basis": "Choose the function with a given period; requires inverting the coefficient."
+   }
+  },
+  {
+   "id": "methods12a2-sc-33",
+   "a": {
+    "id": "methods12a2-sc-33",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q1"
+    ],
+    "basis": "Amplitude and period of a reflected cosine; the sign of the amplitude is the trap."
+   },
+   "b": {
+    "id": "methods12a2-sc-33",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q1"
+    ],
+    "basis": "Amplitude and period of a reflected cosine; amplitude sign is a distractor."
+   }
+  },
+  {
+   "id": "methods12a2-sc-34",
+   "a": {
+    "id": "methods12a2-sc-34",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q1"
+    ],
+    "basis": "Range of a reflected, shifted sine; the sign flip is the trap."
+   },
+   "b": {
+    "id": "methods12a2-sc-34",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q1"
+    ],
+    "basis": "Range of a reflected and scaled sine with shift; distractors share numbers."
+   }
+  },
+  {
+   "id": "methods12a2-sc-36",
+   "a": {
+    "id": "methods12a2-sc-36",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-2ai",
+     "methods-2022-e2-2aii"
+    ],
+    "basis": "Ferris wheel model: period, maximum, minimum and value at t=10; routine with cos(pi/2)=0."
+   },
+   "b": {
+    "id": "methods12a2-sc-36",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q12",
+     "methods-2022-e2-2aii"
+    ],
+    "basis": "Ferris wheel cosine model: period, extremes and height at a time."
+   }
+  }
+ ]
+}

@@ -1,0 +1,727 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a1-frt-28",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Show that (x + 3) is a factor of P(x) = x³ + 2x² − 5x − 6 and hence factorise P(x) completely. (3 marks)",
+   "model_answer": "P(−3) = −27 + 18 + 15 − 6 = 0, so (x + 3) is a factor [1]. Division gives P(x) = (x + 3)(x² − x − 2) [1] = (x + 3)(x − 2)(x + 1) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-frt-29",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "When P(x) = x³ + kx² − 7x + 6 is divided by (x − 3) the remainder is −6. Find k, and hence find the remainder when P(x) is divided by (x + 1). (3 marks)",
+   "model_answer": "P(3) = 27 + 9k − 21 + 6 = 12 + 9k = −6 [1], so k = −2 [1]. Then P(x) = x³ − 2x² − 7x + 6 and P(−1) = −1 − 2 + 7 + 6 = 10, so the remainder is 10 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-frt-30",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Solve x³ − 3x² − 6x + 8 = 0. (4 marks)",
+   "model_answer": "Let P(x) = x³ − 3x² − 6x + 8. P(1) = 1 − 3 − 6 + 8 = 0, so (x − 1) is a factor [1]. Division gives P(x) = (x − 1)(x² − 2x − 8) [1] = (x − 1)(x − 4)(x + 2) [1]. So x = 1, x = 4 or x = −2 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-frt-31",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Let P(x) = x⁴ + x³ − 7x² − x + 6. Show that (x − 1) and (x + 1) are both factors of P(x), and hence factorise P(x) completely. (4 marks)",
+   "model_answer": "P(1) = 1 + 1 − 7 − 1 + 6 = 0 [1]. P(−1) = 1 − 1 − 7 + 1 + 6 = 0 [1]. So (x − 1)(x + 1) = x² − 1 is a factor, and dividing gives P(x) = (x² − 1)(x² + x − 6) [1] = (x − 1)(x + 1)(x − 2)(x + 3) [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-frt-32",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Use the remainder theorem to find the remainder when P(x) = 6x³ − x² + 4x − 1 is divided by (2x − 1). (2 marks)",
+   "model_answer": "The remainder is P(1/2) since 2x − 1 = 0 when x = 1/2 [1]. P(1/2) = 6/8 − 1/4 + 2 − 1 = 3/2 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-frt-33",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "(2x + 1) is a factor of P(x) = 2x³ + 7x² + kx − 3. Find k and the quotient when P(x) is divided by (2x + 1). (3 marks)",
+   "model_answer": "P(−1/2) = −1/4 + 7/4 − k/2 − 3 = 0 [1], so −3/2 − k/2 = 0 and k = −3 [1]. Division gives P(x) = (2x + 1)(x² + 3x − 3), so the quotient is x² + 3x − 3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-frt-34",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Use the factor theorem to determine whether (x + 2) is a factor of P(x) = x³ + 4x² − x − 6. (2 marks)",
+   "model_answer": "P(−2) = −8 + 16 + 2 − 6 = 4 [1]. Since P(−2) ≠ 0, (x + 2) is not a factor of P(x) [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-frt-35",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "The volume of a box is V(x) = x³ + 3x² − 4x − 12 cm³, where x > 2. Show that (x + 3) is a factor of V(x), factorise V(x) completely to find expressions for the three dimensions of the box, and find the volume when x = 5. (4 marks)",
+   "model_answer": "V(−3) = −27 + 27 + 12 − 12 = 0, so (x + 3) is a factor [1]. Division gives V(x) = (x + 3)(x² − 4) [1] = (x + 3)(x − 2)(x + 2), so the dimensions are (x + 3), (x − 2) and (x + 2) cm [1]. When x = 5: 8 × 3 × 7 = 168 cm³ [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-frt-36",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Find all real solutions of 2x³ − 3x² − 11x + 6 = 0. (3 marks)",
+   "model_answer": "Let P(x) = 2x³ − 3x² − 11x + 6. P(3) = 54 − 27 − 33 + 6 = 0, so (x − 3) is a factor [1]. Division gives P(x) = (x − 3)(2x² + 3x − 2) = (x − 3)(2x − 1)(x + 2) [1]. So x = 3, x = 1/2 or x = −2 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-frt-37",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Show that (x − 1) is a factor of P(x) = x³ − 5x² + 7x − 3 and hence factorise P(x) completely, stating which factor is repeated. (3 marks)",
+   "model_answer": "P(1) = 1 − 5 + 7 − 3 = 0, so (x − 1) is a factor [1]. Division gives P(x) = (x − 1)(x² − 4x + 3) [1] = (x − 1)²(x − 3), so (x − 1) is the repeated factor [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-frt-38",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "When a polynomial P(x) is divided by (x − 3) the quotient is x² + 2x − 1 and the remainder is 4. Write down P(x) in expanded form and verify that P(3) = 4. (3 marks)",
+   "model_answer": "P(x) = (x − 3)(x² + 2x − 1) + 4 [1] = x³ − x² − 7x + 3 + 4, which gives P(x) = x³ − x² − 7x + 7 [1]. P(3) = 27 − 9 − 21 + 7 = 4, as required [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-frt-39",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "When P(x) = 2x³ + kx² − x + 4 is divided by (x + 1), the remainder is 7. What is the value of k?",
+   "options": [
+    "10",
+    "−4",
+    "3",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-fr-c1",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "P(x) = x³ + ax² − 4x + 4 has (x − 2) as a factor. Find a, and the remainder when P(x) is divided by (x + 1).",
+   "model_answer": "a = −1; remainder 6",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-1",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "Which gives all the real solutions of x³ − 4x = 0?",
+   "options": [
+    "x = 2 or x = −2",
+    "x = 4 or x = −4",
+    "x = 0 or x = 2",
+    "x = 0, x = 2 or x = −2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-2",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "What is the solution set of x⁴ − 13x² + 36 = 0?",
+   "options": [
+    "x = 4 or x = 9",
+    "x = ±4 or x = ±9",
+    "x = 2 or x = 3",
+    "x = ±2 or x = ±3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-3",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "The equation 2x³ − 3x² − 11x + 6 = 0 has x = −2 as a solution. What is the sum of all its real solutions?",
+   "options": [
+    "7/2",
+    "−1/2",
+    "3/2",
+    "−3/2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-4",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "How many distinct real solutions does x³ − 6x² + 9x = 0 have?",
+   "options": [
+    "3",
+    "2",
+    "0",
+    "1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-5",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "How many real solutions does x³ + 8 = 0 have?",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-6",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "Solve x³ − 3x² − 10x + 24 = 0. (3 marks)",
+   "model_answer": "Try x = 2: 8 − 12 − 20 + 24 = 0, so (x − 2) is a factor [1]. Dividing: (x − 2)(x² − x − 12) [1] = (x − 2)(x − 4)(x + 3), so x = 2, 4 or −3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-spe-7",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "Solve (a) x⁴ − 10x² + 9 = 0 and (b) x⁴ + x² − 6 = 0 over R. (4 marks)",
+   "model_answer": "(a) Let u = x²: u² − 10u + 9 = (u − 1)(u − 9) = 0, so x² = 1 or 9, x = ±1 or ±3 [2]. (b) u² + u − 6 = (u + 3)(u − 2) = 0; x² = −3 has no real solution, x² = 2 gives x = ±√2 [2].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-spe-8",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "A rectangular box has dimensions x cm, (x + 2) cm and (x + 5) cm and volume 120 cm³. Form an equation in x and find the dimensions of the box. (4 marks)",
+   "model_answer": "x(x + 2)(x + 5) = 120, so x³ + 7x² + 10x − 120 = 0 [1]. Try x = 3: 27 + 63 + 30 − 120 = 0, so (x − 3) is a factor [1]. Dividing: (x − 3)(x² + 10x + 40) = 0; the quadratic has discriminant 100 − 160 < 0 so no further real roots [1]. x = 3, so the dimensions are 3 cm, 5 cm, 8 cm (3 × 5 × 8 = 120) [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-spe-9",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "Which gives all the solutions of (x − 1)(x + 4)(2x − 3) = 0?",
+   "options": [
+    "x = 1, x = −4 or x = 3/2",
+    "x = −1, x = 4 or x = −3/2",
+    "x = 1, x = −4 or x = 3",
+    "x = 1, x = −4 or x = 2/3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-10",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "Solve x³ − 27x = 0 over R.",
+   "options": [
+    "x = ±3√3",
+    "x = 0 or x = ±3√3",
+    "x = 0 or x = ±3",
+    "x = 0 or x = ±27"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-11",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "The equation x³ − 2x² + kx − 6 = 0 has x = 2 as a solution. What is the value of k?",
+   "options": [
+    "−3",
+    "6",
+    "3",
+    "−6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-12",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "The equation x³ − 7x + 6 = 0 has solutions x = 1 and x = 2. What is its smallest real solution?",
+   "options": [
+    "−3",
+    "−2",
+    "−1",
+    "−6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-13",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "What is the real solution of 2x³ − 16 = 0?",
+   "options": [
+    "x = ±2",
+    "x = 2",
+    "x = 8",
+    "x = 4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-14",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "How many real solutions does x⁴ − 16 = 0 have?",
+   "options": [
+    "4",
+    "0",
+    "2",
+    "1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-15",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "How many distinct real solutions does x(x − 2)²(x + 1) = 0 have?",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-16",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "By the rational root theorem, which of these cannot be a rational solution of 2x³ + x² − 5x + 3 = 0?",
+   "options": [
+    "2/3",
+    "3/2",
+    "−1/2",
+    "−3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-17",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "Which gives the real solutions of x⁶ − 7x³ − 8 = 0?",
+   "options": [
+    "x = 8 or x = −1",
+    "x = 2 or x = −1",
+    "x = ±2 or x = ±1",
+    "x = 2 or x = 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-18",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "The equation x³ − 4x² + x + 6 = 0 has three real solutions. What is their product?",
+   "options": [
+    "6",
+    "4",
+    "−6",
+    "−4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-19",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "Which gives all the solutions of x³ + 2x² = 3x?",
+   "options": [
+    "x = 1 or x = −3",
+    "x = 0, x = −1 or x = 3",
+    "x = 0, x = 1 or x = 3",
+    "x = 0, x = 1 or x = −3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-20",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "Which gives all the real solutions of x⁴ − 5x² − 36 = 0?",
+   "options": [
+    "x = ±3 or x = ±2",
+    "x = ±3",
+    "x = 9",
+    "x = ±9 or x = ±2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-21",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "Which gives all the solutions of 2x³ + 3x² − 2x = 0?",
+   "options": [
+    "x = 0, x = 1/2 or x = 2",
+    "x = 1/2 or x = −2",
+    "x = 0, x = 1/2 or x = −2",
+    "x = 0, x = −1/2 or x = 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-22",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "Which equation has exactly the solutions x = 0, x = 2 and x = −3?",
+   "options": [
+    "x(x + 2)(x − 3) = 0",
+    "(x − 2)(x + 3) = 0",
+    "x(x − 2)(x − 3) = 0",
+    "x(x − 2)(x + 3) = 0"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-23",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "How many real solutions does x³ + 4x = 0 have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-24",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "What is the largest solution of x³ − 2x² − 8x = 0?",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-25",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "Which gives all the real solutions of x³ + 3x² = 4?",
+   "options": [
+    "x = 1, x = −2 or x = 2",
+    "x = 1 only",
+    "x = 1 or x = −2",
+    "x = 4 or x = 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-26",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "Solve x³ − 9x = 0. (2 marks)",
+   "model_answer": "x(x² − 9) = x(x − 3)(x + 3) = 0 [1]. x = 0, x = 3 or x = −3 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-spe-27",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "Solve x³ + 2x² − 5x − 6 = 0. (3 marks)",
+   "model_answer": "Try x = 2: 8 + 8 − 10 − 6 = 0, so (x − 2) is a factor [1]. Dividing gives (x − 2)(x² + 4x + 3) [1] = (x − 2)(x + 1)(x + 3), so x = 2, −1 or −3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-spe-28",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "Solve 2x³ − x² − 8x + 4 = 0 by factorising in pairs. (3 marks)",
+   "model_answer": "Group: x²(2x − 1) − 4(2x − 1) [1] = (2x − 1)(x² − 4) = (2x − 1)(x − 2)(x + 2) [1]. So x = 1/2, x = 2 or x = −2 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-spe-29",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "Solve 2x⁴ − 11x² + 5 = 0 over R. (4 marks)",
+   "model_answer": "Let u = x²: 2u² − 11u + 5 = 0 [1]. (2u − 1)(u − 5) = 0, so u = 1/2 or u = 5 [1]. x² = 1/2 gives x = ±√2/2 [1]. x² = 5 gives x = ±√5 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-spe-30",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "The equation x³ + kx² − 4x − 6 = 0 has x = −1 as a solution. Find k and hence find all real solutions. (4 marks)",
+   "model_answer": "Substitute x = −1: −1 + k + 4 − 6 = 0 [1], so k = 3 [1]. Dividing x³ + 3x² − 4x − 6 by (x + 1) gives (x + 1)(x² + 2x − 6) [1]. The quadratic gives x = −1 ± √7, so the solutions are x = −1, −1 + √7 and −1 − √7 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-spe-31",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "A square sheet of cardboard with side length 12 cm has a square of side x cm cut from each corner. The sides are folded up to form an open box of volume 128 cm³. Show that x³ − 12x² + 36x − 32 = 0 and find the value of x. (4 marks)",
+   "model_answer": "The box has base (12 − 2x) by (12 − 2x) and height x, so x(12 − 2x)² = 128, giving 4x³ − 48x² + 144x − 128 = 0 and x³ − 12x² + 36x − 32 = 0 [1]. Try x = 2: 8 − 48 + 72 − 32 = 0, so (x − 2) is a factor [1]. Dividing: (x − 2)(x² − 10x + 16) = (x − 2)(x − 2)(x − 8), so x = 2 or x = 8 [1]. Since 12 − 2x > 0 requires x < 6, x = 8 is rejected and x = 2 cm [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-spe-32",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "Solve (x² − 3x)² − 2(x² − 3x) − 8 = 0. (4 marks)",
+   "model_answer": "Let u = x² − 3x: u² − 2u − 8 = 0 [1]. (u − 4)(u + 2) = 0, so u = 4 or u = −2 [1]. x² − 3x − 4 = 0 gives (x − 4)(x + 1) = 0, so x = 4 or x = −1 [1]. x² − 3x + 2 = 0 gives (x − 1)(x − 2) = 0, so x = 1 or x = 2 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-spe-33",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "Solve x³ − 7x² + 14x − 8 = 0. (3 marks)",
+   "model_answer": "Try x = 1: 1 − 7 + 14 − 8 = 0, so (x − 1) is a factor [1]. Dividing gives (x − 1)(x² − 6x + 8) [1] = (x − 1)(x − 2)(x − 4), so x = 1, 2 or 4 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-spe-34",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "A student solves x³ = 4x² by dividing both sides by x² and writes x = 4. Identify the error and give the complete solution. (2 marks)",
+   "model_answer": "Dividing by x² assumes x ≠ 0, so the solution x = 0 is lost [1]. Correctly, x³ − 4x² = x²(x − 4) = 0, so x = 0 or x = 4 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-spe-35",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "Which gives all the real solutions of (x² − 1)(x² + 4) = 0?",
+   "options": [
+    "x = 1 and x = −1",
+    "x = ±1 and x = ±2",
+    "x = 1 only",
+    "x = −1 and x = 4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-36",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "mcq",
+   "prompt": "What is the sum of the real solutions of x³ − 2x² − 15x = 0?",
+   "options": [
+    "−2",
+    "2",
+    "8",
+    "15"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-spe-37",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "Solve x³ + 4x² − 11x − 30 = 0. (3 marks)",
+   "model_answer": "Test x = 3: 27 + 36 − 33 − 30 = 0, so (x − 3) is a factor [1]. x³ + 4x² − 11x − 30 = (x − 3)(x² + 7x + 10) = (x − 3)(x + 2)(x + 5) [1]. Solutions x = 3, x = −2, x = −5 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-spe-38",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "A rectangular prism has a square base of side x cm and height (x + 2) cm. Its volume is 45 cm³. Form a cubic equation, show that x = 3 is a solution, and hence find the side length of the base. (4 marks)",
+   "model_answer": "x²(x + 2) = 45, so x³ + 2x² − 45 = 0 [1]. 27 + 18 − 45 = 0, so x = 3 is a solution [1]. x³ + 2x² − 45 = (x − 3)(x² + 5x + 15) and the discriminant 25 − 60 < 0, so no other real solutions [1]. The base has side 3 cm [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-methods12-sp-c1",
+   "topic": "Polynomials",
+   "subtopic": "Solving polynomial equations",
+   "type": "written",
+   "prompt": "Solve x³ − 2x² − 5x + 6 = 0.",
+   "model_answer": "x = −2, 1, 3",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-1",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What is the range of the function y = 1/x², x ≠ 0?",
+   "options": [
+    "(0, ∞)",
+    "[0, ∞)",
+    "R",
+    "R \\ {0}"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-2",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What are the equations of the asymptotes of y = 2/(x − 3) + 1?",
+   "options": [
+    "x = −3, y = 1",
+    "x = 3, y = 1",
+    "x = 1, y = 3",
+    "x = 3, y = 2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-3",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "What is the x-intercept of y = 6/(x + 2) − 1?",
+   "options": [
+    "2",
+    "4",
+    "−4",
+    "−8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-4",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "Which of these functions is an even function?",
+   "options": [
+    "y = x³",
+    "y = x⁻¹",
+    "y = x^(1/3)",
+    "y = x⁻⁴"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-5",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "mcq",
+   "prompt": "For 0 < x < 1, which of the following has the greatest value?",
+   "options": [
+    "x^(3/2)",
+    "x²",
+    "x^(1/2)",
+    "x³"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-pwr-6",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "For y = 3/(x − 1) + 2, find the equations of the asymptotes, the axis intercepts, the domain and the range. (4 marks)",
+   "model_answer": "Asymptotes: x = 1 and y = 2 [1]. y-intercept: 3/(−1) + 2 = −1, so (0, −1) [1]. x-intercept: 3/(x − 1) = −2, so x − 1 = −3/2 and x = −1/2, so (−1/2, 0) [1]. Domain R \\ {1}, range R \\ {2} [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-pwr-7",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "Find the coordinates of the points of intersection of y = 4/x and y = x + 3. (3 marks)",
+   "model_answer": "4/x = x + 3, so 4 = x² + 3x (x ≠ 0) and x² + 3x − 4 = 0 [1]. (x + 4)(x − 1) = 0, so x = 1 or x = −4 [1]. Points: (1, 4) and (−4, −1) [1]. Check: −4 + 3 = −1 = 4/(−4).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-pwr-8",
+   "topic": "Transformations and other functions",
+   "subtopic": "Power functions and hyperbolas",
+   "type": "written",
+   "prompt": "A power function has the rule y = ax^n and passes through (1, 2) and (2, 16). Find a and n, and state whether the function is odd, even or neither. (3 marks)",
+   "model_answer": "(1, 2): a(1)^n = 2, so a = 2 [1]. (2, 16): 2(2^n) = 16, so 2^n = 8 and n = 3 [1]. y = 2x³; f(−x) = −2x³ = −f(x), so it is an odd function [1].",
+   "marks": 3
+  }
+ ]
+}

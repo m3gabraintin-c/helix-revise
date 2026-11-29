@@ -1,0 +1,576 @@
+{
+ "items": [
+  {
+   "id": "physics-2-1-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q1",
+    "physics-2021-mc-Q3"
+   ],
+   "basis": "Unit equivalence recall in a 4-option MCQ; field-area MCQs score 56-65%."
+  },
+  {
+   "id": "physics-2-1-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b",
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Two-step energy-to-speed calculation with a square root; distractors come from a dropped factor of 2."
+  },
+  {
+   "id": "physics-2-1-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2",
+    "physics-2020-e1-Q3b"
+   ],
+   "basis": "One-step Coulomb force calculation with attraction/repulsion sign, but needs recall of electron charge."
+  },
+  {
+   "id": "physics-2-1-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q2a",
+    "physics-2020-e1-Q1"
+   ],
+   "basis": "Verbal description of the field pattern between like charges; students often misstate direction or the neutral point."
+  },
+  {
+   "id": "physics-2-1-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q17b",
+    "physics-2021-e1-Q5a"
+   ],
+   "basis": "Written explanation that a constant perpendicular force gives a parabolic path; similar explain items score 35-50%."
+  },
+  {
+   "id": "physics-2-1-22",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q3b"
+   ],
+   "basis": "E = V/d between plates, a close skill match; main error is mm-to-m conversion."
+  },
+  {
+   "id": "physics-2-1-23",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3b"
+   ],
+   "basis": "Single-step F = qE rearrangement; no close statistic, so placed by demand."
+  },
+  {
+   "id": "physics-2-1-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q2b",
+    "physics-2022-e1-Q2c"
+   ],
+   "basis": "Multi-step ratio of electrostatic to gravitational force that requires recalling the electron/proton charge."
+  },
+  {
+   "id": "physics-2-1-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q1b",
+    "physics-2021-e1-Q1a"
+   ],
+   "basis": "Vector sum of two equal field contributions at a midpoint; common error is cancelling or adding magnitudes."
+  },
+  {
+   "id": "physics-2-1-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2",
+    "physics-2021-mc-Q4"
+   ],
+   "basis": "Null-field location needs an inverse-square ratio and outside-region reasoning; two-charge MCQs score 44-55%."
+  },
+  {
+   "id": "physics-2-2-1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q3",
+    "physics-2022-e1-Q1a"
+   ],
+   "basis": "3D right-hand rule for the field above a horizontal wire; right-hand items score 60-83% but perspective lowers it."
+  },
+  {
+   "id": "physics-2-2-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q1"
+   ],
+   "basis": "Recall of the circular field pattern around a long wire."
+  },
+  {
+   "id": "physics-2-2-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "One-step inverse-distance scaling in an MCQ."
+  },
+  {
+   "id": "physics-2-2-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q1"
+   ],
+   "basis": "Recall that a solenoid interior field is uniform and axial."
+  },
+  {
+   "id": "physics-2-2-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q3"
+   ],
+   "basis": "Solenoid pole from current sense via right-hand rule, requires end-view reasoning."
+  },
+  {
+   "id": "physics-2-2-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "NOT-question requiring B proportional to nI with stretched length; proportional reasoning items score 58%."
+  },
+  {
+   "id": "physics-2-2-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q3",
+    "physics-2021-e1-Q2a"
+   ],
+   "basis": "Field direction inside a bar magnet (S to N) is a known misconception trap."
+  },
+  {
+   "id": "physics-2-2-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q2",
+    "physics-2021-e1-Q2a"
+   ],
+   "basis": "Comparing properties of magnetic and electric field lines; monopole confusion is common."
+  },
+  {
+   "id": "physics-2-2-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q3b"
+   ],
+   "basis": "Parallel currents attract; the same wire pair written item scored 40%, but MCQ recall is easier."
+  },
+  {
+   "id": "physics-2-2-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q3a",
+    "physics-2023-e1-Q3b"
+   ],
+   "basis": "Field superposition at the midpoint of same-direction currents; cancellation to zero is a standard trap."
+  },
+  {
+   "id": "physics-2-2-11",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q16a"
+   ],
+   "basis": "Derive the unit of tesla from F = BIl; unit-equivalence items score 45-65%."
+  },
+  {
+   "id": "physics-2-2-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q3",
+    "physics-2020-e1-Q2"
+   ],
+   "basis": "Geographic versus magnetic pole misconception is the main trap."
+  },
+  {
+   "id": "physics-2-2-13",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q1"
+   ],
+   "basis": "Reading field strength from line spacing is a basic skill."
+  },
+  {
+   "id": "physics-2-2-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Two-factor proportional change (current doubled, turns halved) giving no change."
+  },
+  {
+   "id": "physics-2-2-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q1",
+    "physics-2020-e1-Q5a"
+   ],
+   "basis": "Circulation sense viewed from above via right-hand rule; clockwise/anticlockwise errors are common."
+  },
+  {
+   "id": "physics-2-2-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q1",
+    "physics-2020-e1-Q5a"
+   ],
+   "basis": "Horizontal field direction at an offset point needs 3D right-hand reasoning."
+  },
+  {
+   "id": "physics-2-2-17",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Recall that moving charges are the source of magnetic fields."
+  },
+  {
+   "id": "physics-2-2-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q3",
+    "physics-2020-e1-Q2"
+   ],
+   "basis": "Recognising the solenoid exterior as dipolar like a bar magnet."
+  },
+  {
+   "id": "physics-2-2-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1a"
+   ],
+   "basis": "Written description of concentric field plus stating the grip rule; citing a rule without naming it loses marks."
+  },
+  {
+   "id": "physics-2-2-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4c",
+    "physics-2020-e1-Q15c"
+   ],
+   "basis": "Causal explanation of solenoid field strength and uniformity; explain items score 35-50%."
+  },
+  {
+   "id": "physics-2-2-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q2",
+    "physics-2020-mc-Q1"
+   ],
+   "basis": "Two contrasts (closed loops, no monopoles); recall-based but partial answers are common."
+  },
+  {
+   "id": "physics-2-2-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q5a",
+    "physics-2022-mc-Q1"
+   ],
+   "basis": "Clockwise sense for current into the page; the 2020 rotation-direction item scored 30%."
+  },
+  {
+   "id": "physics-2-2-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q3a",
+    "physics-2023-e1-Q3b"
+   ],
+   "basis": "Explain midpoint field for opposite currents (fields add, not cancel) with reasoning."
+  },
+  {
+   "id": "physics-2-2-24",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5a",
+    "physics-2020-e1-Q5b"
+   ],
+   "basis": "One-step proportional scaling of B with current."
+  },
+  {
+   "id": "physics-2-2-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4c",
+    "physics-2020-e1-Q5d"
+   ],
+   "basis": "Two-part explanation: polarity reversal by current reversal and benefit of a soft iron core."
+  },
+  {
+   "id": "physics-2-2-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q3a",
+    "physics-2023-e1-Q3b"
+   ],
+   "basis": "MCQ combining zero-field and attraction reasoning; the 'double and attract' distractor is strong."
+  },
+  {
+   "id": "physics-2-3-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "Direct F = BIl substitution; written version scored 85% with arithmetic slips."
+  },
+  {
+   "id": "physics-2-3-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q5a"
+   ],
+   "basis": "Zero force when wire is parallel to the field; zero-force reasoning is conceptual and was weak on the written item."
+  },
+  {
+   "id": "physics-2-3-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "NBIl with a turns factor, one extra step beyond basic F = BIl."
+  },
+  {
+   "id": "physics-2-3-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q2b",
+    "physics-2022-e1-Q1a"
+   ],
+   "basis": "3D direction of force on a current via right-hand rule."
+  },
+  {
+   "id": "physics-2-3-5",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q5b",
+    "physics-2021-e1-Q2b"
+   ],
+   "basis": "Electron's negative charge reverses the force direction; double sign trap."
+  },
+  {
+   "id": "physics-2-3-6",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q17"
+   ],
+   "basis": "Single-step F = qvB with powers of ten."
+  },
+  {
+   "id": "physics-2-3-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4",
+    "physics-2022-mc-Q17"
+   ],
+   "basis": "r = mv/qB with powers of ten; distractors come from factor errors."
+  },
+  {
+   "id": "physics-2-3-8",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Magnetic force does no work; same concept as the speed-unchanged item at 63%."
+  },
+  {
+   "id": "physics-2-3-9",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "r proportional to v, same skill as the radius-speed item at 58%; doubling is easier than halving."
+  },
+  {
+   "id": "physics-2-3-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4",
+    "physics-2021-e1-Q5b"
+   ],
+   "basis": "Proton versus electron radius and curvature sense; combines mass and charge sign."
+  },
+  {
+   "id": "physics-2-3-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3a",
+    "physics-2020-e1-Q3b"
+   ],
+   "basis": "Velocity selector v = E/B; balance concept is known but MCQ distractors make the ratio error likely."
+  },
+  {
+   "id": "physics-2-3-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Motion parallel to the field is unaffected, a conceptual one-step item."
+  },
+  {
+   "id": "physics-2-3-13",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "Purpose of the split-ring commutator MCQ, same skill and format, scored 51%."
+  },
+  {
+   "id": "physics-2-3-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q5a"
+   ],
+   "basis": "Zero force on coil sides parallel to the field; zero-force reasoning was weak on the written item."
+  },
+  {
+   "id": "physics-2-3-15",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4",
+    "physics-2022-mc-Q17"
+   ],
+   "basis": "Radius ratio via m/q for alpha versus proton; several charge and mass factors to track."
+  },
+  {
+   "id": "physics-2-3-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q2b"
+   ],
+   "basis": "Double reversal leaves force unchanged; a common reversal trap."
+  },
+  {
+   "id": "physics-2-3-17",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Radius increases with speed and period is independent of speed; same skill as the 58% radius-speed item, plus period."
+  },
+  {
+   "id": "physics-2-3-18",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q17",
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Mass from r = mv/qB rearrangement for an ion; multi-step numeric MCQ."
+  },
+  {
+   "id": "physics-2-3-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q3"
+   ],
+   "basis": "Derivation of r = mv/qB by equating Lorentz force to centripetal force; the analogous derivation scored 67%."
+  },
+  {
+   "id": "physics-2-3-20",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14a"
+   ],
+   "basis": "Rearrange r = mv/eB for B with an electron; multi-step numeric."
+  },
+  {
+   "id": "physics-2-3-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q17b",
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Written explanation that the force is perpendicular to velocity, so no work and no speed change."
+  },
+  {
+   "id": "physics-2-3-22",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "NBIl substitution with turns; one step."
+  },
+  {
+   "id": "physics-2-3-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q6b",
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "Explain roles of commutator and brushes; partial answers are common."
+  },
+  {
+   "id": "physics-2-3-24",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q1b"
+   ],
+   "basis": "Equilibrium of weight and BIl with a mass in grams trap."
+  }
+ ]
+}

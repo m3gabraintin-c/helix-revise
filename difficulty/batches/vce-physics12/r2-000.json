@@ -1,0 +1,817 @@
+{
+ "course": "vce-physics12",
+ "course_name": "Physics (VCE · Units 1 & 2)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics12a1-tkp-1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "A patient has a body temperature of 37 °C. What is this temperature on the kelvin scale?",
+   "options": [
+    "37 K",
+    "100 K",
+    "236 K",
+    "310 K"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-2",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "According to the kinetic particle model, the temperature of a substance is a measure of the",
+   "options": [
+    "total energy stored in all the bonds between its particles",
+    "average random kinetic energy of its particles",
+    "number of particles in the sample",
+    "total internal energy of the sample"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-3",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "A sealed, rigid container of gas is heated. Which statement best explains why the gas pressure increases?",
+   "options": [
+    "The particles repel each other more strongly",
+    "The number of particles in the container increases",
+    "The particles become larger and take up more space",
+    "The particles move faster, so they hit the walls more often and with greater force"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-4",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "Container X holds 1 kg of water at 20 °C and container Y holds 2 kg of water at 20 °C. Which statement is correct?",
+   "options": [
+    "Y has a higher temperature than X",
+    "X and Y have the same internal energy",
+    "X has greater internal energy because its particles move faster",
+    "X and Y have the same temperature but Y has greater internal energy"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-5",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "The absolute temperature of a sample of helium gas is increased from 300 K to 1200 K. The average translational kinetic energy of the atoms becomes",
+   "options": [
+    "2 times larger and the average speed 2 times larger",
+    "2 times larger and the average speed 4 times larger",
+    "4 times larger and the average speed 2 times larger",
+    "4 times larger and the average speed 4 times larger"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-6",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "written",
+   "prompt": "Liquid nitrogen boils at 77 K. (a) Convert 77 K to °C. (b) Convert 20 °C to K. (c) Calculate the temperature difference between them in kelvin. (3 marks)",
+   "model_answer": "(a) 77 − 273 = −196 °C; (b) 20 + 273 = 293 K; (c) 293 − 77 = 216 K (a difference of 216 K is the same as 216 °C).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-tkp-7",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "written",
+   "prompt": "Distinguish between the temperature and the internal energy of a body, using the kinetic particle model. Use an example comparing two bodies in your answer. (3 marks)",
+   "model_answer": "Temperature is a measure of the average random kinetic energy of the particles; internal energy is the total of the kinetic and potential energies of all the particles; example: a bathtub of water and a cup of water at the same temperature have the same average particle KE but the bathtub has far greater internal energy because it has many more particles.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-tkp-8",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "written",
+   "prompt": "A rigid sealed can contains air. The can is placed in a hot oven. Use the kinetic particle model to explain why the pressure inside the can increases. (3 marks)",
+   "model_answer": "Heating increases the average kinetic energy (and speed) of the air particles; particles collide with the can walls more frequently; each collision exerts a greater force (greater change in momentum); the volume and number of particles are constant so the pressure increases.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-tkp-9",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "What is the freezing point of water, 0 °C, on the kelvin scale?",
+   "options": [
+    "0 K",
+    "100 K",
+    "273 K",
+    "−273 K"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-10",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "Absolute zero, 0 K, is closest to which temperature on the Celsius scale?",
+   "options": [
+    "−373 °C",
+    "−273 °C",
+    "0 °C",
+    "273 °C"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-11",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "The temperature of a metal block rises by 25 K. What is the change in its temperature on the Celsius scale?",
+   "options": [
+    "25 °C",
+    "298 °C",
+    "−248 °C",
+    "248 °C"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-12",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "Tiny pollen grains suspended in water are observed under a microscope to jiggle in random directions. According to the kinetic particle model, this occurs because the grains are",
+   "options": [
+    "attracted to the walls of the container",
+    "repelled by each other because they carry like charges",
+    "pushed by convection currents caused by the microscope lamp",
+    "bombarded unevenly by fast-moving, randomly moving water molecules"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-13",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "A sample of hydrogen gas (molecular mass 2 u) and a sample of oxygen gas (molecular mass 32 u) are both at 300 K. Compared with oxygen molecules, the hydrogen molecules have",
+   "options": [
+    "the same average kinetic energy but a greater average speed",
+    "a greater average kinetic energy and a greater average speed",
+    "the same average kinetic energy and the same average speed",
+    "a smaller average kinetic energy but a greater average speed"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-14",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "In the kinetic particle model, absolute zero is the temperature at which the particles of a substance",
+   "options": [
+    "are all at rest relative to each other and exert no forces",
+    "have the greatest possible potential energy",
+    "have the minimum possible random kinetic energy",
+    "change from a liquid to a solid"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-15",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "The temperature of a gas is raised from 27 °C to 327 °C. The average translational kinetic energy of its particles",
+   "options": [
+    "increases by a factor of about 12",
+    "increases by 300 J",
+    "remains the same",
+    "doubles"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-16",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "Two objects are placed in contact and, after some time, there is no net transfer of energy between them. According to the kinetic particle model, the objects now have the same",
+   "options": [
+    "average random kinetic energy per particle",
+    "total internal energy",
+    "number of particles",
+    "average particle speed, even if the particle masses differ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-17",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "A large bath of water at 30 °C is in thermal contact with a small cup of water at 80 °C. The net transfer of energy is",
+   "options": [
+    "from the bath to the cup, because the bath has more internal energy",
+    "zero, because both contain the same substance",
+    "from the cup to the bath, because the cup has the higher temperature",
+    "from the bath to the cup, because the bath has more particles"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-18",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "A gas is trapped in a sealed syringe at constant temperature. The plunger is pushed in so that the volume is halved. The pressure of the gas increases because",
+   "options": [
+    "the particles move faster",
+    "the particles hit the walls more often, since they have less distance to travel between collisions",
+    "the particles become heavier",
+    "each collision with the wall exerts a greater force"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-19",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "Which of the following is an assumption of the kinetic particle model of an ideal gas?",
+   "options": [
+    "The particles attract each other strongly at all separations",
+    "The particles collide with the walls and each other so that they lose energy each time",
+    "The volume of the particles is much greater than the volume of the container",
+    "There are negligible forces between the particles except during collisions"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-20",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "A solid block is heated and its temperature rises while it remains solid. Which change best describes the particles?",
+   "options": [
+    "They vibrate about their fixed positions with a greater average kinetic energy",
+    "They begin to move freely throughout the whole block",
+    "They become more tightly packed",
+    "They break away from the block and move through the air"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-21",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "A liquid-in-glass thermometer is calibrated by marking the liquid level at two fixed points. On the Celsius scale these fixed points are",
+   "options": [
+    "−273 °C and 0 °C",
+    "0 °C at the freezing point of water and 273 °C at absolute zero",
+    "0 °C at the freezing point and 100 °C at the boiling point of water at standard atmospheric pressure",
+    "37 °C at body temperature and 100 °C at the boiling point of water"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-22",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "Why does the gas in a sealed container exert the same pressure on every wall, if the container is at a uniform temperature?",
+   "options": [
+    "Gravity pulls the particles equally in every direction",
+    "The particles move randomly in all directions, so on average equal numbers collide with each wall",
+    "The particles only move in straight lines between the walls",
+    "The walls are made of the same material"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-23",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "A sealed sample of gas is at 20 °C. It is heated until the average kinetic energy of its particles has doubled. The final temperature is closest to",
+   "options": [
+    "40 °C",
+    "313 °C",
+    "586 °C",
+    "1 K"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-24",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "The temperature of a gas rises from 300 K to 900 K. The average speed of its particles increases by a factor of approximately",
+   "options": [
+    "9",
+    "3",
+    "1.7",
+    "1.2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-25",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "A block of ice at 0 °C is heated and begins to melt. While it is melting, the temperature stays at 0 °C. According to the kinetic particle model, the energy supplied is",
+   "options": [
+    "converted into an increase in the average kinetic energy of the particles",
+    "lost to the surroundings so the particles slow down",
+    "used to make the particles more massive",
+    "used to increase the potential energy of the particles as the bonds between them are loosened"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-tkp-26",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "written",
+   "prompt": "(a) Convert 25 °C to kelvin. (b) Convert 350 K to degrees Celsius. (2 marks)",
+   "model_answer": "(a) 25 + 273 = 298 K [1]; (b) 350 − 273 = 77 °C [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-tkp-27",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "written",
+   "prompt": "Tiny smoke particles in air are seen under a microscope to move in a random, jerky manner. Explain this observation using the kinetic particle model. (3 marks)",
+   "model_answer": "Air molecules are in constant random motion [1]; they collide with the smoke particles from all directions [1]; at any instant the collisions on different sides do not balance, so there is a net force and the smoke particle moves in a random, jerky way [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-tkp-28",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "written",
+   "prompt": "Helium (atomic mass 4 u) and methane (molecular mass 16 u) gases are at the same temperature. Compare their average translational kinetic energies and calculate the ratio of the average speed of helium particles to that of methane particles. (3 marks)",
+   "model_answer": "At the same temperature the average translational kinetic energies are equal [1]; since ½mv² is equal, v is proportional to 1/√m [1]; ratio of speeds = √(16/4) = 2, so helium particles are on average twice as fast [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-tkp-29",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "written",
+   "prompt": "Use the kinetic particle model to explain what is meant by two objects in thermal contact reaching thermal equilibrium. (3 marks)",
+   "model_answer": "When the objects are in contact, particles at the interface collide and transfer kinetic energy from the particles with greater average kinetic energy to those with less [1]; there is a net transfer from the hotter to the colder object until the average random kinetic energy per particle is the same in both [1]; at this point the temperatures are equal and there is no net energy transfer [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-tkp-30",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "written",
+   "prompt": "Compare the arrangement and motion of particles in a solid, a liquid and a gas. (3 marks)",
+   "model_answer": "Solid: particles are closely packed in fixed positions and vibrate about them [1]; liquid: particles are close together but not in fixed positions, and they move past one another [1]; gas: particles are far apart and move rapidly and randomly, with negligible forces between them except in collisions [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-tkp-31",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "written",
+   "prompt": "A sample of gas is cooled from 120 °C to −153 °C. (a) Express both temperatures in kelvin. (b) Calculate the change in temperature in kelvin. (3 marks)",
+   "model_answer": "(a) 120 + 273 = 393 K [1]; −153 + 273 = 120 K [1]; (b) change = 393 − 120 = 273 K (a decrease of 273 K) [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-tkp-32",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "written",
+   "prompt": "When a hot cup of water cools by evaporation, the temperature of the water that remains falls. Use the kinetic particle model to explain why. (3 marks)",
+   "model_answer": "The particles in the liquid have a range of kinetic energies, and the fastest, most energetic particles near the surface escape as vapour [1]; the particles that escape take away more than the average kinetic energy [1]; the average kinetic energy of the remaining particles therefore falls, so the temperature decreases [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-tkp-33",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "written",
+   "prompt": "A student states that raising the temperature of a gas from 10 °C to 20 °C doubles the average kinetic energy of its particles. Evaluate this claim with a calculation. (3 marks)",
+   "model_answer": "Average kinetic energy is proportional to the temperature in kelvin, not degrees Celsius [1]; 10 °C = 283 K and 20 °C = 293 K [1]; the ratio is 293/283 ≈ 1.04, so the kinetic energy increases by only about 4% and the claim is incorrect [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-tk-c1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Temperature and the kinetic particle model",
+   "type": "mcq",
+   "prompt": "A gas is heated from 27 °C to 327 °C. The average kinetic energy of its particles:",
+   "options": [
+    "Increases about twelvefold",
+    "Doubles",
+    "Stays the same",
+    "Increases by 300 J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "How much energy is needed to raise the temperature of 0.500 kg of water from 20 °C to 60 °C? (c of water = 4180 J kg⁻¹ K⁻¹)",
+   "options": [
+    "8.36 × 10⁴ J",
+    "1.25 × 10⁵ J",
+    "1.67 × 10⁵ J",
+    "4.18 × 10⁴ J"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-2",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "Equal masses of metal X (c = 900 J kg⁻¹ K⁻¹) and metal Y (c = 380 J kg⁻¹ K⁻¹) absorb the same amount of energy. Which statement is correct?",
+   "options": [
+    "Neither temperature changes",
+    "X undergoes the greater temperature rise",
+    "Y undergoes the greater temperature rise",
+    "Both undergo the same temperature rise"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-3",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "The specific heat capacity of ice is 2100 J kg⁻¹ K⁻¹. This means that",
+   "options": [
+    "2100 J is needed to raise the temperature of 1 kg of ice by 1 K",
+    "1 kg of ice at 0 °C contains 2100 J of energy",
+    "ice must be at 2100 K to melt",
+    "2100 J is needed to melt 1 kg of ice"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-4",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "A 1500 W immersion heater, with no energy losses, heats 2.0 kg of water for 100 s. The temperature rise of the water is closest to (c of water = 4180 J kg⁻¹ K⁻¹)",
+   "options": [
+    "36 K",
+    "72 K",
+    "9.0 K",
+    "18 K"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-5",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "Coastal cities usually have a smaller daily temperature range than inland cities. This is mainly because water",
+   "options": [
+    "has a high specific heat capacity, so its temperature changes little for a large energy change",
+    "has a low specific heat capacity, so it heats up quickly",
+    "is a good conductor of heat",
+    "reflects all incoming radiation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-6",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "written",
+   "prompt": "A 0.250 kg aluminium block at 100.0 °C is placed in 0.400 kg of water at 20.0 °C in an insulated container. Calculate the final equilibrium temperature. Use c(aluminium) = 900 J kg⁻¹ K⁻¹ and c(water) = 4180 J kg⁻¹ K⁻¹. (4 marks)",
+   "model_answer": "Energy lost by Al = energy gained by water; 0.250 × 900 × (100.0 − T) = 0.400 × 4180 × (T − 20.0); 225(100 − T) = 1672(T − 20); 22 500 + 33 440 = 1897T so 55 940 = 1897T; T = 29.5 °C.",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-shc-7",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "written",
+   "prompt": "A 2000 W electric kettle heats 1.50 kg of water from 18.0 °C to 100 °C. (a) Calculate the energy absorbed by the water. (b) Calculate the time taken if the kettle is 100% efficient. (c) Calculate the time taken if only 85% of the electrical energy is transferred to the water. (4 marks)",
+   "model_answer": "(a) Q = mcΔT = 1.50 × 4180 × 82.0 = 5.14 × 10⁵ J; (b) t = Q/P = 514 140/2000 = 257 s; (c) energy input = 514 140/0.85 = 6.05 × 10⁵ J; t = 604 871/2000 = 302 s.",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-shc-8",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "written",
+   "prompt": "In an experiment, a 50 W heater is placed in a 1.0 kg metal block for 300 s and the block temperature rises by 17 K. (a) Calculate the value of the specific heat capacity of the metal that a student would obtain from these data. (b) The true value is lower than the student's value. Explain why, and suggest one improvement. (3 marks)",
+   "model_answer": "(a) Q = Pt = 50 × 300 = 15 000 J; c = Q/(mΔT) = 15 000/(1.0 × 17) = 882 J kg⁻¹ K⁻¹ (≈ 880); (b) some energy is lost to the surroundings so the block gains less energy than Pt, yet the student used the full Pt, giving too large a value; improvement: insulate the block (e.g. lag it with foam).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-shc-9",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "Which of the following is the SI unit of specific heat capacity?",
+   "options": [
+    "J K⁻¹",
+    "J kg⁻¹ K⁻¹",
+    "J kg K⁻¹",
+    "kg J⁻¹ K"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-10",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "How much energy is needed to raise the temperature of 2.0 kg of copper from 25 °C to 75 °C? (c of copper = 385 J kg⁻¹ K⁻¹)",
+   "options": [
+    "1.93 × 10⁴ J",
+    "5.78 × 10⁴ J",
+    "3.85 × 10⁴ J",
+    "7.70 × 10⁴ J"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-11",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "An oil of specific heat capacity 2000 J kg⁻¹ K⁻¹ absorbs 3.0 × 10⁴ J. If the mass of oil is 0.50 kg, its temperature rise is",
+   "options": [
+    "15 K",
+    "60 K",
+    "3.0 K",
+    "30 K"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-12",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "A graph of energy supplied Q (vertical axis) against temperature change ΔT (horizontal axis) is plotted for a sample of a substance. The gradient of the line equals",
+   "options": [
+    "mc, the mass multiplied by the specific heat capacity",
+    "c/m",
+    "1/(mc)",
+    "m/c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-13",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "2.0 kg of water at 30 °C is mixed with 1.0 kg of water at 60 °C in an insulated container. The final temperature is",
+   "options": [
+    "45 °C",
+    "40 °C",
+    "50 °C",
+    "35 °C"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-14",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "1.0 kg of water and 1.0 kg of copper are each heated through 10 K. Which statement is correct?",
+   "options": [
+    "The copper requires more energy because it conducts heat better",
+    "The water requires less energy because it is a liquid",
+    "The water requires more energy because it has the greater specific heat capacity",
+    "Both require the same energy because the masses and temperature changes are equal"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-15",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "0.20 kg of copper cools from 150 °C to 50 °C. The energy released is (c of copper = 385 J kg⁻¹ K⁻¹)",
+   "options": [
+    "1.16 × 10⁴ J",
+    "3.85 × 10³ J",
+    "7.7 × 10⁴ J",
+    "7.7 × 10³ J"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-16",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "Water is commonly used as the coolant in car engines mainly because it",
+   "options": [
+    "can absorb a large amount of energy for each kelvin of temperature rise",
+    "has a very low boiling point",
+    "has a lower specific heat capacity than metals",
+    "does not expand when heated"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-17",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "Two samples of equal mass are heated by identical heaters and their temperatures are recorded against time. Sample P warms more quickly than sample Q. This shows that",
+   "options": [
+    "P has a higher specific heat capacity than Q",
+    "P has a lower specific heat capacity than Q",
+    "P and Q have the same specific heat capacity",
+    "P has a higher melting point than Q"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-18",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "A 0.50 kg metal sample absorbs 9.0 × 10³ J and its temperature rises by 40 K. Its specific heat capacity is",
+   "options": [
+    "225 J kg⁻¹ K⁻¹",
+    "900 J kg⁻¹ K⁻¹",
+    "180 J kg⁻¹ K⁻¹",
+    "450 J kg⁻¹ K⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-19",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "In an experiment to find the specific heat capacity of a liquid heated by an electric heater, the liquid is stirred continuously. The main reason is to",
+   "options": [
+    "make the temperature uniform so the thermometer reading represents the whole liquid",
+    "increase the specific heat capacity of the liquid",
+    "reduce the mass of liquid being heated",
+    "remove the need to measure the heating time"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-20",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "1.0 kg of water at 20 °C and 1.0 kg of aluminium at 100 °C are placed in contact in an insulated container. The final temperature will be",
+   "options": [
+    "exactly 60 °C, because the masses are equal",
+    "closer to 20 °C than to 100 °C, because water has the greater specific heat capacity",
+    "closer to 100 °C than to 20 °C, because aluminium is hotter",
+    "closer to 20 °C than to 100 °C, because water has the lower specific heat capacity"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-21",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "On a sunny day the sand on a beach becomes much hotter than the sea beside it. The best explanation is that sand",
+   "options": [
+    "has a higher specific heat capacity than water",
+    "absorbs more solar energy than water in every case",
+    "cannot lose energy to the air",
+    "has a lower specific heat capacity than water, so the same energy produces a larger temperature rise"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-22",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "Samples A and B are both made of the same metal. A has mass 1.0 kg and B has mass 2.0 kg. The same amount of energy is supplied to each. The ratio ΔT(A) : ΔT(B) is",
+   "options": [
+    "2 : 1",
+    "1 : 2",
+    "1 : 1",
+    "4 : 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-23",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "A 2400 W heater transfers 90% of its electrical energy to 1.0 kg of water for 60 s. The temperature rise of the water is closest to (c of water = 4180 J kg⁻¹ K⁻¹)",
+   "options": [
+    "34 K",
+    "31 K",
+    "28 K",
+    "62 K"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-24",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "The temperature of a block rises by 35 °C. This is a temperature change of",
+   "options": [
+    "308 K",
+    "238 K",
+    "35 K",
+    "−238 K"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-25",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "The specific heat capacity of water can be written as 4.18 J g⁻¹ K⁻¹. The energy needed to raise 200 g of water by 10 K is",
+   "options": [
+    "8.36 × 10⁶ J",
+    "4.18 × 10³ J",
+    "836 J",
+    "8.36 × 10³ J"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-shc-26",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "written",
+   "prompt": "Define specific heat capacity and state its SI unit. (2 marks)",
+   "model_answer": "Specific heat capacity is the energy required to raise the temperature of 1 kg of a substance by 1 K [1]; its SI unit is J kg⁻¹ K⁻¹ [1].",
+   "marks": 2
+  }
+ ]
+}

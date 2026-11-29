@@ -1,0 +1,157 @@
+{
+ "batch": "difficulty/batches/physics/r2-002.json",
+ "disputes": [
+  {
+   "id": "physics-2-1-21",
+   "a": {
+    "id": "physics-2-1-21",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q5b"
+    ],
+    "basis": "Explanation of parabolic motion from independent constant-force and constant-velocity components."
+   },
+   "b": {
+    "id": "physics-2-1-21",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q17b",
+     "physics-2021-e1-Q5a"
+    ],
+    "basis": "Written explanation that a constant perpendicular force gives a parabolic path; similar explain items score 35-50%."
+   }
+  },
+  {
+   "id": "physics-2-2-7",
+   "a": {
+    "id": "physics-2-2-7",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q1"
+    ],
+    "basis": "Field direction inside a bar magnet is a known misconception (it runs south to north internally)."
+   },
+   "b": {
+    "id": "physics-2-2-7",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-mc-Q3",
+     "physics-2021-e1-Q2a"
+    ],
+    "basis": "Field direction inside a bar magnet (S to N) is a known misconception trap."
+   }
+  },
+  {
+   "id": "physics-2-2-20",
+   "a": {
+    "id": "physics-2-2-20",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q3a"
+    ],
+    "basis": "Explaining additive axial fields inside a solenoid versus weak outside requires loop-level reasoning."
+   },
+   "b": {
+    "id": "physics-2-2-20",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q4c",
+     "physics-2020-e1-Q15c"
+    ],
+    "basis": "Causal explanation of solenoid field strength and uniformity; explain items score 35-50%."
+   }
+  },
+  {
+   "id": "physics-2-3-6",
+   "a": {
+    "id": "physics-2-3-6",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q1c"
+    ],
+    "basis": "One-step F = qvB for a proton with simple substitution."
+   },
+   "b": {
+    "id": "physics-2-3-6",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-mc-Q17"
+    ],
+    "basis": "Single-step F = qvB with powers of ten."
+   }
+  },
+  {
+   "id": "physics-2-3-11",
+   "a": {
+    "id": "physics-2-3-11",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q3a"
+    ],
+    "basis": "Velocity selector: balancing qE and qvB in crossed fields to find v = E/B."
+   },
+   "b": {
+    "id": "physics-2-3-11",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q3a",
+     "physics-2020-e1-Q3b"
+    ],
+    "basis": "Velocity selector v = E/B; balance concept is known but MCQ distractors make the ratio error likely."
+   }
+  },
+  {
+   "id": "physics-2-3-14",
+   "a": {
+    "id": "physics-2-3-14",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q5"
+    ],
+    "basis": "Zero force on coil sides parallel to the field; motor recall with a plausible maximum distractor."
+   },
+   "b": {
+    "id": "physics-2-3-14",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q5a"
+    ],
+    "basis": "Zero force on coil sides parallel to the field; zero-force reasoning was weak on the written item."
+   }
+  },
+  {
+   "id": "physics-2-3-21",
+   "a": {
+    "id": "physics-2-3-21",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q3"
+    ],
+    "basis": "Explaining zero work from perpendicular force; same concept as the cited MCQ (63% correct) in written form."
+   },
+   "b": {
+    "id": "physics-2-3-21",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q17b",
+     "physics-2020-mc-Q3"
+    ],
+    "basis": "Written explanation that the force is perpendicular to velocity, so no work and no speed change."
+   }
+  }
+ ]
+}

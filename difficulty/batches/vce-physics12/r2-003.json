@@ -1,0 +1,805 @@
+{
+ "course": "vce-physics12",
+ "course_name": "Physics (VCE · Units 1 & 2)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics12a1-gh-10",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Carbon dioxide is a greenhouse gas but nitrogen is not. The main reason is that",
+   "options": [
+    "carbon dioxide is denser than nitrogen and sinks to the surface",
+    "the vibration frequencies of carbon dioxide molecules match infrared frequencies, so they absorb it, whereas N₂ does not",
+    "carbon dioxide absorbs visible light from the Sun but nitrogen does not",
+    "carbon dioxide is present in much larger quantities than nitrogen"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-11",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "The albedo of a surface is defined as the",
+   "options": [
+    "fraction of incident radiation that is absorbed by the surface",
+    "temperature of the surface divided by the temperature of the Sun",
+    "fraction of incident radiation that is reflected by the surface",
+    "power emitted by the surface per unit area"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-12",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Wien's law gives λ_max = 2.898 × 10⁻³ m K ÷ T. The Earth's surface has an average temperature of about 288 K. The wavelength at which it emits most strongly is closest to",
+   "options": [
+    "0.10 µm",
+    "1.0 µm",
+    "100 µm",
+    "10 µm"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-13",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "The power radiated per unit area by a surface is proportional to T⁴, where T is its absolute temperature. If the absolute temperature of a surface is doubled, the power it radiates per unit area increases by a factor of",
+   "options": [
+    "16",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-14",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Which human activity is a major source of atmospheric methane?",
+   "options": [
+    "cement production",
+    "raising livestock such as cattle and sheep",
+    "burning of hydrogen fuel",
+    "use of solar panels"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-15",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Scientists can estimate carbon dioxide concentrations from hundreds of thousands of years ago by analysing",
+   "options": [
+    "the colour of the sea ice at the poles",
+    "the thickness of the current Antarctic ice shelves only",
+    "air bubbles trapped in layers of ice cores",
+    "the number of days with snowfall each year"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-16",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of a positive feedback in the climate system?",
+   "options": [
+    "Warmer air holds more water vapour, which forms clouds that cool the surface to exactly cancel the warming",
+    "Increased plant growth removes CO₂ and cools the Earth",
+    "Increased evaporation causes more rainfall that cools the oceans",
+    "Warmer oceans dissolve less CO₂, so more CO₂ stays in the atmosphere and causes further warming"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-17",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "As the Earth warms, more water evaporates into the atmosphere. Because water vapour is a greenhouse gas, this process",
+   "options": [
+    "amplifies the warming, acting as a positive feedback",
+    "reduces the warming, acting as a negative feedback",
+    "has no effect on temperature because water vapour is a natural gas",
+    "only affects the albedo of the polar regions"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-18",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Increased atmospheric CO₂ also affects the oceans. When CO₂ dissolves in seawater, the ocean becomes",
+   "options": [
+    "more alkaline, because carbon dioxide is a base",
+    "more acidic, because carbonic acid forms",
+    "warmer by the energy released as the gas dissolves",
+    "less dense, so the sea level falls"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-19",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "The solar constant (intensity of sunlight at the top of the atmosphere, facing the Sun) is about 1361 W m⁻². Sunlight is intercepted by the Earth's cross-sectional disc, of area πR², but spread over the whole sphere, of area 4πR². The average incident intensity over the whole Earth is closest to",
+   "options": [
+    "1361 W m⁻²",
+    "680 W m⁻²",
+    "340 W m⁻²",
+    "1070 W m⁻²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-20",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "The Earth's average incident solar intensity is about 340 W m⁻² and its average albedo is 0.30. The average intensity absorbed by the Earth–atmosphere system is closest to",
+   "options": [
+    "340 W m⁻²",
+    "102 W m⁻²",
+    "30 W m⁻²",
+    "238 W m⁻²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-21",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "The volume of water in a layer of ocean increases by a fraction of 2.0 × 10⁻⁴ for each 1 K rise in temperature. A 1000 m deep layer covering a fixed area warms uniformly by 0.50 K. The increase in the height of the sea surface is closest to",
+   "options": [
+    "0.10 m",
+    "0.20 m",
+    "1.0 m",
+    "0.010 m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-22",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Satellite measurements show the Earth absorbs about 0.80 W m⁻² more than it radiates to space, averaged over its surface of area 5.1 × 10¹⁴ m². The net rate at which energy is being gained is closest to",
+   "options": [
+    "4.1 × 10¹³ W",
+    "4.1 × 10¹⁴ W",
+    "6.4 × 10¹⁴ W",
+    "1.6 × 10¹⁵ W"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-23",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Thawing of Arctic permafrost releases trapped methane and carbon dioxide. Which statement about this process is correct?",
+   "options": [
+    "It is a negative feedback because it removes greenhouse gases from the air",
+    "It is not a feedback because humans did not release the gases directly",
+    "It is a positive feedback because warming releases greenhouse gases that cause further warming",
+    "It has no effect because methane does not absorb infrared radiation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-24",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Large volcanic eruptions can lower global average temperatures for a year or two. This is mainly because",
+   "options": [
+    "volcanoes release large amounts of water vapour that absorbs infrared",
+    "the heat of the lava absorbs energy from the atmosphere",
+    "ash and sulfate aerosols in the upper atmosphere absorb all infrared from the Earth",
+    "aerosols reflect incoming sunlight back to space, increasing the albedo"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-25",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "The pre-industrial atmospheric concentration of carbon dioxide was about 280 ppm. This means that in every",
+   "options": [
+    "1 000 000 molecules of air, about 280 are CO₂",
+    "1000 molecules of air, about 280 are CO₂",
+    "100 molecules of air, about 280 are CO₂",
+    "1 000 000 000 molecules of air, about 280 are CO₂"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-26",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Which of the following surfaces has the highest albedo?",
+   "options": [
+    "open ocean water",
+    "fresh snow",
+    "dark forest",
+    "bare dark soil"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-27",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Which statement correctly distinguishes weather from climate?",
+   "options": [
+    "Weather refers to the average temperature of the whole Earth, and climate to a single region",
+    "Climate describes conditions only in the polar regions",
+    "Climate is the average of weather conditions over a long period, typically decades, whereas weather is the state of the atmosphere over a short period",
+    "Weather and climate are the same thing measured in different units"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-28",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "Describe how burning fossil fuels contributes to the enhanced greenhouse effect. (2 marks)",
+   "model_answer": "Burning fossil fuels releases carbon dioxide (a greenhouse gas) into the atmosphere, increasing its concentration [1]; the extra greenhouse gas absorbs and re-emits more of the infrared radiation emitted by the Earth, returning more energy to the surface and raising the average temperature [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-gh-29",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "A planet's surface has an average temperature of 330 K. Use Wien's law, λ_max = 2.898 × 10⁻³ m K ÷ T, to calculate the wavelength at which the surface emits most strongly, and state the region of the electromagnetic spectrum. (2 marks)",
+   "model_answer": "λ_max = 2.898 × 10⁻³ ÷ 330 = 8.8 × 10⁻⁶ m (8.8 µm) [1]; this is in the infrared region [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-gh-30",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "Explain how ice cores provide evidence of past atmospheric carbon dioxide concentrations and past temperatures. (3 marks)",
+   "model_answer": "Snow compacts into ice and traps small bubbles of air from the time it fell [1]; analysing the gas in the bubbles at different depths gives past CO₂ concentrations, with deeper ice being older [1]; the ratios of isotopes (e.g. oxygen or hydrogen) in the ice depend on the temperature at the time, giving past temperatures [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-gh-31",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "Explain what is meant by a positive feedback in the climate system, using the thawing of permafrost as an example. (3 marks)",
+   "model_answer": "A positive feedback is a process in which an initial change causes a further change in the same direction, amplifying the original effect [1]; warming thaws permafrost, releasing trapped methane and CO₂ [1]; these greenhouse gases enhance warming, causing more thawing [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-gh-32",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "Using the idea of energy balance, explain why an increase in the concentration of atmospheric CO₂ leads to a rise in the Earth's average surface temperature. (4 marks)",
+   "model_answer": "At equilibrium, the rate at which the Earth absorbs solar energy equals the rate at which it radiates energy to space [1]; extra CO₂ absorbs more of the infrared emitted by the surface and re-emits some back downward, so less energy escapes to space [1]; absorbed energy now exceeds energy radiated, so the Earth gains energy and its temperature rises [1]; as it warms, it emits more radiation until emitted and absorbed rates are equal again at a higher temperature [1].",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-gh-33",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "A 800 m deep layer of ocean covering a fixed area warms uniformly by 0.80 K. The volume of water increases by a fraction of 2.1 × 10⁻⁴ for each 1 K rise in temperature. Calculate the rise in sea level due to thermal expansion of this layer. (3 marks)",
+   "model_answer": "Fractional increase in volume = 2.1 × 10⁻⁴ × 0.80 = 1.68 × 10⁻⁴ [1]; for a fixed area, the fractional change in depth equals the fractional change in volume [1]; rise = 800 × 1.68 × 10⁻⁴ = 0.13 m [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-gh-34",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "The Earth absorbs 0.60 W m⁻² more energy than it radiates, averaged over its surface of area 5.1 × 10¹⁴ m². Calculate the extra energy gained by the Earth in one year (3.15 × 10⁷ s). (3 marks)",
+   "model_answer": "Net power = 0.60 × 5.1 × 10¹⁴ = 3.1 × 10¹⁴ W [1]; energy = power × time [1]; E = 3.06 × 10¹⁴ × 3.15 × 10⁷ = 9.6 × 10²¹ J [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-gh-35",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "Explain how the increase in atmospheric CO₂ affects the chemistry of the oceans, and why this is a concern. (2 marks)",
+   "model_answer": "CO₂ dissolves in seawater to form carbonic acid, lowering the pH of the oceans (ocean acidification) [1]; this makes it harder for organisms such as corals and shellfish to build calcium carbonate shells and skeletons, threatening marine ecosystems [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-gh-36",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "Contrast the way a large volcanic eruption and increased CO₂ emissions each affect the Earth's average temperature. (3 marks)",
+   "model_answer": "A large eruption injects sulfate aerosols into the upper atmosphere that reflect incoming sunlight, increasing albedo and cooling the Earth [1]; this effect is short lived (a year or two) as the aerosols settle out [1]; increased CO₂ absorbs infrared emitted by the Earth, trapping more energy and causing long-lasting warming [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-gh-37",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "A student argues that an unusually cold week in winter proves that global warming is not occurring. Use the terms weather and climate to evaluate this claim. (3 marks)",
+   "model_answer": "A cold week is a short-term weather event, the state of the atmosphere over a short time [1]; climate is the average of weather over long periods (decades), so global warming is assessed from long-term trends in average temperature [1]; a single cold week is consistent with warming because short-term variation occurs about a rising average, so the claim is not valid [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-cg-c1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Greenhouse gases warm the Earth mainly because they:",
+   "options": [
+    "Absorb most of the incoming visible sunlight before it can reach the Earth's surface",
+    "Make a hole in the ozone layer, which lets extra infrared radiation reach the surface",
+    "Reflect all incoming ultraviolet radiation back down, heating the lower atmosphere",
+    "Absorb infrared radiation emitted by the Earth's surface and re-emit some of it back towards the surface"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-1",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Light has a frequency of 6.00 × 10¹⁴ Hz in a vacuum. Its wavelength is (c = 3.00 × 10⁸ m s⁻¹)",
+   "options": [
+    "5.00 × 10⁻⁷ m",
+    "1.80 × 10²³ m",
+    "2.00 × 10⁻⁷ m",
+    "2.00 × 10⁻⁶ m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-2",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Diffraction of light as it passes through a single slit is most noticeable when",
+   "options": [
+    "the slit is made of metal",
+    "the slit width is much larger than the wavelength",
+    "the slit width is comparable to the wavelength",
+    "the light is white"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-3",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "The fact that light can be polarised provides evidence that light is",
+   "options": [
+    "a transverse wave",
+    "a particle only",
+    "a sound wave",
+    "a longitudinal wave"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-4",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Light passes from air into glass. Which of the following describes the changes in speed, wavelength and frequency?",
+   "options": [
+    "speed unchanged, wavelength decreases, frequency increases",
+    "speed increases, wavelength increases, frequency unchanged",
+    "speed decreases, wavelength decreases, frequency unchanged",
+    "speed decreases, wavelength unchanged, frequency decreases"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-5",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Two coherent light waves meet at point P, having travelled paths that differ by 1.5 wavelengths. The interference at P is",
+   "options": [
+    "constructive, giving a bright region",
+    "destructive, giving a dark region",
+    "neither constructive nor destructive",
+    "constructive only if the light is polarised"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-6",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "written",
+   "prompt": "Light of wavelength 650 nm in air enters glass of refractive index 1.50. Calculate (a) the frequency of the light, (b) the speed of the light in the glass, and (c) the wavelength of the light in the glass. (c = 3.00 × 10⁸ m s⁻¹) (3 marks)",
+   "model_answer": "(a) f = c/λ = 3.00 × 10⁸ / 650 × 10⁻⁹ = 4.62 × 10¹⁴ Hz; (b) v = c/n = 3.00 × 10⁸ / 1.50 = 2.00 × 10⁸ m s⁻¹; (c) λ = v/f = 2.00 × 10⁸ / 4.62 × 10¹⁴ = 4.33 × 10⁻⁷ m (433 nm).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wave-7",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "written",
+   "prompt": "Light passes through two polarising filters in turn. Describe what happens to the intensity of the transmitted light as the second filter is rotated through 90° from the position where its axis is parallel to the first, and explain why sound waves cannot be polarised. (3 marks)",
+   "model_answer": "Intensity is a maximum when axes are parallel and decreases to (almost) zero when the filters are at 90° (crossed); this occurs because only the component of the light's oscillation along the transmission axis passes through; sound is a longitudinal wave, whose oscillations are along the direction of travel, so there is no transverse direction to filter.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wave-8",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "written",
+   "prompt": "Explain why diffraction of light is not noticed when light passes through an ordinary doorway, but diffraction of sound is. Give approximate magnitudes in your answer. (3 marks)",
+   "model_answer": "Diffraction is significant when the opening is comparable to the wavelength; visible light has a wavelength of about 5 × 10⁻⁷ m, far smaller than a doorway (about 1 m), so there is negligible spreading; audible sound has wavelengths of about 0.1 m to several metres, comparable to the doorway, so it diffracts noticeably.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wave-9",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes an electromagnetic wave such as light?",
+   "options": [
+    "It consists of oscillating electric and magnetic fields perpendicular to each other and to the direction of travel",
+    "It consists of an oscillating electric field only, parallel to the direction of travel",
+    "It consists of compressions and rarefactions of a medium",
+    "It can only travel through a material medium"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-10",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Which of the following regions of the electromagnetic spectrum has the longest wavelength?",
+   "options": [
+    "X-rays",
+    "Microwaves",
+    "Visible light",
+    "Ultraviolet"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-11",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Red light has a wavelength of 700 nm in a vacuum. Its frequency is (c = 3.00 × 10⁸ m s⁻¹)",
+   "options": [
+    "2.10 × 10² Hz",
+    "2.33 × 10⁻¹⁵ Hz",
+    "4.29 × 10¹⁴ Hz",
+    "4.29 × 10¹⁷ Hz"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-12",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "The refractive index of diamond is 2.42. The speed of light in diamond is closest to (c = 3.00 × 10⁸ m s⁻¹)",
+   "options": [
+    "7.26 × 10⁸ m s⁻¹",
+    "2.42 × 10⁸ m s⁻¹",
+    "3.00 × 10⁸ m s⁻¹",
+    "1.24 × 10⁸ m s⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-13",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Young's double-slit experiment is considered evidence for the wave model of light because it showed",
+   "options": [
+    "a pattern of alternating bright and dark fringes caused by interference",
+    "two bright bands directly behind the two slits",
+    "that light travels in straight lines",
+    "that light slows down in glass"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-14",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "In a double-slit experiment the two slits are moved closer together, with everything else unchanged. The fringe spacing on the screen will",
+   "options": [
+    "decrease",
+    "increase",
+    "stay the same",
+    "increase only for the central fringe"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-15",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "In a double-slit experiment, red light is replaced with blue light and nothing else is changed. The fringe spacing will",
+   "options": [
+    "increase, because blue light has a higher frequency",
+    "stay the same, because the slits are unchanged",
+    "decrease, because blue light has a shorter wavelength",
+    "disappear, because blue light cannot be diffracted"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-16",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Light of wavelength 600 nm passes through two slits 0.20 mm apart. The screen is 1.5 m away. The spacing between adjacent bright fringes is",
+   "options": [
+    "4.5 × 10⁻⁶ m",
+    "4.5 × 10⁻² m",
+    "5.0 × 10² m",
+    "4.5 × 10⁻³ m"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-17",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "In a double-slit experiment, a dark fringe forms at a point on the screen because",
+   "options": [
+    "a crest from one slit arrives together with a trough from the other slit",
+    "light cannot reach that point from either slit",
+    "the light from the two slits is absorbed by the screen",
+    "a crest from one slit arrives together with a crest from the other slit"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-18",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Which statement best describes the single-slit diffraction pattern of monochromatic light?",
+   "options": [
+    "Equally bright fringes of equal width",
+    "A central bright maximum that is wider and brighter than the other maxima",
+    "A central dark band flanked by bright bands",
+    "Two bright bands directly in line with the slit edges"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-19",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "A single slit is made narrower while the light source stays the same. The central bright region on the screen",
+   "options": [
+    "becomes narrower",
+    "does not change",
+    "becomes wider",
+    "becomes dimmer but keeps the same width"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-20",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Polarised light is light in which",
+   "options": [
+    "the wavelength has been reduced",
+    "the waves have all been made longitudinal",
+    "the frequency has been fixed at a single value",
+    "the oscillations of the electric field lie in a single plane"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-21",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Unpolarised light passes through a single ideal polarising filter. Compared with the incident light, the transmitted intensity is about",
+   "options": [
+    "one half",
+    "zero",
+    "the same",
+    "one quarter"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-22",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Two polarising filters are crossed at 90°. A third filter is placed between them with its axis at 45° to each. What happens to the light reaching the observer?",
+   "options": [
+    "No light is transmitted, because the first two filters are crossed",
+    "Some light is transmitted",
+    "All of the light is transmitted",
+    "The light becomes unpolarised again"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-23",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Polarising sunglasses reduce glare from a horizontal water surface. This works because reflected light is",
+   "options": [
+    "mostly of a single colour, which the lenses absorb",
+    "longitudinally polarised, which the lenses block",
+    "partially polarised mostly in the horizontal plane, and the lenses have a vertical transmission axis",
+    "unpolarised, and the lenses halve its intensity"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-24",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Two light sources are said to be coherent if they",
+   "options": [
+    "have the same intensity",
+    "are the same colour as seen by the eye",
+    "are placed close together",
+    "emit waves of the same frequency with a constant phase difference"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-25",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Two separate light globes placed next to each other do not produce a visible interference pattern because",
+   "options": [
+    "their light is not coherent, as the phase difference varies randomly",
+    "light from different sources never interferes",
+    "the wavelengths of the globes are too long",
+    "the light from globes is polarised"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-26",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Light of wavelength 532 nm in air enters water of refractive index 1.33. The wavelength in water is closest to",
+   "options": [
+    "708 nm",
+    "400 nm",
+    "532 nm",
+    "1.33 × 10² nm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-27",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "Visible light of different colours passes through the same narrow slit. Which colour is diffracted (spread) the most?",
+   "options": [
+    "Violet",
+    "Blue",
+    "Red",
+    "Green"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wave-28",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "written",
+   "prompt": "Define what is meant by coherent light sources, and explain why the two slits in Young's experiment must act as coherent sources. (2 marks)",
+   "model_answer": "Coherent sources emit waves of the same frequency with a constant phase difference [1]; both slits are illuminated by the same wavefront from one source, so they keep a fixed phase relationship and produce a stable interference pattern [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-wave-29",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "written",
+   "prompt": "Light of wavelength 550 nm passes through a double slit with a slit separation of 0.25 mm. A screen is placed 2.0 m from the slits. Calculate the spacing between adjacent bright fringes. (3 marks)",
+   "model_answer": "Use Δx = λL/d [1]; Δx = (550 × 10⁻⁹ × 2.0) / (0.25 × 10⁻³) [1]; Δx = 4.4 × 10⁻³ m (4.4 mm) [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wave-30",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "written",
+   "prompt": "Explain how a double slit produces a pattern of bright and dark fringes on a screen. (3 marks)",
+   "model_answer": "Light diffracts at each slit so that waves spread out and overlap [1]; where the path difference is a whole number of wavelengths the waves arrive in phase and interfere constructively, giving a bright fringe [1]; where the path difference is an odd number of half wavelengths they arrive out of phase and interfere destructively, giving a dark fringe [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wave-31",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "written",
+   "prompt": "Coherent light of wavelength 600 nm passes through two slits. At point P on the screen, the distances from the two slits differ by 2.4 × 10⁻⁶ m. Determine whether P is a bright or dark fringe, showing your working. (2 marks)",
+   "model_answer": "Path difference in wavelengths = 2.4 × 10⁻⁶ / 6.00 × 10⁻⁷ = 4.0 [1]; a whole number of wavelengths means constructive interference, so P is a bright fringe [1].",
+   "marks": 2
+  }
+ ]
+}

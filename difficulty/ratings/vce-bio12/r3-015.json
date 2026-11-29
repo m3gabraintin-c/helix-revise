@@ -1,0 +1,1118 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-015.json",
+ "items": [
+  {
+   "id": "bio12a3-inter-10",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Naming a one-way inhibitory relationship is less familiar than the common terms; classification MCQ analogue.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-11",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mutualism in lichens is a familiar textbook example with a clear description.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-12",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Brood parasitism is explicit in the stem; competition and mutualism distractors are plausible.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-13",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Predation is explicit in the stem (kills and eats).",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-14",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguishing two defined terms via the correct statement; wrong options look plausible.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ecosystem engineer needs recognising physical habitat modification; distractors are common animals or plants.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-16",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Decomposer recognition is a basic ecology item.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-17",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Competitive exclusion prediction needs the principle applied; coexistence distractors are plausible.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-18",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Resource partitioning requires inferring reduced competition from observed niche separation.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-19",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step 10% calculation; the 2000 kJ distractor catches students who skip a level.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-20",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Primary consumer classification of a herbivore in a simple food chain.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-21",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interaction notation (+/0) has no analogue in the pack.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-22",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark definition; analogous short definition item scored 40 percent.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-23",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3a",
+    "biology-2021-e1-q3a"
+   ],
+   "basis": "Two-mark explain-why on energy loss; analogous explain-why item scored about 35 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-24",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark description of mutual dependence; plant-microbe mutualism MCQ is the nearest analogue.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-25",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Abstract two-mark reasoning about keystone versus abundance; analogue scored about 45 percent.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bii",
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Two-mark contrast of predation and parasitism; students often describe only one.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-27",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Three-mark multi-step prediction through a food web; analogous predict-and-justify item scored 45 percent.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     28,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-28",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of ecosystem engineering effects; analogous explain-how item scored 50 percent.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-29",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three chained 10% calculations; each step is simple but the chain must be carried through.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-30",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b",
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Four-mark multi-population and flow-on discussion; analogous discuss item scored 50 percent.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-inter-31",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Tie-break: both judges agree the keyed option is the only one where both partners benefit and depend on each other, so the stem is clear. A (75, low, no evidence) is slightly high because the parasitism distractor is attractive to students who focus on the wasp laying eggs in the fig. B (62) is the more cautious view. The closest verified item is Q36 at 74 percent, a classify-a-described-relationship MCQ. It is the same skill type but a different area, so it supports only a medium rating. Set at 72, between the two judges.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-bio12-ks-c1",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trophic cascade prediction from a keystone predator; no ecology analogue in the pack.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cultural burning as small, cool, patchy fires is taught directly; distractors are clearly wrong.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mosaic burning benefits; distractors are easy to eliminate.",
+   "judges": {
+    "a": [
+     78,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: B (70) says the distractors are clearly wrong, which argues for a higher figure. A (85) is a little high for recall of a locally specific calendar basis. The three distractors are obviously wrong, so this is an easy MCQ. No pack entry covers Indigenous calendars. Set at 80, above the 70 MCQ mean.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ik-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Eel aquaculture inference needs the knowledge that Gunditjmara built systems; distractor C is easy.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q31"
+   ],
+   "basis": "Tie-break: both judges agree the keyed option is the most complete. Distractors B (replaces monitoring) and D (no consultation) are plainly wrong, and A (historical only) is easy to reject. A (85) is slightly high, and B (70) under-weights the easy distractors. The cited Q31 at 71 percent is a best-link MCQ on a bioethics principle. It is the same skill type but a different area, so medium is correct. Set at 80.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ik-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation linking cool burns to fuel reduction and biodiversity; analogous multi-part item scored 50 percent.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q10b"
+   ],
+   "basis": "Tie-break: A (45) and B (30) are close. The item needs a specific example and a reliability reason, so it is a two-part written answer with more demand than the analogue. Q10b, a 2-mark reliability item at 45 percent, is the same skill type (explain why a method is reliable), so medium applies. Recalling a concrete indicator example is harder than the analogue, so set at 40, below 45 and above B.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ik-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two sustainable-harvest suggestions; analogous suggest-steps item scored 45 percent.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-9",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Best description of TEK; distractors are clearly weaker.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: A (65) and B (50) differ by 15 points. Three of the four options are clearly wrong for early burns, but the hot-fire distractor is tempting, so the item is not trivial. No pack entry covers fire management. Set at 60, the midpoint, which is about 3 stars and reasonable for a Year 11 case-study MCQ.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ik-11",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Leaching removes water-soluble toxins; fermentation is a plausible distractor.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-12",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: A (75) and B (60). The keyed definition is the most detailed and the other options are easy to eliminate, so A's view is closer. B's reason that distractor A is close in wording does not hold, since A describes a lease for grazing. The pack has no IPA entry. Set at 70.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ik-13",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Leaving seed supports regeneration; distractors are obviously wrong.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-14",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Kinship obligations linking to care limits; distractor B is plausible.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: A (75) and B (60). Option A, digging every tuber, is plainly wrong. Option B (avoiding the patch) is the tempting misconception for students who think conservation means no disturbance, which argues against the higher figure. The keyed option is clear. B's claim that distractor A is similar is not supported. Set at 70.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ik-16",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: A (60) and B (45). The keyed option is the only complete two-part mechanism, and the 'patchy' and 'cool' cues make it inferable. Distractors A (all seeds killed) and C (all competition removed) are real misconceptions and somewhat tempting, which is why this sits below A. No pack entry covers fire-triggered germination. Set at 55.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ik-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rainforest fire sensitivity; distractor A is clearly wrong.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-18",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Daily drinking flight paths need behavioural inference; distractor D is plausible.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Following bee flight lines is a known technique; other options are unlikely.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Track freshness depends on edge sharpness and weathering; distractor D is a common misconception.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-21",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q31",
+    "biology-2023-mc-q12"
+   ],
+   "basis": "Consent and cultural restriction; bioethics MCQ analogue scored 84 percent.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-22",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Low tides expose intertidal shellfish; the other options are clearly weaker.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-23",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition; analogous define item scored 40 percent.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bii"
+   ],
+   "basis": "Tie-break: A (60, low, no evidence) and B (45, medium, cites Q7bii). The closest verified item is a 2-mark reasons item at 45 percent, which is the same skill type (give reasons in a written answer) but a different area, so medium holds. The stem gives a clear direction, so the answer is guided and should score a little above the analogue. Set at 55, between the two.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ik-25",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-step plan for safe burns; analogous design item scored about 47 percent.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-26",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark justification of community involvement; analogous applied ethics item scored 50 percent.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-27",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Four-mark discussion chaining burn timing to emissions; analogous discuss item scored 50 percent.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     28,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-28",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: A (60) and B (45). The keyed option is correct, and B (rain stored for years) and D (floodwater never drains) are clearly wrong. Dew (A) is a plausible misconception that pulls the rate down. No pack entry covers groundwater. Set at 55.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a3-ik-29",
+   "p": 32,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of backing fire; analogous explain item scored about 35 percent.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a3-ik-30",
+   "p": 39,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of fish-trap design; analogous explain item scored about 35 percent.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-ak-c1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Correct option is the clearest description; other options are obviously wrong.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-challenge-1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Surface-to-volume calculation plus interpretation; calculation analogue scored 80 percent but needs cube geometry.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-challenge-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Osmosis reasoning from mass data; membrane transport analogue scored about 35 percent.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-challenge-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three differences in a compare item; analogous compare item scored 63 percent, meiosis content is harder.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-challenge-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: A (60) and B (45). The answer is 1/16 from (1/4)(1/4), and the standard Punnett square reaches it. Distractors 9/16 and 3/16 are common. The pack has no Mendelian or probability entry, so confidence stays low. Set at 60, the upper view, because a student who builds the square gets it right.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-bio12-challenge-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inheritance inference from affected parents; recessive is a common misconception.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-challenge-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Compare nervous and endocrine signalling; analogous compare item scored about 63 percent.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

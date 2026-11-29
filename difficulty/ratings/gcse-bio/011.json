@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/011.json",
+ "items": [
+  {
+   "id": "g12-tra-8",
+   "p": 46,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark application: needs phloem removed so sugars blocked, plus xylem deeper and intact; students often muddle xylem/phloem.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     42,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "phr-1",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard phototropism; common error choosing wrong side but distractors are weak.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "phr-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straight recall, but students who over-learn that auxin promotes elongation will pick option A.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "phr-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ethene ripening is simple recall; insulin and others implausible.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "phr-4",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Only 1 mark, but it needs the full chain: auxin on the lower side inhibiting elongation there so the upper side grows faster. Many students write the shoot version instead.",
+   "judges": {
+    "haiku": [
+     30,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g12-phr-1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall of gibberellin's role. Auxin is the only realistic distractor.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g12-phr-2",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classic capped-tip experiment; some pick bends towards light.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-phr-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rooting powder obvious from option wording.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-phr-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Option A matches the taught mechanism. The other options act on grass or are implausible, so this is easy to reason through.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g12-phr-5",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ethene ripening recall, adrenaline implausible.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-phr-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A familiar 3-mark explanation. Partial credit is common because students put auxin on the light side or leave out cell elongation.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g12-phr-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "It is a single mark that needs all three uses. Most students can give rooting powder and weedkiller, but fewer manage a third such as ethene ripening.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g12-phr-8",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gravitropism in shoot; confusion on lower side elongation and negative gravitropism.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pad-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cactus spines, easy recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pad-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Large leaf area absorbs light, easy.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pad-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Thick waxy cuticle for dry climates, easy.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pad-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two cold adaptations; plant-specific, less familiar, students may give animal adaptations.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-pad-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fleshy stems store water; clear correct option.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-pad-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Marram grass mechanism requires diffusion gradient reasoning; distractors somewhat plausible.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-pad-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The 'reach deep water' option is attractive because of desert roots in general, but the word 'shallow' in the stem points to D.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g12-pad-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The answer is easy to reach by reasoning, though the transpiration option draws some weaker students.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g12-pad-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Option A obviously increases water loss. The NOT wording causes a few slips.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g12-pad-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark explanation of wax and surface area; fairly accessible, but needing explicit evaporation link.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-pad-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Waterlogged habitat adaptations less taught; air spaces known but others uncertain.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-pad-8",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Saying the adaptations deter herbivores is accessible. Some answers are too vague to earn the mark.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "hor-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hormones in blood plasma, basic.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hor-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pituitary master gland, basic recall.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hor-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hormones slower and longer, core fact.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hor-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pancreas and target organ liver; many omit target or say pancreas only.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-hor-1",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ovary oestrogen is well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-hor-2",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Receptor explanation known but alternatives moderately plausible.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-hor-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Testes testosterone, easy.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-hor-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hormones being carried in the blood is a core distinguishing fact, and the other options describe nervous control. The NOT/contrast wording causes some errors.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g13-hor-5",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pituitary master gland; pancreas distractor mild.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-hor-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Most students get 1 mark for transport in the blood. The comparison with an electrical impulse along a neurone is often left out.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g13-hor-7",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two differences, well rehearsed; some vague wording like 'faster'.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-hor-8",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pituitary and adrenal are well known. Testes is easy, but students sometimes give the hypothalamus or mix up the adrenal glands.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "adr-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adrenal glands, easy.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "adr-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Heart rate and glucose rise, clear option.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "adr-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Thyroxine metabolic rate; blood glucose some confusion.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "adr-4",
+   "p": 32,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Marked 1 but requires TRH/TSH loop, beyond GCSE Edexcel expectation; hard to get full.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     28,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-adr-1",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Muscle vessels dilate; some students think constrict.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-adr-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glucose for respiration, clear.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-adr-3",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Underactive thyroid weight gain; moderately straightforward.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-adr-4",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Iodine for thyroxine is not universally taught at GCSE; though iron and calcium distractors.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-adr-5",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negative feedback with TRH/TSH, higher tier detail; guessable though.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-adr-6",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3 marks for effects, well known.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-adr-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2 marks needing metabolic rate link to fat storage.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-adr-8",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "TRH/TSH is on the Edexcel Higher spec, but students rarely give the full loop with the inhibition step, so the typical score is 1 mark out of 3.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     22,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "mns-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "LH causes ovulation, common recall; FSH some confusion.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mns-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall. LH and oestrogen are plausible distractors for students who confuse the menstrual-cycle hormones.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "mns-3",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Progesterone maintains lining.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mns-4",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Marked 1 but requires feedback interactions of four hormones; hard to give accurately.",
+   "judges": {
+    "haiku": [
+     25,
+     "low"
+    ],
+    "sonnet": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-mns-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Day 14 ovulation, well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-mns-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Corpus luteum less known; pituitary some choice.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-mns-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lining breaks down, easy.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-mns-4",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Oestrogen repairs lining; known.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-mns-5",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "LH surge causes ovulation, basic.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g13-mns-6",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Egg maturation is usually given. Stimulating oestrogen release is given less often, so the typical score is about 1 mark out of 2.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g13-mns-7",
+   "p": 44,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Corpus luteum breakdown is detailed; many say hormone just falls without reason.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     48,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

@@ -1,0 +1,543 @@
+{
+ "items": [
+  {
+   "id": "chem-6-4-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5b",
+    "chem-2023-mc-Q6"
+   ],
+   "basis": "The attraction-based explanation of retention is verified on a 3-mark item, but this is a single mark asked more simply."
+  },
+  {
+   "id": "chem-6-4-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Dilution of the aliquot by residual water is a standard titration-error idea; the direction of the effect trips some candidates."
+  },
+  {
+   "id": "chem-6-4-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Three chained steps (titre to moles, 1:5 ratio, mass conversion) on one mark, done by hand."
+  },
+  {
+   "id": "chem-6-4-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q20"
+   ],
+   "basis": "Two linked ideas (surface area and packing resistance) must both appear; the verified HPLC item is only loosely related."
+  },
+  {
+   "id": "chem34a3-chr-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q6"
+   ],
+   "basis": "A single division, but the distractors sit close to the answer and the verified item is only in the same area."
+  },
+  {
+   "id": "chem34a3-chr-2",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q24"
+   ],
+   "basis": "Polarity-based retention ordering matches a verified reversed-phase MCQ; the polar and non-polar options are easy to confuse."
+  },
+  {
+   "id": "chem34a3-chr-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q6",
+    "chem-2020-wr-Q7bi"
+   ],
+   "basis": "Recognising the general principle of chromatographic separation; the wrong options are plausible misconceptions."
+  },
+  {
+   "id": "chem34a3-chr-4",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Matches a verified calibration-with-dilution MCQ; omitting the dilution factor is caught by a distractor."
+  },
+  {
+   "id": "chem34a3-chr-5",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q20",
+    "chem-2022-mc-Q24"
+   ],
+   "basis": "Verified reversed-phase MCQs cover the mobile-phase effect; candidates often reason that a less polar eluent slows elution."
+  },
+  {
+   "id": "chem34a3-chr-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5a",
+    "chem-2018-wr-Q5b"
+   ],
+   "basis": "A two-part, three-mark explanation of how retention and peak area are used; written answers tend to be vague."
+  },
+  {
+   "id": "chem34a3-chr-7",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q6"
+   ],
+   "basis": "A verified item on how far retention time alone identifies a component is the same idea; the written justification adds demand."
+  },
+  {
+   "id": "chem34a3-chr-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18",
+    "chem-2018-wr-Q9e"
+   ],
+   "basis": "Two steps with a dilution factor and a volume conversion over two marks; the calibration-dilution skill is verified only in MCQ form."
+  },
+  {
+   "id": "chem34a3-vol-1",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Two-stage dilution and titration calculation matching a verified MCQ; the correct value sits among plausible slips."
+  },
+  {
+   "id": "chem34a3-vol-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Indicator choice for a weak acid and strong base; no verified statistic in this pack covers indicators."
+  },
+  {
+   "id": "chem34a3-vol-3",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Three steps (titration moles, 3:2 redox ratio, dilution) inside one MCQ; the correct value is hard to reach."
+  },
+  {
+   "id": "chem34a3-vol-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Systematic error from rinsing the burette; a verified titration-error item is a near match, and the too-low distractor is tempting."
+  },
+  {
+   "id": "chem34a3-vol-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8c"
+   ],
+   "basis": "The starch endpoint is recall; a verified titration-precaution item is in the same area."
+  },
+  {
+   "id": "chem34a3-vol-6",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "A three-mark iodine titration calculation with volume scale-up and significant figures; verified items cover only the early steps."
+  },
+  {
+   "id": "chem34a3-vol-7",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q8a"
+   ],
+   "basis": "A verified item on the precision of consistent titres matches; the two-mark answer needs both the meaning and the reason for averaging."
+  },
+  {
+   "id": "chem34a3-vol-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "A multi-step molar-mass calculation from titration data plus identification; the verified titration-moles item covers only the first step."
+  },
+  {
+   "id": "chem-6-4-c1",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "A written dilution plus aliquot calculation with no options; verified MCQ titration calculations are the closest match."
+  },
+  {
+   "id": "chem-7-1-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3bi"
+   ],
+   "basis": "Basic recall of the amino acid functional groups; a verified peptide-linkage item is in the same area."
+  },
+  {
+   "id": "chem-7-1-2",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3bi"
+   ],
+   "basis": "Recall of the name of the bond formed between amino acids; verified peptide-linkage items are in the same area."
+  },
+  {
+   "id": "chem-7-1-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5di"
+   ],
+   "basis": "Counting water released per peptide bond (n minus 1) is a common slip; no verified item counts directly."
+  },
+  {
+   "id": "chem-7-1-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires knowing the water lost when a dipeptide forms; no verified statistic covers this calculation."
+  },
+  {
+   "id": "chem-7-1-5",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q7"
+   ],
+   "basis": "Recall of primary structure, the simplest level; verified protein-structure items are in the same area."
+  },
+  {
+   "id": "chem-7-1-6",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q29"
+   ],
+   "basis": "A verified MCQ on backbone hydrogen bonding in secondary structure matches this skill directly."
+  },
+  {
+   "id": "chem-7-1-7",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q29"
+   ],
+   "basis": "Recall of the cysteine disulfide bridge; verified protein-bonding items are in the same area."
+  },
+  {
+   "id": "chem-7-1-8",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q7"
+   ],
+   "basis": "Recall of quaternary structure among four options; a verified protein-structure item is in the same area."
+  },
+  {
+   "id": "chem-7-1-9",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7a"
+   ],
+   "basis": "Recall that peptide bonds survive denaturation; a verified egg-denaturation written item is related but harder."
+  },
+  {
+   "id": "chem-7-1-10",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2civ"
+   ],
+   "basis": "Glycine is the achiral amino acid; a verified chiral-centre item is in the same area and shows candidates find chirality demanding."
+  },
+  {
+   "id": "chem-7-1-11",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3a"
+   ],
+   "basis": "The definition of an essential amino acid in MCQ form; a verified written definition item matches the skill."
+  },
+  {
+   "id": "chem-7-1-12",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q29"
+   ],
+   "basis": "An ionic interaction between charged side chains at pH 7.4; a verified protein-bonding item is in the same area."
+  },
+  {
+   "id": "chem-7-1-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2cii"
+   ],
+   "basis": "The protonated amine at low pH; a verified written item shows the common charge-placement mistake, but this is recognition."
+  },
+  {
+   "id": "chem-7-1-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting dipeptides from two residues; no verified statistic covers counting."
+  },
+  {
+   "id": "chem-7-1-15",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting tripeptides from three distinct residues gives 6; no verified statistic covers it and 27 is a tempting distractor."
+  },
+  {
+   "id": "chem-7-1-16",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5di"
+   ],
+   "basis": "Acid hydrolysis of a protein gives amino acids; a verified peptide-bond hydrolysis item is in the same area."
+  },
+  {
+   "id": "chem-7-1-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q29"
+   ],
+   "basis": "Hydrophobic residues sit in the protein interior; the verified protein-bonding item is only loosely related."
+  },
+  {
+   "id": "chem-7-1-18",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q3bi"
+   ],
+   "basis": "The free end groups of a linear chain; a verified peptide-linkage item is in the same area."
+  },
+  {
+   "id": "chem-7-1-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q6d",
+    "chem-2023-wr-Q4c"
+   ],
+   "basis": "Drawing the Gly-Ala dipeptide; verified amide-drawing items match closely, but they are written and harder."
+  },
+  {
+   "id": "chem-7-1-20",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q6e"
+   ],
+   "basis": "Heat denaturation explained through structure in one mark; a verified heated-enzyme written item matches closely."
+  },
+  {
+   "id": "chem-7-1-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q29"
+   ],
+   "basis": "Distinguishing secondary and tertiary bonding in one mark; a verified bonding-type MCQ is in the same area."
+  },
+  {
+   "id": "chem-7-1-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Formula reasoning that must include the water lost on hydrolysis; a verified formula-derivation item is in the same area."
+  },
+  {
+   "id": "chem-7-1-23",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q4aii"
+   ],
+   "basis": "Essential amino acids and complementary plant proteins; a verified essential-amino-acid written item matches closely."
+  },
+  {
+   "id": "chem-7-1-24",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q3c"
+   ],
+   "basis": "Acid denaturation of a milk protein; a verified pH-and-protein-shape written item matches closely and notes a common error."
+  },
+  {
+   "id": "chem-7-1-25",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The mass of water for 50 peptide bonds; no verified statistic covers it and a common slip uses 51 residues."
+  },
+  {
+   "id": "chem34a3-prot-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2cii"
+   ],
+   "basis": "Glycine at low pH; a verified written item on charge placement is close, but this is MCQ and the zwitterion distractor is tempting."
+  },
+  {
+   "id": "chem34a3-prot-2",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q29",
+    "chem-2022-mc-Q7"
+   ],
+   "basis": "A verified MCQ on backbone hydrogen bonding in secondary structure matches directly."
+  },
+  {
+   "id": "chem34a3-prot-3",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q6"
+   ],
+   "basis": "A verified MCQ on which structure levels denaturation disrupts matches directly; primary is the outlier."
+  },
+  {
+   "id": "chem34a3-prot-4",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "A catalyst lowering activation energy; a verified catalyst-energy MCQ matches closely."
+  },
+  {
+   "id": "chem34a3-prot-5",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting tripeptides from three distinct residues; no verified statistic covers it."
+  },
+  {
+   "id": "chem34a3-prot-6",
+   "p": 32,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q3c",
+    "chem-2022-mc-Q12"
+   ],
+   "basis": "A three-mark explanation linking pH, the active site and activity; verified pH-and-enzyme items match closely and show weak written answers."
+  },
+  {
+   "id": "chem34a3-prot-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q4b",
+    "chem-2023-mc-Q5"
+   ],
+   "basis": "A coenzyme definition and metabolic effect over two marks; verified coenzyme and vitamin-enzyme items match closely."
+  },
+  {
+   "id": "chem34a3-prot-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q6d",
+    "chem-2023-wr-Q4c"
+   ],
+   "basis": "Drawing a dipeptide and naming the condensation and peptide bond over three marks; verified amide-drawing items match closely."
+  },
+  {
+   "id": "chem-7-1-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q29"
+   ],
+   "basis": "Identifying which bonding is not tertiary; verified bonding-type items are in the same area."
+  },
+  {
+   "id": "chem-7-2-1",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Glucose and fructose as structural isomers; a verified structural-isomer MCQ matches directly."
+  },
+  {
+   "id": "chem-7-2-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5bii"
+   ],
+   "basis": "Sucrose hydrolysis products; a verified hydrolysis-naming item is in the same area and scores highly."
+  },
+  {
+   "id": "chem-7-2-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2bii"
+   ],
+   "basis": "The sugar units from lactose; a verified lactose-breakdown item is in the same area."
+  },
+  {
+   "id": "chem-7-2-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A disaccharide molar mass needs the water lost on joining; no verified statistic covers it."
+  },
+  {
+   "id": "chem-7-2-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q2a"
+   ],
+   "basis": "Naming the glycosidic linkage; a verified item on the bond joining monosaccharides is in the same area."
+  }
+ ]
+}

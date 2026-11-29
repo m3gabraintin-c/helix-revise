@@ -1,0 +1,1270 @@
+{
+ "batch": "difficulty/batches/chem/r3-005.json",
+ "items": [
+  {
+   "id": "chem-3-4-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q1bii",
+    "chem-2023-mc-Q14"
+   ],
+   "basis": "One-step Le Chatelier reasoning on adding a reactant; N2 is consumed so its concentration falls, but the 'same' distractor catches some students.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-4-20",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Catalyst role is well known, but the answer also needs the link to lower temperature and higher equilibrium yield.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-4-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q19",
+    "chem-2020-wr-Q1bi",
+    "chem-2023-mc-Q14"
+   ],
+   "basis": "Two opposing factors (endothermic, more gas moles on the product side) must both be handled; temperature-equilibrium items in the pack score low.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-4-22",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q28",
+    "chem-2023-mc-Q10"
+   ],
+   "basis": "Recall of Le Chatelier's wording; the 'completely reverse' distractor is tempting but the concept is standard.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-4-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q19",
+    "chem-2021-mc-Q28",
+    "chem-2023-mc-Q10"
+   ],
+   "basis": "Requires separating the effect on K (rises for endothermic heating) from the effect on yield; K-related items in the pack score low.",
+   "judges": {
+    "a": [
+     35,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-4-24",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q1bii"
+   ],
+   "basis": "Two standard yield strategies (excess reactant, removing product) that most students recall, with a short explanation for each.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-4-25",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8c",
+    "chem-2022-wr-Q3bi"
+   ],
+   "basis": "Four quantities must be compared with the original values, requiring the direction of shift and the constant-K rule; many answers will miss one.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-lc-1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q28",
+    "chem-2023-mc-Q14"
+   ],
+   "basis": "Needs the endothermic forward direction, the colour link to NO2, and K increasing; the 'unchanged K' distractor is close.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-lc-2",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Catalyst affects forward and reverse rates equally; the 'K increases' and 'shifts right' distractors are common misconceptions.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-lc-3",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q7a",
+    "chem-2018-wr-Q7bii",
+    "chem-2023-mc-Q14"
+   ],
+   "basis": "Volume halving at equal gas moles on each side gives no shift, but the darker-then-fades option is a plausible trap.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-lc-4",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q7bii",
+    "chem-2021-mc-Q28"
+   ],
+   "basis": "Inert gas at constant volume has no effect on concentrations; the 'total pressure' misconception is widespread.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-lc-5",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q25",
+    "chem-2021-mc-Q27"
+   ],
+   "basis": "Same skill (identifying a change from a concentration-time graph) in MCQ form; the sudden vertical jump in SO3 makes this easier than the pack item.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-lc-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q1bi",
+    "chem-2022-wr-Q3bi",
+    "chem-2022-wr-Q3bii"
+   ],
+   "basis": "Three-mark explanation: volume change raises concentrations, shift to fewer gas moles, and K unchanged at constant temperature; the K point is often lost.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-lc-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q7bii",
+    "chem-2022-wr-Q2cii"
+   ],
+   "basis": "Needs Q computed after dilution (Q becomes twice K) and reasoning about the shift; reaction-quotient items in the pack score around half marks.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-lc-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q7a",
+    "chem-2021-mc-Q25",
+    "chem-2022-wr-Q3bi"
+   ],
+   "basis": "Three parts: no vertical jump on the graph, gradual changes in the 1:3:2 ratio, and K falling for an exothermic reaction; temperature-shift items score about half marks.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ind-1",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q19",
+    "chem-2020-wr-Q1bi"
+   ],
+   "basis": "Same skill and format as verified chem-2020-mc-Q19 (temperature effect on rate versus equilibrium, 22%), which is the closer match; the wr-Q1bi Le Chatelier temperature item (1.3/2) supports the stem. Judge A's 58 is closer to the 22% evidence than B's 72, and the compromise answer is textbook-known, so I land between them.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem34a2-ind-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Catalyst changes rate, not equilibrium yield; well-taught and the distractors are fairly clear.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ind-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recycling unreacted gases raises overall conversion; no relevant statistic in the pack.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ind-4",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising that very high conversion at low pressure removes the need for costly high-pressure equipment; the other options use false claims about pressure.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ind-5",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q19"
+   ],
+   "basis": "Same skill (temperature effect on both rate and equilibrium position) in MCQ form; the pack item scored 22 percent, so the misconception is strong.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ind-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q1bi",
+    "chem-2020-wr-Q9di",
+    "chem-2021-wr-Q8a"
+   ],
+   "basis": "Three marks needing a rate versus yield compromise, the pressure argument and a cost reason; multi-point written answers in the pack score around half.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ind-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2020-wr-Q7cii",
+    "chem-2021-wr-Q6bii",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Multi-step stoichiometry with a 2:1 mole ratio and a percentage yield; each step loses marks for slips with units and ratios.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ind-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Catalyst lowering activation energy so less heating is needed is standard; the 2 marks ask for the link to energy and reuse.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-3-4-c1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q7bii",
+    "chem-2021-mc-Q28"
+   ],
+   "basis": "Argon at constant volume does not shift the equilibrium; the 'total pressure' and 'dilutes' distractors are common misconceptions.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q3",
+    "chem-2022-mc-Q22",
+    "chem-2023-mc-Q4"
+   ],
+   "basis": "Basic electrolytic cell fact; the trap is mixing up anode with the negative terminal.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q1",
+    "chem-2023-mc-Q15"
+   ],
+   "basis": "Basic energy-transformation recall for electrolysis; the reverse-direction distractor is the main risk.",
+   "judges": {
+    "a": [
+     88,
+     "high"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q13",
+    "chem-2022-mc-Q22"
+   ],
+   "basis": "Molten NaCl gives Na at the cathode with no water present; the chlorine distractor is the main trap.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2c",
+    "chem-2021-mc-Q20",
+    "chem-2023-mc-Q22",
+    "chem-2023-wr-Q6ci"
+   ],
+   "basis": "Two correct half-equations with charges and states for a molten salt; half-equation items in the pack score around half.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-5",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q22",
+    "chem-2023-mc-Q22"
+   ],
+   "basis": "Chlorine from molten chloride at the anode is a standard fact.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-6",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q13",
+    "chem-2022-mc-Q20"
+   ],
+   "basis": "Same skill and format as verified chem-2022-mc-Q13 (electrode product from strongest oxidant, 29%); chem-2022-mc-Q20 (electrochemical series products, 34%) corroborates. Judge B's 40 holds up: the sodium distractor is a strong common error. Judge A's 55 cites the same item but underweights it.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-4-1-7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2022-mc-Q20",
+    "chem-2022-wr-Q2ci",
+    "chem-2023-mc-Q22"
+   ],
+   "basis": "Needs the 2:1 H2 to O2 stoichiometry from water electrolysis; the reversed 1:2 ratio is a likely trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2d",
+    "chem-2022-mc-Q18",
+    "chem-2022-mc-Q20"
+   ],
+   "basis": "One-sentence reason from standard potentials; the reasoning is standard but many students cite concentration instead.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-9",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q26",
+    "chem-2022-mc-Q13",
+    "chem-2022-mc-Q22"
+   ],
+   "basis": "Copper sulfate with graphite: copper deposits, H+ builds up, so the blue fades and the solution gets more acidic; the pH and colour distractors are plausible.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q21",
+    "chem-2022-mc-Q22"
+   ],
+   "basis": "Copper electrodes keep Cu2+ roughly constant; the water-based distractors and the anode-dissolution reasoning are the traps.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-11",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chlorine over oxygen at the anode depends on concentration and overpotential, an advanced idea; the distractors are plausible.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-12",
+   "p": 59,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Same skill (writing the water electrolysis equation, 1 mark, written); the state symbols and the O2 form need care.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-13",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30",
+    "chem-2021-mc-Q26",
+    "chem-2022-mc-Q20",
+    "chem-2022-mc-Q22"
+   ],
+   "basis": "Aqueous KI gives H2 at the cathode and I2 at the anode; the iodide-over-water choice at the anode is a standard but commonly confused step.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-14",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2c"
+   ],
+   "basis": "Reactive metal extraction must use molten salt because water is reduced first; the pack item on molten electrolytes for magnesium scored low.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-15",
+   "p": 44,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q30",
+    "chem-2023-mc-Q28"
+   ],
+   "basis": "Same skill (voltage from standard potentials); the answer is 1.23 minus 0.34 equals 0.89 V, and the sum distractor 1.57 is a likely trap.",
+   "judges": {
+    "a": [
+     42,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-16",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q2c",
+    "chem-2021-mc-Q20"
+   ],
+   "basis": "Same skill (balanced electrolysis equation, 1 mark, written); the acid and oxygen products and the balancing need care.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q3"
+   ],
+   "basis": "Electron flow in the external circuit runs anode to positive terminal; the reverse-direction distractor is common.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q3",
+    "chem-2023-mc-Q4"
+   ],
+   "basis": "Cations go to the negative cathode; the sign confusion is a common trap.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q21",
+    "chem-2022-mc-Q13",
+    "chem-2022-mc-Q22"
+   ],
+   "basis": "Silver nitrate with platinum gives silver at the cathode and O2 at the anode; the NO2 distractor and the swapped electrodes are traps.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q6bii",
+    "chem-2023-mc-Q28"
+   ],
+   "basis": "Calculating a minimum voltage with a sign-sensitive subtraction (0.54 minus negative 0.83 equals 1.37 V); the sign error is a common slip.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q6biv",
+    "chem-2022-mc-Q22"
+   ],
+   "basis": "Water reduction at the cathode produces OH- so the pH rises; many students answer decrease or stays at 7.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-22",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2c"
+   ],
+   "basis": "Calcium chloride lowers the melting point and so the energy cost of the Downs cell; standard recall.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-23",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q8"
+   ],
+   "basis": "Same skill (why electrochemical products must be kept apart) in MCQ form; the recombination reason is the standard answer.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2b",
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Non-spontaneous reaction needs external energy; standard idea that most students can state.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-25",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q4"
+   ],
+   "basis": "Same skill (features of electrodes that stay fixed) in MCQ form; inert electrodes are standard teaching.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ely-1",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q3",
+    "chem-2022-mc-Q22",
+    "chem-2023-mc-Q4"
+   ],
+   "basis": "Oxidation at the anode, the positive electrode, is basic; the negative-anode distractor is the main trap.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ely-2",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q22",
+    "chem-2023-mc-Q22"
+   ],
+   "basis": "Molten NaCl products are standard; the two-part cathode and anode choice has a chlorine-at-cathode trap.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ely-3",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2022-mc-Q20",
+    "chem-2022-wr-Q2ci",
+    "chem-2023-mc-Q28"
+   ],
+   "basis": "Dilute sodium sulfate gives H2 and O2 in a 2:1 ratio; the sodium-metal distractor is common and the ratio needs checking.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ely-4",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q21",
+    "chem-2022-mc-Q22"
+   ],
+   "basis": "Copper electrodes: anode loses mass, cathode gains, and Cu2+ stays roughly constant; the plausible distractors involve oxygen at the anode.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ely-5",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Same skill (electrolytic versus galvanic cells) in MCQ form; the answer is the one that states the non-spontaneous reaction.",
+   "judges": {
+    "a": [
+     80,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ely-6",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q6biv",
+    "chem-2020-wr-Q2d",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Four marks needing two half-equations, the overall equation and two observations; the pack scores on comparable multi-part electrolysis questions are low.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ely-7",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q2d",
+    "chem-2021-wr-Q2c",
+    "chem-2022-mc-Q20"
+   ],
+   "basis": "Same skill (why a molten electrolyte is used for reactive metal electrolysis); two marks, with the water-reduction argument, is less demanding than the pack item.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-ely-8",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q21"
+   ],
+   "basis": "Same skill (electroplating cell set-up and electrode reactions) in a 3-mark written form; the pack MCQ version scored 31 percent.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-1-c1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30",
+    "chem-2021-mc-Q26",
+    "chem-2022-mc-Q20",
+    "chem-2022-mc-Q22"
+   ],
+   "basis": "Dilute KI gives H2 at the cathode and I2 at the anode; same reasoning as chem-4-1-13.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-4-2-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi",
+    "chem-2023-wr-Q9b"
+   ],
+   "basis": "Exact skill (charge from current and time) is evidenced only in written format (2023 Q9b 1.2/3; 2018 Q8bi 1.6/3, examiner note on not converting minutes to seconds), so no same-format match: medium. The item is a single step plus the minutes-to-seconds trap, so it sits above the written means: Judge A's 65 is slightly low and B's 80 is high, given the documented conversion error.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-4-2-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Same format (MCQ) and the inverse relation (moles of electrons from charge via F) to verified chem-2021-mc-Q9 (charge from moles, 62%). The skill is inverse, not identical, so medium. One division with F given and a clear inversion trap (10.0 mol): between Judge A's 62 and Judge B's 78.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

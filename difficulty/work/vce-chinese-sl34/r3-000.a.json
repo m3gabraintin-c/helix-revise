@@ -1,0 +1,326 @@
+{
+ "items": [
+  {
+   "id": "vce-chinese-sl34-ra1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: short English answers to a 5-part advertisement; mostly lifted information, with two 2-mark parts."
+  },
+  {
+   "id": "vce-chinese-sl34-ra2",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: blog-post comprehension in English needing two reasons and a short cause-and-effect summary."
+  },
+  {
+   "id": "vce-chinese-sl34-ra3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: article comprehension in English; the inference in part d lowers the mean slightly."
+  },
+  {
+   "id": "vce-chinese-sl34-ra-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: challenge reading with inference and summary across five 2-mark parts."
+  },
+  {
+   "id": "vce-chinese-sl34-rb1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: letter comprehension with several 2-mark parts requiring paraphrase of details."
+  },
+  {
+   "id": "vce-chinese-sl34-rb2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: article for and against online shopping; requires identifying both sides in English."
+  },
+  {
+   "id": "vce-chinese-sl34-rb3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: story comprehension in English, including sequence and reason questions."
+  },
+  {
+   "id": "vce-chinese-sl34-rb-c1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: challenge email reading requiring inference of the writer's intention across 11 marks."
+  },
+  {
+   "id": "vce-chinese-sl34-w1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: extended 200-300 character journal; content is open but the length and reflection are demanding."
+  },
+  {
+   "id": "vce-chinese-sl34-w2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: extended 200-300 character narrative with sequencing and a resolution, 10 marks."
+  },
+  {
+   "id": "vce-chinese-sl34-wa-c1",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: imaginative challenge letter with a hidden-object plot; creativity and structure are demanding."
+  },
+  {
+   "id": "vce-chinese-sl34-w3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: persuasive letter in 200-300 characters with a clear position and supporting reasons."
+  },
+  {
+   "id": "vce-chinese-sl34-w4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: informative article in 200-300 characters with structure and factual content."
+  },
+  {
+   "id": "vce-chinese-sl34-wb-c1",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: persuasive challenge article that must also rebut the opposing view."
+  },
+  {
+   "id": "vce-chinese-sl34-gc1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: short oral prompt about family; formulaic vocabulary, one mark."
+  },
+  {
+   "id": "vce-chinese-sl34-gc2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: simple relationship prompt answerable with familiar vocabulary."
+  },
+  {
+   "id": "vce-chinese-sl34-gc3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: simple description of a best friend with familiar language."
+  },
+  {
+   "id": "vce-chinese-sl34-gc4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: hobbies prompt with common vocabulary, one mark."
+  },
+  {
+   "id": "vce-chinese-sl34-gc5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: weekend routine prompt; sequencing with time words, one mark."
+  },
+  {
+   "id": "vce-chinese-sl34-gc6",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: sport preference prompt with simple structures."
+  },
+  {
+   "id": "vce-chinese-sl34-gc7",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: festival and celebrations prompt needing a short sequence of customs."
+  },
+  {
+   "id": "vce-chinese-sl34-gc8",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: travel experience prompt requiring past-tense narration and description."
+  },
+  {
+   "id": "vce-chinese-sl34-gc9",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: internet use prompt requiring both pros and cons with reasons."
+  },
+  {
+   "id": "vce-chinese-sl34-gc10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: part-time job prompt with familiar vocabulary and a simple lesson learned."
+  },
+  {
+   "id": "vce-chinese-sl34-gc-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: challenge opinion prompt requiring a balanced two-sided argument with examples."
+  },
+  {
+   "id": "vce-chinese-sl34-gc11",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: subjects and favourite prompt with common vocabulary."
+  },
+  {
+   "id": "vce-chinese-sl34-gc12",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: simple question on motivation for studying Chinese."
+  },
+  {
+   "id": "vce-chinese-sl34-gc13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: difficulty and strategy prompt requiring a problem and a solution."
+  },
+  {
+   "id": "vce-chinese-sl34-gc14",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: simple school description prompt."
+  },
+  {
+   "id": "vce-chinese-sl34-gc15",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: stress and coping prompt requiring a view and at least one strategy."
+  },
+  {
+   "id": "vce-chinese-sl34-gc16",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: extracurricular activities list prompt with familiar vocabulary."
+  },
+  {
+   "id": "vce-chinese-sl34-gc17",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: future plans prompt with simple future-tense structures."
+  },
+  {
+   "id": "vce-chinese-sl34-gc18",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: future job prompt requiring a reason."
+  },
+  {
+   "id": "vce-chinese-sl34-gc19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: explanation of how Chinese helps the future, needing reasoning."
+  },
+  {
+   "id": "vce-chinese-sl34-gc20",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: hypothetical prompt about a trip to China with simple structures."
+  },
+  {
+   "id": "vce-chinese-sl34-gc-c2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: challenge prompt on changing one school thing with a justification."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: open answer with an example on how Chinese helps future study or work."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: comparison prompt contrasting two education systems with supporting points."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-3",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: abstract proverb prompt requiring an argued agreement or disagreement."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: narration of a memorable experience and its impact, requiring reflection."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: four-option word choice of a resultative complement; 出来 is commonly confused with 起来."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: four-option 把 sentence-order item; distractors differ only in word order."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: four-option experiential 过 item; 了 is a plausible distractor."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: four-option measure word item; 本 is a common distractor for a computer."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-9",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: translation of a two-clause sentence with a 不但...而且 pattern."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-10",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified match (only a 2023 listening entry), so estimated from format and demand: rewrite into formal register, requiring correct form of address and phrasing."
+  }
+ ]
+}

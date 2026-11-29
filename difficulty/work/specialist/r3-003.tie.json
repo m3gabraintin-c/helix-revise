@@ -1,0 +1,24 @@
+{
+ "items": [
+  {
+   "id": "specialist-2-4-9",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2biii",
+    "specialist-2018-e2-2d"
+   ],
+   "basis": "Recognising a half-plane Im(z) > 2 is a one-step locus item with a 4-option MCQ, so it sits above the 2018 line sketch (65%) and the 2019 locus sketch (70%). Judge A's 68 is slightly low and judge B's 82 is too high given the open/closed boundary trap. No close skill match, so medium."
+  },
+  {
+   "id": "specialist-3-1-2",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e2-1ai",
+    "specialist-2023-e1-1a"
+   ],
+   "basis": "Direct skill match: stating rational-function asymptotes scored 40% in 2017 (same format, 1 mark), and the division step alone scored 90% in 2023. Both asymptotes must be given for the single mark, so the compound estimate is about 45. Judge B's 42 is closer than judge A's 66, which ignores the 40% direct match."
+  }
+ ]
+}

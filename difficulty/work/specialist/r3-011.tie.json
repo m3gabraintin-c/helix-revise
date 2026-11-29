@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "specialist-7-2-13",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-5b"
+      ],
+      "basis": "Tie-break: (2i) x (3i) = 6(i x i) = 0, a one-step conceptual MCQ. Judge B gave no evidence, so low is right, but judge A is right that same-area evidence exists. The 2020 mean of 0.3 is confounded by students skipping part (b) after failing part (a), so it should not pull p down to 60. 75 sits between the judges and keeps the 6i and 6 distractors as the main trap."
+    },
+    {
+      "id": "specialist-7-3-11",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-5b",
+        "specialist-2023-e1-9c"
+      ],
+      "basis": "Tie-break: point-to-plane distance |d|/|n| with n already given, 1 mark, MCQ. Neither judge cited a plane-distance entry. 2023-e2-5b (shortest distance, 35%) is the closer skill type, but 2023-e1-9c is a plane Cartesian equation. 60 sits between 50 and 65; the 9 and 9/sqrt5 options catch missed normalisation."
+    },
+    {
+      "id": "specialist-7-3-13",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e2-4a",
+        "specialist-2023-e2-5d"
+      ],
+      "basis": "Tie-break: symmetric Cartesian form from a vector equation, MCQ with sign-flip distractors. 2018-e2-4a matches the skill name (Cartesian line form) but is a 2-mark written item at 85%, so it does not justify judge A at 50. 2023-e2-5d (parametric form, 1 mark, 50%) is the closer format. 60 reflects both, with the sign of the base point as the trap."
+    },
+    {
+      "id": "specialist-7-3-15",
+      "p": 60,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2019-e1-4"
+      ],
+      "basis": "Tie-break: equate components of two position vectors and check the third, the same skill as 2019-e1-4 (73% at 3 marks, with transcription slips noted). Judge A at 45 underweights this match, and judge B at 60 is right. The MCQ options allow checking, but the consistency check keeps it from being easy. The high label holds on skill match; demand is only roughly similar."
+    },
+    {
+      "id": "specialist-7-3-19",
+      "p": 65,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2023-e2-5d"
+      ],
+      "basis": "Tie-break: vector equation of a line from two points, 1 mark. 2023-e2-5d (parametric line, 1 mark, 50%) is the same format and demand, so it beats judge A citation of 2018-e2-4a (a 2-mark item at 85%). 65 is a little above the 50% anchor for the same skill."
+    },
+    {
+      "id": "specialist-7-4-6",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2019-e1-1"
+      ],
+      "basis": "Tie-break: r from v with r(0) given means integrating each component and fixing the constant, 4-option MCQ. 2019-e1-1 (integration with an initial condition, 4 marks, 62.5%) is the closest skill, so judge B cites the right evidence. 2020-e2-1bii (differentiating position to velocity, 50%) is the reverse operation and is a weaker match. Judge A at 45 is too low for the MCQ format; the sign of the constants is the trap."
+    }
+  ]
+}

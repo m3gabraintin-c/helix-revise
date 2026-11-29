@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "id": "chem12a3-rs-14",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Judge B's MCQ format match is the better evidence: the closest verified item is a multi-step stoichiometry MCQ (titration ratio) at 45%. This item needs one ratio step (Fe to Cu 1:1 from the displacement equation) and then a mass conversion, so it should sit above 45. Judge A's 55 leans on single-step mass and mole items (chem-2023-wr-Q3bi at 77%), which do not test the ratio step. Midpoint 52. The 6.35 g and 2.79 g distractors catch the copper-mass and ratio slips."
+  },
+  {
+   "id": "chem12a3-rs-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Both judges cite the same verified item (reactivity-series MCQ at 55%), so the disagreement is a judgement call. The answer is the standard passivation idea, and option C is clearly wrong. Option A contradicts the stem and option D is a plausible misconception, which pulls the figure down a little from Judge A's 75. Judge B's 60 underweights students who know the oxide-layer explanation. 70."
+  },
+  {
+   "id": "chem12a3-cd-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Two steps: mass to moles (verified steps at 77% and 60%), then divide by 0.2500 L, with the mL-to-L trap in the 23.4 and 0.100 distractors. Judge A's 75 counts only the first step, and Judge B's 60 is closer to the second step alone. Combined, about 65 with some guessing help from the MCQ format."
+  },
+  {
+   "id": "chem12a3-cd-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge A holds up better. Judge B cites chem-2023-mc-Q18 (calibration-curve reading, 37%), which tests a different skill and is not a close match for ppm-to-mg/L conversion, so it should not drive a medium rating. With density 1.00 g/mL, 1 ppm equals 1 mg/L, a single conceptual step. The 15 g/L and 1.5 mg/L distractors catch factor-of-1000 and factor-of-10 slips. No pack entry tests ppm conversion, so confidence is low. 55."
+  },
+  {
+   "id": "chem12a3-cd-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Judge B holds up better. Its cited item (percentage-composition solution calculation, 0.8 of 3 marks, about 27%) tests the same skill type, while Judge A cites mass-to-mole items that do not test percentage concentration. The calculation is one step (12.0 g per 300 mL, scaled to 100 mL, then times 100), but the 0.0400 unit-slip and 25.0 inversion distractors are real traps. 60."
+  }
+ ]
+}

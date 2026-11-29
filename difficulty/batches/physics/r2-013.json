@@ -1,0 +1,799 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-8-3-1",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "Which statement best describes random error?",
+   "options": [
+    "Unpredictable variations that scatter readings either side of the true value",
+    "A consistent offset that shifts every reading in the same direction",
+    "An error caused by misreading a scale once",
+    "An error that can be removed by calibrating the instrument"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-2",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "Which statement best describes systematic error?",
+   "options": [
+    "An error that scatters readings randomly above and below the true value",
+    "An error that shifts every reading in the same direction by the same amount or proportion",
+    "An error that is removed by taking more readings",
+    "An error that only affects the precision of results"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-3",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "An electronic balance reads 0.3 g with nothing on the pan. This is an example of:",
+   "options": [
+    "a random error",
+    "a mistake",
+    "a systematic (zero) error",
+    "a resolution limit"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-4",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "A student's reaction time varies slightly each time they start and stop a stopwatch. This mainly introduces:",
+   "options": [
+    "systematic error",
+    "a zero error",
+    "a calibration error",
+    "random error"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-5",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "Averaging many repeated measurements reduces the effect of:",
+   "options": [
+    "random errors only",
+    "systematic errors only",
+    "both random and systematic errors equally",
+    "neither random nor systematic errors"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-6",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "A student records a length of 25 cm when the scale actually read 2.5 cm. According to VCE Physics terminology, this is best described as:",
+   "options": [
+    "a random error that is reduced by averaging",
+    "a mistake (personal error) that should be avoided or the reading repeated, not treated as an experimental error",
+    "a systematic error caused by the instrument",
+    "an uncertainty due to the instrument's resolution"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-7",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "A student always reads a ruler from the same angle above the pointer, so every reading is shifted the same way. This is:",
+   "options": [
+    "a random error due to parallax",
+    "a resolution error",
+    "a systematic error due to parallax",
+    "an outlier"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-8",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "The first 2 mm of a metre rule has been worn away, and a student measures lengths starting from the worn end. What is the effect?",
+   "options": [
+    "Every reading is 2 mm too small, a systematic error",
+    "Readings are randomly 2 mm too large or too small",
+    "There is no effect because the scale is still marked in millimetres",
+    "Every reading is 2 mm too large, a systematic error"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-9",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "A graph of extension against force for a spring is expected to pass through the origin but has a non-zero intercept. This most likely indicates:",
+   "options": [
+    "a systematic error",
+    "a random error",
+    "that the spring obeys Hooke's law exactly",
+    "that more data points are needed to reduce precision"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-10",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "One measurement in a set of repeated trials is far from the others. What is the most appropriate response?",
+   "options": [
+    "Always include it so the data are not manipulated",
+    "Check for a mistake, repeat the measurement if possible, and exclude it from the mean with a note in the report if it is clearly anomalous",
+    "Delete it without comment",
+    "Change it to match the mean of the other values"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-11",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "Which action reduces systematic error?",
+   "options": [
+    "Taking more repeated readings",
+    "Using a larger range of the independent variable",
+    "Calibrating the instrument against a known standard",
+    "Recording more decimal places"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-12",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "In a free-fall experiment, air resistance on a light ball causes the measured g to be:",
+   "options": [
+    "consistently higher than the true value, a systematic error",
+    "randomly higher or lower, a random error",
+    "unaffected because air resistance is negligible for all objects",
+    "consistently lower than the true value, a systematic error"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-13",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "The reading on a voltmeter fluctuates slightly up and down because of electrical noise in the circuit. This is:",
+   "options": [
+    "random error",
+    "systematic error",
+    "a zero error",
+    "a mistake"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-14",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "A stopwatch runs 2% fast, so every time it records is 2% too long. Which statement about the results is correct?",
+   "options": [
+    "The results will be imprecise but accurate",
+    "The results may still be precise but they will be inaccurate",
+    "The results will be both accurate and precise",
+    "Averaging more trials will remove the error"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-15",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "Increasing the number of trials from 3 to 10 will most likely:",
+   "options": [
+    "remove all systematic errors",
+    "make each individual reading more accurate",
+    "reduce the effect of random errors on the mean, but not change any systematic error",
+    "increase the resolution of the instrument"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-16",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "A thermometer reads 1.5 °C too high at all temperatures. It is used to find the temperature change of water in a specific heat capacity experiment. What is the effect on the calculated temperature change?",
+   "options": [
+    "The temperature change will be 1.5 °C too high",
+    "The temperature change will be 3.0 °C too high",
+    "The temperature change will be 1.5 °C too low",
+    "No effect, because the offset cancels when the initial temperature is subtracted from the final"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-17",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "A light gate calculates speed as card length ÷ time. The card length is entered as 5.0 cm when it is actually 4.0 cm. What is the effect on the calculated speeds?",
+   "options": [
+    "All speeds are 25% too high, a systematic error",
+    "All speeds are 20% too low, a systematic error",
+    "Speeds are randomly too high or too low",
+    "There is no effect because time is measured accurately"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-18",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "Which pairing is correct?",
+   "options": [
+    "Random errors mainly affect accuracy; systematic errors mainly affect precision",
+    "Random errors mainly affect precision; systematic errors mainly affect accuracy",
+    "Both mainly affect resolution",
+    "Neither affects accuracy"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-19",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "written",
+   "prompt": "Distinguish between random and systematic errors, giving an example of each.",
+   "model_answer": "Random errors cause unpredictable scatter of readings either side of the true value, e.g. variation in reaction time when using a stopwatch. Systematic errors shift every reading in the same direction by a consistent amount, e.g. a balance with a zero error or a miscalibrated thermometer.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-20",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "written",
+   "prompt": "A student measures g with a pendulum as 9.42 ± 0.05 m/s². The accepted value is 9.80 m/s². Comment on the result.",
+   "model_answer": "The accepted value lies outside the range 9.37 to 9.47 m/s², so random error alone cannot explain the difference and a systematic error is likely. For example, measuring the length only to the top of the bob (making L too short) would make g consistently too low.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-21",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "written",
+   "prompt": "Explain why repeating measurements and averaging does not reduce systematic error.",
+   "model_answer": "A systematic error affects every reading in the same direction by the same amount, so the mean is shifted by the same amount. Averaging only reduces errors that vary randomly above and below the true value.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-22",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "written",
+   "prompt": "A micrometer reads +0.03 mm when its jaws are fully closed. It then reads 1.27 mm when measuring a wire. What is the true diameter of the wire?",
+   "model_answer": "True diameter = 1.27 − 0.03 = 1.24 mm.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-23",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "written",
+   "prompt": "Five timings of a trolley down a ramp are 2.31, 2.28, 2.35, 3.10 and 2.30 s. Identify the outlier and find the mean of the remaining values.",
+   "model_answer": "3.10 s is the outlier. Mean of the remaining values = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-24",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "written",
+   "prompt": "Why is 'human error' not an acceptable explanation for discrepancies in a VCE Physics practical report?",
+   "model_answer": "It is too vague. Genuine mistakes (such as misreading a scale) should be avoided or the reading repeated, and are not part of the error analysis. The report should instead identify specific random or systematic errors and their effect on the results.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-25",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "written",
+   "prompt": "A student predicts a trolley's acceleration down a ramp using a = g sin θ but ignores friction. Identify the type of error and how the measured acceleration compares with the prediction.",
+   "model_answer": "This is a systematic error: friction always opposes motion, so the measured acceleration will be consistently less than g sin θ. It could be reduced by friction-compensating the track (tilting it slightly until the trolley moves at constant velocity) or including friction in the model.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-3-c1",
+   "topic": "Practical investigations",
+   "subtopic": "Random and systematic errors",
+   "type": "mcq",
+   "prompt": "A balance reads 0.20 g with nothing on it, and this is not noticed. Which statement is correct?",
+   "options": [
+    "It causes a random error that averaging can reduce",
+    "It causes a systematic error that repeating measurements cannot reduce",
+    "It only affects precision",
+    "It is a personal error, not a measurement error"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-1",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "When graphing experimental data, which variable is conventionally plotted on the horizontal (x) axis?",
+   "options": [
+    "The independent variable",
+    "The dependent variable",
+    "The controlled variable",
+    "The variable with the larger uncertainty"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-2",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "The period of a pendulum is given by T = 2π√(L/g). Which graph will give a straight line through the origin?",
+   "options": [
+    "T against L",
+    "T² against L",
+    "T against L²",
+    "√T against L"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-3",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "A graph of T² against L for a pendulum has a gradient of 4.0 s²/m. What is the value of g?",
+   "options": [
+    "2.5 m/s²",
+    "0.10 m/s²",
+    "9.9 m/s²",
+    "39 m/s²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-4",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "The intensity I of light from a point source is thought to follow I = k/r². Which graph should be plotted to test this?",
+   "options": [
+    "I against r²",
+    "I against r",
+    "I against 1/r",
+    "I against 1/r²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-5",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "For an object in uniform circular motion with fixed mass and radius, F = mv²/r. Which graph gives a straight line, and what is its gradient?",
+   "options": [
+    "F against v², gradient m/r",
+    "F against v, gradient m/r",
+    "F against v², gradient r/m",
+    "F against 1/v², gradient mr"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-6",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "A graph of current (y-axis) against voltage (x-axis) for a resistor has a gradient of 0.040 A/V. What is the resistance?",
+   "options": [
+    "0.040 Ω",
+    "25 Ω",
+    "4.0 Ω",
+    "2.5 Ω"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-7",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "Which best describes a line of best fit for linear data?",
+   "options": [
+    "A line joining each data point to the next",
+    "A line that must pass through the first and last points",
+    "A straight line with points scattered roughly evenly on either side, not necessarily passing through every point or the origin",
+    "A line that must always pass through the origin"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-8",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "Theory predicts that a graph should pass through the origin, but the line of best fit has a clear non-zero intercept. This most likely indicates:",
+   "options": [
+    "only random errors in the measurements",
+    "that the theory has been proven correct",
+    "that the gradient is zero",
+    "a systematic error in the measurements"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-9",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "For the photoelectric effect, a graph of maximum kinetic energy of photoelectrons against frequency of light is a straight line. What does the x-intercept represent?",
+   "options": [
+    "The threshold frequency",
+    "Planck's constant",
+    "The work function",
+    "The stopping voltage"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-10",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "A trolley accelerates uniformly from rest. A graph of displacement s against t² has a gradient of 1.5 m/s². What is the acceleration?",
+   "options": [
+    "1.5 m/s²",
+    "3.0 m/s²",
+    "0.75 m/s²",
+    "2.25 m/s²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-11",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "According to de Broglie, λ = h/p. Which graph gives a straight line with gradient equal to Planck's constant?",
+   "options": [
+    "λ against p",
+    "p against λ",
+    "λ against 1/p",
+    "λ against p²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-12",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "What does the area under a force–extension graph for a spring represent?",
+   "options": [
+    "The spring constant",
+    "The momentum of the spring",
+    "The power delivered to the spring",
+    "The elastic potential energy stored in the spring"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-13",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "What is the purpose of error bars on a graph?",
+   "options": [
+    "To show the uncertainty in each plotted value",
+    "To show the line of best fit",
+    "To show which points are outliers",
+    "To show the gradient of the line"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-14",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "Students draw the steepest and least steep lines that still pass through all the error bars on a graph. What is this used for?",
+   "options": [
+    "Finding the mean of the data",
+    "Estimating the uncertainty in the gradient",
+    "Removing systematic errors",
+    "Identifying the independent variable"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-15",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "A line of best fit passes through the points (0.10, 0.45) and (0.50, 2.05). What is its gradient?",
+   "options": [
+    "4.5",
+    "4.1",
+    "4.0",
+    "0.25"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-16",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "For satellites orbiting the same planet, T² = (4π²/GM)r³. Which graph is linear?",
+   "options": [
+    "T against r³",
+    "T² against r²",
+    "T against r",
+    "T² against r³"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-17",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "A graph of T² against r³ for moons of a planet has a gradient of 9.9 × 10⁻¹⁴ s²/m³. Given G = 6.67 × 10⁻¹¹ N m² kg⁻², what is the mass of the planet?",
+   "options": [
+    "6.0 × 10²⁴ kg",
+    "1.5 × 10²³ kg",
+    "9.5 × 10²³ kg",
+    "5.9 × 10⁻² kg"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-18",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "mcq",
+   "prompt": "What does the area under an acceleration–time graph represent?",
+   "options": [
+    "The displacement",
+    "The change in velocity",
+    "The change in acceleration",
+    "The net force"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-19",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "written",
+   "prompt": "The period of a mass on a spring is T = 2π√(m/k). Describe how to linearise this relationship to find k from a graph.",
+   "model_answer": "Square both sides: T² = (4π²/k)m. Plot T² (y-axis) against m (x-axis); the graph is a straight line through the origin with gradient 4π²/k, so k = 4π² ÷ gradient.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-20",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "written",
+   "prompt": "A graph of T² against mass m for a mass–spring system has a gradient of 0.20 s²/kg. Calculate the spring constant k.",
+   "model_answer": "k = 4π² ÷ 0.20 = 39.5 ÷ 0.20 ≈ 2.0 × 10² N/m.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-21",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "written",
+   "prompt": "A student suspects that sound intensity I from a speaker on a sports oval is inversely proportional to the square of the distance r. Describe how a graph could test this.",
+   "model_answer": "Measure I at several distances, then plot I against 1/r². If the graph is a straight line through the origin, then I ∝ 1/r² is supported; the gradient gives the constant of proportionality.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-22",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "written",
+   "prompt": "From a graph, the steepest line through the error bars has a gradient of 5.2 and the least steep line has a gradient of 4.6. State the gradient with its uncertainty.",
+   "model_answer": "Gradient = (5.2 + 4.6) ÷ 2 = 4.9, uncertainty = (5.2 − 4.6) ÷ 2 = 0.3. Gradient = 4.9 ± 0.3.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-23",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "written",
+   "prompt": "A graph of maximum kinetic energy of photoelectrons against frequency has an x-intercept of 5.5 × 10¹⁴ Hz. Calculate the work function of the metal in eV (h = 4.14 × 10⁻¹⁵ eV s).",
+   "model_answer": "φ = hf₀ = 4.14 × 10⁻¹⁵ × 5.5 × 10¹⁴ ≈ 2.3 eV.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-24",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "written",
+   "prompt": "Why do physicists linearise data so that it produces a straight-line graph?",
+   "model_answer": "A straight line makes the relationship easy to recognise and test, deviations from the model are easy to see, and the gradient and intercept can be used to find physical constants (such as g or k) using all the data rather than one point.",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-25",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "written",
+   "prompt": "A ball rolls from rest down a ramp. A graph of distance d against t² has a gradient of 0.60 m/s². Find the ball's acceleration.",
+   "model_answer": "d = ½at², so the gradient = a/2. a = 2 × 0.60 = 1.2 m/s².",
+   "marks": 1
+  },
+  {
+   "id": "physics-8-4-c1",
+   "topic": "Practical investigations",
+   "subtopic": "Graphing and linearisation",
+   "type": "written",
+   "prompt": "For a pendulum, T = 2π√(L/g). Explain which graph gives a straight line, and find g if its gradient is 4.03 s²/m.",
+   "model_answer": "Plot T² against L; g = 4π²/gradient ≈ 9.80 m/s²",
+   "marks": 1
+  },
+  {
+   "id": "physics-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Astronauts in a space station 400 km above Earth feel weightless because:",
+   "options": [
+    "There is no gravity at 400 km, because Earth's gravitational field ends at the edge of the atmosphere",
+    "The station's high orbital speed creates an outward force that exactly cancels the pull of gravity",
+    "They and the station are in free fall together, though gravity there is still about 90% of its surface value",
+    "They are outside Earth's gravitational field, so only the Moon and the Sun pull on them, weakly"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "In a velocity selector, crossed fields of E = 2.0 × 10⁴ V/m and B = 0.10 T let charged particles pass undeflected. Their speed is:",
+   "options": [
+    "2.0 × 10³ m/s",
+    "2.0 × 10⁵ m/s",
+    "5.0 × 10⁻⁶ m/s",
+    "2.0 × 10⁴ m/s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A car drives around a flat (unbanked) curve of radius 40 m. The maximum sideways friction is 0.60 times the car's weight. Find the maximum safe speed.",
+   "model_answer": "About 15 m/s",
+   "marks": 1
+  },
+  {
+   "id": "physics-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A spring of spring constant 200 N/m is compressed 0.10 m and launches a 0.050 kg ball horizontally. Find the launch speed, assuming no losses.",
+   "model_answer": "About 6.3 m/s",
+   "marks": 1
+  },
+  {
+   "id": "physics-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "An electron (rest energy 8.2 × 10⁻¹⁴ J) travels at 0.60c, so γ = 1.25. Its kinetic energy is about:",
+   "options": [
+    "1.5 × 10⁻¹⁴ J",
+    "1.0 × 10⁻¹³ J",
+    "8.2 × 10⁻¹⁴ J",
+    "2.0 × 10⁻¹⁴ J"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "An ideal transformer steps 240 V RMS down to 12 V RMS and supplies 2.0 A to a lamp. The primary current and turns ratio (primary : secondary) are:",
+   "options": [
+    "40 A; 20 : 1",
+    "0.10 A; 20 : 1",
+    "0.10 A; 1 : 20",
+    "2.0 A; 20 : 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Electrons are accelerated from rest through 54 V. Find their de Broglie wavelength and say why they diffract from a nickel crystal (atomic spacing about 2 × 10⁻¹⁰ m).",
+   "model_answer": "About 1.7 × 10⁻¹⁰ m; it is similar to the atomic spacing, so diffraction is noticeable",
+   "marks": 1
+  },
+  {
+   "id": "physics-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Ten oscillations of a pendulum take 20.0 ± 0.2 s. The period with its uncertainty is:",
+   "options": [
+    "2.00 ± 0.02 s",
+    "2.00 ± 0.2 s",
+    "2.0 ± 0.02 s",
+    "20.0 ± 0.02 s"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

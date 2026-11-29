@@ -1,0 +1,547 @@
+{
+ "items": [
+  {
+   "id": "general-8-3-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Max-flow min-cut theorem recall; a max-cut distractor is the main trap."
+  },
+  {
+   "id": "general-8-3-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-40",
+    "general-2024-e2-14a"
+   ],
+   "basis": "Cut capacity must ignore the edge directed back to the source; distractor 19 adds all edges."
+  },
+  {
+   "id": "general-8-3-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-14a"
+   ],
+   "basis": "Max flow over two S-T routes needs the bottleneck reasoning; the answer equals a cut value."
+  },
+  {
+   "id": "general-8-3-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-14a",
+    "general-2023-e1-40"
+   ],
+   "basis": "Min cut {A,B} gives 11; tempting cut {S} gives 16 and distractor 13 appears."
+  },
+  {
+   "id": "general-8-3-5",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-34"
+   ],
+   "basis": "Reads the meaning of an edge weight in a flow model; contextual but direct."
+  },
+  {
+   "id": "general-8-3-6",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Bipartite definition recall; the odd-degree distractor is a plausible confusion."
+  },
+  {
+   "id": "general-8-3-7",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "Recall of the Hungarian algorithm's purpose; no applied working needed."
+  },
+  {
+   "id": "general-8-3-8",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "First Hungarian step is row reduction; the largest-number distractor is a near miss."
+  },
+  {
+   "id": "general-8-3-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "Optimality condition (lines covering zeros equals n) needs understanding, not just procedure."
+  },
+  {
+   "id": "general-8-3-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "Maximisation trap: the first step is subtracting from the largest element, not the row minimum."
+  },
+  {
+   "id": "general-8-3-11",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "3x3 minimum-cost allocation by enumeration; close same-format item scored 19%."
+  },
+  {
+   "id": "general-8-3-12",
+   "p": 32,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "3x3 minimum-time allocation with several near-tied distractors (16); same format as the 19% item."
+  },
+  {
+   "id": "general-8-3-13",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Edge count of K3,4 needs the complete bipartite definition; formula is short but notation is unfamiliar."
+  },
+  {
+   "id": "general-8-3-14",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Flow conservation recall; distractors are obviously wrong."
+  },
+  {
+   "id": "general-8-3-15",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Definition of a cut; the wording is direct."
+  },
+  {
+   "id": "general-8-3-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15c"
+   ],
+   "basis": "Dummy column for more workers than jobs; the dummy concept is familiar but the choice is not trivial."
+  },
+  {
+   "id": "general-8-3-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-14c",
+    "general-2024-e2-14a"
+   ],
+   "basis": "Max flow equals minimum cut value (19); students often pick another listed cut value."
+  },
+  {
+   "id": "general-8-3-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Back-edge rule contributes nothing; the full-capacity distractor is a common error."
+  },
+  {
+   "id": "general-8-3-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-14a"
+   ],
+   "basis": "Max flow 9 needs identification of minimum cut {S,A}; one written mark."
+  },
+  {
+   "id": "general-8-3-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-14b"
+   ],
+   "basis": "Explanation of why back edges are excluded; rule is known but the reason is often muddled."
+  },
+  {
+   "id": "general-8-3-21",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "Three-by-three minimum cost allocation with working; answer 125 is reachable only with full enumeration."
+  },
+  {
+   "id": "general-8-3-22",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-10bi"
+   ],
+   "basis": "Single row reduction by subtracting 4; arithmetic is short."
+  },
+  {
+   "id": "general-8-3-23",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "Maximisation allocation with written working; minimisation habit is a trap; 25 is the answer."
+  },
+  {
+   "id": "general-8-3-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Precise definition of a complete matching; written terminology is often imprecise."
+  },
+  {
+   "id": "general-8-3-25",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-14a"
+   ],
+   "basis": "Cut value must exclude the back edge (answer 25, not 18)."
+  },
+  {
+   "id": "general-8-3-c1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Rule for calculating cut capacity; subtracting back edges is the distractor."
+  },
+  {
+   "id": "general-8-4-1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14e",
+    "general-2024-e2-15d"
+   ],
+   "basis": "Forward pass to minimum completion 12; distractor 21 is the total of durations."
+  },
+  {
+   "id": "general-8-4-2",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Float of B equals 1 via earliest and latest times; 0 is a plausible wrong pick."
+  },
+  {
+   "id": "general-8-4-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15d"
+   ],
+   "basis": "Earliest start of E is the max of predecessor finishes (5); week 4 is a trap."
+  },
+  {
+   "id": "general-8-4-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Identify the non-critical activity by listing paths; the answer B is the only one off the 12-week paths."
+  },
+  {
+   "id": "general-8-4-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Float formula recall; the reversed-subtraction distractor is the trap."
+  },
+  {
+   "id": "general-8-4-6",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Critical path definition recall (longest path with zero float)."
+  },
+  {
+   "id": "general-8-4-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15c"
+   ],
+   "basis": "Dummy activity definition; the written dummy-drawing item scored 0.1, but this is a recognition item."
+  },
+  {
+   "id": "general-8-4-8",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14d"
+   ],
+   "basis": "Crashing definition recall."
+  },
+  {
+   "id": "general-8-4-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-40",
+    "general-2023-e2-14a"
+   ],
+   "basis": "Critical path B-D-E (12 days) against A-C-E (11); two options are invalid precedence."
+  },
+  {
+   "id": "general-8-4-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14e"
+   ],
+   "basis": "Minimum completion 12 via B-D-E; 11 from A-C-E is the trap."
+  },
+  {
+   "id": "general-8-4-11",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15d"
+   ],
+   "basis": "Backward pass: latest start of C is 6; distractor 10 is the latest finish or E's latest start."
+  },
+  {
+   "id": "general-8-4-12",
+   "p": 33,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14d"
+   ],
+   "basis": "Crashing D makes A-C-E critical at 11; the naive answer 10 is the trap."
+  },
+  {
+   "id": "general-8-4-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15d"
+   ],
+   "basis": "Backward scanning finds latest start times; recall with forward-scan distractor."
+  },
+  {
+   "id": "general-8-4-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14a"
+   ],
+   "basis": "Earliest start is the maximum of predecessor finish times (9); the sum distractor is a trap."
+  },
+  {
+   "id": "general-8-4-15",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15d"
+   ],
+   "basis": "Latest start uses the minimum of successor latest starts, then subtracts duration (7)."
+  },
+  {
+   "id": "general-8-4-16",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14e"
+   ],
+   "basis": "Float equals latest start minus earliest start (3); simple arithmetic once the times are given."
+  },
+  {
+   "id": "general-8-4-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15c"
+   ],
+   "basis": "Activity-on-arc convention; the vertex distractor is a plausible confusion."
+  },
+  {
+   "id": "general-8-4-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14d"
+   ],
+   "basis": "Key looks wrong: reducing B does not change the 12-week critical paths; reducing A (or F) gives 11."
+  },
+  {
+   "id": "general-8-4-19",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-14e"
+   ],
+   "basis": "Written minimum completion (11) and critical path A-C-D-E; same skill and format as the 0.1 completion-time item."
+  },
+  {
+   "id": "general-8-4-20",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Written float of B (1 week) needs both passes; same format as the 0.1 float item."
+  },
+  {
+   "id": "general-8-4-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14d"
+   ],
+   "basis": "Explain why crashing non-critical activities leaves completion unchanged; reasoning must be stated."
+  },
+  {
+   "id": "general-8-4-22",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15d"
+   ],
+   "basis": "Written earliest start of E (9) via max of predecessor finishes; same format as the 0.3 earliest/latest item."
+  },
+  {
+   "id": "general-8-4-23",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-14d"
+   ],
+   "basis": "Two-part written crash analysis (new completion 10 and new critical path); same format as the 0.3 change item."
+  },
+  {
+   "id": "general-8-4-24",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15c"
+   ],
+   "basis": "Definition plus purpose of dummy activity; the written dummy item scored 0.1."
+  },
+  {
+   "id": "general-8-4-25",
+   "p": 28,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Written float of A (1 day) needs backward pass; same format as the 0.1 critical/float item."
+  },
+  {
+   "id": "general-8-4-c1",
+   "p": 28,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Two-part written item: completion 12 and float of C 2; same format as the 0.1 float item."
+  },
+  {
+   "id": "general-challenge-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-8"
+   ],
+   "basis": "Log model evaluation gives 8; the calculation is short but involves a log form not in the pack."
+  },
+  {
+   "id": "general-challenge-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sign of r from negative slope with r squared 0.49; no matching statistic in the pack."
+  },
+  {
+   "id": "general-challenge-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Euler's formula gives 6 faces; same skill and format as the Euler face-count item (52%)."
+  },
+  {
+   "id": "general-challenge-4",
+   "p": 32,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-8"
+   ],
+   "basis": "Annuity number of periods (about 20.9 years) with long multi-step finance; same skill as the 30% loan item."
+  },
+  {
+   "id": "general-challenge-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-19",
+    "general-2023-e2-7c"
+   ],
+   "basis": "Two depreciation methods and a difference; reducing-balance power calculation adds demand."
+  },
+  {
+   "id": "general-challenge-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25",
+    "general-2024-e2-9b"
+   ],
+   "basis": "Permutation matrix product gives [c,a,b]; close distractors require row-by-row care."
+  },
+  {
+   "id": "general-challenge-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14d"
+   ],
+   "basis": "Crashing cost and completion, but the referenced project's dependencies are not stated in the item."
+  },
+  {
+   "id": "general-challenge-8",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Normal tail above z=-1 (84%) from the 68-95-99.7 rule; no normal-distribution statistic in the pack."
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "batch": "difficulty/batches/general/r3-007.json",
+ "disputes": [
+  {
+   "id": "general-5-1-15",
+   "a": {
+    "id": "general-5-1-15",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-21"
+    ],
+    "basis": "First-month interest is a single division by 12 applied to the balance; slips give 792 or 6.60."
+   },
+   "b": {
+    "id": "general-5-1-15",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-21"
+    ],
+    "basis": "First-month interest is balance times rate divided by 12, a single calculation with a clear set of distractors."
+   }
+  },
+  {
+   "id": "general-5-1-16",
+   "a": {
+    "id": "general-5-1-16",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-22",
+     "general-2024-e1-22"
+    ],
+    "basis": "Finance solver sign conventions are error-prone and the correct set is not the intuitive one."
+   },
+   "b": {
+    "id": "general-5-1-16",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-22"
+    ],
+    "basis": "Solver entries for a single deposit need correct signs for PV, PMT and FV, and the four sign patterns are similar."
+   }
+  },
+  {
+   "id": "general-5-1-18",
+   "a": {
+    "id": "general-5-1-18",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-6b"
+    ],
+    "basis": "Conceptual statement about effective rates; the written evidence shows students struggle to apply the idea."
+   },
+   "b": {
+    "id": "general-5-1-18",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual statement about effective rates; the correct option is recognisable from understanding, with no close statistic available."
+   }
+  },
+  {
+   "id": "general-5-1-21",
+   "a": {
+    "id": "general-5-1-21",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-5d"
+    ],
+    "basis": "Recurrence needs the monthly rate from an annual rate; same conversion skill as the cited written item."
+   },
+   "b": {
+    "id": "general-5-1-21",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "general-2023-e2-6a"
+    ],
+    "basis": "Writing a monthly recurrence for an investment, the same written skill as the 2023 item (mean 0.7 of 1 mark); the rate must be divided by 12."
+   }
+  },
+  {
+   "id": "general-5-1-c1",
+   "a": {
+    "id": "general-5-1-c1",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "general-2023-e1-23"
+    ],
+    "basis": "Single effective-rate calculation for monthly compounding; same MCQ skill as the cited item, easier demand."
+   },
+   "b": {
+    "id": "general-5-1-c1",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-23"
+    ],
+    "basis": "Effective rate from 6% monthly is a single calculation, and the 72% distractor is clearly wrong, leaving the 6.00% nominal trap."
+   }
+  },
+  {
+   "id": "general-5-2-3",
+   "a": {
+    "id": "general-5-2-3",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-7a"
+    ],
+    "basis": "First-month loan interest is a single multiplication by the monthly rate; annual-interest distractor is a slip."
+   },
+   "b": {
+    "id": "general-5-2-3",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-21"
+    ],
+    "basis": "First-month loan interest is balance times rate divided by 12, a one-step calculation."
+   }
+  },
+  {
+   "id": "general-5-2-7",
+   "a": {
+    "id": "general-5-2-7",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-21"
+    ],
+    "basis": "Total interest is total repayments minus principal; total repaid is a tempting distractor."
+   },
+   "b": {
+    "id": "general-5-2-7",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-21"
+    ],
+    "basis": "Total interest as repayments times number minus principal, the same skill and MCQ format as the 2024 item scoring 56%, with simpler arithmetic."
+   }
+  },
+  {
+   "id": "general-5-2-16",
+   "a": {
+    "id": "general-5-2-16",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-22"
+    ],
+    "basis": "Solver sign convention for a loan: PV and PMT signs are reversed from intuition."
+   },
+   "b": {
+    "id": "general-5-2-16",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-23"
+    ],
+    "basis": "Solver sign convention for a fully repaid loan with PV positive and PMT negative; sign conventions are often confused and the options differ only in signs."
+   }
+  },
+  {
+   "id": "general-5-2-19",
+   "a": {
+    "id": "general-5-2-19",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-8"
+    ],
+    "basis": "Count of full repayments plus a final smaller payment needs a multi-step recurrence or solver."
+   },
+   "b": {
+    "id": "general-5-2-19",
+    "p": 15,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-7c"
+    ],
+    "basis": "Counting full repayments with a solver and then finding the smaller final payment is a multi-step written calculation with rounding."
+   }
+  },
+  {
+   "id": "general-5-3-3",
+   "a": {
+    "id": "general-5-3-3",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-6c"
+    ],
+    "basis": "Annuity recurrence with monthly interest and withdrawal; the wrapped form is a distractor."
+   },
+   "b": {
+    "id": "general-5-3-3",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-6a"
+    ],
+    "basis": "Annuity recurrence needs the monthly rate and a withdrawal sign, and the annual 1.054 trap is common."
+   }
+  }
+ ]
+}

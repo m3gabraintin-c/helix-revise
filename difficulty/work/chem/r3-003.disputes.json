@@ -1,0 +1,387 @@
+{
+ "batch": "difficulty/batches/chem/r3-003.json",
+ "disputes": [
+  {
+   "id": "chem-3-1-2",
+   "a": {
+    "id": "chem-3-1-2",
+    "p": 66,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q8fi",
+     "chem-2018-wr-Q2a"
+    ],
+    "basis": "Concentration-rate reasoning; the energy-distribution distractor is plausible and concentration explanations score low in the pack."
+   },
+   "b": {
+    "id": "chem-3-1-2",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q8c"
+    ],
+    "basis": "Concentration raises collision frequency; activation-energy distractor is common."
+   }
+  },
+  {
+   "id": "chem-3-1-5",
+   "a": {
+    "id": "chem-3-1-5",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q8fi"
+    ],
+    "basis": "Volume halving raises collision frequency; the kinetic-energy distractor is a common misconception."
+   },
+   "b": {
+    "id": "chem-3-1-5",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Volume halving to collision frequency; no matching statistic."
+   }
+  },
+  {
+   "id": "chem-3-1-22",
+   "a": {
+    "id": "chem-3-1-22",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q8fi",
+     "chem-2018-wr-Q2a"
+    ],
+    "basis": "Needs an option that raises both frequency and energetic proportion; the BOTH wording separates temperature from the single-effect distractors."
+   },
+   "b": {
+    "id": "chem-3-1-22",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q19"
+    ],
+    "basis": "Temperature raises both frequency and proportion; common distractors."
+   }
+  },
+  {
+   "id": "chem-3-1-23",
+   "a": {
+    "id": "chem-3-1-23",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q2a"
+    ],
+    "basis": "Orientation explains failed energetic collisions; pack rate items show students often reason only from collision counts."
+   },
+   "b": {
+    "id": "chem-3-1-23",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Orientation factor recall; no matching statistic."
+   }
+  },
+  {
+   "id": "chem-3-1-24",
+   "a": {
+    "id": "chem-3-1-24",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q25",
+     "chem-2021-mc-Q27"
+    ],
+    "basis": "Explaining a volume-time curve shape as reactant is used up; concentration-time graph items score 13-34%."
+   },
+   "b": {
+    "id": "chem-3-1-24",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q8c",
+     "chem-2021-mc-Q25"
+    ],
+    "basis": "Graph shape from declining concentration; two-part explanation."
+   }
+  },
+  {
+   "id": "chem-3-1-25",
+   "a": {
+    "id": "chem-3-1-25",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q2a"
+    ],
+    "basis": "Correcting a misconception that heating lowers Ea; written correction needs precise terminology, and the pack's temperature-rate item scored 57%."
+   },
+   "b": {
+    "id": "chem-3-1-25",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q2a"
+    ],
+    "basis": "Correcting a common misconception about heat and activation energy."
+   }
+  },
+  {
+   "id": "chem34a1-ctr-2",
+   "a": {
+    "id": "chem34a1-ctr-2",
+    "p": 74,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q9b",
+     "chem-2020-wr-Q9f"
+    ],
+    "basis": "Identifying the change that does not raise initial rate; the larger-volume distractor is the trap."
+   },
+   "b": {
+    "id": "chem34a1-ctr-2",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q9b"
+    ],
+    "basis": "Identifying the factor that does not change initial rate; volume distractor is tempting."
+   }
+  },
+  {
+   "id": "chem34a1-ctr-3",
+   "a": {
+    "id": "chem34a1-ctr-3",
+    "p": 66,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q2a",
+     "chem-2020-wr-Q9di"
+    ],
+    "basis": "Ten-degree doubling of rate; the same concept and misconceptions as chem-3-1-6."
+   },
+   "b": {
+    "id": "chem34a1-ctr-3",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q2a",
+     "chem-2020-mc-Q19"
+    ],
+    "basis": "Temperature doubling rate; same concept as chem-3-1-6."
+   }
+  },
+  {
+   "id": "chem-3-1-c1",
+   "a": {
+    "id": "chem-3-1-c1",
+    "p": 64,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q19",
+     "chem-2018-wr-Q2a"
+    ],
+    "basis": "Temperature doubling rate with collision-frequency and Ea distractors; the same concept as chem-3-1-6."
+   },
+   "b": {
+    "id": "chem-3-1-c1",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q2a",
+     "chem-2020-mc-Q19"
+    ],
+    "basis": "Temperature effect on proportion of energetic collisions versus frequency."
+   }
+  },
+  {
+   "id": "chem-3-2-1",
+   "a": {
+    "id": "chem-3-2-1",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Total area under an MB curve equals particle number; no matching evidence in the pack."
+   },
+   "b": {
+    "id": "chem-3-2-1",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Total area equals particle count; standard recall."
+   }
+  },
+  {
+   "id": "chem-3-2-3",
+   "a": {
+    "id": "chem-3-2-3",
+    "p": 62,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Area beyond the activation energy line; no matching evidence in the pack."
+   },
+   "b": {
+    "id": "chem-3-2-3",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Area beyond Ea as particles with enough energy; graph reading."
+   }
+  },
+  {
+   "id": "chem-3-2-8",
+   "a": {
+    "id": "chem-3-2-8",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q2b",
+     "chem-2021-mc-Q24"
+    ],
+    "basis": "One-mark written MB explanation of catalysis; the simple catalyst role scores 90%, but the energy-profile item scored 38%."
+   },
+   "b": {
+    "id": "chem-3-2-8",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q2b"
+    ],
+    "basis": "Written catalyst explanation referencing the distribution."
+   }
+  },
+  {
+   "id": "chem-3-2-10",
+   "a": {
+    "id": "chem-3-2-10",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q21"
+    ],
+    "basis": "Classifying catalysts as heterogeneous or homogeneous by phase; the related catalysis MCQ scored 66%."
+   },
+   "b": {
+    "id": "chem-3-2-10",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Heterogeneous catalyst classification; no matching statistic."
+   }
+  },
+  {
+   "id": "chem-3-2-11",
+   "a": {
+    "id": "chem-3-2-11",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q6e",
+     "chem-2022-mc-Q12"
+    ],
+    "basis": "Enzyme denaturation at high temperature; the written structural explanation scored 35%, but this MCQ asks only the main cause."
+   },
+   "b": {
+    "id": "chem-3-2-11",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q6e"
+    ],
+    "basis": "Enzyme denaturation above a temperature; same idea as a protein-structure written item."
+   }
+  },
+  {
+   "id": "chem-3-2-13",
+   "a": {
+    "id": "chem-3-2-13",
+    "p": 58,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "MB total area stays constant on heating; no matching evidence in the pack."
+   },
+   "b": {
+    "id": "chem-3-2-13",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Total area unchanged with temperature; recall."
+   }
+  },
+  {
+   "id": "chem-3-2-14",
+   "a": {
+    "id": "chem-3-2-14",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Lower-temperature MB curve is taller and narrower at lower energy; no matching evidence in the pack."
+   },
+   "b": {
+    "id": "chem-3-2-14",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Comparing curves at two temperatures; several plausible distractors."
+   }
+  },
+  {
+   "id": "chem-3-2-17",
+   "a": {
+    "id": "chem-3-2-17",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q1di"
+    ],
+    "basis": "Identifying a homogeneous catalyst in the esterification context; the related acid-catalyst item scored 40%."
+   },
+   "b": {
+    "id": "chem-3-2-17",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Homogeneous catalyst example; no matching statistic."
+   }
+  },
+  {
+   "id": "chem-3-2-23",
+   "a": {
+    "id": "chem-3-2-23",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q2a"
+    ],
+    "basis": "Explaining a large rate rise from a small temperature rise via the high-energy tail; the rate-temperature item scored 57% and this needs the distribution argument."
+   },
+   "b": {
+    "id": "chem-3-2-23",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q19"
+    ],
+    "basis": "Small temperature rise with large rate change; high-energy tail idea."
+   }
+  },
+  {
+   "id": "chem34a1-mbc-1",
+   "a": {
+    "id": "chem34a1-mbc-1",
+    "p": 62,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Area beyond the activation energy line; no matching evidence in the pack."
+   },
+   "b": {
+    "id": "chem34a1-mbc-1",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Area beyond Ea as particles with energy at least Ea; standard recall."
+   }
+  }
+ ]
+}

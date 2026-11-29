@@ -1,0 +1,47 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-006.json",
+ "disputes": [
+  {
+   "id": "chem12a2-mol-14",
+   "a": {
+    "id": "chem12a2-mol-14",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q12"
+    ],
+    "basis": "Comparing masses of four samples requires several molar masses."
+   },
+   "b": {
+    "id": "chem12a2-mol-14",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q12"
+    ],
+    "basis": "Compare four masses from amounts and molar masses; requires several molar mass calculations but no tricky reasoning."
+   }
+  },
+  {
+   "id": "chem12a2-mol-23",
+   "a": {
+    "id": "chem12a2-mol-23",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q6b"
+    ],
+    "basis": "Moles to mass with molar mass, 2 marks; the pack's mass-to-moles item scored 75%."
+   },
+   "b": {
+    "id": "chem12a2-mol-23",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q6b"
+    ],
+    "basis": "Two-mark molar mass and mass-from-amount calculation; routine once the formula is counted correctly."
+   }
+  }
+ ]
+}

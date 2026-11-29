@@ -1,0 +1,113 @@
+{
+ "batch": "difficulty/batches/specialist/r3-004.json",
+ "disputes": [
+  {
+   "id": "specialist-3-2-15",
+   "a": {
+    "id": "specialist-3-2-15",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Standard identity MCQ; sec2x distractor is plausible; no matching statistic."
+   },
+   "b": {
+    "id": "specialist-3-2-15",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Direct application of cosec^2 - cot^2 = 1."
+   }
+  },
+  {
+   "id": "specialist-3-2-21",
+   "a": {
+    "id": "specialist-3-2-21",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "MCQ requiring cot at 3pi/4 with sign and quadrant reasoning; no matching statistic."
+   },
+   "b": {
+    "id": "specialist-3-2-21",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "cot at 3pi/4 needs quadrant and sign reasoning."
+   }
+  },
+  {
+   "id": "specialist-3-2-23",
+   "a": {
+    "id": "specialist-3-2-23",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-10a"
+    ],
+    "basis": "Identity simplification MCQ; trig identity evidence at 80% on a 1-mark task, but MCQ options add discrimination."
+   },
+   "b": {
+    "id": "specialist-3-2-23",
+    "p": 82,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Direct identity sin x sec x = tan x."
+   }
+  },
+  {
+   "id": "specialist-3-3-19",
+   "a": {
+    "id": "specialist-3-3-19",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Difference of inverse tangents needing exact values and principal range; no matching statistic."
+   },
+   "b": {
+    "id": "specialist-3-3-19",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Difference of two inverse tangents at standard values; pi/12 is routine."
+   }
+  },
+  {
+   "id": "specialist-3-4-10",
+   "a": {
+    "id": "specialist-3-4-10",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-10b"
+    ],
+    "basis": "cos2x from sin with quadrant independence; double-angle evidence is 70% on a 2-mark task."
+   },
+   "b": {
+    "id": "specialist-3-4-10",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "cos 2x with one form giving 7/25 regardless of the sign of cos; routine."
+   }
+  },
+  {
+   "id": "specialist-3-4-13",
+   "a": {
+    "id": "specialist-3-4-13",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-10b"
+    ],
+    "basis": "Recognise cos2 - sin2 as cos6x; double-angle recognition evidence is 70% on 2 marks."
+   },
+   "b": {
+    "id": "specialist-3-4-13",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "cos^2 - sin^2 of 3x is cos 6x by double angle; direct."
+   }
+  }
+ ]
+}

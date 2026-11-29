@@ -1,0 +1,222 @@
+{
+ "items": [
+  {
+   "id": "physics12a3-wep-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q11",
+    "physics-2021-mc-Q12"
+   ],
+   "basis": "Spring energy then KE-to-speed over two steps; spring-energy items in the pack run 31-68%."
+  },
+  {
+   "id": "physics12a3-wep-7",
+   "p": 47,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a",
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Multi-step energy balance with friction loss and then W=Fd; the pack's energy-to-speed and incline-friction items sit near 50-65%."
+  },
+  {
+   "id": "physics12a3-wep-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Three linked steps (mgh, power, efficiency) with the efficiency inversion as the main trap."
+  },
+  {
+   "id": "vce-physics12-we-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Two-step P=mgh/t; the 2.1 kW distractor catches students who skip dividing by time."
+  },
+  {
+   "id": "physics12a3-te-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step formula substitution with the perpendicular force given; reciprocal distractors are easy to dismiss."
+  },
+  {
+   "id": "physics12a3-te-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q8"
+   ],
+   "basis": "Recall that both net force and net torque must be zero; the 'net force only' distractor is close."
+  },
+  {
+   "id": "physics12a3-te-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q9",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Moment balance with a ratio; inverting the ratio gives the 2.7 m distractor."
+  },
+  {
+   "id": "physics12a3-te-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q1c",
+    "physics-2022-e1-Q7ai"
+   ],
+   "basis": "Torque with an angle needs a sin factor; the cos-based 13 N m and the no-angle 15 N m distractors catch many students."
+  },
+  {
+   "id": "physics12a3-te-5",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Conceptual lever-arm reasoning with clearly wrong distractors."
+  },
+  {
+   "id": "physics12a3-te-6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b",
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Two moment and force equations with an off-centre load; the pack's multi-step force items run about 50%."
+  },
+  {
+   "id": "physics12a3-te-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b",
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Hinge moment with two loads, then a vertical force balance; a harder version of te-6."
+  },
+  {
+   "id": "physics12a3-te-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8c",
+    "physics-2023-e1-Q6a"
+   ],
+   "basis": "Three-mark conceptual explanation linking centre of mass, torque and the vertical line; explanation items in the pack run about 45%."
+  },
+  {
+   "id": "vce-physics12-te-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q9",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Same moment-ratio scenario as physics12a3-te-3 with the answer options reordered."
+  },
+  {
+   "id": "vce-physics12-challenge-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step latent heat (mL) calculation; the specific-heat distractor 8.4e4 J catches students who confuse the two."
+  },
+  {
+   "id": "vce-physics12-challenge-2",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2",
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Inverse-proportion reasoning on a peak-wavelength law the course may not formally cover; three of the four distractors are tempting."
+  },
+  {
+   "id": "vce-physics12-challenge-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a"
+   ],
+   "basis": "Refractive index v=c/n with a clear one-step formula, but students often multiply rather than divide."
+  },
+  {
+   "id": "vce-physics12-challenge-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Exponential decay needs a trial-and-error or log step; the 10 and 5 distractors are tempting."
+  },
+  {
+   "id": "vce-physics12-challenge-5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q1"
+   ],
+   "basis": "Parallel-circuit conceptual item where the intuitive 'dimmer' misconception is a strong distractor."
+  },
+  {
+   "id": "vce-physics12-challenge-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Unit conversion kWh to J; the 3600 J distractor catches students who only convert hours."
+  },
+  {
+   "id": "vce-physics12-challenge-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Two standard uniform-acceleration formulas; the marks field says 1 for two answers, so the demand may be understated."
+  },
+  {
+   "id": "vce-physics12-challenge-8",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10a",
+    "physics-2022-e1-Q7bi"
+   ],
+   "basis": "Momentum conservation with mass ratio and direction; the same-direction distractor catches sign errors."
+  },
+  {
+   "id": "vce-physics12-challenge-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Efficiency inversion (mgh/0.75) with g not stated; the 3675 J multiply-by-0.75 error is common."
+  },
+  {
+   "id": "vce-physics12-challenge-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q1c",
+    "physics-2022-e1-Q7ai"
+   ],
+   "basis": "Angle torque with the perpendicular case given as a hint; the cos-based 5.2 N m distractor is the main trap."
+  }
+ ]
+}

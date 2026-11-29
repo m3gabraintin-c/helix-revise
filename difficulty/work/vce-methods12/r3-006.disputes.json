@@ -1,0 +1,71 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-006.json",
+ "disputes": [
+  {
+   "id": "methods12a3-ts-25",
+   "a": {
+    "id": "methods12a3-ts-25",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1b",
+     "methods-2021-mc-q7"
+    ],
+    "basis": "Normal at a turning point is vertical; a conceptual step after finding the point."
+   },
+   "b": {
+    "id": "methods12a3-ts-25",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-1di"
+    ],
+    "basis": "Normal at a stationary point is vertical; tangent-confusion distractors are strong."
+   }
+  },
+  {
+   "id": "methods12a3-ad-12",
+   "a": {
+    "id": "methods12a3-ad-12",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q2",
+     "methods-2022-mc-q3"
+    ],
+    "basis": "Derivative of a standard formula then substitution; one-step with a clear answer."
+   },
+   "b": {
+    "id": "methods12a3-ad-12",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q3"
+    ],
+    "basis": "Derivative of area with respect to r, one substitution; 25 pi is the area itself."
+   }
+  },
+  {
+   "id": "methods12a3-ad-20",
+   "a": {
+    "id": "methods12a3-ad-20",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q2",
+     "methods-2017-mc-q11"
+    ],
+    "basis": "Horizontal tangent from the derivative, a single-step x-value."
+   },
+   "b": {
+    "id": "methods12a3-ad-20",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q7"
+    ],
+    "basis": "Horizontal tangent: set derivative to zero, one linear step."
+   }
+  }
+ ]
+}

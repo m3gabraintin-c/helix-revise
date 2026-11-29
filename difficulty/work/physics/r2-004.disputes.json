@@ -1,0 +1,216 @@
+{
+ "batch": "difficulty/batches/physics/r2-004.json",
+ "disputes": [
+  {
+   "id": "physics-3-2-25",
+   "a": {
+    "id": "physics-3-2-25",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q9a"
+    ],
+    "basis": "Horizontal distance from release height, time-of-flight item at 70%; the plane-position reasoning adds some demand."
+   },
+   "b": {
+    "id": "physics-3-2-25",
+    "p": 68,
+    "confidence": "high",
+    "evidence": [
+     "physics-2023-e1-Q9a"
+    ],
+    "basis": "Time of flight then horizontal distance, same skill and format; the plane-position answer is conceptual."
+   }
+  },
+  {
+   "id": "physics-3-3-2",
+   "a": {
+    "id": "physics-3-3-2",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "physics-2020-mc-Q8"
+    ],
+    "basis": "Direction of net force in circular motion; same skill at 56%, with the centripetal-force misconception noted by examiners."
+   },
+   "b": {
+    "id": "physics-3-3-2",
+    "p": 83,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q8"
+    ],
+    "basis": "Recall that the net force points to the centre; the related evidence item shows students add an extra centripetal force."
+   }
+  },
+  {
+   "id": "physics-3-3-10",
+   "a": {
+    "id": "physics-3-3-10",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q9b"
+    ],
+    "basis": "Maximum speed over a hump equals sqrt(gr); same skill at the top of a loop is at 50%, with close distractors such as 22.1 m/s."
+   },
+   "b": {
+    "id": "physics-3-3-10",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q9b"
+    ],
+    "basis": "Hump speed where normal force is zero gives sqrt(gr); the same concept as the evidence item."
+   }
+  },
+  {
+   "id": "physics-3-3-12",
+   "a": {
+    "id": "physics-3-3-12",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q8c"
+    ],
+    "basis": "Identify friction as the centripetal force for a turning vehicle; same skill at 45% in written form, the centrifugal distractor is common."
+   },
+   "b": {
+    "id": "physics-3-3-12",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q8c"
+    ],
+    "basis": "Friction supplies the centripetal force; the centrifugal distractor catches some students."
+   }
+  },
+  {
+   "id": "physics-3-3-13",
+   "a": {
+    "id": "physics-3-3-13",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q11"
+    ],
+    "basis": "Uniform circular motion with constant speed but changing velocity; the related circular-motion conceptual item is at 31%."
+   },
+   "b": {
+    "id": "physics-3-3-13",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q11"
+    ],
+    "basis": "Constant speed with changing velocity is a standard concept, but the related evidence item shows circular-motion confusion."
+   }
+  },
+  {
+   "id": "physics-3-3-17",
+   "a": {
+    "id": "physics-3-3-17",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q8"
+    ],
+    "basis": "Velocity direction on release from circular motion; the radial-outward misconception matches the examiner-noted error at 56%."
+   },
+   "b": {
+    "id": "physics-3-3-17",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q8"
+    ],
+    "basis": "Tangential path after release follows from Newton's first law; the common error is a curved or radial path."
+   }
+  },
+  {
+   "id": "physics-3-3-20",
+   "a": {
+    "id": "physics-3-3-20",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q9",
+     "physics-2020-e1-Q5b"
+    ],
+    "basis": "Banking angle with a km/h to m/s conversion; banking MCQ at 84%, and the verified unit-conversion item at 60% shows the conversion risk."
+   },
+   "b": {
+    "id": "physics-3-3-20",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q9"
+    ],
+    "basis": "Banking angle with a km/h to m/s conversion; same skill as the MCQ evidence, written format."
+   }
+  },
+  {
+   "id": "physics-3-4-1",
+   "a": {
+    "id": "physics-3-4-1",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q4"
+    ],
+    "basis": "Impulse for a reversed-direction hit needs a vector change in momentum; the impulse item is at 49% and the 4.8 N s sign-error distractor is common."
+   },
+   "b": {
+    "id": "physics-3-4-1",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q4"
+    ],
+    "basis": "Impulse from a momentum change with a reversed velocity; sign handling is the trap."
+   }
+  },
+  {
+   "id": "physics-3-4-6",
+   "a": {
+    "id": "physics-3-4-6",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q8c"
+    ],
+    "basis": "Airbags increase the time over which momentum changes; the reduces-momentum-change distractor is a common pick, related momentum-energy item at 25%."
+   },
+   "b": {
+    "id": "physics-3-4-6",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q8c"
+    ],
+    "basis": "Airbags increase contact time to reduce force; the momentum-only distractor catches some students."
+   }
+  },
+  {
+   "id": "physics-3-4-11",
+   "a": {
+    "id": "physics-3-4-11",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q4"
+    ],
+    "basis": "Impulse equals change in momentum is a definition; the F/t distractor is plausible, impulse item at 49%."
+   },
+   "b": {
+    "id": "physics-3-4-11",
+    "p": 88,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q4"
+    ],
+    "basis": "Definitional recall that impulse equals change in momentum."
+   }
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "patches": {
+  "chem-2022-mc-Q16": {
+   "skill": "Naming a branched haloalkane that also carries a hydroxyl group."
+  },
+  "chem-2022-mc-Q18": {
+   "skill": "Predicting the spontaneous direction of a redox reaction from standard electrode potentials."
+  },
+  "chem-2022-mc-Q19": {
+   "skill": "Identifying which carbon in a molecule is a stereocentre."
+  },
+  "chem-2022-mc-Q21": {
+   "skill": "Distinguishing how enzymes and coenzymes behave during catalysed reactions."
+  },
+  "chem-2022-mc-Q23": {
+   "skill": "Writing the recharge equation for a lithium-ion cell."
+  },
+  "chem-2022-mc-Q24": {
+   "skill": "Explaining how side-group polarity affects retention in chromatography."
+  },
+  "chem-2022-mc-Q25": {
+   "skill": "Relating water uptake of biodiesel to the polarity of its functional groups."
+  },
+  "chem-2022-mc-Q26": {
+   "skill": "Interpreting calorimeter calibration data to compare calibration factors."
+  },
+  "chem-2022-mc-Q28": {
+   "skill": "Reading key information from a carbon-13 NMR spectrum."
+  },
+  "chem-2022-mc-Q29": {
+   "skill": "Relating bond energies to whether a halogenation step releases or absorbs energy."
+  },
+  "chem-2022-mc-Q30": {
+   "skill": "Ranking species by standard electrode potential to judge redox reactivity."
+  },
+  "chem-2022-wr-Q1b": {
+   "skill": "Drawing the product structure of a specified reaction.",
+   "examiner_note": "Many responses gave a constitutional isomer that the stated reaction could not produce."
+  },
+  "chem-2022-wr-Q1dii": {
+   "skill": "Writing an esterification equation using the alcohol identified earlier.",
+   "examiner_note": "Some candidates used the wrong alcohol and carried an earlier incorrect product into this answer."
+  },
+  "chem-2022-wr-Q2a": {
+   "skill": "Converting a gas quantity into moles as the opening step of a calculation.",
+   "examiner_note": "The most frequent error was heading straight for a mass rather than an amount of substance."
+  },
+  "chem-2022-wr-Q2bii": {
+   "skill": "Explaining the role of a selectively permeable membrane in an electrochemical cell.",
+   "examiner_note": "Many candidates thought the membrane's job was to keep reactants apart, not to let ions pass."
+  },
+  "chem-2022-wr-Q2cii": {
+   "skill": "Calculating the reaction quotient from equilibrium concentrations."
+  },
+  "chem-2022-wr-Q3bi": {
+   "skill": "Stating how the equilibrium constant responds to a change in conditions.",
+   "examiner_note": "Often the response omitted a clear statement that concentrations of both reactants and products shifted."
+  },
+  "chem-2022-wr-Q3bii": {
+   "skill": "Comparing forward reaction rates before and after a change at equilibrium."
+  },
+  "chem-2022-wr-Q4aii": {
+   "skill": "Explaining why digested protein must supply the amino acids the body needs.",
+   "examiner_note": "Some candidates wrongly claimed gelatin could simply re-condense into collagen."
+  },
+  "chem-2022-wr-Q4bi": {
+   "skill": "Identifying a dietary source of a vitamin."
+  },
+  "chem-2022-wr-Q4bii": {
+   "skill": "Explaining the mechanism by which an antioxidant protects another substance.",
+   "examiner_note": "Stating only that it is an antioxidant earned nothing, since the mechanism was what the stem asked for."
+  },
+  "chem-2022-wr-Q4ci": {
+   "skill": "Comparing the energy yield per gram of two fuels.",
+   "examiner_note": "Many candidates wrongly attributed higher energy per gram to a longer carbon chain."
+  },
+  "chem-2022-wr-Q4cii": {
+   "skill": "Calculating energy released from a given mass of fuel and its energy content."
+  },
+  "chem-2022-wr-Q5ci": {
+   "skill": "Identifying the source of a minor peak in a mass spectrum of a chlorine-containing compound."
+  },
+  "chem-2022-wr-Q5cii": {
+   "skill": "Using peak pattern in a mass spectrum to infer relative isotope abundance.",
+   "examiner_note": "Most responses discussed base peaks or fragmentation and missed the isotope-abundance reasoning."
+  },
+  "chem-2022-wr-Q5d": {
+   "skill": "Counting distinct proton environments in a molecule."
+  },
+  "chem-2022-wr-Q5e": {
+   "skill": "Drawing a structure consistent with a given molecular formula and clues."
+  },
+  "chem-2022-wr-Q6a": {
+   "skill": "Calculating energy released per fixed mass of a food sample."
+  },
+  "chem-2022-wr-Q6c": {
+   "skill": "Selecting valid supporting reasons from a list of options."
+  },
+  "chem-2022-wr-Q6d": {
+   "skill": "Ranking substances by a physical property."
+  },
+  "chem-2022-wr-Q6e": {
+   "skill": "Explaining why heating an enzyme stops its catalytic activity."
+  },
+  "chem-2022-wr-Q6f": {
+   "skill": "Recognising the degree of unsaturation in a set of fatty acids."
+  },
+  "chem-2022-wr-Q7a": {
+   "skill": "Writing a balanced thermochemical equation for combustion with its enthalpy change."
+  },
+  "chem-2022-wr-Q7b": {
+   "skill": "Calculating a mass of fuel from an energy quantity and an enthalpy of combustion."
+  },
+  "chem-2022-wr-Q7e": {
+   "skill": "Judging which listed responses are valid answers to a stated question."
+  },
+  "chem-2022-wr-Q8a": {
+   "skill": "Explaining why repeated concordant titres support the precision of a method."
+  },
+  "chem-2022-wr-Q8b": {
+   "skill": "Calculating the mass of solute in a measured volume of a solution."
+  },
+  "chem-2022-wr-Q8d": {
+   "skill": "Relating titre volume to the number of acidic groups in a sample."
+  },
+  "chem-2022-wr-Q8e": {
+   "skill": "Identifying the product formed when a primary alcohol is oxidised."
+  },
+  "chem-2022-wr-Q8fi": {
+   "skill": "Interpreting how the rate of an oxidation changes with reactant concentration."
+  }
+ }
+}

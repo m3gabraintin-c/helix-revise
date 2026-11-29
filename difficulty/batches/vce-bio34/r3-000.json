@@ -1,0 +1,793 @@
+{
+ "course": "vce-bio34",
+ "course_name": "Biology (VCE · Units 3 & 4)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio34a1-nas-1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Nucleic acid structure",
+   "type": "mcq",
+   "prompt": "Which combination correctly describes the components of a single DNA nucleotide?",
+   "options": [
+    "A phosphate group, a ribose sugar and a nitrogenous base",
+    "A phosphate group, a deoxyribose sugar and a nitrogenous base",
+    "An amino group, a deoxyribose sugar and a carboxyl group",
+    "Two phosphate groups, a deoxyribose sugar and uracil"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-nas-2",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Nucleic acid structure",
+   "type": "mcq",
+   "prompt": "A sample of double-stranded DNA from a native Australian frog contains 22% guanine. What percentage of the bases in this sample are thymine?",
+   "options": [
+    "22%",
+    "28%",
+    "44%",
+    "56%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-nas-3",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Nucleic acid structure",
+   "type": "mcq",
+   "prompt": "Adjacent nucleotides within one strand of DNA are joined by",
+   "options": [
+    "hydrogen bonds between complementary bases.",
+    "peptide bonds formed by condensation reactions.",
+    "phosphodiester bonds between the sugar of one nucleotide and the phosphate of the next.",
+    "disulfide bridges between nitrogenous bases."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-nas-4",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Nucleic acid structure",
+   "type": "mcq",
+   "prompt": "Which feature is found in RNA but not in DNA?",
+   "options": [
+    "The base uracil",
+    "A sugar-phosphate backbone",
+    "The base cytosine",
+    "Nucleotides joined in a 5′ to 3′ direction"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-nas-5",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Nucleic acid structure",
+   "type": "mcq",
+   "prompt": "Two DNA fragments are the same length. Fragment X has 60% G–C base pairs and fragment Y has 35% G–C base pairs. When both are heated, which outcome is most likely?",
+   "options": [
+    "Fragment Y separates into single strands at a higher temperature because it has more base pairs.",
+    "Both fragments separate at the same temperature because they are the same length.",
+    "Fragment Y separates at a higher temperature because A–T pairs form three hydrogen bonds.",
+    "Fragment X separates into single strands at a higher temperature because G–C pairs form three hydrogen bonds."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-nas-6",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Nucleic acid structure",
+   "type": "written",
+   "prompt": "Explain what is meant by the statement that the two strands of a DNA molecule are 'antiparallel'. (2 marks)",
+   "model_answer": "The two strands run in opposite directions; one strand runs 5′ to 3′ while its complementary strand runs 3′ to 5′ (the 5′ phosphate end of one strand lies opposite the 3′ hydroxyl end of the other).",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-nas-7",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Nucleic acid structure",
+   "type": "written",
+   "prompt": "One strand of a DNA segment reads 5′-ATGCCGTT-3′. Write the complementary DNA strand, labelling its 5′ and 3′ ends, and state the type of bond that holds the two strands together. (2 marks)",
+   "model_answer": "Complementary strand: 3′-TACGGCAA-5′ (equivalently written 5′-AACGGCAT-3′); the strands are held together by hydrogen bonds between complementary bases.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-nas-8",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Nucleic acid structure",
+   "type": "written",
+   "prompt": "Compare the structure and role of mRNA and tRNA. (3 marks)",
+   "model_answer": "Both are single-stranded RNA polymers made of ribonucleotides containing ribose and A, U, C, G; mRNA is a linear molecule that carries a copy of the genetic instructions (codons) from the DNA to the ribosome; tRNA folds into a cloverleaf shape held by internal base pairing, carries an anticodon at one end and a specific amino acid at the 3′ end, delivering amino acids to the ribosome during translation.",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio34-nas-c1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Nucleic acid structure",
+   "type": "mcq",
+   "prompt": "A virus's genome is analysed: 24% A, 31% U, 25% G and 20% C. The genome is most likely:",
+   "options": [
+    "Double-stranded RNA",
+    "Double-stranded DNA",
+    "Single-stranded RNA",
+    "Single-stranded DNA"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-trp-1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Transcription and RNA processing",
+   "type": "mcq",
+   "prompt": "During transcription in a eukaryotic cell, RNA polymerase",
+   "options": [
+    "binds to the start codon and reads the coding strand 5′ to 3′.",
+    "binds to the promoter and synthesises RNA in the 5′ to 3′ direction using the template strand.",
+    "joins Okazaki fragments to form a continuous pre-mRNA strand.",
+    "requires a primer before it can add the first ribonucleotide."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-trp-2",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Transcription and RNA processing",
+   "type": "mcq",
+   "prompt": "The template strand of a DNA segment reads 3′-TACGGATTC-5′. What is the sequence of the mRNA transcribed from it?",
+   "options": [
+    "5′-ATGCCTAAG-3′",
+    "3′-AUGCCUAAG-5′",
+    "5′-AUGCCUAAG-3′",
+    "5′-UACGGAUUC-3′"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-trp-3",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Transcription and RNA processing",
+   "type": "mcq",
+   "prompt": "Which modification of pre-mRNA protects the mRNA from degradation at its 3′ end and helps its export from the nucleus?",
+   "options": [
+    "Addition of a poly-A tail",
+    "Addition of a methyl-guanine cap",
+    "Removal of exons by the spliceosome",
+    "Addition of a signal peptide"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-trp-4",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Transcription and RNA processing",
+   "type": "mcq",
+   "prompt": "A gene contains 4 exons and 3 introns. Which statement about the mature mRNA produced from this gene is correct?",
+   "options": [
+    "It contains the 3 introns only, because exons are removed during splicing.",
+    "It is always longer than the original gene because a cap and tail are added.",
+    "It can only ever contain all 4 exons in the same order.",
+    "It may contain different combinations of exons in different cells due to alternative splicing."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-trp-5",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Transcription and RNA processing",
+   "type": "mcq",
+   "prompt": "Researchers compare the length of a human gene in the genome with the length of its mature mRNA in the cytoplasm. The gene is 18 000 nucleotides long but the mature mRNA is 2400 nucleotides long. The best explanation is that",
+   "options": [
+    "transcription stopped early because of a mutation in the promoter.",
+    "introns, which make up most of the gene, were removed from the pre-mRNA during splicing.",
+    "the mRNA was partially translated before it left the nucleus.",
+    "only the coding strand was transcribed."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-trp-6",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Transcription and RNA processing",
+   "type": "written",
+   "prompt": "Outline the three main processing steps that convert pre-mRNA into mature mRNA in a eukaryotic cell. (3 marks)",
+   "model_answer": "A 5′ methyl-guanine (methylated G) cap is added to the 5′ end, which protects the mRNA and helps ribosome attachment; a poly-A tail is added to the 3′ end, which protects the mRNA from degradation and aids export; introns are removed and exons are joined together by spliceosomes (splicing).",
+   "marks": 3
+  },
+  {
+   "id": "bio34a1-trp-7",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Transcription and RNA processing",
+   "type": "written",
+   "prompt": "Explain how alternative splicing allows the human genome of about 20 000 protein-coding genes to produce a much larger number of different proteins. (2 marks)",
+   "model_answer": "During splicing, different combinations of exons from the same pre-mRNA can be retained or removed; this produces different mature mRNAs from one gene, each translated into a different polypeptide, so the number of proteins exceeds the number of genes.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-trp-8",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Transcription and RNA processing",
+   "type": "written",
+   "prompt": "Transcription occurs in the nucleus of a eukaryotic cell, whereas in a prokaryote transcription and translation occur together in the cytoplasm. Give one structural reason for this difference and one consequence for RNA processing. (2 marks)",
+   "model_answer": "Prokaryotes lack a membrane-bound nucleus, so ribosomes can access mRNA as soon as it is made (eukaryotes separate transcription in the nucleus from translation in the cytoplasm); as a consequence, prokaryotic mRNA generally does not undergo splicing, capping and tailing, whereas eukaryotic pre-mRNA is processed in the nucleus before export.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-trp-c1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Transcription and RNA processing",
+   "type": "mcq",
+   "prompt": "The template strand of a gene reads 3′-TAC GGA TTC-5′. The mRNA transcribed from it is:",
+   "options": [
+    "5′-UAC GGA UUC-3′",
+    "3′-AUG CCU AAG-5′",
+    "5′-ATG CCT AAG-3′",
+    "5′-AUG CCU AAG-3′"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-tgc-1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Translation and the genetic code",
+   "type": "mcq",
+   "prompt": "The genetic code is described as 'degenerate'. This means that",
+   "options": [
+    "a single codon can code for more than one amino acid.",
+    "the code is the same in almost all living organisms.",
+    "most amino acids are coded for by more than one codon.",
+    "codons overlap so that one base can belong to two codons."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-tgc-2",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Translation and the genetic code",
+   "type": "mcq",
+   "prompt": "A tRNA molecule carries the anticodon 3′-UAC-5′. Which mRNA codon does it pair with?",
+   "options": [
+    "5′-AUG-3′",
+    "5′-UAC-3′",
+    "5′-CAU-3′",
+    "5′-ATG-3′"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-tgc-3",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Translation and the genetic code",
+   "type": "mcq",
+   "prompt": "A mature mRNA has 900 nucleotides between and including the start codon and the stop codon. What is the maximum number of amino acids in the polypeptide produced?",
+   "options": [
+    "900",
+    "300",
+    "301",
+    "299"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-tgc-4",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Translation and the genetic code",
+   "type": "mcq",
+   "prompt": "During translation, which event occurs at the ribosome?",
+   "options": [
+    "RNA polymerase adds amino acids to the growing chain.",
+    "Peptide bonds form between adjacent amino acids delivered by tRNA.",
+    "Introns are removed from mRNA as it passes through the ribosome.",
+    "The mRNA is read 3′ to 5′ until a start codon is reached."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-tgc-5",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Translation and the genetic code",
+   "type": "mcq",
+   "prompt": "A point mutation changes an mRNA codon from UAU (tyrosine) to UAA. What is the most likely effect on the polypeptide?",
+   "options": [
+    "No effect, because the genetic code is degenerate.",
+    "Tyrosine is replaced by a different amino acid at that position only.",
+    "All amino acids after the mutation are changed because the reading frame shifts.",
+    "Translation stops early, producing a shortened, likely non-functional polypeptide."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-tgc-6",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Translation and the genetic code",
+   "type": "written",
+   "prompt": "Describe the role of tRNA in translation. (3 marks)",
+   "model_answer": "Each tRNA molecule binds (is charged with) a specific amino acid at its 3′ end; it carries this amino acid to the ribosome; its anticodon pairs complementarily with the matching mRNA codon, ensuring amino acids are added in the order specified by the mRNA.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a1-tgc-7",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Translation and the genetic code",
+   "type": "written",
+   "prompt": "A section of mRNA reads 5′-AUG GCU UGG AAA UGA-3′. Using the codons AUG = Met, GCU = Ala, UGG = Trp, AAA = Lys and UGA = stop, state the polypeptide produced and explain why UGA does not add an amino acid. (2 marks)",
+   "model_answer": "Met–Ala–Trp–Lys; UGA is a stop codon, which has no matching tRNA, so a release factor binds instead and translation terminates, releasing the polypeptide.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-tgc-8",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Translation and the genetic code",
+   "type": "written",
+   "prompt": "Scientists insert a jellyfish gene into a bacterium and the bacterium produces the same jellyfish protein. Identify the property of the genetic code that makes this possible and explain your answer. (2 marks)",
+   "model_answer": "The genetic code is universal; the same codons code for the same amino acids in almost all organisms, so bacterial ribosomes and tRNAs translate the jellyfish codons into the same amino acid sequence.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-tgc-c1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Translation and the genetic code",
+   "type": "mcq",
+   "prompt": "Methionine has one codon (AUG) and tryptophan has one codon (UGG). How many different mRNA sequences could code for the tripeptide Met–Trp–Met?",
+   "options": [
+    "1",
+    "3",
+    "9",
+    "64"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gro-1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Gene regulation and the trp operon",
+   "type": "mcq",
+   "prompt": "In the trp operon of Escherichia coli, the role of tryptophan when it is abundant is to act as a",
+   "options": [
+    "corepressor that binds to the repressor protein, allowing it to bind the operator.",
+    "inducer that removes the repressor from the operator.",
+    "transcription factor that recruits RNA polymerase to the promoter.",
+    "structural gene product that is part of the enzyme pathway."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gro-2",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Gene regulation and the trp operon",
+   "type": "mcq",
+   "prompt": "Which statement correctly distinguishes regulatory genes from structural genes?",
+   "options": [
+    "Structural genes code for proteins that control the expression of regulatory genes.",
+    "Regulatory genes code for proteins such as repressors that control the expression of structural genes.",
+    "Regulatory genes are never transcribed, whereas structural genes are always transcribed.",
+    "Structural genes are found only in eukaryotes."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gro-3",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Gene regulation and the trp operon",
+   "type": "mcq",
+   "prompt": "A mutation in E. coli alters the trp repressor so that it can no longer bind tryptophan. In a medium high in tryptophan, the most likely result is that",
+   "options": [
+    "the structural genes are never transcribed.",
+    "the repressor permanently binds the operator.",
+    "the structural genes continue to be transcribed even though tryptophan is abundant.",
+    "attenuation stops working, so transcription of the leader region cannot begin."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gro-4",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Gene regulation and the trp operon",
+   "type": "mcq",
+   "prompt": "In attenuation of the trp operon, when tryptophan levels are high,",
+   "options": [
+    "the ribosome stalls at the trp codons of the leader sequence and an antiterminator loop forms.",
+    "the repressor binds to the leader sequence of the mRNA.",
+    "RNA polymerase cannot bind to the promoter.",
+    "the ribosome moves quickly through the leader sequence, allowing a terminator hairpin (regions 3–4) to form so transcription stops."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gro-5",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Gene regulation and the trp operon",
+   "type": "mcq",
+   "prompt": "Researchers measured the rate of trpE mRNA production in E. coli. Cells were grown without tryptophan for 30 minutes, then tryptophan was added. The rate was high for the first 30 minutes and then dropped to near zero within a few minutes. The best explanation is that",
+   "options": [
+    "the added tryptophan acted as a corepressor and also enabled attenuation, both reducing transcription of the structural genes.",
+    "tryptophan was converted into the repressor protein.",
+    "the structural genes were deleted from the chromosome.",
+    "the cells used up all of their RNA polymerase in the first 30 minutes."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gro-6",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Gene regulation and the trp operon",
+   "type": "written",
+   "prompt": "Describe how the trp repressor controls transcription of the trp operon when tryptophan levels in the cell are low. (2 marks)",
+   "model_answer": "When tryptophan is low, no tryptophan binds to the repressor (coded by trpR), so the repressor stays inactive and cannot bind to the operator; RNA polymerase can therefore bind to the promoter and transcribe the structural genes that code for the enzymes that synthesise tryptophan.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-gro-7",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Gene regulation and the trp operon",
+   "type": "written",
+   "prompt": "Explain the advantage to E. coli of regulating the trp operon rather than expressing the structural genes continuously. (2 marks)",
+   "model_answer": "Making tryptophan-synthesis enzymes requires energy and resources (ATP, amino acids, nucleotides); by switching off the operon when tryptophan is already available, the bacterium avoids wasting resources and can direct them to other processes such as growth and reproduction.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-gro-8",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Gene regulation and the trp operon",
+   "type": "written",
+   "prompt": "Explain how attenuation reduces transcription of the trp operon when tryptophan is abundant, even if some RNA polymerase molecules have already begun transcribing. (3 marks)",
+   "model_answer": "Transcription and translation are coupled in bacteria, so a ribosome begins translating the leader (trpL) sequence while it is being transcribed; when tryptophan (and tRNA carrying tryptophan) is abundant, the ribosome moves quickly past the trp codons in region 1 and covers region 2; this allows regions 3 and 4 to pair, forming a terminator hairpin loop that causes RNA polymerase to detach before the structural genes are transcribed.",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio34-gr-c1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Gene regulation and the trp operon",
+   "type": "mcq",
+   "prompt": "A mutation in the trp operator stops the repressor from binding. When tryptophan levels in the cell are high:",
+   "options": [
+    "Transcription stops, as normal",
+    "The structural genes are still transcribed, wasting energy",
+    "The repressor binds to the promoter instead",
+    "Tryptophan binds directly to the operator"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-psp-1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein structure and the proteome",
+   "type": "mcq",
+   "prompt": "The primary structure of a protein is",
+   "options": [
+    "the folding of the chain into α-helices and β-pleated sheets.",
+    "the overall three-dimensional shape of one polypeptide.",
+    "the sequence of amino acids in the polypeptide chain.",
+    "the arrangement of two or more polypeptides together."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-psp-2",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein structure and the proteome",
+   "type": "mcq",
+   "prompt": "Which bonds or interactions are mainly responsible for maintaining the secondary structure of a protein?",
+   "options": [
+    "Peptide bonds between R groups",
+    "Hydrogen bonds between atoms of the polypeptide backbone",
+    "Disulfide bridges between cysteine R groups only",
+    "Phosphodiester bonds between amino acids"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-psp-3",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein structure and the proteome",
+   "type": "mcq",
+   "prompt": "Haemoglobin is made of four polypeptide chains, each containing a haem group. Which level of protein structure does haemoglobin possess that a single-chain protein like myoglobin does not?",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Tertiary",
+    "Quaternary"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-psp-4",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein structure and the proteome",
+   "type": "mcq",
+   "prompt": "The term 'proteome' refers to",
+   "options": [
+    "the complete set of proteins expressed by a cell, tissue or organism at a particular time.",
+    "the complete set of genes in an organism.",
+    "all the amino acids available in a cell.",
+    "the region of the ribosome where proteins are made."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-psp-5",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein structure and the proteome",
+   "type": "mcq",
+   "prompt": "An enzyme from a hot-spring bacterium retains its activity at 85 °C, but a similar enzyme from a human loses its activity at that temperature. Which is the most likely explanation?",
+   "options": [
+    "The bacterial enzyme has no tertiary structure.",
+    "The human enzyme has a different genetic code.",
+    "The bacterial enzyme has more stabilising bonds (such as disulfide bridges and ionic bonds) maintaining its tertiary structure.",
+    "The human enzyme lacks peptide bonds at high temperature."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-psp-6",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein structure and the proteome",
+   "type": "written",
+   "prompt": "Describe how a peptide bond is formed between two amino acids. (2 marks)",
+   "model_answer": "A condensation reaction occurs between the carboxyl group of one amino acid and the amino group of the next; a molecule of water is released and a covalent peptide bond (C–N) forms between them.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-psp-7",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein structure and the proteome",
+   "type": "written",
+   "prompt": "A single-base substitution in a gene changes one amino acid in an enzyme from a hydrophobic amino acid to a charged amino acid. Explain how this could affect the function of the enzyme. (3 marks)",
+   "model_answer": "The change alters the primary structure of the polypeptide; this changes the interactions between R groups (e.g. hydrophobic interactions, ionic bonds) and therefore the way the polypeptide folds into its tertiary structure; if the shape of the active site changes, the substrate may no longer be complementary, so enzyme activity is reduced or lost.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a1-psp-8",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein structure and the proteome",
+   "type": "written",
+   "prompt": "Liver cells and skin cells in the same person contain the same genome but have different proteomes. Explain why. (2 marks)",
+   "model_answer": "Different genes are switched on (expressed) or off in different cell types due to gene regulation; in addition, alternative splicing and post-translational modification can differ between cells, so each cell type produces a different set of proteins.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-ps-c1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein structure and the proteome",
+   "type": "mcq",
+   "prompt": "Humans have about 20 000 protein-coding genes but well over 100 000 different proteins. The best explanation is:",
+   "options": [
+    "Each gene is translated by several different ribosomes",
+    "Introns are translated into extra proteins",
+    "The genetic code differs between cell types",
+    "Alternative splicing of pre-mRNA and post-translational modification"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-sec-1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein secretory pathway",
+   "type": "mcq",
+   "prompt": "Which sequence correctly shows the path taken by a protein that is secreted from a pancreatic cell?",
+   "options": [
+    "Free ribosome → Golgi apparatus → rough endoplasmic reticulum → lysosome → plasma membrane",
+    "Rough endoplasmic reticulum → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane",
+    "Nucleus → smooth endoplasmic reticulum → mitochondrion → plasma membrane",
+    "Golgi apparatus → rough endoplasmic reticulum → secretory vesicle → plasma membrane"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-sec-2",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein secretory pathway",
+   "type": "mcq",
+   "prompt": "The main role of the Golgi apparatus in the secretory pathway is to",
+   "options": [
+    "synthesise polypeptides from mRNA.",
+    "produce ATP for exocytosis.",
+    "modify, sort and package proteins into vesicles.",
+    "transcribe genes coding for secreted proteins."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-sec-3",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein secretory pathway",
+   "type": "mcq",
+   "prompt": "The process by which a secretory vesicle fuses with the plasma membrane and releases its contents outside the cell is called",
+   "options": [
+    "exocytosis.",
+    "endocytosis.",
+    "phagocytosis.",
+    "facilitated diffusion."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-sec-4",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein secretory pathway",
+   "type": "mcq",
+   "prompt": "Researchers add a radioactively labelled amino acid to cultured antibody-secreting plasma cells for 5 minutes, then track the radioactivity. Which order of appearance of the label is expected over the next hour?",
+   "options": [
+    "Golgi apparatus, then rough ER, then outside the cell",
+    "Nucleus, then rough ER, then Golgi apparatus",
+    "Mitochondria, then Golgi apparatus, then secretory vesicles",
+    "Rough ER, then Golgi apparatus, then secretory vesicles, then outside the cell"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-sec-5",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein secretory pathway",
+   "type": "mcq",
+   "prompt": "A cell has a mutation that prevents transport vesicles from budding off the rough endoplasmic reticulum. The most likely consequence is that",
+   "options": [
+    "the secreted protein accumulates in the rough ER and is not secreted.",
+    "the protein is secreted faster because it skips the Golgi.",
+    "the protein is translated by free ribosomes instead.",
+    "the cell cannot transcribe the gene for the protein."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-sec-6",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein secretory pathway",
+   "type": "written",
+   "prompt": "Describe the role of the rough endoplasmic reticulum in the production of a protein hormone such as insulin. (2 marks)",
+   "model_answer": "Ribosomes attached to the rough ER translate the mRNA, and the growing polypeptide enters the ER lumen; within the ER the polypeptide is folded and may be modified, then packaged into transport vesicles that carry it to the Golgi apparatus.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-sec-7",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein secretory pathway",
+   "type": "written",
+   "prompt": "Cells that secrete large amounts of digestive enzymes, such as those in the pancreas, have large amounts of rough ER and many mitochondria. Explain why each feature is useful to these cells. (2 marks)",
+   "model_answer": "Extensive rough ER provides many ribosomes and space to synthesise and fold large amounts of protein for secretion; many mitochondria supply ATP needed for protein synthesis and for vesicle transport and exocytosis.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-sec-8",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein secretory pathway",
+   "type": "written",
+   "prompt": "Outline the steps involved in the export of a protein from a cell, beginning with transcription of the gene. (3 marks)",
+   "model_answer": "The gene is transcribed into mRNA in the nucleus, which is processed and exported to the cytoplasm; the mRNA is translated by ribosomes on the rough ER and the polypeptide enters the ER lumen where it folds, then travels in a transport vesicle to the Golgi apparatus; the Golgi modifies and packages the protein into a secretory vesicle, which moves to and fuses with the plasma membrane, releasing the protein by exocytosis.",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio34-psp-c1",
+   "topic": "Unit 3 AOS 1: Nucleic acids and proteins",
+   "subtopic": "Protein secretory pathway",
+   "type": "mcq",
+   "prompt": "Pancreatic cells are given a radioactive amino acid. In which order would radioactivity appear as an enzyme is made and exported?",
+   "options": [
+    "Rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane",
+    "Golgi apparatus → rough ER → secretory vesicle → plasma membrane",
+    "Nucleus → rough ER → Golgi apparatus → plasma membrane",
+    "Free ribosome → mitochondrion → Golgi apparatus → plasma membrane"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-edm-1",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Enzymes for DNA manipulation",
+   "type": "mcq",
+   "prompt": "The restriction enzyme EcoRI recognises the sequence 5′-GAATTC-3′ and cuts between G and A on each strand. The type of ends produced are",
+   "options": [
+    "blunt ends with no overhanging nucleotides.",
+    "sticky ends with single-stranded 5′-AATT overhangs.",
+    "sticky ends with single-stranded 3′-GC overhangs.",
+    "ends that cannot be joined by DNA ligase."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-edm-2",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Enzymes for DNA manipulation",
+   "type": "mcq",
+   "prompt": "Which enzyme would a scientist use to produce DNA without introns from the mature mRNA of a human gene?",
+   "options": [
+    "DNA ligase",
+    "Restriction endonuclease",
+    "Reverse transcriptase",
+    "RNA polymerase"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-edm-3",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Enzymes for DNA manipulation",
+   "type": "mcq",
+   "prompt": "The role of DNA ligase in gene cloning is to",
+   "options": [
+    "cut DNA at specific recognition sites.",
+    "separate the two strands of DNA by breaking hydrogen bonds.",
+    "copy DNA by adding nucleotides to a primer.",
+    "join DNA fragments by forming phosphodiester bonds in the sugar-phosphate backbone."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-edm-4",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Enzymes for DNA manipulation",
+   "type": "mcq",
+   "prompt": "A linear DNA molecule is cut with a restriction enzyme that has 3 recognition sites in the molecule. A circular plasmid is cut with an enzyme that also has 3 recognition sites. How many fragments are produced from each?",
+   "options": [
+    "Linear: 4 fragments; circular: 3 fragments",
+    "Linear: 3 fragments; circular: 4 fragments",
+    "Linear: 3 fragments; circular: 3 fragments",
+    "Linear: 4 fragments; circular: 4 fragments"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-edm-5",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Enzymes for DNA manipulation",
+   "type": "mcq",
+   "prompt": "A scientist wants to insert a gene into a plasmid. The gene is flanked by BamHI sites, and the plasmid has one BamHI site. Why should both be cut with BamHI?",
+   "options": [
+    "BamHI also acts as a ligase to join the fragments.",
+    "Using the same enzyme produces complementary sticky ends that can base pair with each other.",
+    "BamHI cuts only plasmid DNA, so the gene is not damaged.",
+    "BamHI produces blunt ends that are joined more efficiently than sticky ends."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-edm-6",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Enzymes for DNA manipulation",
+   "type": "written",
+   "prompt": "Distinguish between DNA polymerase and DNA ligase in terms of their function. (2 marks)",
+   "model_answer": "DNA polymerase synthesises a new DNA strand by adding free nucleotides one at a time, complementary to a template strand, to the 3′ end of a growing strand/primer; DNA ligase joins two existing DNA fragments together by forming a phosphodiester bond between them, and does not use a template.",
+   "marks": 2
+  }
+ ]
+}

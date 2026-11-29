@@ -1,0 +1,235 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-004.json",
+ "disputes": [
+  {
+   "id": "psych12a1-cogn-9",
+   "a": {
+    "id": "psych12a1-cogn-9",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12",
+     "psychology-2022-mc-q14",
+     "psychology-2021-mc-q49"
+    ],
+    "basis": "Term distinction between primary and secondary circular reactions; primary is a close distractor."
+   },
+   "b": {
+    "id": "psych12a1-cogn-9",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12"
+    ],
+    "basis": "Primary versus secondary circular reaction in one infant scenario, with close distractors."
+   }
+  },
+  {
+   "id": "psych12a1-cogn-11",
+   "a": {
+    "id": "psych12a1-cogn-11",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12",
+     "psychology-2022-mc-q14",
+     "psychology-2021-mc-q49"
+    ],
+    "basis": "Reversibility is recognisable from the clay scenario but competes with centration terms."
+   },
+   "b": {
+    "id": "psych12a1-cogn-11",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q16"
+    ],
+    "basis": "Reversibility named from a familiar clay scenario; centration is a plausible distractor."
+   }
+  },
+  {
+   "id": "psych12a1-cogn-26",
+   "a": {
+    "id": "psych12a1-cogn-26",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-4b",
+     "psychology-2021-e2-1b",
+     "psychology-2022-e2-3b"
+    ],
+    "basis": "Two-mark contrast with examples of two similar reaction types; often only one is distinguished."
+   },
+   "b": {
+    "id": "psych12a1-cogn-26",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-2b"
+    ],
+    "basis": "Two marks: define primary and secondary circular reactions with one example each; both examples are required."
+   }
+  },
+  {
+   "id": "psych12a1-cogn-31",
+   "a": {
+    "id": "psych12a1-cogn-31",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-4b",
+     "psychology-2021-e2-1b",
+     "psychology-2022-e2-3b"
+    ],
+    "basis": "Requires recognising deductive (modus tollens) reasoning and explaining validity; a demanding abstraction."
+   },
+   "b": {
+    "id": "psych12a1-cogn-31",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-2d"
+    ],
+    "basis": "Identify deductive reasoning and justify validity in two marks; type is familiar, validity justification less secure."
+   }
+  },
+  {
+   "id": "vce-psych12-pg-c1",
+   "a": {
+    "id": "vce-psych12-pg-c1",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12",
+     "psychology-2022-mc-q14",
+     "psychology-2021-mc-q49"
+    ],
+    "basis": "Conservation-failure scenario points to preoperational; the stage-name distractors are close."
+   },
+   "b": {
+    "id": "vce-psych12-pg-c1",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q7"
+    ],
+    "basis": "Conservation failure maps to preoperational; concrete operational is a plausible distractor for an older child."
+   }
+  },
+  {
+   "id": "psych12a1-psyc-3",
+   "a": {
+    "id": "psych12a1-psyc-3",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12",
+     "psychology-2022-mc-q14",
+     "psychology-2021-mc-q49"
+    ],
+    "basis": "Shame and doubt from criticism maps to autonomy, but initiative versus guilt is a close distractor."
+   },
+   "b": {
+    "id": "psych12a1-psyc-3",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q42"
+    ],
+    "basis": "Age-to-crisis mapping is ambiguous for a 4-year-old; initiative versus guilt is a plausible competing answer."
+   }
+  },
+  {
+   "id": "psych12a1-psyc-4",
+   "a": {
+    "id": "psych12a1-psyc-4",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12",
+     "psychology-2022-mc-q14",
+     "psychology-2021-mc-q49"
+    ],
+    "basis": "Lifespan emphasis is a recognisable strength; criticisms are the distractors' mirror image."
+   },
+   "b": {
+    "id": "psych12a1-psyc-4",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q6"
+    ],
+    "basis": "Lifespan development as a strength is recalled easily; the other options are clearly incorrect."
+   }
+  },
+  {
+   "id": "psych12a1-psyc-14",
+   "a": {
+    "id": "psych12a1-psyc-14",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12",
+     "psychology-2022-mc-q14",
+     "psychology-2021-mc-q49"
+    ],
+    "basis": "Hope is the virtue for trust; the virtue list is less commonly revised."
+   },
+   "b": {
+    "id": "psych12a1-psyc-14",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q6"
+    ],
+    "basis": "Hope as the virtue from trust is a recalled term; will is a close distractor."
+   }
+  },
+  {
+   "id": "psych12a1-psyc-17",
+   "a": {
+    "id": "psych12a1-psyc-17",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12",
+     "psychology-2022-mc-q14",
+     "psychology-2021-mc-q49"
+    ],
+    "basis": "Initiative versus guilt ages are specific; the 3 to 5 option requires accurate recall."
+   },
+   "b": {
+    "id": "psych12a1-psyc-17",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q21"
+    ],
+    "basis": "Initiative versus guilt age range recalled; the 1-3 year option is a plausible distractor."
+   }
+  },
+  {
+   "id": "psych12a1-psyc-19",
+   "a": {
+    "id": "psych12a1-psyc-19",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12",
+     "psychology-2022-mc-q14",
+     "psychology-2021-mc-q49"
+    ],
+    "basis": "First-crisis ordering is recall; trust versus mistrust is the standard answer."
+   },
+   "b": {
+    "id": "psych12a1-psyc-19",
+    "p": 90,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q6"
+    ],
+    "basis": "Trust versus mistrust as the first crisis is basic recall."
+   }
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "items": [
+  {
+   "id": "chem-4-3-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": ["chem-2023-wr-Q6ciii"],
+   "basis": "Tie-break: judge A's reasoning holds. The closest verified evidence tests the same concept (electrode polarity stays fixed on recharge) and scores 0.4/2 (20%), with examiner note that learners claim polarity swaps. Judge B's 79% item (chem-2023-mc-Q4) tests fixed electrode features, a different skill, so it does not offset the misconception. The MCQ format is easier than the written item and the answer is recognition, so p is set above 20% but below the 53.8 MCQ base rate, given the role-reversal and terminal-connection steps and the plausible misconception distractors."
+  },
+  {
+   "id": "chem-4-4-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": ["chem-2021-mc-Q21"],
+   "basis": "Tie-break: neither judge's confidence holds. chem-2021-mc-Q21 (31%) tests writing electrode reactions and identifying anode and cathode, which is a more demanding skill than recalling the silver anode material, so 'high' overstates the match and the level is medium. Judge B's reasoning holds better: a single recall fact with inert-electrode distractors (graphite, platinum) is simpler than the 31% item. Judge A's 65 leans too heavily on the 31% statistic. p=75 sits in the 70-84 band, with allowance for the inert-anode confusion."
+  }
+ ]
+}

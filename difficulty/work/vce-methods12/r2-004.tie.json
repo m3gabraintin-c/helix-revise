@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "methods12a1-pwr-21",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-mc-q6"
+      ],
+      "basis": "Tie-break: both judges cite the same verified item (47% on identifying a non-inverse pair, which needs domain and range checks, harder than the self-inverse test here). The 1/x self-inverse check is one step (f(f(x)) = x), but the distractors -1/x and 'no inverse' are common misconceptions. Set between the two judges' 65 and 50, still 3-star band."
+    },
+    {
+      "id": "vce-methods12-ph-c1",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2020-mc-q5"
+      ],
+      "basis": "Tie-break: judge B's evidence is the closest verified match (83% on asymptotes of a hyperbola-type function, same MCQ format). Judge A's second citation (methods-2023-e2-1a, cubic axial intercepts, 0.9/1) is a weak match and does not support 45. Asymptotes are easy, but the x-intercept step (0 = 2/(x-1) + 3) and the sign-shift distractors pull it down, so 62 sits between 83 and a per-step discount."
+    }
+  ]
+}

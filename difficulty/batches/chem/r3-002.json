@@ -1,0 +1,781 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-1-4-11",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "When 4.00 g of ammonium nitrate (M = 80.0 g mol⁻¹) dissolves in 100 g of water, the temperature falls by 3.10 °C. Assuming c = 4.18 J g⁻¹ °C⁻¹ for the solution, ΔH for dissolving ammonium nitrate is",
+   "options": [
+    "+25.9 kJ mol⁻¹",
+    "−25.9 kJ mol⁻¹",
+    "+1.30 kJ mol⁻¹",
+    "+0.324 kJ mol⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-12",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "written",
+   "prompt": "Explain why using an electrically determined calibration factor gives a more accurate result than using q = mcΔT with only the mass of water.",
+   "model_answer": "q = mcΔT accounts only for energy absorbed by the water, whereas the calibration factor includes the energy absorbed by the container, stirrer, thermometer and any other parts of the calorimeter, as well as typical heat losses under the same conditions.",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-13",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "If 5.00 kJ of energy is absorbed by 500 g of water, the temperature rise is (c = 4.18 J g⁻¹ °C⁻¹)",
+   "options": [
+    "0.418 °C",
+    "2.39 °C",
+    "10.0 °C",
+    "2.39 × 10⁻³ °C"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-14",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "Equal masses of water (c = 4.18 J g⁻¹ °C⁻¹) and ethanol (c = 2.44 J g⁻¹ °C⁻¹) each absorb the same amount of energy. Which statement is correct?",
+   "options": [
+    "The water has the larger temperature increase",
+    "Both have the same temperature increase",
+    "The ethanol has the larger temperature increase",
+    "Neither changes temperature because the energy is used in bonding"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-15",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "A bomb calorimeter differs from a simple solution calorimeter because a bomb calorimeter",
+   "options": [
+    "is open to the atmosphere",
+    "can only measure endothermic reactions",
+    "does not need to be calibrated",
+    "burns the sample in a sealed steel vessel with excess oxygen"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-16",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "written",
+   "prompt": "Identify two sources of error in a spirit-burner experiment to measure the heat of combustion of ethanol, and state the effect of each on the calculated value.",
+   "model_answer": "Heat lost to the surroundings and the metal can, and incomplete combustion (soot on the can). Both mean less energy reaches the water, so the calculated heat of combustion is lower than the true value. Evaporation of ethanol from the wick before weighing would also make the calculated value too low.",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-17",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "The main purpose of electrically calibrating a calorimeter is to",
+   "options": [
+    "determine how much energy is needed to raise the temperature of the whole calorimeter and its contents by 1 °C",
+    "measure the specific heat capacity of pure water",
+    "remove the need to measure temperature changes",
+    "speed up the chemical reaction"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-18",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "A 50.0 g block of metal absorbs 450 J of energy and its temperature rises by 20.0 °C. The specific heat capacity of the metal is",
+   "options": [
+    "2.22 J g⁻¹ °C⁻¹",
+    "0.450 J g⁻¹ °C⁻¹",
+    "1.13 J g⁻¹ °C⁻¹",
+    "4.18 J g⁻¹ °C⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-19",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "A bomb calorimeter with a calibration factor of 9.80 kJ °C⁻¹ is used to burn 0.320 g of methanol (M = 32.0 g mol⁻¹). The temperature rises by 0.740 °C. The experimental ΔcH of methanol is",
+   "options": [
+    "−7.25 kJ mol⁻¹",
+    "−22.7 kJ mol⁻¹",
+    "−725 kJ mol⁻¹",
+    "−13.2 kJ mol⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-20",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "written",
+   "prompt": "50.0 mL of 1.00 M HCl is mixed with 50.0 mL of 1.00 M NaOH in a polystyrene cup and the temperature rises by 6.70 °C. Assuming the solution has a mass of 100 g and c = 4.18 J g⁻¹ °C⁻¹, calculate ΔH for the neutralisation per mole of water formed.",
+   "model_answer": "q = 100 × 4.18 × 6.70 = 2.80 × 10³ J = 2.80 kJ; n(H₂O) = 0.0500 mol; ΔH = −2.80 / 0.0500 = −56.0 kJ mol⁻¹",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-21",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "A 2.00 g sample of a muesli bar is burnt and heats 100 g of water by 24.0 °C. Ignoring heat losses, the energy content of the bar is",
+   "options": [
+    "10.0 kJ g⁻¹",
+    "1.20 kJ g⁻¹",
+    "0.502 kJ g⁻¹",
+    "5.02 kJ g⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-22",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "In a solution calorimeter, the temperature of the solution rises during a reaction. Which statement is correct?",
+   "options": [
+    "The reaction is exothermic and ΔH is negative",
+    "The reaction is endothermic and ΔH is negative",
+    "The reaction is exothermic and ΔH is positive",
+    "The reaction is endothermic and ΔH is positive"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-23",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "A student's experiment gives the heat of combustion of ethanol as 820 kJ mol⁻¹, whereas the accepted value is 1364 kJ mol⁻¹. The percentage of the energy released that was captured by the water is closest to",
+   "options": [
+    "39.9%",
+    "60.1%",
+    "166%",
+    "82.0%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-24",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "written",
+   "prompt": "0.200 g of methane (M = 16.0 g mol⁻¹, ΔcH = −890 kJ mol⁻¹) is burnt under a beaker containing 300 g of water. If only 70.0% of the energy released is absorbed by the water, calculate the temperature rise of the water.",
+   "model_answer": "Energy released = (0.200 / 16.0) × 890 = 11.1 kJ; absorbed = 0.700 × 11.1 = 7.79 kJ; ΔT = 7790 / (300 × 4.18) = 6.21 °C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-25",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "written",
+   "prompt": "Explain why a lid and a stirrer are used in a simple polystyrene-cup calorimeter.",
+   "model_answer": "The lid reduces heat loss (or gain) to the surroundings by convection and evaporation. The stirrer ensures the solution has a uniform temperature so the thermometer reads the true temperature change.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-cal-1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "A solution calorimeter is calibrated by passing a current of 2.50 A at 6.00 V for 120 s. The temperature rises by 1.25 °C. The calibration factor is",
+   "options": [
+    "1.44 J °C⁻¹",
+    "1440 J °C⁻¹",
+    "2250 J °C⁻¹",
+    "1800 J °C⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-cal-2",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "Why is electrical calibration of a calorimeter preferred over simply using mass × 4.18 × ΔT?",
+   "options": [
+    "It accounts for energy absorbed by the calorimeter itself (container, thermometer, stirrer) and some heat loss.",
+    "It makes the reaction go faster.",
+    "It removes the need to measure temperature.",
+    "It increases the specific heat capacity of water."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-cal-3",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "A student burns 0.500 g of ethanol in a spirit burner under a can holding 150.0 g of water, and the water temperature rises by 18.5 °C. The experimental heat of combustion of ethanol (M = 46.0 g mol⁻¹) is closest to",
+   "options": [
+    "−11.6 kJ mol⁻¹",
+    "−23.2 kJ mol⁻¹",
+    "−1.07 × 10³ kJ mol⁻¹",
+    "−1.36 × 10³ kJ mol⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-cal-4",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "In a spirit burner experiment the experimental heat of combustion is much less than the data book value. Which is the most likely cause?",
+   "options": [
+    "The thermometer was read too quickly.",
+    "The mass of fuel burnt was overestimated by weighing the burner with its cap on both times.",
+    "Heat was lost to the surroundings and the can, and some combustion was incomplete.",
+    "The water had a higher specific heat capacity than 4.18 J g⁻¹ °C⁻¹."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-cal-5",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "A bomb calorimeter has a calibration factor of 8.62 kJ °C⁻¹. When 1.20 g of a fuel is burnt, the temperature rises by 5.80 °C. The heat of combustion of the fuel in kJ g⁻¹ is",
+   "options": [
+    "41.7",
+    "50.0",
+    "60.0",
+    "8.62"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-cal-6",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "written",
+   "prompt": "A calorimeter with a calibration factor of 420 J °C⁻¹ contains 100.0 mL of 1.00 M HCl. 100.0 mL of 1.00 M NaOH is added and the temperature rises by 13.6 °C. Calculate ΔH for H⁺(aq) + OH⁻(aq) → H₂O(l). (3 marks)",
+   "model_answer": "Energy released = 420 × 13.6 = 5712 J = 5.71 kJ; n(H₂O) = n(H⁺) = 0.1000 L × 1.00 M = 0.100 mol; ΔH = −5.71 ÷ 0.100 = −57.1 kJ mol⁻¹ (negative sign because exothermic).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-cal-7",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "written",
+   "prompt": "Explain why the calibration factor must be redetermined if the volume of water in a solution calorimeter is changed. (2 marks)",
+   "model_answer": "The calibration factor is the energy needed to raise the temperature of the calorimeter and its contents by 1 °C; changing the volume of water changes the total heat capacity, so the old calibration factor no longer applies.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a1-cal-8",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "written",
+   "prompt": "A student's temperature–time graph for a calorimetry experiment shows the temperature peaking and then slowly falling. Describe how the student should determine ΔT and why. (2 marks)",
+   "model_answer": "Extrapolate the cooling section of the graph back to the time the reaction (or heating) began and take ΔT as the difference between this extrapolated temperature and the initial temperature; this corrects for heat lost to the surroundings while the temperature was rising.",
+   "marks": 2
+  },
+  {
+   "id": "chem-1-4-c1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "written",
+   "prompt": "Burning 0.500 g of ethanol (M = 46.0 g/mol) heats 100.0 g of water from 20.0 °C to 45.0 °C. Calculate the experimental molar enthalpy of combustion, and explain why its size is smaller than the data-book value (−1364 kJ/mol).",
+   "model_answer": "−961 kJ/mol; heat is lost to the surroundings and the container, and combustion may be incomplete.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ecs-1",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Electrochemical series",
+   "type": "mcq",
+   "prompt": "Using the electrochemical series, which species is the strongest oxidising agent?",
+   "options": [
+    "Li⁺(aq)",
+    "Cu²⁺(aq)",
+    "Zn(s)",
+    "Ag⁺(aq)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ecs-2",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Electrochemical series",
+   "type": "mcq",
+   "prompt": "A strip of nickel is placed in each of the following 1.0 M solutions. In which will a reaction occur?",
+   "options": [
+    "Zn²⁺(aq)",
+    "Pb²⁺(aq)",
+    "Mg²⁺(aq)",
+    "Al³⁺(aq)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ecs-3",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Electrochemical series",
+   "type": "mcq",
+   "prompt": "Which metal would NOT react with 1.0 M hydrochloric acid at SLC?",
+   "options": [
+    "Copper",
+    "Iron",
+    "Zinc",
+    "Magnesium"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ecs-4",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Electrochemical series",
+   "type": "mcq",
+   "prompt": "A predicted reaction using the electrochemical series may not be observed in practice because",
+   "options": [
+    "E° values change sign at higher temperatures.",
+    "the series predicts only whether a reaction is thermodynamically possible, not its rate; conditions may also differ from standard.",
+    "the series applies only to reactions involving gases.",
+    "reactions between metals and ions never occur in solution."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ecs-5",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Electrochemical series",
+   "type": "mcq",
+   "prompt": "Iron(II) ions can act as both an oxidising agent and a reducing agent. Which pair of half-equations shows this?",
+   "options": [
+    "Fe²⁺(aq) + 2e⁻ → Fe(s) and Fe²⁺(aq) → Fe³⁺(aq) + e⁻",
+    "Fe³⁺(aq) + e⁻ → Fe²⁺(aq) and Fe(s) → Fe²⁺(aq) + 2e⁻",
+    "Fe(s) → Fe²⁺(aq) + 2e⁻ and Fe(s) → Fe³⁺(aq) + 3e⁻",
+    "Fe²⁺(aq) + 2e⁻ → Fe(s) and Fe³⁺(aq) + e⁻ → Fe²⁺(aq)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ecs-6",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Electrochemical series",
+   "type": "written",
+   "prompt": "A student adds zinc powder to a blue copper(II) sulfate solution. Predict what is observed, and write the oxidation and reduction half-equations and the overall equation. (3 marks)",
+   "model_answer": "Blue colour fades and a brown/pink solid (copper) forms; zinc dissolves and the mixture warms; oxidation: Zn(s) → Zn²⁺(aq) + 2e⁻; reduction: Cu²⁺(aq) + 2e⁻ → Cu(s); overall: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-ecs-7",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Electrochemical series",
+   "type": "written",
+   "prompt": "Three metals X, Y and Z are tested. X displaces Y from a solution of Y²⁺ ions; Z displaces X from a solution of X²⁺ ions; Y does not react with Z²⁺ ions. List the metals in order of increasing strength as reducing agents and justify. (2 marks)",
+   "model_answer": "Y < X < Z; X reduces Y²⁺ so X is a stronger reducing agent than Y; Z reduces X²⁺ so Z is stronger than X; consistent with Y not reducing Z²⁺.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a1-ecs-8",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Electrochemical series",
+   "type": "written",
+   "prompt": "Explain why bromine water can oxidise iodide ions but cannot oxidise chloride ions. Refer to E° values (Cl₂/Cl⁻ +1.36 V, Br₂/Br⁻ +1.09 V, I₂/I⁻ +0.54 V). (2 marks)",
+   "model_answer": "Br₂ is above I⁻ in the series (+1.09 V > +0.54 V), so Br₂ is a stronger oxidising agent than I₂ and reacts: Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq); Br₂ is below Cl₂ (+1.09 V < +1.36 V), so it is not strong enough to oxidise Cl⁻.",
+   "marks": 2
+  },
+  {
+   "id": "chem-2-1-c1",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Electrochemical series",
+   "type": "mcq",
+   "prompt": "Using the electrochemical series, which metal can reduce Fe³⁺(aq) to Fe²⁺(aq) but cannot reduce Fe²⁺(aq) to Fe(s)?",
+   "options": [
+    "Zinc",
+    "Magnesium",
+    "Copper",
+    "Silver"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-gc-1",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Galvanic cells",
+   "type": "mcq",
+   "prompt": "In a galvanic cell made from a Zn/Zn²⁺ half-cell and a Cu/Cu²⁺ half-cell under standard conditions, the cathode and the maximum cell voltage are",
+   "options": [
+    "zinc, 1.10 V",
+    "zinc, 0.42 V",
+    "copper, 0.42 V",
+    "copper, 1.10 V"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-gc-2",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Galvanic cells",
+   "type": "mcq",
+   "prompt": "In a galvanic cell, electrons flow",
+   "options": [
+    "from the cathode to the anode through the salt bridge.",
+    "from the anode to the cathode through the external circuit.",
+    "from the cathode to the anode through the external circuit.",
+    "from the anode to the cathode through the salt bridge."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-gc-3",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Galvanic cells",
+   "type": "mcq",
+   "prompt": "A salt bridge soaked in KNO₃(aq) connects the half-cells of a galvanic cell. During operation,",
+   "options": [
+    "K⁺ ions move toward the cathode half-cell and NO₃⁻ ions move toward the anode half-cell.",
+    "K⁺ ions move toward the anode half-cell and NO₃⁻ ions move toward the cathode half-cell.",
+    "electrons travel through the salt bridge.",
+    "the salt bridge supplies electrons to the cathode."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-gc-4",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Galvanic cells",
+   "type": "mcq",
+   "prompt": "A galvanic cell is built from an Ag/Ag⁺ half-cell and a Ni/Ni²⁺ half-cell. Which overall equation represents the cell reaction?",
+   "options": [
+    "Ni²⁺(aq) + 2Ag(s) → Ni(s) + 2Ag⁺(aq)",
+    "Ag⁺(aq) + Ni(s) → Ag(s) + Ni²⁺(aq)",
+    "2Ag⁺(aq) + Ni(s) → 2Ag(s) + Ni²⁺(aq)",
+    "Ni(s) + Ag(s) → Ni²⁺(aq) + Ag⁺(aq)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-gc-5",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Galvanic cells",
+   "type": "mcq",
+   "prompt": "A student builds a cell with Pb/Pb²⁺ and Fe/Fe²⁺ half-cells and measures 0.28 V instead of the predicted 0.31 V. The most likely reason is",
+   "options": [
+    "the cell is producing electricity in the wrong direction.",
+    "the electrodes are made of the wrong metals.",
+    "the salt bridge is carrying electrons.",
+    "conditions were non-standard, e.g. the solutions were not 1.0 M or the temperature was not 25 °C."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-gc-6",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Galvanic cells",
+   "type": "written",
+   "prompt": "A galvanic cell is built from a Mg/Mg²⁺ half-cell and an inert carbon electrode in a Fe³⁺/Fe²⁺ solution. Identify the anode and its polarity, write the half-equation at each electrode, and calculate the standard cell potential. (Mg²⁺/Mg −2.37 V; Fe³⁺/Fe²⁺ +0.77 V) (4 marks)",
+   "model_answer": "Anode: magnesium, negative electrode; anode: Mg(s) → Mg²⁺(aq) + 2e⁻; cathode (carbon, positive): Fe³⁺(aq) + e⁻ → Fe²⁺(aq); E°cell = 0.77 − (−2.37) = 3.14 V.",
+   "marks": 4
+  },
+  {
+   "id": "chem34a1-gc-7",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Galvanic cells",
+   "type": "written",
+   "prompt": "Explain why the oxidising and reducing agents in a galvanic cell must be kept in separate half-cells. (2 marks)",
+   "model_answer": "If mixed, electrons would transfer directly between the reactants and the chemical energy would be released as heat; separating them forces electrons to travel through an external circuit, so chemical energy is converted into electrical energy.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a1-gc-8",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Galvanic cells",
+   "type": "written",
+   "prompt": "Over time in a Zn/Cu galvanic cell, describe what happens to the mass of each electrode and to the colour of the copper(II) sulfate solution. Explain. (3 marks)",
+   "model_answer": "The zinc anode loses mass because Zn is oxidised to Zn²⁺ which goes into solution; the copper cathode gains mass because Cu²⁺ is reduced and deposited as Cu; the blue colour of the Cu²⁺ solution fades as Cu²⁺ concentration decreases.",
+   "marks": 3
+  },
+  {
+   "id": "chem-2-2-c1",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Galvanic cells",
+   "type": "mcq",
+   "prompt": "A galvanic cell is made from Zn(s)/Zn²⁺(aq) and Ag(s)/Ag⁺(aq) half-cells under standard conditions. The overall reaction and maximum voltage are:",
+   "options": [
+    "Zn(s) + Ag⁺(aq) → Zn²⁺(aq) + Ag(s), 0.04 V",
+    "Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s), 1.56 V",
+    "2Ag(s) + Zn²⁺(aq) → 2Ag⁺(aq) + Zn(s), 1.56 V",
+    "Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s), 2.36 V"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-fc-1",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Fuel cells",
+   "type": "mcq",
+   "prompt": "In a hydrogen–oxygen fuel cell with an acidic electrolyte, the half-equation at the cathode is",
+   "options": [
+    "H₂(g) → 2H⁺(aq) + 2e⁻",
+    "O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)",
+    "O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)",
+    "2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-fc-2",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Fuel cells",
+   "type": "mcq",
+   "prompt": "Which feature distinguishes a fuel cell from a primary galvanic cell (non-rechargeable battery)?",
+   "options": [
+    "Fuel cells produce electricity from a redox reaction.",
+    "Fuel cells have an anode and a cathode.",
+    "Fuel cells convert chemical energy into electrical energy.",
+    "Reactants are supplied continuously from outside the cell, so it does not run flat while fuel is supplied."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-fc-3",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Fuel cells",
+   "type": "mcq",
+   "prompt": "In an alkaline hydrogen fuel cell, the anode half-equation is",
+   "options": [
+    "H₂(g) + 2OH⁻(aq) → 2H₂O(l) + 2e⁻",
+    "H₂(g) → 2H⁺(aq) + 2e⁻",
+    "O₂(g) + 2H₂O(l) + 4e⁻ → 4OH⁻(aq)",
+    "2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-fc-4",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Fuel cells",
+   "type": "mcq",
+   "prompt": "Fuel cell electrodes are usually porous and coated with a catalyst such as platinum. The main purpose is to",
+   "options": [
+    "increase the surface area for reaction and lower the activation energy, increasing the rate of the electrode reactions.",
+    "increase the cell voltage above the E° difference.",
+    "prevent the electrolyte from conducting ions.",
+    "store hydrogen inside the electrode."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-fc-5",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Fuel cells",
+   "type": "mcq",
+   "prompt": "A direct methanol fuel cell with an acidic electrolyte has the overall reaction 2CH₃OH(l) + 3O₂(g) → 2CO₂(g) + 4H₂O(l). The anode half-equation is",
+   "options": [
+    "CH₃OH(l) + 6H⁺(aq) + 6e⁻ → CO₂(g) + 5H₂O(l)",
+    "CH₃OH(l) + H₂O(l) → CO₂(g) + 6H⁺(aq) + 6e⁻",
+    "O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)",
+    "CH₃OH(l) → CO₂(g) + 4H⁺(aq) + 4e⁻"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-fc-6",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Fuel cells",
+   "type": "written",
+   "prompt": "Compare a hydrogen fuel cell with a coal-fired power station for producing electricity. Give two advantages and one disadvantage of the fuel cell. (3 marks)",
+   "model_answer": "Advantages: higher energy efficiency because chemical energy converts directly to electrical energy (avoiding heat → mechanical → electrical steps); only product is water, so no CO₂ or other pollutants at point of use; quiet with no moving parts; disadvantage: hydrogen is expensive and difficult to store/transport, catalysts such as platinum are costly, or most hydrogen is currently made from fossil fuels.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-fc-7",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Fuel cells",
+   "type": "written",
+   "prompt": "Write the anode and cathode half-equations for a methane fuel cell operating with an acidic electrolyte, and the overall equation. (3 marks)",
+   "model_answer": "Anode: CH₄(g) + 2H₂O(l) → CO₂(g) + 8H⁺(aq) + 8e⁻; cathode: O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l) (×2); overall: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-fc-8",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Fuel cells",
+   "type": "written",
+   "prompt": "In an acidic hydrogen fuel cell, explain the direction of movement of H⁺ ions through the electrolyte and why this is necessary. (2 marks)",
+   "model_answer": "H⁺ ions are produced at the anode (H₂ → 2H⁺ + 2e⁻) and consumed at the cathode (O₂ + 4H⁺ + 4e⁻ → 2H₂O), so they migrate through the electrolyte from anode to cathode; this completes the circuit and maintains charge balance as electrons flow externally.",
+   "marks": 2
+  },
+  {
+   "id": "chem-2-3-c1",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Fuel cells",
+   "type": "mcq",
+   "prompt": "In a methanol fuel cell with an acidic electrolyte, the anode half-equation is:",
+   "options": [
+    "O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)",
+    "CH₃OH(l) + H₂O(l) → CO₂(g) + 6H⁺(aq) + 6e⁻",
+    "CH₃OH(l) + 6OH⁻(aq) → CO₂(g) + 5H₂O(l) + 6e⁻",
+    "CH₃OH(l) → CO₂(g) + 4H⁺(aq) + 4e⁻"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ghs-1",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Green hydrogen and sustainable energy",
+   "type": "mcq",
+   "prompt": "Hydrogen produced by the electrolysis of water using electricity from solar or wind farms is described as",
+   "options": [
+    "grey hydrogen.",
+    "blue hydrogen.",
+    "green hydrogen.",
+    "brown hydrogen."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ghs-2",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Green hydrogen and sustainable energy",
+   "type": "mcq",
+   "prompt": "Most hydrogen produced today comes from steam methane reforming. Which equation represents the main reforming reaction?",
+   "options": [
+    "CH₄(g) + H₂O(g) → CO(g) + 3H₂(g)",
+    "2H₂O(l) → 2H₂(g) + O₂(g)",
+    "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)",
+    "C(s) + O₂(g) → CO₂(g)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ghs-3",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Green hydrogen and sustainable energy",
+   "type": "mcq",
+   "prompt": "Which green chemistry principle is best demonstrated by replacing a coal-fired power station with a solar farm that powers an electrolyser?",
+   "options": [
+    "Design for degradation",
+    "Use of renewable feedstocks and energy",
+    "Catalysis",
+    "Real-time analysis for pollution prevention"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ghs-4",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Green hydrogen and sustainable energy",
+   "type": "mcq",
+   "prompt": "A disadvantage of green hydrogen compared with grey hydrogen at present is that",
+   "options": [
+    "green hydrogen releases CO₂ when used in a fuel cell.",
+    "green hydrogen is chemically different from grey hydrogen.",
+    "green hydrogen cannot be used in fuel cells.",
+    "green hydrogen is currently more expensive to produce and needs large amounts of renewable electricity."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ghs-5",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Green hydrogen and sustainable energy",
+   "type": "mcq",
+   "prompt": "Australian projects plan to export hydrogen by converting it into ammonia. A key reason is that ammonia",
+   "options": [
+    "is a liquid under mild pressure and stores more hydrogen per litre than compressed hydrogen gas.",
+    "is non-toxic and safe to handle.",
+    "releases CO₂ when converted back to hydrogen.",
+    "has a lower boiling point than hydrogen."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ghs-6",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Green hydrogen and sustainable energy",
+   "type": "written",
+   "prompt": "Describe how green hydrogen is produced and write the overall equation for the process. Explain why this hydrogen can be described as a sustainable energy carrier. (3 marks)",
+   "model_answer": "Water is electrolysed using electricity from renewable sources such as solar or wind; 2H₂O(l) → 2H₂(g) + O₂(g); the process uses renewable energy and an abundant feedstock (water), produces no CO₂, and using the hydrogen in a fuel cell regenerates water, so the cycle does not deplete resources or add greenhouse gases.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-ghs-7",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Green hydrogen and sustainable energy",
+   "type": "written",
+   "prompt": "Explain the difference between an energy source and an energy carrier, using hydrogen and solar energy as examples. (2 marks)",
+   "model_answer": "An energy source occurs naturally and can be harvested directly, e.g. solar energy from the Sun; an energy carrier stores and transports energy produced from a source, e.g. hydrogen must be manufactured (by electrolysis using solar power) and releases that energy later in a fuel cell.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a1-ghs-8",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Green hydrogen and sustainable energy",
+   "type": "written",
+   "prompt": "Steam methane reforming with carbon capture and storage produces 'blue' hydrogen. Evaluate whether blue hydrogen is a sustainable alternative to green hydrogen. (3 marks)",
+   "model_answer": "Blue hydrogen lowers CO₂ emissions compared with grey hydrogen because much of the CO₂ is captured and stored underground; however, it still relies on a finite fossil fuel (natural gas), capture is not 100% efficient and methane leaks during extraction add greenhouse gases; therefore it is less sustainable than green hydrogen, though it may be a transitional option while renewable capacity grows.",
+   "marks": 3
+  },
+  {
+   "id": "chem-2-4-c1",
+   "topic": "Galvanic & fuel cells",
+   "subtopic": "Green hydrogen and sustainable energy",
+   "type": "mcq",
+   "prompt": "Renewable electricity is stored by making hydrogen in an electrolyser (70% efficient) and later converting it back in a fuel cell (60% efficient). The overall efficiency is:",
+   "options": [
+    "42%",
+    "65%",
+    "130%",
+    "10%"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

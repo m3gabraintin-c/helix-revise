@@ -1,0 +1,22 @@
+{
+ "items": [
+  {
+   "id": "methods-2-1-18",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Same skill and format: a written transformation sequence for an exponential. The matched 2-mark exam item averaged 1.2 of 2 (60%). Kept near that anchor, a little below it for the three-part dilation and double shift with a sign trap on the x-shift. Judge A's 55 is closer than B's 70, which sits above the evidence."
+  },
+  {
+   "id": "methods-2-3-21",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-2aii"
+   ],
+   "basis": "Judge B's citation holds up and judge A's does not. The 2023 MCQ entry (amplitude and period) is a different skill and format. The 2022 written item on the maximum and minimum of a population model is the same skill and format, and it averaged 0.9 of 1 (90%). Adjusted down for the reflected cosine, where the maximum is not at t=0, and for the time component. The examiner note on giving coordinates where values are asked is directly relevant."
+  }
+ ]
+}

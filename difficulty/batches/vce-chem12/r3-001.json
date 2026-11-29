@@ -1,0 +1,817 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a1-ec-27",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Electron configuration and subshells",
+   "type": "written",
+   "prompt": "Write the electron configurations of a vanadium atom and a V³⁺ ion using noble gas shorthand. (2 marks)",
+   "model_answer": "V: [Ar] 3d³ 4s² [1]. V³⁺: [Ar] 3d² (the 4s electrons are removed first, then one 3d electron) [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-ec-28",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Electron configuration and subshells",
+   "type": "written",
+   "prompt": "Explain why scandium is classified as a d-block element while calcium is classified as an s-block element. (2 marks)",
+   "model_answer": "Calcium (1s² … 4s²) has its last electron enter the 4s subshell, so it is an s-block element [1]. Scandium ([Ar] 3d¹ 4s²) has its last electron enter the 3d subshell, so it is a d-block element [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-ec-29",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Electron configuration and subshells",
+   "type": "written",
+   "prompt": "Write the electron configuration of a cobalt(II) ion, Co²⁺, using noble gas shorthand, state the number of unpaired electrons, and explain which electrons are removed when the ion forms. (3 marks)",
+   "model_answer": "Co²⁺: [Ar] 3d⁷ [1]. There are 3 unpaired electrons (3d⁷ gives two paired and three unpaired in five orbitals) [1]. Cobalt is [Ar] 3d⁷ 4s²; the two 4s electrons are removed first when the ion forms [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ec-30",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Electron configuration and subshells",
+   "type": "mcq",
+   "prompt": "How many unpaired electrons are there in a ground-state Mn²⁺ ion? (Mn has atomic number 25)",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "7"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ec-31",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Electron configuration and subshells",
+   "type": "mcq",
+   "prompt": "An atom has the ground-state configuration [Ar] 3d¹⁰ 4s² 4p². The element is",
+   "options": [
+    "silicon (Z = 14)",
+    "gallium (Z = 31)",
+    "germanium (Z = 32)",
+    "tin (Z = 50)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ec-32",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Electron configuration and subshells",
+   "type": "written",
+   "prompt": "Write the full subshell electron configuration of a bromine atom (atomic number 35) and of a bromide ion, Br⁻, and name the noble gas with the same configuration as Br⁻. (3 marks)",
+   "model_answer": "Br: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁵ [1]; Br⁻: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ [1]; Br⁻ has the same configuration as krypton [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-chem12-ec-c1",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Electron configuration and subshells",
+   "type": "mcq",
+   "prompt": "The electron configuration of the Fe³⁺ ion (Fe: Z = 26) is:",
+   "options": [
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s²",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²",
+    "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-1",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Moving from sodium to chlorine across period 3, atomic radius decreases. The best explanation is that",
+   "options": [
+    "the number of occupied shells decreases.",
+    "core charge increases while the number of occupied shells stays the same.",
+    "the number of neutrons increases, pulling electrons closer.",
+    "electronegativity decreases across the period."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-2",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Which period 3 element has the highest first ionisation energy?",
+   "options": [
+    "Sodium",
+    "Magnesium",
+    "Chlorine",
+    "Argon"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-3",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "The core charge experienced by the valence electrons of a sulfur atom is",
+   "options": [
+    "+2",
+    "+6",
+    "+10",
+    "+16"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-4",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Potassium reacts more vigorously with water than sodium does. This is mainly because, in potassium,",
+   "options": [
+    "the valence electron is further from the nucleus, so it is lost more easily.",
+    "the core charge is greater.",
+    "there are more valence electrons.",
+    "the atom has a smaller atomic radius."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-5",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Element X has a core charge of +7 and three occupied electron shells. Compared with fluorine, X would be expected to",
+   "options": [
+    "have a higher electronegativity.",
+    "have a smaller atomic radius.",
+    "be less reactive and have a lower electronegativity.",
+    "lose electrons more readily to form positive ions."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-6",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "written",
+   "prompt": "The ions Na⁺ and F⁻ both have the electron configuration 1s² 2s² 2p⁶. Explain why Na⁺ has a smaller radius than F⁻. (2 marks)",
+   "model_answer": "Both ions have the same number of electrons in the same shells (isoelectronic); Na⁺ has 11 protons compared with 9 in F⁻, so its greater nuclear charge pulls the electrons closer, giving a smaller radius.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-pt-7",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "written",
+   "prompt": "Describe and explain the trend in first ionisation energy down group 1 from lithium to caesium. (3 marks)",
+   "model_answer": "First ionisation energy decreases down the group; core charge stays constant at +1, but the number of occupied shells increases, so the valence electron is further from the nucleus; the weaker attraction (with more shielding) means less energy is needed to remove it.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-pt-8",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "written",
+   "prompt": "The electronegativities of four period 3 elements are: Na 0.9, Mg 1.3, P 2.2, Cl 3.2. Describe the trend shown and explain it in terms of atomic structure. (2 marks)",
+   "model_answer": "Electronegativity increases across period 3 from Na to Cl; core charge increases and atomic radius decreases with the same number of shells, so the nucleus attracts bonding electrons more strongly.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-pt-9",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "The core charge experienced by the valence electrons of a magnesium atom is",
+   "options": [
+    "+2",
+    "+10",
+    "+12",
+    "+4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-10",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Which of the following atoms has the largest atomic radius?",
+   "options": [
+    "Lithium",
+    "Beryllium",
+    "Sodium",
+    "Magnesium"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-11",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes electronegativity down group 17 from fluorine to iodine?",
+   "options": [
+    "It increases because the number of protons increases.",
+    "It decreases because the valence shell is further from the nucleus.",
+    "It stays constant because every halogen has a core charge of +7.",
+    "It decreases because the core charge decreases."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-12",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Which element has the highest electronegativity?",
+   "options": [
+    "Caesium",
+    "Chlorine",
+    "Oxygen",
+    "Fluorine"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-13",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Which of the following lists the halogens in order of decreasing reactivity?",
+   "options": [
+    "F₂ > Cl₂ > Br₂ > I₂",
+    "I₂ > Br₂ > Cl₂ > F₂",
+    "Cl₂ > F₂ > Br₂ > I₂",
+    "F₂ = Cl₂ = Br₂ = I₂"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-14",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "In period 3, which element has a lower first ionisation energy than the element immediately before it?",
+   "options": [
+    "Magnesium",
+    "Silicon",
+    "Aluminium",
+    "Phosphorus"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-15",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Elements in the same group of the periodic table have similar chemical properties mainly because they have",
+   "options": [
+    "the same number of occupied shells.",
+    "the same number of valence electrons.",
+    "the same atomic radius.",
+    "the same number of protons."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-16",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Which of the following period 3 elements is the most metallic?",
+   "options": [
+    "Aluminium",
+    "Silicon",
+    "Sulfur",
+    "Magnesium"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-17",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "A magnesium ion, Mg²⁺, has a smaller radius than a magnesium atom because",
+   "options": [
+    "the ion has more protons than the atom.",
+    "the ion has lost its entire third shell, so it has fewer occupied shells.",
+    "the ion has a lower core charge than the atom.",
+    "the ion has gained electrons in the second shell."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-18",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "The chloride ion, Cl⁻, has a larger radius than the chlorine atom because",
+   "options": [
+    "the ion has an extra occupied shell.",
+    "the ion has more protons in its nucleus.",
+    "the same nuclear charge attracts more electrons, and the greater repulsion between electrons expands the electron cloud.",
+    "the ion has a higher core charge."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-19",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "An element in group 15 and period 3 has a core charge of",
+   "options": [
+    "+3",
+    "+15",
+    "+8",
+    "+5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-20",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Which of the following has the larger atomic radius, and why?",
+   "options": [
+    "Carbon, because it has a lower core charge than fluorine.",
+    "Fluorine, because it has more protons than carbon.",
+    "Fluorine, because it has more valence electrons than carbon.",
+    "Carbon, because it has more occupied shells than fluorine."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-21",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Which of the following elements has the highest first ionisation energy?",
+   "options": [
+    "Lithium",
+    "Beryllium",
+    "Nitrogen",
+    "Boron"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-22",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Compared with sodium, rubidium has",
+   "options": [
+    "a lower first ionisation energy and a larger atomic radius.",
+    "a higher first ionisation energy and a larger atomic radius.",
+    "a lower first ionisation energy and a smaller atomic radius.",
+    "the same first ionisation energy because both are in group 1."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-23",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Neon has a higher first ionisation energy than argon. This is because neon's valence electrons are",
+   "options": [
+    "in a shell with fewer occupied shells beneath it, so they are closer to the nucleus and held more strongly.",
+    "fewer in number than those of argon.",
+    "experiencing a lower core charge than those of argon.",
+    "in a half-filled subshell."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-24",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "written",
+   "prompt": "Define the term core charge and calculate the core charge of an aluminium atom. (2 marks)",
+   "model_answer": "Core charge is the net positive charge experienced by valence electrons: number of protons minus number of inner-shell (non-valence) electrons [1]; aluminium has 13 protons and 10 inner-shell electrons, so core charge = +3 [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-pt-25",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "written",
+   "prompt": "Calcium reacts more vigorously with water than magnesium does. Explain this difference in terms of atomic structure. (3 marks)",
+   "model_answer": "Both atoms have a core charge of +2 and two valence electrons [1]; calcium has four occupied shells compared with three for magnesium, so its valence electrons are further from the nucleus [1]; they are less strongly attracted, so they are lost more easily, making calcium more reactive [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-pt-26",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "written",
+   "prompt": "The atomic radii of four period 3 elements are: Na 186 pm, Mg 160 pm, Al 143 pm and Si 117 pm. Describe the trend and explain it. (3 marks)",
+   "model_answer": "Atomic radius decreases from sodium to silicon across the period [1]; the number of occupied shells stays the same (three) while core charge increases from +1 to +4 [1]; the increasing attraction pulls the valence electrons closer to the nucleus [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-pt-27",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Which group 2 element has the lowest first ionisation energy?",
+   "options": [
+    "beryllium",
+    "magnesium",
+    "calcium",
+    "barium"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-28",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Which of the following species has the largest radius?",
+   "options": [
+    "O²⁻",
+    "F⁻",
+    "Na⁺",
+    "Mg²⁺"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-29",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "The first five ionisation energies of an element, in kJ mol⁻¹, are 738, 1451, 7733, 10 543 and 13 630. The element is in group",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "13"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-pt-30",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "written",
+   "prompt": "The first four ionisation energies of an element in period 3 are 577, 1817, 2745 and 11 577 kJ mol⁻¹. State the group of the element, justify your answer and identify the element. (3 marks)",
+   "model_answer": "The very large increase between the third and fourth ionisation energies shows that the fourth electron is removed from an inner shell [1]; so the atom has three valence electrons and is in group 13 [1]; in period 3 this is aluminium [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-pt-31",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "written",
+   "prompt": "Compare the first ionisation energy of sodium with that of chlorine and explain the difference. (2 marks)",
+   "model_answer": "Chlorine has the higher first ionisation energy [1]; both have three occupied shells but chlorine's core charge is +7 compared with +1, so its valence electrons are held much more strongly [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-chem12-pt-c1",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Periodic table trends",
+   "type": "mcq",
+   "prompt": "Across period 3 from Na to Cl, atomic radius decreases mainly because:",
+   "options": [
+    "Core charge increases while the number of occupied shells stays the same",
+    "More shells are added across the period, pulling electrons closer",
+    "Electronegativity decreases across the period, so the atoms shrink",
+    "The atoms gain more neutrons, which pull the electrons inwards"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-1",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "In the metallic bonding model, a metal consists of",
+   "options": [
+    "a lattice of positive ions surrounded by a sea of delocalised electrons.",
+    "a lattice of alternating positive and negative ions.",
+    "discrete molecules held together by dispersion forces.",
+    "atoms that share localised electron pairs with neighbours."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-2",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Metals are malleable because",
+   "options": [
+    "the ions are held in fixed positions by directional bonds.",
+    "the delocalised electrons evaporate when the metal is struck.",
+    "layers of cations can slide over each other without breaking the non-directional metallic bonding.",
+    "metals contain weak intermolecular forces between layers."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-3",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Which property of metals is NOT well explained by the simple metallic bonding model?",
+   "options": [
+    "Electrical conductivity",
+    "Ductility",
+    "Thermal conductivity",
+    "The magnetic behaviour of iron, cobalt and nickel"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-4",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "A piece of steel is heated until red hot and then allowed to cool slowly in air. This treatment, called annealing, produces steel that is",
+   "options": [
+    "harder and more brittle, with very small crystals.",
+    "softer and more ductile, with larger crystals.",
+    "harder because carbon atoms leave the lattice.",
+    "unchanged in properties."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-5",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Metals conduct electricity in the solid state because",
+   "options": [
+    "the cations move towards the negative electrode.",
+    "the delocalised electrons can move through the lattice when a potential difference is applied.",
+    "metal atoms ionise only when a voltage is applied.",
+    "the metal contains free negative ions."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-6",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "written",
+   "prompt": "Magnesium melts at 650 °C, whereas sodium melts at 98 °C. Use the metallic bonding model to explain this difference. (2 marks)",
+   "model_answer": "Magnesium contributes two delocalised electrons per atom and forms Mg²⁺ ions, while sodium contributes one and forms Na⁺; the higher cation charge and greater density of delocalised electrons give stronger electrostatic attraction in magnesium, so more energy is needed to disrupt the lattice.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-mb-7",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "written",
+   "prompt": "Steel is an interstitial alloy of iron containing small amounts of carbon. Explain why steel is harder than pure iron. (2 marks)",
+   "model_answer": "The small carbon atoms occupy spaces (interstices) between the iron ions in the lattice; this distorts the lattice and makes it harder for layers of iron ions to slide past each other, so the alloy is harder and less malleable.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-mb-8",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "written",
+   "prompt": "A blacksmith quenches a hot steel blade in cold water and then tempers it. Describe how each treatment changes the crystal structure and properties of the steel. (3 marks)",
+   "model_answer": "Quenching (rapid cooling) produces very small crystals, giving a hard but brittle metal; tempering involves reheating the quenched metal to a moderate temperature and cooling it, which allows partial rearrangement of the crystals; tempered steel keeps much of its hardness but is tougher and less brittle.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-mb-9",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Metals are typically lustrous (shiny) because",
+   "options": [
+    "delocalised electrons at the surface absorb and re-emit light of most visible wavelengths.",
+    "the cations in the lattice emit light of their own.",
+    "the metal atoms form shiny covalent bonds on the surface.",
+    "the lattice contains trapped photons."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-10",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Metals are good conductors of heat mainly because",
+   "options": [
+    "the lattice of cations is a perfect insulator that traps heat.",
+    "delocalised electrons move rapidly and transfer kinetic energy through the lattice.",
+    "covalent bonds between atoms carry heat along the metal.",
+    "the cations migrate through the metal carrying thermal energy."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-11",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Which statement best explains why a copper rod can be drawn into a wire without breaking?",
+   "options": [
+    "Copper cations are held in fixed positions by covalent bonds.",
+    "Copper contains weak intermolecular forces that are easily broken.",
+    "Metallic bonding is non-directional, so cations can shift position while remaining attracted to the delocalised electrons.",
+    "The delocalised electrons are removed as the wire is drawn."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-12",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Which of the following lists sodium, magnesium and aluminium in order of increasing melting point?",
+   "options": [
+    "Al < Mg < Na",
+    "Mg < Na < Al",
+    "Na < Al < Mg",
+    "Na < Mg < Al"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-13",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Melting points of the Group 1 metals decrease down the group (Li 181 °C, Na 98 °C, K 63 °C). The best explanation is that",
+   "options": [
+    "larger cations mean the delocalised electrons are further from the nuclei, so the electrostatic attraction is weaker.",
+    "the number of delocalised electrons per atom decreases down the group.",
+    "the cations become more highly charged down the group.",
+    "covalent bonding replaces metallic bonding in the heavier metals."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-14",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Brass is an alloy of copper and zinc, which have similar atomic radii. Brass is best classified as",
+   "options": [
+    "an interstitial alloy, with zinc atoms fitting between copper atoms.",
+    "a substitutional alloy, with zinc atoms replacing some copper atoms in the lattice.",
+    "a compound with ionic bonds between copper and zinc.",
+    "a molecular substance of Cu–Zn pairs."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-15",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Brass is harder than pure copper mainly because",
+   "options": [
+    "zinc forms covalent bonds with copper that hold the layers rigidly.",
+    "zinc removes the delocalised electrons from the lattice.",
+    "the zinc atoms are a different size from copper atoms, which disrupts the regular layers and makes it harder for them to slide.",
+    "zinc atoms are smaller and fill the gaps between copper atoms."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-16",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "A copper sheet is repeatedly hammered at room temperature. Compared with the original sheet, it becomes",
+   "options": [
+    "softer and more ductile, as the crystals grow larger.",
+    "unchanged, because metallic bonding is non-directional.",
+    "a better conductor because more cations are exposed.",
+    "harder and more brittle, as the crystals are deformed and broken into smaller ones."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-17",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Compared with the pure metals, alloys generally have",
+   "options": [
+    "lower electrical conductivity, because the irregular lattice scatters the moving delocalised electrons.",
+    "higher electrical conductivity, because they contain more electrons.",
+    "the same conductivity, because the delocalised electrons are unaffected.",
+    "no electrical conductivity, because the bonding becomes covalent."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-18",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "How many delocalised electrons are present in 0.50 mol of magnesium metal? (N_{A} = 6.02 × 10²³ mol⁻¹)",
+   "options": [
+    "3.01 × 10²³",
+    "6.02 × 10²³",
+    "1.20 × 10²⁴",
+    "6.02 × 10²⁶"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-19",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "What mass of aluminium (M = 27.0 g mol⁻¹) contains 1.00 mol of delocalised electrons?",
+   "options": [
+    "27.0 g",
+    "81.0 g",
+    "9.00 g",
+    "13.5 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-20",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Solid magnesium conducts electricity but solid magnesium oxide does not. This is because in solid magnesium oxide",
+   "options": [
+    "there are no charged particles at all.",
+    "the electrons are delocalised but too strongly held to move.",
+    "the ions are free to move but are not attracted to the electrodes.",
+    "the ions are held in fixed positions and there are no mobile charge carriers."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-21",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "When a sheet of metal is struck, it deforms, but when a crystal of sodium chloride is struck, it shatters. The key reason is that",
+   "options": [
+    "shifting NaCl layers brings ions of like charge together so they repel, whereas shifting metal layers keeps the cations surrounded by the electron sea.",
+    "NaCl has weaker bonds than any metal.",
+    "metals contain covalent bonds that allow flexing.",
+    "NaCl layers are held together by delocalised electrons."
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

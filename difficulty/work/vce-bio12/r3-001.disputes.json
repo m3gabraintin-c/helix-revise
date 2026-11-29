@@ -1,0 +1,80 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-001.json",
+ "disputes": [
+  {
+   "id": "vce-bio12-pe-c1",
+   "a": {
+    "id": "vce-bio12-pe-c1",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Distinguishing a prokaryote by DNA location; the cellulose and membrane distractors are easy to eliminate."
+   },
+   "b": {
+    "id": "vce-bio12-pe-c1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q2",
+     "biology-2023-mc-q1"
+    ],
+    "basis": "Prokaryote feature recognition; plausible distractor about internal membranes lowers the rate."
+   }
+  },
+  {
+   "id": "bio12a1-pm-2",
+   "a": {
+    "id": "bio12a1-pm-2",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Amphipathic phospholipids forming a bilayer; a standard recall item."
+   },
+   "b": {
+    "id": "bio12a1-pm-2",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q1a"
+    ],
+    "basis": "Why phospholipids form a bilayer; the correct option is standard, with a tail-hydrophilic error option."
+   }
+  },
+  {
+   "id": "bio12a1-pm-12",
+   "a": {
+    "id": "bio12a1-pm-12",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Fluorescent marker spread shows lateral movement; the answer is visible in the stem."
+   },
+   "b": {
+    "id": "bio12a1-pm-12",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Lateral movement evidence from fused-cell experiment; no close pack item on membrane protein movement."
+   }
+  },
+  {
+   "id": "bio12a1-pm-17",
+   "a": {
+    "id": "bio12a1-pm-17",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Kinetic energy explanation for fluidity; the cholesterol distractor is plausible."
+   },
+   "b": {
+    "id": "bio12a1-pm-17",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q1a"
+    ],
+    "basis": "Kinetic energy explanation of fluidity; the cholesterol-melts distractor is tempting."
+   }
+  }
+ ]
+}

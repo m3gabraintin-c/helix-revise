@@ -1,0 +1,749 @@
+{
+ "course": "vce-chinese-sl34",
+ "course_name": "Chinese Second Language (VCE · Units 3 & 4)",
+ "pack": "chinese-sl",
+ "questions": [
+  {
+   "id": "vce-chinese-sl34-ra1",
+   "topic": "Reading and responding",
+   "subtopic": "Reading: answer in English",
+   "type": "multipart",
+   "title": "A summer Chinese camp (advertisement)",
+   "stem": "Read the advertisement, then answer the questions in English. 暑期中文夏令营 你想提高中文水平吗？你想了解中国文化吗？欢迎参加我们的暑期中文夏令营！ 时间：一月八日至一月二十日（共两个星期）。地点：墨尔本中文学校。 活动：每天上午学习中文，下午参加文化活动，比如书法、太极拳和包饺子。最后一天晚上有表演，学生可以唱中文歌或者表演小话剧。 费用：每人八百澳元，包括午饭和所有材料。如果有兄弟姐妹一起报名，每人可以少付五十澳元。 报名：请在十二月十五日以前上网报名。名额有限，先到先得！",
+   "parts": [
+    {
+     "label": "a",
+     "question": "How long does the camp run, and on which dates?",
+     "marks": 1,
+     "answer": "Two weeks, from 8 to 20 January."
+    },
+    {
+     "label": "b",
+     "question": "Describe a typical day at the camp.",
+     "marks": 2,
+     "answer": "In the morning students study Chinese; in the afternoon they do cultural activities such as calligraphy, tai chi and making dumplings."
+    },
+    {
+     "label": "c",
+     "question": "What happens on the final evening?",
+     "marks": 1,
+     "answer": "A performance, where students can sing Chinese songs or perform short plays."
+    },
+    {
+     "label": "d",
+     "question": "A brother and sister enrol together. How much will they pay altogether, and what does the fee include?",
+     "marks": 2,
+     "answer": "$1500 altogether ($750 each); the fee includes lunch and all materials."
+    },
+    {
+     "label": "e",
+     "question": "Why does the advertisement suggest enrolling early?",
+     "marks": 1,
+     "answer": "Places are limited and are given on a first-come, first-served basis (enrolments close on 15 December)."
+    }
+   ],
+   "marks": 7
+  },
+  {
+   "id": "vce-chinese-sl34-ra2",
+   "topic": "Reading and responding",
+   "subtopic": "Reading: answer in English",
+   "type": "multipart",
+   "title": "My part-time job (blog post)",
+   "stem": "Read the blog post, then answer the questions in English. 上个学期，我在家附近的一家咖啡馆打工。每个星期六和星期天我都要工作五个小时。刚开始的时候，我觉得很累，因为客人很多，我常常记不住他们点了什么。有一次，我把一位老奶奶点的热巧克力做成了咖啡，她不但没有生气，还笑着说：“没关系，年轻人，慢慢来。”从那以后，我工作的时候更认真了。 打工让我学会了跟不同的人沟通，也让我知道挣钱不容易。可是，因为周末要工作，我做作业的时间少了，有时候考试成绩也受到了影响。所以这个学期我决定只在星期六打工，星期天用来复习和休息。我觉得学习和工作的平衡非常重要。",
+   "parts": [
+    {
+     "label": "a",
+     "question": "When did the writer work last semester, and for how long each time?",
+     "marks": 1,
+     "answer": "On Saturdays and Sundays, for five hours each day."
+    },
+    {
+     "label": "b",
+     "question": "Why did the writer find the job tiring at first? Give two reasons.",
+     "marks": 2,
+     "answer": "There were many customers, and the writer often could not remember what they had ordered."
+    },
+    {
+     "label": "c",
+     "question": "Describe the mistake the writer made, and how the customer reacted.",
+     "marks": 2,
+     "answer": "The writer made coffee instead of the hot chocolate an elderly woman had ordered. She was not angry; she smiled and said it didn't matter and to take it slowly."
+    },
+    {
+     "label": "d",
+     "question": "Give one benefit and one disadvantage of the job for the writer.",
+     "marks": 2,
+     "answer": "Benefit: learning to communicate with different people (or learning that earning money is not easy). Disadvantage: less time for homework, and sometimes worse test results."
+    },
+    {
+     "label": "e",
+     "question": "What has the writer decided to do this semester, and why?",
+     "marks": 2,
+     "answer": "To work only on Saturdays and use Sundays to revise and rest, because balancing study and work is very important."
+    }
+   ],
+   "marks": 9
+  },
+  {
+   "id": "vce-chinese-sl34-ra3",
+   "topic": "Reading and responding",
+   "subtopic": "Reading: answer in English",
+   "type": "multipart",
+   "title": "Fewer plastic bags (article)",
+   "stem": "Read the article, then answer the questions in English. 根据一项调查，澳大利亚人每年使用大约四十亿个塑料袋，其中很多最后进入了大海，对海洋动物造成很大的伤害。为了保护环境，现在很多超市已经不再免费提供塑料袋。顾客可以自己带购物袋，或者花一点钱买一个可以多次使用的袋子。 一开始，有些人觉得很不方便，常常忘记带袋子。可是，过了几个月，大部分人已经习惯了。一位超市经理说：“现在大约八成的顾客都会自己带袋子来购物。” 专家认为，除了少用塑料袋以外，我们在生活中还可以做很多事情来保护环境，比如少用一次性筷子和塑料瓶，多坐公共交通。",
+   "parts": [
+    {
+     "label": "a",
+     "question": "According to the survey, how many plastic bags do Australians use each year?",
+     "marks": 1,
+     "answer": "About four billion."
+    },
+    {
+     "label": "b",
+     "question": "What problem do many of these bags cause?",
+     "marks": 1,
+     "answer": "Many end up in the sea and seriously harm marine animals."
+    },
+    {
+     "label": "c",
+     "question": "What two choices do supermarket customers now have?",
+     "marks": 2,
+     "answer": "They can bring their own shopping bags, or pay a little for a reusable bag."
+    },
+    {
+     "label": "d",
+     "question": "How did people react at first, and how has this changed?",
+     "marks": 2,
+     "answer": "At first some found it inconvenient and often forgot their bags; after a few months most people got used to it, and now about 80% of customers bring their own bags."
+    },
+    {
+     "label": "e",
+     "question": "List two other things experts suggest we do to protect the environment.",
+     "marks": 2,
+     "answer": "Any two: use fewer disposable chopsticks, use fewer plastic bottles, take public transport more often."
+    }
+   ],
+   "marks": 8
+  },
+  {
+   "id": "vce-chinese-sl34-ra-c1",
+   "topic": "Reading and responding",
+   "subtopic": "Reading: answer in English",
+   "type": "multipart",
+   "title": "Challenge: shared bikes (newspaper article)",
+   "stem": "Read the article, then answer the questions in English. 共享单车：方便还是麻烦？ 这几年，在中国的很多城市，街上到处都能看到五颜六色的共享单车。用手机扫一下二维码就能骑走，到了目的地以后，停在路边就行。骑一次只要一块五，比坐出租车便宜多了。 很多上班族说，从地铁站到公司还有一公里多，走路太慢，坐车又太贵，骑共享单车正合适。而且，骑车不但能锻炼身体，还不会污染空气。 可是，共享单车也带来了不少问题。有的人把车停在人行道上，甚至停在小区门口，让行人和汽车都很难通过。还有一些车被人弄坏了，没有人修理，只好扔在路边。 为了解决这些问题，从今年三月开始，市政府规定：共享单车必须停在画了白线的停车区里，否则每次要多付五块钱。另外，十二岁以下的孩子不可以骑共享单车。 我觉得，共享单车本来是一个好主意，问题不在车，而在人。如果每个人都能遵守规定，共享单车会让我们的城市变得更好。",
+   "parts": [
+    {
+     "label": "a",
+     "question": "How do people use a shared bike, and how much does one ride cost?",
+     "marks": 2,
+     "answer": "Scan the QR code with a phone to unlock it and ride away; one ride costs 1.5 yuan."
+    },
+    {
+     "label": "b",
+     "question": "Why do many office workers find shared bikes useful? Give two reasons.",
+     "marks": 2,
+     "answer": "It is more than a kilometre from the metro to their office: walking is too slow and taxis too expensive. Riding is also exercise and does not pollute the air."
+    },
+    {
+     "label": "c",
+     "question": "Describe two problems caused by shared bikes.",
+     "marks": 2,
+     "answer": "Bikes are parked on footpaths and at the entrances of housing estates, blocking people and cars; damaged bikes are left on the roadside unrepaired."
+    },
+    {
+     "label": "d",
+     "question": "What do the new rules require?",
+     "marks": 2,
+     "answer": "Bikes must be parked inside white-line parking zones, otherwise riders pay 5 yuan extra each time; children under 12 may not ride them."
+    },
+    {
+     "label": "e",
+     "question": "What is the writer's opinion of shared bikes? Support your answer with evidence from the text.",
+     "marks": 2,
+     "answer": "Positive overall: the writer thinks they are a good idea and blames users, not the bikes, for the problems, hoping that if everyone follows the rules the city will improve."
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "id": "vce-chinese-sl34-rb1",
+   "topic": "Reading and responding",
+   "subtopic": "Reading: answer in Chinese",
+   "type": "multipart",
+   "title": "A letter from Xiaoli about Spring Festival",
+   "stem": "阅读下面的信，然后用中文回答问题。 亲爱的马克： 你好！好久没有给你写信了，最近怎么样？ 上个星期是春节，我跟爸爸妈妈回到了哈尔滨的奶奶家。哈尔滨的冬天特别冷，有时候零下三十度！可是我们一家人在一起，我觉得很温暖。除夕那天晚上，我们一起包饺子、看春节联欢晚会。十二点的时候，外面放了很多烟花，非常漂亮。 春节期间，我还去看了有名的冰雕节。那里有用冰做的房子、动物和城堡，晚上灯一开，五颜六色的，美极了。 你们澳大利亚过年的时候是夏天吧？你们一般怎么庆祝新年？希望你能早点儿回信，也希望明年你能来中国跟我们一起过春节！ 祝新年快乐！你的朋友 小丽 二月十八日",
+   "parts": [
+    {
+     "label": "a",
+     "question": "小丽春节去了哪里？跟谁一起去的？",
+     "marks": 2,
+     "answer": "她去了哈尔滨的奶奶家，是跟爸爸妈妈一起去的。"
+    },
+    {
+     "label": "b",
+     "question": "哈尔滨的冬天怎么样？小丽为什么觉得很温暖？",
+     "marks": 2,
+     "answer": "哈尔滨的冬天特别冷，有时候零下三十度。因为一家人在一起，所以她觉得很温暖。"
+    },
+    {
+     "label": "c",
+     "question": "除夕晚上小丽一家做了什么？",
+     "marks": 2,
+     "answer": "他们一起包饺子、看春节联欢晚会；十二点的时候外面放了很多烟花。"
+    },
+    {
+     "label": "d",
+     "question": "冰雕节有什么？",
+     "marks": 1,
+     "answer": "有用冰做的房子、动物和城堡，晚上开灯以后五颜六色的，非常漂亮。"
+    },
+    {
+     "label": "e",
+     "question": "小丽问了马克什么问题？她希望马克做什么？",
+     "marks": 2,
+     "answer": "她问澳大利亚过年的时候是不是夏天，一般怎么庆祝新年。她希望马克早点儿回信，明年来中国跟他们一起过春节。"
+    }
+   ],
+   "marks": 9
+  },
+  {
+   "id": "vce-chinese-sl34-rb2",
+   "topic": "Reading and responding",
+   "subtopic": "Reading: answer in Chinese",
+   "type": "multipart",
+   "title": "Shopping online: for and against (article)",
+   "stem": "阅读下面的文章，然后用中文回答问题。 现在越来越多的人喜欢在网上买东西。网上购物有很多好处：第一，很方便，不用出门，在家里就能买到想要的东西；第二，选择多，可以比较不同商店的价格；第三，有时候网上的东西比商店里的便宜。 但是，网上购物也有一些问题。比如，衣服和鞋子不能先试穿，收到以后可能不合适，退货也很麻烦。还有，有的人买东西的时候没有计划，看到打折就买，结果买了很多不需要的东西。另外，快递用了很多纸箱和塑料，对环境也不好。 所以，我们网上购物的时候应该先想一想：我真的需要这个东西吗？",
+   "parts": [
+    {
+     "label": "a",
+     "question": "网上购物有哪些好处？请写出两个。",
+     "marks": 2,
+     "answer": "任何两个：很方便，不用出门；选择多，可以比较价格；有时候比商店里便宜。"
+    },
+    {
+     "label": "b",
+     "question": "为什么在网上买衣服和鞋子可能会有问题？",
+     "marks": 2,
+     "answer": "因为不能先试穿，收到以后可能不合适，而且退货很麻烦。"
+    },
+    {
+     "label": "c",
+     "question": "有的人为什么会买很多不需要的东西？",
+     "marks": 1,
+     "answer": "因为他们买东西的时候没有计划，看到打折就买。"
+    },
+    {
+     "label": "d",
+     "question": "网上购物对环境有什么影响？",
+     "marks": 1,
+     "answer": "快递用了很多纸箱和塑料，对环境不好。"
+    },
+    {
+     "label": "e",
+     "question": "作者建议我们在网上买东西以前做什么？",
+     "marks": 1,
+     "answer": "先想一想自己是不是真的需要这个东西。"
+    }
+   ],
+   "marks": 7
+  },
+  {
+   "id": "vce-chinese-sl34-rb3",
+   "topic": "Reading and responding",
+   "subtopic": "Reading: answer in Chinese",
+   "type": "multipart",
+   "title": "Li Hua changes his habits (story)",
+   "stem": "阅读下面的短文，然后用中文回答问题。 李华今年十七岁，是一名高中生。以前，他每天晚上玩手机玩到很晚，早上常常起不来，没有时间吃早饭，上课的时候也很容易累。 今年开始，他决定改变自己的生活习惯。他每天晚上十点半以前把手机放在客厅，十一点以前睡觉。早上他六点半起床，先跑步二十分钟，然后吃一顿营养丰富的早饭，比如鸡蛋、牛奶和水果。 现在，李华觉得自己精神好多了，上课也更专心了。他说：“改变习惯一开始很难，但是坚持一个月以后就容易多了。”",
+   "parts": [
+    {
+     "label": "a",
+     "question": "以前李华有什么坏习惯？这个习惯对他有什么影响？",
+     "marks": 2,
+     "answer": "他每天晚上玩手机玩到很晚。结果早上常常起不来，没有时间吃早饭，上课也很容易累。"
+    },
+    {
+     "label": "b",
+     "question": "现在李华晚上做什么来帮助自己早点儿睡觉？",
+     "marks": 1,
+     "answer": "他十点半以前把手机放在客厅，十一点以前睡觉。"
+    },
+    {
+     "label": "c",
+     "question": "李华现在早上做什么？",
+     "marks": 2,
+     "answer": "他六点半起床，先跑步二十分钟，然后吃一顿营养丰富的早饭，比如鸡蛋、牛奶和水果。"
+    },
+    {
+     "label": "d",
+     "question": "改变习惯以后，李华有什么变化？",
+     "marks": 1,
+     "answer": "他觉得自己精神好多了，上课也更专心了。"
+    },
+    {
+     "label": "e",
+     "question": "李华觉得改变习惯难不难？",
+     "marks": 1,
+     "answer": "他觉得一开始很难，但是坚持一个月以后就容易多了。"
+    }
+   ],
+   "marks": 7
+  },
+  {
+   "id": "vce-chinese-sl34-rb-c1",
+   "topic": "Reading and responding",
+   "subtopic": "Reading: answer in Chinese",
+   "type": "multipart",
+   "title": "Challenge: Jack's email (to go or not to go?)",
+   "stem": "阅读下面的电子邮件，然后用中文回答问题。 大卫： 你好！最近我遇到了一个难题，想听听你的意见。 我们学校和上海的一所中学有交换项目，明年可以去上海学习一个学期。老师说我的中文进步很快，鼓励我报名。我当然很想去，因为在上海每天都要说中文，我的口语一定会提高得更快。我还可以住在中国家庭里，了解他们的生活。 可是，我也有一些担心。第一，去一个学期，回来以后要补很多功课，特别是数学和化学，十二年级的功课本来就很紧张。第二，我爸爸妈妈觉得费用太高了，机票、学费加上生活费，差不多要一万澳元。第三，我从来没有离开家那么长时间，怕会想家。 我姐姐说，这样的机会不是每年都有，就算功课紧张一点儿，也值得去。可是我的好朋友觉得，等高中毕业以后再去中国也不晚。 你觉得我应该怎么办？请早点儿回信。你的朋友 杰克",
+   "parts": [
+    {
+     "label": "a",
+     "question": "杰克的学校有什么项目？",
+     "marks": 2,
+     "answer": "杰克的学校和上海的一所中学有交换项目，明年可以去上海学习一个学期。"
+    },
+    {
+     "label": "b",
+     "question": "杰克为什么想去上海？请写出两个原因。",
+     "marks": 2,
+     "answer": "因为在上海每天都要说中文，他的口语会提高得更快；他还可以住在中国家庭里，了解他们的生活。"
+    },
+    {
+     "label": "c",
+     "question": "杰克有哪些担心？请写出三个。",
+     "marks": 3,
+     "answer": "第一，回来以后要补很多功课，特别是数学和化学，十二年级功课本来就很紧张。第二，费用太高，差不多要一万澳元。第三，他从来没有离开家那么长时间，怕会想家。"
+    },
+    {
+     "label": "d",
+     "question": "杰克的姐姐和好朋友的看法有什么不同？",
+     "marks": 2,
+     "answer": "姐姐觉得机会难得，就算功课紧张一点儿也值得去；好朋友觉得可以等高中毕业以后再去中国。"
+    },
+    {
+     "label": "e",
+     "question": "如果你是大卫，你会给杰克什么建议？为什么？",
+     "marks": 2,
+     "answer": "例如：我会建议他去，因为这样的机会很难得，每天说中文可以让他的口语进步很快。至于功课，他可以提前跟老师商量，在上海也用网上课程复习数学和化学。"
+    }
+   ],
+   "marks": 11
+  },
+  {
+   "id": "vce-chinese-sl34-w1",
+   "topic": "Writing in Chinese",
+   "subtopic": "Personal and imaginative writing",
+   "type": "multipart",
+   "title": "Journal: my first day on exchange in China",
+   "stem": "你参加了学校去中国的交流活动。请写一篇日记，记录你在中国的第一天。写200–300字。(You are on a school exchange to China. Write a journal entry about your first day there, in 200–300 characters.)",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Write the journal entry.",
+     "marks": 10,
+     "answer": "A first-person journal entry of 200–300 characters, with a date, that describes the events of the first day and your feelings about them, and ends with a short reflection."
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "id": "vce-chinese-sl34-w2",
+   "topic": "Writing in Chinese",
+   "subtopic": "Personal and imaginative writing",
+   "type": "multipart",
+   "title": "Story: the day I got lost",
+   "stem": "请以《一次难忘的迷路经历》为题，写一个故事。写200–300字。(Write a story titled 'A time I got lost that I will never forget', in 200–300 characters.)",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Write the story.",
+     "marks": 10,
+     "answer": "An imaginative narrative of 200–300 characters with a clear beginning (how you got lost), a problem and its solution, some dialogue or description, and an ending that says what you learned."
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "id": "vce-chinese-sl34-wa-c1",
+   "topic": "Writing in Chinese",
+   "subtopic": "Personal and imaginative writing",
+   "type": "multipart",
+   "title": "Challenge: a letter hidden in an old book (imaginative)",
+   "stem": "你在图书馆借了一本很旧的书，在书里发现了一封五十年前写的信。写一个故事，写200–300字。(You borrow a very old library book and find a letter written fifty years ago inside it. Write a story of 200–300 characters.)",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Write the story.",
+     "marks": 10,
+     "answer": "An imaginative narrative of 200–300 characters with a clear setting, a discovery, a turning point and an ending, told in the past with vivid details and feelings."
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "id": "vce-chinese-sl34-w3",
+   "topic": "Writing in Chinese",
+   "subtopic": "Persuasive and informative writing",
+   "type": "multipart",
+   "title": "Persuasive letter: keep Chinese at our school",
+   "stem": "你的学校打算明年取消中文课。请给校长写一封信，说服他保留中文课。写200–300字。(Your school plans to stop teaching Chinese next year. Write a letter to the principal persuading them to keep it, in 200–300 characters.)",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Write the letter.",
+     "marks": 10,
+     "answer": "A formal persuasive letter of 200–300 characters: a respectful greeting, a clear position, at least three reasons with examples, a polite request, and a formal closing."
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "id": "vce-chinese-sl34-w4",
+   "topic": "Writing in Chinese",
+   "subtopic": "Persuasive and informative writing",
+   "type": "multipart",
+   "title": "Informative article: a club at our school",
+   "stem": "请为学校网站写一篇文章，介绍你们学校的一个课外活动。写200–300字。(Write an article for the school website introducing one of your school's extracurricular activities, in 200–300 characters.)",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Write the article.",
+     "marks": 10,
+     "answer": "An informative article of 200–300 characters with a title, an engaging opening, clear facts (when, where, who, what happens), the benefits, and how to join."
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "id": "vce-chinese-sl34-wb-c1",
+   "topic": "Writing in Chinese",
+   "subtopic": "Persuasive and informative writing",
+   "type": "multipart",
+   "title": "Challenge: phones at school (persuasive article)",
+   "stem": "学校杂志请学生写文章：高中生应不应该在学校用手机？请写一篇说服性文章，表达你的看法，并回应反对的意见。写200–300字。(The school magazine wants articles on whether senior students should use phones at school. Write a persuasive article that states your view and answers the opposing view, in 200–300 characters.)",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Write the article.",
+     "marks": 10,
+     "answer": "A persuasive magazine article of 200–300 characters with a title, a clear position, at least two reasons with examples, a response to the opposing view, and a conclusion."
+    }
+   ],
+   "marks": 10
+  },
+  {
+   "id": "vce-chinese-sl34-gc1",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: family, friends and interests",
+   "type": "written",
+   "prompt": "请你介绍一下你的家庭。 (Please tell us about your family.)",
+   "model_answer": "我家有四口人：爸爸、妈妈、哥哥和我。爸爸是工程师，妈妈是护士。我哥哥今年二十岁，在墨尔本大学学医。周末我们一家人常常一起去海边散步，有时候也一起做饭。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc2",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: family, friends and interests",
+   "type": "written",
+   "prompt": "你跟家人的关系怎么样？ (How do you get along with your family?)",
+   "model_answer": "我跟家人的关系很好。我最喜欢跟妈妈聊天，因为她很会听我说话。我跟哥哥小时候常常吵架，可是现在他上大学了，我们反而更亲近了。他常常帮我复习数学。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc3",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: family, friends and interests",
+   "type": "written",
+   "prompt": "你最好的朋友是谁？他/她是个什么样的人？ (Who is your best friend, and what are they like?)",
+   "model_answer": "我最好的朋友叫莎拉，我们从七年级就认识了。她很幽默，也很热心，每次我不开心的时候，她都会想办法让我笑。我们都喜欢打网球，所以每个星期六下午一起去打球。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc4",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: family, friends and interests",
+   "type": "written",
+   "prompt": "你平时有什么爱好？ (What are your hobbies?)",
+   "model_answer": "我的爱好是画画和听音乐。我从小就喜欢画画，现在我每个星期都会画一两幅画。画画让我觉得很放松，特别是学习压力大的时候。我也喜欢听流行音乐，最近在听一些中文歌。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc5",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: family, friends and interests",
+   "type": "written",
+   "prompt": "周末你一般做什么？ (What do you usually do on weekends?)",
+   "model_answer": "周末我一般先睡个懒觉，然后去超市打工。星期六下午我常常跟朋友一起去打网球。星期天我会在家复习功课，晚上跟家人一起吃饭、看电视。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc6",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: family, friends and interests",
+   "type": "written",
+   "prompt": "你喜欢运动吗？你喜欢什么运动？ (Do you like sport? Which sports do you like?)",
+   "model_answer": "我很喜欢运动，特别是游泳和篮球。我每个星期去游泳两次，每次游一个小时。我觉得运动不但对身体好，而且可以减轻学习压力。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc7",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: family, friends and interests",
+   "type": "written",
+   "prompt": "你最喜欢的节日是什么？你们怎么庆祝？ (What is your favourite festival, and how do you celebrate it?)",
+   "model_answer": "我最喜欢的节日是春节。每年春节，我们全家都会去奶奶家吃团圆饭，一起包饺子。长辈会给我们红包，红包里有压岁钱。我们还会去唐人街看舞狮表演，非常热闹。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc8",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: family, friends and interests",
+   "type": "written",
+   "prompt": "你去过中国或者别的国家吗？说说你的旅行经历。 (Have you been to China or another country? Tell us about it.)",
+   "model_answer": "前年夏天，我跟父母去了上海和北京。在北京，我们爬了长城，我觉得长城又长又壮观。在上海，我们晚上去外滩看夜景，非常漂亮。这次旅行让我更想把中文学好，因为我希望下次能自己跟当地人聊天。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc9",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: family, friends and interests",
+   "type": "written",
+   "prompt": "你每天花多少时间上网？上网有什么好处和坏处？ (How much time do you spend online, and what are the pros and cons?)",
+   "model_answer": "我每天大概花两个小时上网，主要是查资料和跟朋友聊天。上网的好处是很方便，可以很快找到需要的信息。坏处是很容易浪费时间，而且看屏幕太久对眼睛不好，所以我考试前会少用手机。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc10",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: family, friends and interests",
+   "type": "written",
+   "prompt": "你打过工吗？你从打工中学到了什么？ (Have you had a part-time job? What did you learn from it?)",
+   "model_answer": "我在一家面包店打过工，每个星期六工作六个小时。打工让我学会了怎么跟顾客沟通，也让我知道了挣钱不容易。现在我花钱的时候会更小心。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc-c1",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: family, friends and interests",
+   "type": "written",
+   "prompt": "你觉得网络让家人的关系更近了还是更远了？为什么？ (Do you think the internet has brought families closer or pushed them apart? Why?)",
+   "model_answer": "我觉得两方面都有。一方面，网络让我们跟住在国外的亲戚联系更方便了。比如，我常常跟在北京的外婆视频聊天，她可以看到我长高了。另一方面，有时候我们一家人坐在一起吃饭，每个人却都在看手机，谁也不说话。所以我觉得，网络本身没有好坏，关键在于我们怎么用。我们家现在有一个规定：吃饭的时候不看手机。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc11",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: school, learning Chinese and the future",
+   "type": "written",
+   "prompt": "你今年学哪些科目？你最喜欢哪一门？为什么？ (Which subjects are you taking, and which is your favourite?)",
+   "model_answer": "我今年学英语、数学、化学、心理学和中文。我最喜欢的科目是心理学，因为它让我了解人的想法和行为，而且老师上课很有意思。不过化学对我来说比较难，我需要多花时间复习。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc12",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: school, learning Chinese and the future",
+   "type": "written",
+   "prompt": "你为什么学中文？ (Why do you study Chinese?)",
+   "model_answer": "我学中文有几个原因。第一，我小时候去过中国，对中国文化很感兴趣。第二，我觉得中文很有用，将来可能对我的工作有帮助。第三，我有很多会说中文的朋友，我希望能跟他们用中文聊天。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc13",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: school, learning Chinese and the future",
+   "type": "written",
+   "prompt": "学中文的时候，你觉得什么最难？你怎么解决这个问题？ (What is hardest about learning Chinese, and how do you deal with it?)",
+   "model_answer": "我觉得汉字最难，因为很多字看起来差不多，很容易写错。为了解决这个问题，我每天都会用手机应用程序练习写字，还会把容易写错的字写在小卡片上，有空的时候就复习。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc14",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: school, learning Chinese and the future",
+   "type": "written",
+   "prompt": "请你介绍一下你的学校。 (Please tell us about your school.)",
+   "model_answer": "我的学校在墨尔本东区，是一所男女同校的公立学校，有一千多个学生。我们学校的设备很好，有很大的图书馆和体育馆。我最喜欢学校的音乐活动，每年都有很精彩的音乐会。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc15",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: school, learning Chinese and the future",
+   "type": "written",
+   "prompt": "十二年级的学习压力大吗？你怎么减轻压力？ (Is Year 12 stressful? How do you manage stress?)",
+   "model_answer": "十二年级的压力确实很大，因为作业多，考试也多。为了减轻压力，我每天都会做一些运动，比如跑步或者游泳。我也会安排好时间，早点儿睡觉。遇到困难的时候，我会跟家人或者老师聊一聊。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc16",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: school, learning Chinese and the future",
+   "type": "written",
+   "prompt": "你参加了哪些课外活动？ (What extracurricular activities do you do?)",
+   "model_answer": "我参加了学校的辩论队和篮球队。辩论让我变得更自信，说话也更有条理。打篮球让我学会了团队合作。虽然课外活动占用了一些时间，但是我觉得很值得。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc17",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: school, learning Chinese and the future",
+   "type": "written",
+   "prompt": "你毕业以后打算做什么？ (What do you plan to do after you finish school?)",
+   "model_answer": "我毕业以后打算先休息一年，去打工和旅行，然后上大学学商业。我希望能在大学继续学中文，因为将来我想在跟中国有关系的公司工作。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc18",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: school, learning Chinese and the future",
+   "type": "written",
+   "prompt": "你将来想做什么工作？为什么？ (What job would you like in the future, and why?)",
+   "model_answer": "我将来想当老师，因为我很喜欢跟小孩子在一起，而且我觉得教育非常重要。我的妈妈也是老师，她常常告诉我，看到学生进步是最快乐的事情。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc19",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: school, learning Chinese and the future",
+   "type": "written",
+   "prompt": "你觉得学中文对你的将来有什么帮助？ (How will learning Chinese help you in the future?)",
+   "model_answer": "我觉得学中文对我的将来有很大的帮助。现在中国和澳大利亚的关系很密切，很多公司需要会说中文的员工。另外，会说中文也能让我去中国旅行或者工作的时候更方便，更容易了解当地的文化。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc20",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: school, learning Chinese and the future",
+   "type": "written",
+   "prompt": "如果有机会去中国，你最想做什么？ (If you had the chance to go to China, what would you most like to do?)",
+   "model_answer": "如果有机会去中国，我最想去西安看兵马俑，因为我对中国历史很感兴趣。我也想尝一尝各地的小吃，比如四川的火锅。最重要的是，我想多跟当地人用中文聊天，提高我的口语。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-gc-c2",
+   "topic": "Oral exam: conversation (GC)",
+   "subtopic": "Conversation: school, learning Chinese and the future",
+   "type": "written",
+   "prompt": "如果你可以改变学校的一件事，你会改变什么？为什么？ (If you could change one thing about your school, what would it be and why?)",
+   "model_answer": "如果我可以改变一件事，我会让学校早上晚一点儿开始上课。听说青少年需要更多睡眠，可是我们每天八点半就要上课，很多同学第一节课都很累，没办法集中精神。如果九点半上课，大家会更有精神，学习效果也会更好。当然，这样放学也会晚一点儿，可是我觉得这是值得的。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "你认为学习中文对你将来有什么帮助？请举例说明。 (How will learning Chinese help you in the future? Give examples.)",
+   "model_answer": "我认为学习中文对我的将来帮助很大。第一，我以后想当律师，墨尔本有很多说中文的客户，会说中文的话，我可以更好地帮助他们。第二，我打算大学的时候去中国做交换生，如果中文好，我就能更快地适应那里的生活。另外，学中文也让我交了很多新朋友。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "你觉得澳大利亚的学生和中国的学生在学习方面有什么不同？ (How do you think students in Australia and in China differ in their studies?)",
+   "model_answer": "我从一个中国交换生那里听说，中国的高中生每天上课的时间比我们长，晚上还要上晚自习，考试的压力也很大。我们这里的学生一般下午三点半就放学了，有更多时间参加体育和音乐活动。不过，我觉得每个学生都不一样，不能说哪种方式一定更好。两种方式都有优点，比如中国学生很努力，我们的学生比较会独立思考。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "有人说“读万卷书，不如行万里路”。你同意吗？为什么？ (Some say 'travelling ten thousand miles is better than reading ten thousand books'. Do you agree?)",
+   "model_answer": "我基本同意。书上的知识很重要，可是去别的地方亲眼看一看，感受会更深。比如，我在书上读过很多关于长城的介绍，可是去年真的爬上长城的时候，才知道它有多么雄伟。不过，我觉得读书和旅行应该结合起来：先读书了解历史，旅行的时候才能看懂更多。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "你最难忘的一次经历是什么？这次经历对你有什么影响？ (What is your most memorable experience, and how did it affect you?)",
+   "model_answer": "我最难忘的经历是去年在一家养老院做志愿者。每个星期六我都去陪老人聊天、下棋。一开始我很紧张，不知道说什么，可是后来一位张奶奶教我包饺子，我们成了好朋友。这次经历让我学会了耐心，也让我明白，有时候陪伴比礼物更重要。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Choose the best word: 这个问题太难了，我想了半天也没想___。",
+   "options": [
+    "起来",
+    "出来",
+    "下去",
+    "过来"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Which sentence uses 把 correctly?",
+   "options": [
+    "请你把交作业给老师。",
+    "请你把作业交给老师。",
+    "请你交把作业给老师。",
+    "请你把作业老师交给。"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Choose the best word: 你去___中国吗？——去过，我小时候去过一次。",
+   "options": [
+    "了",
+    "着",
+    "在",
+    "过"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Choose the correct measure word: 我昨天买了一___新电脑。",
+   "options": [
+    "张",
+    "本",
+    "台",
+    "条"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Translate into Chinese: ‘Learning Chinese is not only useful but also very interesting.’",
+   "model_answer": "学中文不但很有用，而且很有意思。",
+   "marks": 1
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Rewrite this opening so it suits a formal letter to a principal: 你好，我想跟你说一件事。",
+   "model_answer": "尊敬的校长：您好！我想向您反映一件事。",
+   "marks": 1
+  }
+ ]
+}

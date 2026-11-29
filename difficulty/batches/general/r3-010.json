@@ -1,0 +1,817 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-6-4-3",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "P = [[0, 1, 0], [0, 0, 1], [1, 0, 0]] and X = [[A], [B], [C]]. The product PX is",
+   "options": [
+    "[[B], [C], [A]]",
+    "[[C], [A], [B]]",
+    "[[A], [C], [B]]",
+    "[[B], [A], [C]]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-4",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "Which permutation matrix P, when pre-multiplying a 3-row matrix M, swaps the first and second rows of M?",
+   "options": [
+    "[[1, 0, 0], [0, 0, 1], [0, 1, 0]]",
+    "[[0, 1, 0], [1, 0, 0], [0, 0, 1]]",
+    "[[0, 0, 1], [0, 1, 0], [1, 0, 0]]",
+    "[[1, 1, 0], [0, 0, 0], [0, 0, 1]]"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-5",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "The row matrix [[W, X, Y, Z]] is post-multiplied by P = [[0, 1, 0, 0], [0, 0, 0, 1], [1, 0, 0, 0], [0, 0, 1, 0]]. The result is",
+   "options": [
+    "[[X, Z, W, Y]]",
+    "[[W, Y, X, Z]]",
+    "[[Y, W, Z, X]]",
+    "[[Z, Y, X, W]]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-6",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "In a communication matrix where rows represent senders and columns represent receivers, an element cᵢⱼ = 1 means",
+   "options": [
+    "person j can send a message directly to person i",
+    "person i can send a message to person j through one other person",
+    "person i and person j cannot communicate",
+    "person i can send a message directly to person j"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-7",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "Why are the elements on the leading diagonal of a communication matrix normally 0?",
+   "options": [
+    "A person does not send a message to themselves",
+    "Every person can contact every other person",
+    "Communication must be two-way",
+    "The matrix must be symmetric"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-8",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), how many one-step communication links are there in total?",
+   "options": [
+    "4",
+    "7",
+    "6",
+    "8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-9",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), how many two-step communication links are there from A to D?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-10",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), who can send a message directly to A?",
+   "options": [
+    "B and C",
+    "B only",
+    "B and D",
+    "C and D"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-11",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "For a communication matrix C, each element of T = C + C² gives",
+   "options": [
+    "the number of ways to send a message using one step or two steps",
+    "the number of people each person can contact directly",
+    "only the two-step links",
+    "the number of people who cannot be contacted"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-12",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "In a dominance matrix D where a 1 in row i, column j means i defeated j, the row sums of D give each competitor's",
+   "options": [
+    "number of losses",
+    "number of wins (one-step dominances)",
+    "two-step dominances",
+    "total number of games played"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-13",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "Using D = [[0, 1, 1, 0], [0, 0, 1, 1], [0, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order P, Q, R, S; a 1 in row i, column j means player i defeated player j), rank the players using the row sums of D + D² (highest first).",
+   "options": [
+    "P, Q, R, S",
+    "Q, P, S, R",
+    "P, Q, S, R",
+    "P, S, Q, R"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-14",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "Using D = [[0, 1, 1, 0], [0, 0, 1, 1], [0, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order P, Q, R, S; a 1 in row i, column j means player i defeated player j), what is the two-step dominance score of player S?",
+   "options": [
+    "1",
+    "3",
+    "0",
+    "2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-15",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "Five tennis players at a Victorian club each play every other player once, with no draws. How many 1s appear in the dominance matrix?",
+   "options": [
+    "10",
+    "5",
+    "20",
+    "25"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-16",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "In a dominance matrix, a two-step dominance of player A over player B means",
+   "options": [
+    "A defeated B twice",
+    "A defeated a player who defeated B",
+    "B defeated a player who defeated A",
+    "A and B both defeated the same player"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-17",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "A communication matrix C is symmetric. What does this tell you?",
+   "options": [
+    "Nobody can send messages",
+    "Everyone can contact everyone directly",
+    "Every direct communication link is two-way",
+    "The matrix has 1s on its leading diagonal"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-18",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "What is the effect of pre-multiplying a matrix M by a permutation matrix P (forming PM)?",
+   "options": [
+    "The columns of M are rearranged",
+    "Each element of M is doubled",
+    "M is transposed",
+    "The rows of M are rearranged"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-19",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "written",
+   "prompt": "Define a permutation matrix and give an example of a 3 × 3 permutation matrix other than the identity matrix.",
+   "model_answer": "A permutation matrix is a square binary matrix with exactly one 1 in each row and each column, e.g. [[0, 1, 0], [1, 0, 0], [0, 0, 1]].",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-20",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "written",
+   "prompt": "Find PM where P = [[0, 1], [1, 0]] and M = [[3, 8], [5, 2]], and describe the effect of P.",
+   "model_answer": "PM = [[5, 2], [3, 8]]; pre-multiplying by P swaps the two rows of M.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-21",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "written",
+   "prompt": "Using C = [[0, 1, 1, 0], [0, 0, 1, 1], [1, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order A, B, C, D; a 1 in row i, column j means person i can send a message directly to person j), find the number of two-step communication links from B to A and list them.",
+   "model_answer": "2: B → C → A and B → D → A.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-22",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "written",
+   "prompt": "Using D = [[0, 1, 1, 0], [0, 0, 1, 1], [0, 0, 0, 1], [1, 0, 0, 0]] (rows and columns in the order P, Q, R, S; a 1 in row i, column j means player i defeated player j), find the total dominance score (row sums of D + D²) for each player and rank them.",
+   "model_answer": "P = 5, Q = 4, S = 3, R = 2, so the ranking is P, Q, S, R.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-23",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "written",
+   "prompt": "The word MATH is written as the row matrix [[M, A, T, H]] and post-multiplied by P = [[0, 0, 1, 0], [1, 0, 0, 0], [0, 0, 0, 1], [0, 1, 0, 0]]. What is the coded word?",
+   "model_answer": "AHMT",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-24",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "written",
+   "prompt": "In a round-robin tournament with no draws, explain why the leading diagonal of the dominance matrix is all 0s and why dᵢⱼ + dⱼᵢ = 1 for i ≠ j.",
+   "model_answer": "A player cannot play (or beat) themselves, so dᵢᵢ = 0. Each pair plays exactly once with one winner, so exactly one of dᵢⱼ and dⱼᵢ is 1.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-25",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "written",
+   "prompt": "Kim can call Lee; Lee can call Kim and Mo; Mo can call Kim. Write the communication matrix (order Kim, Lee, Mo) and find the number of two-step links from Mo to Lee.",
+   "model_answer": "[[0, 1, 0], [1, 0, 1], [1, 0, 0]]; there is 1 two-step link from Mo to Lee (Mo → Kim → Lee).",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-c1",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "written",
+   "prompt": "In a round-robin, A beat B and C; B beat C and D; C beat D; D beat A. Rank the players using one-step plus two-step dominances.",
+   "model_answer": "A (5), B (4), D (3), C (2)",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-1",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "In VCE General Mathematics, a transition matrix T is set up so that the columns represent the 'from' states and the rows represent the 'to' states. Which property must every column of T satisfy?",
+   "options": [
+    "Its elements sum to 1",
+    "Its elements sum to 0",
+    "Its elements sum to 100",
+    "Its elements sum to the number of states"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-2",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "Melbourne commuters each week either take the train (T) or drive (C). The transition matrix is T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons), where column 1 is 'from train', column 2 is 'from car', row 1 is 'to train' and row 2 is 'to car'. What percentage of this week's train users will drive next week?",
+   "options": [
+    "30%",
+    "20%",
+    "80%",
+    "70%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-3",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "Using T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) for commuters (state 1 = train, state 2 = car) and initial state matrix S0 = [800; 200], how many commuters take the train after one week?",
+   "options": [
+    "640",
+    "680",
+    "700",
+    "760"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-4",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "For the commuters with T = [0.8 0.3; 0.2 0.7] and S1 = [700; 300] (matrices written row by row, rows separated by semicolons), how many take the train after two weeks (S2)?",
+   "options": [
+    "700",
+    "625",
+    "675",
+    "650"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-5",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "A 3×3 transition matrix has a first column with elements 0.5, x and 0.2 (top to bottom). What is the value of x?",
+   "options": [
+    "0.3",
+    "0.7",
+    "0.5",
+    "0.2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-6",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "In a transition matrix where columns are 'from' states and rows are 'to' states, the element in row 2, column 1 represents the proportion that:",
+   "options": [
+    "move from state 2 to state 1",
+    "move from state 1 to state 2",
+    "remain in state 2",
+    "remain in state 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-7",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "Members of a Geelong gym are classified each month as attending regularly (A), occasionally (O) or not attending (N). The transition matrix (columns from A, O, N; rows to A, O, N) is G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons). Initially S0 = [200; 150; 150]. How many members attend occasionally after one month?",
+   "options": [
+    "150",
+    "185",
+    "175",
+    "160"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-8",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "For the gym with G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) and S0 = [200; 150; 150] (A, O, N), how many members move from not attending (N) to attending regularly (A) in the first month?",
+   "options": [
+    "30",
+    "45",
+    "20",
+    "15"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-9",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "For the same gym matrix G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) with S0 = [200; 150; 150], how many regular attenders (A) remain regular attenders after one month?",
+   "options": [
+    "140",
+    "185",
+    "200",
+    "160"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-10",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "Which one of the following matrices (matrices written row by row, rows separated by semicolons) CANNOT be a transition matrix?",
+   "options": [
+    "[0.6 0.3; 0.4 0.7]",
+    "[0.7 0.4; 0.4 0.6]",
+    "[0.5 0.5; 0.5 0.5]",
+    "[0.9 0.2; 0.1 0.8]"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-11",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "Given a transition matrix T and an initial state matrix S0, which expression gives the state matrix after 4 steps?",
+   "options": [
+    "4TS0",
+    "T S0⁴",
+    "T⁴S0",
+    "T⁴ + S0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-12",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "Customers of two Ballarat cafés, Bean (B) and Crema (C), choose a café each week according to T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) (columns from B, C; rows to B, C). If 500 customers go to each café this week, how many go to Bean next week?",
+   "options": [
+    "500",
+    "625",
+    "550",
+    "575"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-13",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "For the cafés with T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) and S1 = [575; 425], how many customers are expected at Bean in week 2, correct to the nearest whole number?",
+   "options": [
+    "601",
+    "575",
+    "625",
+    "612"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-14",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "Using the café matrix T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons), what is the probability that a customer who goes to Bean this week also goes to Bean two weeks from now?",
+   "options": [
+    "0.5625",
+    "0.6625",
+    "0.75",
+    "0.7"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-15",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "A transition model has 4 states. What is the order of the state matrix S?",
+   "options": [
+    "1 × 4",
+    "4 × 4",
+    "4 × 1",
+    "2 × 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-16",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "In a transition diagram, an arrow from state A to state B is labelled 0.3. Where does 0.3 appear in the transition matrix (columns 'from', rows 'to')?",
+   "options": [
+    "Row A, column B",
+    "Row A, column A",
+    "Row B, column B",
+    "Row B, column A"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-17",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "A closed population of 1000 is modelled by S(n+1) = TS(n), where T is a transition matrix. Which statement is always true?",
+   "options": [
+    "The elements of every state matrix sum to 1000",
+    "The elements of S1 are all equal",
+    "S1 always equals S0",
+    "The total decreases each step"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-18",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "If T is a transition matrix, the element in row i, column j of T² represents:",
+   "options": [
+    "the proportion moving from state i to state j in one step",
+    "the proportion moving from state j to state i over two steps",
+    "the square of the element in row i, column j of T",
+    "the proportion remaining in state j for two steps"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-19",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "written",
+   "prompt": "Write the transition matrix T (columns from B, C; rows to B, C) for two cafés if 75% of Bean customers return to Bean next week and 40% of Crema customers switch to Bean next week.",
+   "model_answer": "T = [0.75 0.4; 0.25 0.6] (rows separated by semicolons).",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-20",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "written",
+   "prompt": "For commuters with T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) and S1 = [700; 300], find S0.",
+   "model_answer": "S0 = T⁻¹S1. det(T) = 0.56 − 0.06 = 0.5, T⁻¹ = [1.4 −0.6; −0.4 1.6], so S0 = [1.4×700 − 0.6×300; −0.4×700 + 1.6×300] = [800; 200].",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-21",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "written",
+   "prompt": "In a three-party voting model for a Victorian electorate, the transition matrix (columns from Labor, Liberal, Greens; rows to Labor, Liberal, Greens) has 0.12 in row 3, column 1. Interpret this element.",
+   "model_answer": "12% of people who voted Labor at one election are expected to vote Greens at the next election.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-22",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "written",
+   "prompt": "For commuters with T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) and S0 = [800; 200] (train, car), how many drivers switch to the train in the first week?",
+   "model_answer": "60 drivers (0.3 × 200).",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-23",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "written",
+   "prompt": "A Bendigo library has two branches, X and Y. Each week 10% of the books at X are returned to Y and 15% of the books at Y are returned to X; all other books stay where they are. Initially X holds 2000 books and Y holds 1000. Write the transition matrix and find the number of books at each branch after one week.",
+   "model_answer": "T = [0.9 0.15; 0.1 0.85] (columns from X, Y). After one week: X = 0.9×2000 + 0.15×1000 = 1950 and Y = 0.1×2000 + 0.85×1000 = 1050.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-24",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "written",
+   "prompt": "A transition model uses state proportions. With T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) and initial proportions [0.5; 0.5], what percentage are in state 1 after one step?",
+   "model_answer": "57.5% (0.75×0.5 + 0.4×0.5 = 0.575).",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-25",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "written",
+   "prompt": "For the gym with G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) and S1 = [185; 175; 140] (A, O, N), find the number attending regularly (A) after two months, correct to one decimal place.",
+   "model_answer": "178.5 (0.7×185 + 0.2×175 + 0.1×140 = 129.5 + 35 + 14).",
+   "marks": 1
+  },
+  {
+   "id": "general-7-1-c1",
+   "topic": "Transition matrices",
+   "subtopic": "Transition matrices and state matrices",
+   "type": "mcq",
+   "prompt": "T = [[0.7, 0.4], [0.3, 0.6]] and S₀ = [100, 200]ᵀ with Sₙ₊₁ = TSₙ. S₂ is:",
+   "options": [
+    "[165, 135]ᵀ",
+    "[150, 150]ᵀ",
+    "[135, 165]ᵀ",
+    "[170, 130]ᵀ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-1",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "Commuters switch between train and car each week according to T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) (state 1 = train). In a closed group of 1000 commuters, how many use the train in the long term?",
+   "options": [
+    "700",
+    "500",
+    "600",
+    "800"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-2",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "Using the café matrix T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) (state 1 = Bean), what percentage of customers go to Bean in the long term, correct to one decimal place?",
+   "options": [
+    "75.0%",
+    "57.5%",
+    "40.0%",
+    "61.5%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-3",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "A steady-state matrix S for transition matrix T satisfies:",
+   "options": [
+    "TS = S",
+    "TS = 0",
+    "T = S",
+    "T²S = 2S"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-4",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "Without solving equations, which calculation gives a good approximation of the steady-state matrix for transition matrix T and initial state S0?",
+   "options": [
+    "50TS0",
+    "T⁵⁰S0",
+    "T S0⁵⁰",
+    "S0 − T"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-5",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "For a regular transition matrix, the steady-state proportions depend on:",
+   "options": [
+    "the initial state matrix only",
+    "both the initial state matrix and the number of steps",
+    "the transition matrix only",
+    "the number of states only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-6",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "A column of a 3×3 transition matrix (columns 'from', rows 'to') which shows an absorbing state is:",
+   "options": [
+    "column 2 equal to [1; 0; 0]",
+    "column 2 equal to [0.5; 0.5; 0]",
+    "row 2 equal to [0 1 0]",
+    "column 2 equal to [0; 1; 0]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-7",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "Students learning a new skill are classified weekly as Mastered (M), Learning (L) or Not started (N). The transition matrix (columns from M, L, N; rows to M, L, N) is T = [1 0.2 0.1; 0 0.6 0.3; 0 0.2 0.6] (matrices written row by row, rows separated by semicolons). In the long term:",
+   "options": [
+    "all students will be in Mastered",
+    "the students will be split equally between the three states",
+    "all students will be in Learning",
+    "no students will reach Mastered"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-8",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "Gym members move between A, O and N according to G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons). The steady-state proportions (A, O, N) are 10/29, 11/29 and 8/29. For 500 members, the long-term number in O is closest to:",
+   "options": [
+    "175",
+    "190",
+    "172",
+    "138"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-9",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "For the transition matrix T = [0.9 0.4; 0.1 0.6] (matrices written row by row, rows separated by semicolons), the long-term percentage in state 1 is:",
+   "options": [
+    "90%",
+    "60%",
+    "80%",
+    "40%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-10",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "Which transition matrix (matrices written row by row, rows separated by semicolons) will NOT lead to a stable long-term state for the initial state S0 = [100; 0]?",
+   "options": [
+    "[0.5 0.5; 0.5 0.5]",
+    "[0.9 0.2; 0.1 0.8]",
+    "[0.6 0.3; 0.4 0.7]",
+    "[0 1; 1 0]"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

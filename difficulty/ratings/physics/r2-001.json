@@ -1,0 +1,1251 @@
+{
+ "batch": "difficulty/batches/physics/r2-001.json",
+ "items": [
+  {
+   "id": "physics-1-3-9",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4c",
+    "physics-2023-e1-Q2c"
+   ],
+   "basis": "Misconception that a higher orbit means faster motion; 'higher' is a strong distractor and the orbit-radius evidence is weak.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q2a"
+   ],
+   "basis": "Requires recalling all geostationary conditions; the matching written item had only 20% fully correct, though the MCQ offers the answer.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q3",
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Conceptual link between centripetal acceleration and gravitational field strength; one-step recall with clearly wrong distractors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-12",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q2a"
+   ],
+   "basis": "One-mark explanation of a standard application; students mostly need the fixed-point idea, though the matching item shows conditions are often missed.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-13",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4b",
+    "physics-2022-e1-Q2c",
+    "physics-2023-e1-Q2b"
+   ],
+   "basis": "Kepler's third law with powers of ten and a calculator; distractors cover unit and cubing slips.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4b",
+    "physics-2023-e1-Q2a",
+    "physics-2023-e1-Q2b"
+   ],
+   "basis": "Rearranging Kepler's law for mass with squared period and cubed radius; cubing and rearrangement errors are common.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Inverse square root scaling; the matching 2020 item notes many students chose other proportionalities.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4b",
+    "physics-2022-e1-Q2c"
+   ],
+   "basis": "Ratio form of Kepler's third law is short but needs a fractional power and a calculator.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-17",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4c",
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "Work done by a perpendicular force is zero; the common error is treating gravity as doing work, and the orbit-energy evidence is weak.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-18",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q11",
+    "physics-2021-e1-Q3"
+   ],
+   "basis": "Requires deriving kinetic energy from v squared equals GM over r; the GMm over r distractor is a common error.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-19",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4",
+    "physics-2021-e1-Q3",
+    "physics-2023-e1-Q2c"
+   ],
+   "basis": "Speed scales as r to the power minus one half; the inverse ratio 1:2 is a plausible distractor.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-20",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q2c"
+   ],
+   "basis": "Orbital speed from period and radius, written; the main risk is forgetting to convert days to seconds.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4b",
+    "physics-2020-mc-Q4",
+    "physics-2023-e1-Q2c"
+   ],
+   "basis": "Kepler's third law gives a period ratio of 27 to 1; the square and linear distractors catch misapplied scaling.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-22",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4b",
+    "physics-2023-e1-Q2b"
+   ],
+   "basis": "Two-step Kepler scaling with a cube root; the half-radius distractors catch unsimplified reasoning.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-23",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4c"
+   ],
+   "basis": "Free-fall reasoning for apparent weightlessness is familiar, but the 'gravity does not act' distractor catches misconceptions.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4b",
+    "physics-2023-e1-Q2a",
+    "physics-2023-e1-Q2b"
+   ],
+   "basis": "Written mass calculation by rearranging Kepler's law; cubing the radius is a known slip, and the item is short.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-25",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4c",
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "Counterintuitive result that speed increases on decay; students commonly predict slowing and orbit-energy evidence scored low.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     25,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-3-c1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q2c"
+   ],
+   "basis": "Two outputs (speed and period in minutes) from one radius; Earth's mass must be recalled and the minutes conversion adds a step.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q8c"
+   ],
+   "basis": "Conceptual link that area under F-r equals change in GPE; the 'gravitational field strength' distractor is plausible.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d"
+   ],
+   "basis": "Needs the per-kilogram meaning of the area under g-r; the 'total change in GPE' distractor is attractive.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d"
+   ],
+   "basis": "Units of N per kg times m reduce to J per kg; a units-algebra step with J as a plausible distractor.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q8c"
+   ],
+   "basis": "One-mark description of the area method, which is standard; the matching item lost marks to counting errors.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-5",
+   "p": 89,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Basic mgh calculation in one step; the 196 J and 49 J distractors catch slips.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-6",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q8c"
+   ],
+   "basis": "Trapezium area then multiplied by mass with a thousand-kg factor; several steps, and matching items score low.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d"
+   ],
+   "basis": "Conceptual reason why constant g fails over large heights; the distractors are weak but the idea is examined poorly.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q8c"
+   ],
+   "basis": "Written trapezium estimate with mass scaling; the same constant-g and graph-area errors apply.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d"
+   ],
+   "basis": "Conceptual result that energy equals mass times the g-r area; the gradient and g-at-r2 distractors are plausible.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q8",
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "Tie-break: energy exchange while a rocket rises is core Unit 3 content, so judge a's 85 is too high for a 4-option MCQ with a plausible 'mechanical energy decreases' distractor. Judge b's 70 leans on a falling-mass item (68%) that tests a different misconception. The 2020 KE item (31%) tests kinetic energy in circular motion, so it is only loosely relevant. Stem's 'ignoring air resistance' helps. Settle at 75.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-1-4-11",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q8c"
+   ],
+   "basis": "Counting 12 grid squares then scaling by the square area takes several steps; factor slips feed the four options.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-12",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4c",
+    "physics-2020-e1-Q4d"
+   ],
+   "basis": "Explaining that constant g overestimates the energy; the matching 2020 item lost marks for assuming g constant.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-13",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Energy-to-speed needs a square root of twice the area; the 1.8 km/s and 3.2 Mm/s distractors catch missing steps.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-14",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2021-mc-Q3"
+   ],
+   "basis": "Qualitative shape of an inverse-square field; the straight-line distractors are weak, though students confuse the shapes.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-15",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d"
+   ],
+   "basis": "Force area is mass times g-r area; the ratio idea is conceptual and '500 times smaller' is a tempting error.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-16",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q8c"
+   ],
+   "basis": "Average-g estimate with km-to-m conversion; one mark but several steps and unit traps.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-17",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q8c",
+    "physics-2023-mc-Q4"
+   ],
+   "basis": "Kinetic energy equals area under the force-distance graph; the conservative-force distractor is plausible.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-18",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q8c"
+   ],
+   "basis": "Requires reasoning about a concave curve against a chord; the other options are plausible.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Escape speed from 2GM over R; the 7.91 km/s orbital-speed distractor catches students who omit the square root of two.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q8c"
+   ],
+   "basis": "Square counting then multiplication by a grid scale; counting errors are noted for the matching item.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-21",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Standard energy-conservation height; the 41 m distractor from v squared over g is the main trap.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-22",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d",
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Height gain needs subtraction of altitudes before multiplying; the 1.3 MJ distractor catches use of total altitude.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d"
+   ],
+   "basis": "Identify the area between R and 2R for work per kilogram; the 0-to-2R distractor is plausible.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-24",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Energy conservation for speed from height in one substitution step; the matching written item reflects similar demand.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4c"
+   ],
+   "basis": "Work-based explanation for GPE increase in orbit; students often describe forces rather than work.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-1-4-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4d"
+   ],
+   "basis": "Tie-break: same skill (energy change from area under a field-strength graph), verified 2020 written item at 0.9/3 marks (about 30%). That is a multi-part written item with a broken-axis and constant-g step, which this MCQ gives as J/kg directly, so the MCQ is easier. Answer is one multiplication (area x 500 kg) and the 2.0 MJ distractor is a common forgetting-the-mass trap. Midpoint of 50 and 70 is supported by the evidence. Settle at 60.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-2-1-1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q1c",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "One-step Coulomb force calculation with unit prefixes; the 0.18 N and 1.8 N distractors catch scaling errors.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-2",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Inverse square scaling when distance changes; the one-third distractor is the common slip.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-3",
+   "p": 54,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Combined charge and distance scaling gives no change; students often expect a net doubling.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q1c",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Field magnitude and direction for a positive point charge; the nC conversion and direction both count.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3b",
+    "physics-2021-mc-Q3"
+   ],
+   "basis": "E equals V over d needs a cm-to-m conversion; the 2.5 times 10 squared distractor catches that omission.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-6",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q5b",
+    "physics-2023-e1-Q1c"
+   ],
+   "basis": "F equals qE with the electron charge; the 4.0e-17 power-of-ten distractor is plausible.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q5b",
+    "physics-2021-e1-Q5c"
+   ],
+   "basis": "Electron accelerates toward the positive plate; the sign-of-charge misconception is common.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-8",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q1",
+    "physics-2021-e1-Q2a"
+   ],
+   "basis": "Recall that field lines start on positive and end on negative charges; the other statements are common misconceptions.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-9",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q3"
+   ],
+   "basis": "Uniform field between plates; the zero-at-midpoint and stronger-near-positive distractors catch misconceptions.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q5b"
+   ],
+   "basis": "W equals qV needs the electron charge and 2000 V; the factor-of-two distractors catch slips.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-11",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q1"
+   ],
+   "basis": "Field at the midpoint of opposite charges points toward the negative charge; the zero-field distractor is common.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-12",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q5b",
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Zero-field point requires solving an inverse-square balance with a 4 to 1 ratio; the algebra is multi-step.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2",
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Inverse-square scaling of field strength with distance; one step with a clear answer.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q5b"
+   ],
+   "basis": "Acceleration as qE over m needs proton charge and mass; power-of-ten errors are common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q1",
+    "physics-2021-mc-Q4"
+   ],
+   "basis": "Qualitative comparison of electric and gravitational fields; the proton-gravity distractor relies on recalled magnitudes.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-2-1-16",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Tie-break: the verified 2023 Q2 item (Coulomb force scaling with distance, 55%) is the closest skill match but is one step. The disputed item adds charge sharing on contact (+2 uC each), a product-of-charges force comparison, and a sign reversal to repulsive. Each added step drops the expected score, and the sign-reversal distractor (one-third, attractive) is a targeted trap. Judge b's 25 is slightly low for a 4-option MCQ, and judge a's 40 is slightly high. Settle at 35.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     25,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

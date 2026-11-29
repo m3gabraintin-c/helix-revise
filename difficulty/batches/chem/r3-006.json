@@ -1,0 +1,799 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-4-2-3",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "What mass of copper is deposited from Cu²⁺(aq) by 0.200 mol of electrons?",
+   "options": [
+    "12.7 g",
+    "3.18 g",
+    "6.35 g",
+    "63.5 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-4",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "written",
+   "prompt": "Calculate the mass of nickel deposited from Ni²⁺(aq) when a current of 1.50 A flows for 45.0 minutes.",
+   "model_answer": "Q = 1.50 × 2700 = 4050 C; n(e⁻) = 4050/96 500 = 0.04197 mol; n(Ni) = 0.02098 mol; m = 0.02098 × 58.7 = 1.23 g.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-5",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "A current of 5.00 A passes through aqueous silver nitrate for 1.00 hour. The mass of silver deposited is closest to",
+   "options": [
+    "10.1 g",
+    "0.336 g",
+    "40.3 g",
+    "20.1 g"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-6",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "Faraday's first law of electrolysis states that the amount of substance produced at an electrode is",
+   "options": [
+    "directly proportional to the quantity of charge passed",
+    "inversely proportional to the current",
+    "directly proportional to the voltage applied",
+    "independent of the time of electrolysis"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-7",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "Two cells containing AgNO₃(aq) and CuSO₄(aq) are connected in series. If 0.20 mol of silver is deposited, the amount of copper deposited is",
+   "options": [
+    "0.20 mol",
+    "0.10 mol",
+    "0.40 mol",
+    "0.050 mol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-8",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "written",
+   "prompt": "How long, in minutes, is needed to plate 5.00 g of silver from Ag⁺(aq) using a current of 0.750 A?",
+   "model_answer": "n(Ag) = 5.00/107.9 = 0.04634 mol = n(e⁻); Q = 0.04634 × 96 500 = 4472 C; t = 4472/0.750 = 5963 s = 99.4 min.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-9",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "How long would it take a current of 3.00 A to deposit 2.00 g of zinc from Zn²⁺(aq)?",
+   "options": [
+    "16.4 min",
+    "65.6 min",
+    "32.8 min",
+    "1.97 min"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-10",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "The charge required to produce 1.00 kg of aluminium from Al³⁺ is closest to",
+   "options": [
+    "3.57 × 10⁶ C",
+    "3.57 × 10³ C",
+    "1.07 × 10⁴ C",
+    "1.07 × 10⁷ C"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-11",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "A current of 2.00 A for 965 s is used to produce chlorine from molten NaCl. The volume of Cl₂ at SLC (24.8 L mol⁻¹) is",
+   "options": [
+    "0.248 L",
+    "0.496 L",
+    "0.124 L",
+    "24.8 L"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-12",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "written",
+   "prompt": "Calculate the volume of oxygen at SLC (24.8 L mol⁻¹) produced at the anode when water is electrolysed with a current of 3.00 A for 20.0 minutes.",
+   "model_answer": "Q = 3.00 × 1200 = 3600 C; n(e⁻) = 0.03731 mol; n(O₂) = 0.03731/4 = 0.009326 mol; V = 0.009326 × 24.8 = 0.231 L.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-13",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "A charge of 1930 C deposits 0.347 g of a metal with molar mass 52.0 g mol⁻¹. The charge on the metal ion is",
+   "options": [
+    "+1",
+    "+3",
+    "+2",
+    "+4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-14",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "The Faraday constant represents",
+   "options": [
+    "the charge on a single electron",
+    "the current needed to deposit one gram of metal",
+    "the charge carried by one mole of electrons",
+    "the number of electrons in one coulomb"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-15",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "If the current in an electroplating cell is doubled and the time is halved, the mass of metal deposited will",
+   "options": [
+    "double",
+    "halve",
+    "increase four times",
+    "stay the same"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-16",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "written",
+   "prompt": "An aluminium smelter cell in Portland, Victoria operates at 150 kA for 24.0 hours. Calculate the mass of aluminium produced, in tonnes.",
+   "model_answer": "Q = 150 000 × 86 400 = 1.296 × 10¹⁰ C; n(e⁻) = 1.343 × 10⁵ mol; n(Al) = 4.48 × 10⁴ mol; m = 4.48 × 10⁴ × 27.0 = 1.21 × 10⁶ g = 1.21 t.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-17",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "When several electrolytic cells are connected in series, which quantity is the same in every cell?",
+   "options": [
+    "The charge passed through each cell",
+    "The mass of product at each cathode",
+    "The number of moles of product at each cathode",
+    "The voltage across each cell"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-18",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "In the electrolysis of water, 0.400 mol of electrons passes through the cell. The amount of oxygen gas produced is",
+   "options": [
+    "0.200 mol",
+    "0.100 mol",
+    "0.400 mol",
+    "0.800 mol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-19",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "What current is needed to deposit 0.635 g of copper from Cu²⁺(aq) in 30.0 minutes?",
+   "options": [
+    "0.536 A",
+    "2.14 A",
+    "1.07 A",
+    "64.3 A"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-20",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "written",
+   "prompt": "State Faraday's second law and illustrate it with an example.",
+   "model_answer": "For the same quantity of charge, the amount (mol) of substance produced is inversely proportional to the charge on the ion. E.g. 1 mol of electrons deposits 1 mol Ag from Ag⁺ but only 0.5 mol Cu from Cu²⁺.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-21",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "How many electrons pass a point in a circuit when 1.00 C of charge flows? (e = 1.60 × 10⁻¹⁹ C)",
+   "options": [
+    "1.60 × 10⁻¹⁹",
+    "6.02 × 10²³",
+    "1.04 × 10⁻⁵",
+    "6.24 × 10¹⁸"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-22",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "A current of 2.00 A is passed through CuSO₄(aq) for 1.00 hour, and 2.13 g of copper is actually deposited. The efficiency of the process is closest to",
+   "options": [
+    "90%",
+    "45%",
+    "100%",
+    "111%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-23",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "The charge required to produce 0.0500 mol of hydrogen gas by reduction of water is",
+   "options": [
+    "4.83 × 10³ C",
+    "9.65 × 10³ C",
+    "1.93 × 10⁴ C",
+    "9.65 × 10⁴ C"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-24",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "written",
+   "prompt": "A current of 1.00 A flowing for 1930 s deposits 1.187 g of tin. Determine the charge on the tin ion in the solution.",
+   "model_answer": "n(e⁻) = 1930/96 500 = 0.0200 mol; n(Sn) = 1.187/118.7 = 0.0100 mol; ratio 2:1, so the ion is Sn²⁺.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-2-25",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "written",
+   "prompt": "Cells containing AgNO₃(aq) and CuSO₄(aq) are connected in series. 1.079 g of silver is deposited. Calculate the mass of copper deposited.",
+   "model_answer": "n(Ag) = 1.079/107.9 = 0.0100 mol = n(e⁻); n(Cu) = 0.00500 mol; m(Cu) = 0.00500 × 63.5 = 0.318 g.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-far-1",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "A current of 2.00 A flows through an electrolytic cell for 10.0 minutes. How much charge passes through the cell?",
+   "options": [
+    "20.0 C",
+    "1.24 × 10⁻² C",
+    "1.20 × 10³ C",
+    "1.93 × 10⁵ C"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-far-2",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "What mass of copper is deposited at a cathode when 0.200 mol of electrons passes through CuSO₄(aq)?",
+   "options": [
+    "12.7 g",
+    "6.35 g",
+    "3.18 g",
+    "0.200 g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-far-3",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "Two cells, one containing AgNO₃(aq) and one containing Cu(NO₃)₂(aq), are connected in series. 1.08 g of silver is deposited in the first cell. What mass of copper is deposited in the second?",
+   "options": [
+    "0.318 g",
+    "0.635 g",
+    "1.08 g",
+    "1.27 g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-far-4",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "Which statement summarises Faraday's second law of electrolysis?",
+   "options": [
+    "The mass of product is inversely proportional to the current.",
+    "The amount of product formed is independent of the charge on the ion.",
+    "To deposit one mole of a metal, the number of moles of electrons required equals the charge on the metal ion.",
+    "Equal masses of different metals are deposited by the same quantity of electricity."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-far-5",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "mcq",
+   "prompt": "How long would it take a current of 10.0 A to deposit 0.500 mol of aluminium from molten Al₂O₃ (Al³⁺ + 3e⁻ → Al)?",
+   "options": [
+    "4.83 × 10³ s",
+    "9.65 × 10³ s",
+    "1.45 × 10⁴ s",
+    "4.34 × 10⁵ s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-far-6",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "written",
+   "prompt": "A car part is chromium plated from a solution containing Cr³⁺ ions using a current of 3.50 A for 45.0 minutes. Calculate the mass of chromium deposited. (3 marks)",
+   "model_answer": "Q = It = 3.50 × (45.0 × 60) = 9.45 × 10³ C; n(e⁻) = 9450/96 500 = 0.0979 mol; n(Cr) = 0.0979/3 = 0.0326 mol (Cr³⁺ + 3e⁻ → Cr); m(Cr) = 0.0326 × 52.0 = 1.70 g.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-far-7",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "written",
+   "prompt": "A current of 0.500 A was passed through a solution of a nickel salt for 1930 s, depositing 0.300 g of nickel. Use this data to determine the charge on the nickel ion. (3 marks)",
+   "model_answer": "Q = 0.500 × 1930 = 965 C; n(e⁻) = 965/96 500 = 0.0100 mol; n(Ni) = 0.300/58.7 = 0.00511 mol; ratio n(e⁻) : n(Ni) = 0.0100/0.00511 ≈ 2, so the ion is Ni²⁺.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-far-8",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "written",
+   "prompt": "Molten NaCl is electrolysed with a current of 5.00 A for 2.00 hours. Calculate the volume of chlorine gas produced, measured at SLC. (3 marks)",
+   "model_answer": "Q = 5.00 × (2.00 × 3600) = 3.60 × 10⁴ C; n(e⁻) = 36 000/96 500 = 0.373 mol; 2Cl⁻ → Cl₂ + 2e⁻ so n(Cl₂) = 0.373/2 = 0.187 mol; V = 0.187 × 24.8 = 4.63 L.",
+   "marks": 3
+  },
+  {
+   "id": "chem-4-2-c1",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Faraday's laws and calculations",
+   "type": "written",
+   "prompt": "How long, in minutes, must a current of 1.50 A flow to deposit 2.00 g of silver from a solution of Ag⁺ ions?",
+   "model_answer": "About 19.9 minutes (1.19 × 10³ s)",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-1",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "While a secondary cell is being recharged, it operates as",
+   "options": [
+    "an electrolytic cell",
+    "a galvanic cell",
+    "a fuel cell",
+    "a primary cell"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-2",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "Which property is essential for a cell to be rechargeable?",
+   "options": [
+    "The electrolyte must be aqueous",
+    "The discharge products remain in contact with the electrodes so the reaction can be reversed",
+    "The products must be gases that escape",
+    "The anode must be made of an inert metal"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-3",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "During recharging, the electrode that acted as the anode during discharge",
+   "options": [
+    "remains the anode and is connected to the positive terminal",
+    "becomes the cathode and is connected to the positive terminal",
+    "becomes the cathode and is connected to the negative terminal of the charger",
+    "remains the anode and is connected to the negative terminal"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-4",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "written",
+   "prompt": "Write the overall equation for the discharge of a lead–acid battery.",
+   "model_answer": "Pb(s) + PbO₂(s) + 4H⁺(aq) + 2SO₄²⁻(aq) → 2PbSO₄(s) + 2H₂O(l)",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-5",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "The half-equation at the anode during discharge of a lead–acid battery is",
+   "options": [
+    "PbO₂(s) + SO₄²⁻(aq) + 4H⁺(aq) + 2e⁻ → PbSO₄(s) + 2H₂O(l)",
+    "PbSO₄(s) + 2e⁻ → Pb(s) + SO₄²⁻(aq)",
+    "Pb²⁺(aq) + 2e⁻ → Pb(s)",
+    "Pb(s) + SO₄²⁻(aq) → PbSO₄(s) + 2e⁻"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-6",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "The half-equation at the cathode during discharge of a lead–acid battery is",
+   "options": [
+    "PbO₂(s) + SO₄²⁻(aq) + 4H⁺(aq) + 2e⁻ → PbSO₄(s) + 2H₂O(l)",
+    "Pb(s) + SO₄²⁻(aq) → PbSO₄(s) + 2e⁻",
+    "2H⁺(aq) + 2e⁻ → H₂(g)",
+    "PbSO₄(s) + 2H₂O(l) → PbO₂(s) + SO₄²⁻(aq) + 4H⁺(aq) + 2e⁻"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-7",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "As a car's lead–acid battery discharges, the density of the electrolyte",
+   "options": [
+    "increases because water is consumed",
+    "decreases because sulfuric acid is consumed and water is produced",
+    "stays constant because the reaction is reversible",
+    "increases because PbSO₄ dissolves"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-8",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "written",
+   "prompt": "Explain why the PbSO₄ formed during discharge in a lead–acid battery allows the battery to be recharged.",
+   "model_answer": "PbSO₄ is insoluble and stays attached to the electrodes, so when current is reversed it can be oxidised back to PbO₂ at one electrode and reduced back to Pb at the other.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-9",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "When a lithium-ion battery in a mobile phone discharges, lithium ions move",
+   "options": [
+    "from the metal oxide electrode to the graphite electrode",
+    "from the positive terminal to the negative terminal through the external wire",
+    "from the graphite electrode to the metal oxide electrode",
+    "only within the graphite electrode"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-10",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "Which half-equation occurs at the negative electrode during discharge of a lithium-ion cell?",
+   "options": [
+    "Li⁺ + C₆ + e⁻ → LiC₆",
+    "Li⁺ + CoO₂ + e⁻ → LiCoO₂",
+    "2Li + 2H₂O → 2LiOH + H₂",
+    "LiC₆ → Li⁺ + C₆ + e⁻"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-11",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "Lithium is particularly suited to batteries for electric vehicles mainly because it",
+   "options": [
+    "has a low molar mass and a very low reduction potential, giving a high voltage and energy density",
+    "is the most abundant metal in the Earth's crust",
+    "is unreactive with air and water",
+    "has a very high reduction potential, making it a strong oxidant"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-12",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "written",
+   "prompt": "Write the half-equation at the graphite electrode while a lithium-ion battery is being recharged.",
+   "model_answer": "Li⁺ + C₆ + e⁻ → LiC₆",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-13",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "The electrolyte in a lithium-ion battery is non-aqueous because",
+   "options": [
+    "water would not conduct electricity",
+    "lithium reacts with water",
+    "lithium salts are insoluble in water",
+    "water would make the battery too heavy"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-14",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "To recharge a battery, the positive terminal of the charger must be connected to",
+   "options": [
+    "the negative electrode of the battery, which becomes the anode",
+    "the positive electrode of the battery, which becomes the cathode",
+    "the positive electrode of the battery, which becomes the anode during recharging",
+    "either electrode, as polarity does not matter"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-15",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "A rechargeable battery gradually loses capacity after hundreds of cycles. A likely reason is",
+   "options": [
+    "the Faraday constant changes with use",
+    "the battery becomes a primary cell",
+    "the electrolyte becomes a stronger oxidant over time",
+    "side reactions and physical changes to the electrodes reduce the amount of reactant that can be regenerated"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-16",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "written",
+   "prompt": "Explain why the charger voltage must be greater than the battery's voltage during recharging.",
+   "model_answer": "The recharge reaction is non-spontaneous, so the applied voltage must exceed the cell's EMF to push electrons in the reverse direction and also overcome internal resistance.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-17",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "Overcharging a lead–acid battery can produce gases. These gases are",
+   "options": [
+    "hydrogen and oxygen",
+    "chlorine and hydrogen",
+    "sulfur dioxide and oxygen",
+    "carbon dioxide and hydrogen"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-18",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "In a nickel–metal hydride (NiMH) cell, the half-equation at the anode during discharge is",
+   "options": [
+    "M + H₂O + e⁻ → MH + OH⁻",
+    "MH + OH⁻ → M + H₂O + e⁻",
+    "NiOOH + H₂O + e⁻ → Ni(OH)₂ + OH⁻",
+    "Ni²⁺ + 2e⁻ → Ni"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-19",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "Which equation represents the overall reaction when a lead–acid battery is recharged?",
+   "options": [
+    "Pb + PbO₂ + 4H⁺ + 2SO₄²⁻ → 2PbSO₄ + 2H₂O",
+    "2H₂O → 2H₂ + O₂",
+    "2PbSO₄ + 2H₂O → Pb + PbO₂ + 4H⁺ + 2SO₄²⁻",
+    "Pb + SO₄²⁻ → PbSO₄ + 2e⁻"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-20",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "written",
+   "prompt": "Explain how the labels anode/cathode and the polarity of each electrode change when a rechargeable battery switches from discharge to recharge.",
+   "model_answer": "The polarity of each electrode stays the same (negative stays negative), but the labels swap: the negative electrode is the anode on discharge and the cathode on recharge, and the positive electrode is the cathode on discharge and the anode on recharge.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-21",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "In a lithium-ion cell with a LiCoO₂ cathode, what is reduced at the cathode during discharge?",
+   "options": [
+    "Lithium, from +1 to 0",
+    "Oxygen, from −2 to −1",
+    "Carbon in the graphite",
+    "Cobalt, from the +4 to the +3 oxidation state"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-22",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "Which of the following is a primary (non-rechargeable) cell?",
+   "options": [
+    "Alkaline zinc–manganese dioxide cell",
+    "Lead–acid cell",
+    "Lithium-ion cell",
+    "Nickel–metal hydride cell"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-23",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "During discharge of a lead–acid battery, the oxidation number of lead at the positive electrode changes from",
+   "options": [
+    "0 to +2",
+    "+4 to +2",
+    "+2 to +4",
+    "+2 to 0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-24",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "written",
+   "prompt": "A standard car battery is labelled 12 V. Each lead–acid cell produces about 2 V. Explain how the battery achieves 12 V.",
+   "model_answer": "Six cells of about 2 V each are connected in series, so their voltages add to about 12 V.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-3-25",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "written",
+   "prompt": "Give one advantage and one disadvantage of lithium-ion batteries for electric vehicles in Australia.",
+   "model_answer": "Advantage: high energy density and low mass give a long driving range and many recharge cycles. Disadvantage: risk of thermal runaway/fire, high cost, or environmental impacts of mining lithium and cobalt.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-bat-1",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "When a rechargeable (secondary) cell is being recharged, which statement is correct?",
+   "options": [
+    "It operates as a galvanic cell, and the electrode polarities reverse.",
+    "The electrode that was the anode during discharge becomes the cathode.",
+    "The negative terminal of the charger is connected to the positive electrode of the cell.",
+    "The spontaneous discharge reaction runs faster."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-bat-2",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "Why can a lead–acid car battery be recharged, while a standard alkaline cell is not designed to be?",
+   "options": [
+    "The lead–acid battery has a higher voltage.",
+    "The discharge products in a lead–acid battery are gases that can be recaptured.",
+    "The discharge product PbSO₄(s) stays in contact with the electrodes, so it can be converted back into reactants.",
+    "Lead is a stronger oxidant than zinc."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-bat-3",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "Overall discharge reaction of a lead–acid battery: Pb(s) + PbO₂(s) + 4H⁺(aq) + 2SO₄²⁻(aq) → 2PbSO₄(s) + 2H₂O(l). As the battery discharges, what happens to the electrolyte?",
+   "options": [
+    "Its pH decreases and its density increases.",
+    "Its sulfuric acid concentration increases.",
+    "It turns blue as Pb²⁺ ions accumulate.",
+    "Its sulfuric acid concentration and density decrease."
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

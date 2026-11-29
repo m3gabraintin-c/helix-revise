@@ -1,0 +1,244 @@
+2023 VCE Mathematical Methods 2 external assessment report
+General comments
+This is the first year of the new study design and most students were able to respond effectively to the questions involving the introduced concepts, such as Newton’s method in Questions 3f. and 3g. and the point of inflection in Question 3d.
+As the examination papers were scanned, students needed to use a HB or darker pencil or a dark blue or black pen.
+Some students had difficulty understanding some of the concepts, such as the difference between average value of a function and average rate of change (Questions 2b. and 2c.). This year two questions involved strictly increasing and strictly decreasing functions. In Question 3e. many students used round brackets instead of square brackets. In Question 5b. either bracket type was appropriate as the maximal domain was not required. Some students did not attempt Question 3a. They appeared to be confused by the limit notation .
+Students need to ensure that they show adequate working where a question is worth more than one mark, as communication is important in mathematics. A number of questions could be answered using trial and error in this year’s paper, especially in relation to probability, Questions 4f. and 4g. Drawing a diagram can often be helpful to show the output for some of the trials. Students are allowed to use their technology to find the area between two curves using the bounded area function, but they must show some relevant working if the question is worth more than one mark. Often, questions require that a definite integral is written down, such as in Question 1cii. In Question 4d. students were expected to identify and write down the n and p values for the binomial distribution, not just the answer. 
+There were a number of transcription errors, and incorrect use of brackets and vinculums, in Questions 1b., 1ci., 1d. and 3ci. Students needed to take more care when reading the output from their technology. For example, some students wrote  instead of  in Question 1b. Others wrote  instead of  in Question 1ci.
+Students need to make sure they give their answers to the required accuracy. In most of Question 1, Questions 3b. and 3h., and Question 4i., exact values were required. In all questions where a numerical answer is required, an exact value must be given unless otherwise specified. A number of students gave approximate answers as their final response to these questions. In Question 3f. some students gave their answers correct to two decimal places when the response required three decimal places. 
+There were a number of rounding errors, especially in Questions 1ciii., Questions 3d. and 3f., Questions 4a. and 4h., and Question 5ci. Students must make sure they have their technology set to the correct float or take more care when reading and transcribing the output.
+Students need to improve their communication with ‘show that’ and transformation questions. There was only one ‘show that’ question this year, Question 2a. Sufficient working out, presented as a set of logical steps with a conclusion, needed to be shown. In Question 5a., the transformation question, the correct wording needed to be used, such as ‘reflect in the y-axis’.
+In general, students appeared to have made good use of their technology, for example in finding the equations of tangent lines, finding bounded areas and using graph sliders to get approximate answers to complicated questions. Some students, however, need more practice at interpreting the output from their technology, especially when the technology uses numerical methods to find solutions. In Question 3cii., the tangent line passes through the origin, but some students gave as their final answer, not appearing to recognise that  should be zero. 
+Most students made a good attempt at the probability questions. Some students, however, still misinterpreted the wording. Errors occurred in Questions 4a., b., c. and d. 
+Students are reminded to read questions carefully before responding and then to reread questions after they have answered them to ensure that they have given the required response. Question 1a. required the answers to be in coordinate form. Question 3ci. required an equation. In Question 3cii. many students only found the value of a and did not continue to find the equation of the tangent.
+Specific information
+Section A – Multiple-choice questions
+The table indicates the percentage of students who chose each option. Grey shading indicates the correct response. The statistics in this report may be subject to rounding, resulting in a total of more or less than 100 per cent.
+Question | Correct answer | % A | % B | % C | % D | % E | % N/A | Comments
+1 | E | 2 | 16 | 2 | 3 | 77 | 0 | 
+2 | A | 53 | 29 | 3 | 6 | 8 | 0 | 
+3 | E | 22 | 12 | 11 | 7 | 47 | 0 | The domain of p is  and the domain of q is .The domain of the sum function  is the intersection of the two domains.
+4 | B | 15 | 55 | 10 | 14 | 4 | 1 | 
+5 | D | 9 | 16 | 8 | 62 | 4 | 0 | 
+6 | D | 3 | 4 | 41 | 49 | 2 | 0 |  and 
+7 | C | 3 | 12 | 60 | 7 | 17 | 0 | 
+8 | C | 12 | 14 | 49 | 16 | 9 | 1 | Let G represent a green ball being selected. 
+9 | C | 7 | 9 | 42 | 31 | 10 | 0 | For f  to be continuous at , For f  to be smooth at , So, solving  and  for a,
+10 | B | 8 | 60 | 14 | 13 | 5 | 1 | 
+11 | E | 6 | 13 | 8 | 51 | 22 | 1 |  
+12 | E | 11 | 14 | 26 | 18 | 29 | 1 | From observation,  and the maximum will occur when , .When , .
+13 | C | 16 | 22 | 52 | 7 | 3 | 1 | 
+14 | D | 6 | 33 | 22 | 29 | 10 | 1 | The positive x-intercept is .Find the tangent line at .Solve  for a.,  or Hence there are three solutions.Alternatively, a graphical approach could be taken.
+15 | A | 65 | 6 | 17 | 4 | 6 | 0 | 
+16 | B | 14 | 69 | 8 | 5 | 4 | 0 | 
+17 | B | 6 | 28 | 26 | 26 | 13 | 1 | The base of the cylinder has a circumference of  units. , , The formula for volume of the cylinder is 
+18 | E | 12 | 9 | 22 | 26 | 29 | 1 | Number of local minima112439The number of local minima is . |  | Number of local minima | 1 | 1 | 2 | 4 | 3 | 9
+ | Number of local minima
+1 | 1
+2 | 4
+3 | 9
+19 | D | 27 | 11 | 13 | 32 | 16 | 1 |  for two unique solutions.One solution has to be positive and the other negative.Solve  for k, when  and .ORUse the quadratic formula and solve:  and So solve   and  for k
+20 | A | 30 | 19 | 26 | 14 | 9 | 1 | ,  where ,  as  , The largest interval of x values for which   and  both exist is,  
+Section B
+Question 1a.
+Marks | 0 | 1 | Average
+% | 9 | 91 | 0.9
+ and 
+This question was answered well. Coordinates were required.
+Question 1b.
+Marks | 0 | 1 | 2 | Average
+% | 6 | 25 | 68 | 1.6
+
+ and 
+Some students only gave the x values. Exact answers were required.
+Question 1ci.
+Marks | 0 | 1 | Average
+% | 14 | 86 | 0.9
+, 
+Some students incorrectly transcribed  from their technology, giving the answer . Exact answers were required.
+Question 1cii.
+Marks | 0 | 1 | 2 | Average
+% | 25 | 15 | 61 | 1.4
+ or 
+Some students only gave one of the definite integrals.  was a common incorrect answer. There were a lot of sign errors, where students were subtracting the equations the wrong way around. Some unsuccessfully split the integrals into extra parts.
+Question 1ciii.
+Marks | 0 | 1 | Average
+% | 42 | 58 | 0.6
+
+Students who set up the definite integrals correctly in part cii. were generally successful with this question. 5.94 was a common incorrect answer.
+Question 1d.
+Marks | 0 | 1 | 2 | 3 | 4 | Average
+% | 61 | 11 | 9 | 6 | 13 | 1.0
+Method 1 (equating coefficients), , , , 
+, ,  or ,  
+Method 2 (using transformations), turning point is on the x-axis, solve  for a when ,   and when   ,  
+, ,  or ,  
+This question was not done well. There were many different approaches taken. Those who used method 1 were generally successful. Those who used method 2 often had sign errors in their expressions for k. Exact answers were required. Some students only gave one set of values for a and b.
+
+Question 2a.
+Marks | 0 | 1 | 2 | Average
+% | 16 | 18 | 66 | 1.5
+, , , , 
+As this was a ‘show that’ question, appropriate working with logical sequencing needed to be shown. Many students were able to show that . Some students wrote  instead of .
+Question 2b.
+Marks | 0 | 1 | 2 | Average
+% | 54 | 3 | 42 | 0.9
+
+Some students had the correct formula for average value of a function but used incorrect values.  was often seen. Other students found the average rate of change.
+Question 2c.
+Marks | 0 | 1 | Average
+% | 45 | 55 | 0.5
+
+A common incorrect answer was .
+Question 2di.
+Marks | 0 | 1 | Average
+% | 60 | 40 | 0.4
+
+Many students were able to find k, but not m.  was often seen.
+
+Question 2dii.
+Marks | 0 | 1 | 2 | Average
+% | 76 | 12 | 12 | 0.4
+, 
+This question was not done well. Some students were able to set up a correct equation. A general solution was required. Some students wrote . 
+Question 2diii.
+Marks | 0 | 1 | 2 | 3 | Average
+% | 39 | 25 | 12 | 24 | 1.2
+Many students had the correct graph for . The coordinates of the endpoints were missing on some graphs. Some students did not draw graphs with the correct curvature. Linear graphs were sometimes seen.
+Question 3a.
+Marks | 0 | 1 | Average
+% | 25 | 75 | 0.7
+5
+This question was done well. Some students did not attempt the question and appear not to have recognised the notation  A common incorrect answer was 6. 
+Question 3b.
+Marks | 0 | 1 | Average
+% | 15 | 85 | 0.9
+ or 
+This question was done well. Some students did not include the base.
+Question 3ci.
+Marks | 0 | 1 | Average
+% | 48 | 52 | 0.5
+ or 
+An equation was required. There were many transcription errors such as  and . Some students attempted to find the equation by hand, making algebraic errors.
+Question 3cii.
+Marks | 0 | 1 | 2 | Average
+% | 52 | 34 | 15 | 0.6
+, a = 2.617 84…, 
+Some students did not substitute  into the correct equation. Many misread the question and found the equation of the tangent line at , giving  as the answer. Some substituted  rather than  into their equation.  was often seen. 
+Question 3d.
+Marks | 0 | 1 | Average
+% | 42 | 58 | 0.6
+
+Many students gave the coordinates of the stationary points  and  rather than the coordinates of the point of inflection. There were some rounding errors.
+Question 3e.
+Marks | 0 | 1 | Average
+% | 65 | 35 | 0.4
+
+Round brackets were often seen; these were incorrect as the largest interval of x values was required, which included the interval endpoints. In some cases, it was impossible to determine whether the student meant round or square brackets. Another incorrect response was . These students have incorrectly interpreted the question requirements as asking for intervals where the function is strictly increasing.
+Question 3f.
+Marks | 0 | 1 | 2 | Average
+% | 36 | 10 | 54 | 1.2
+, ,  
+Many students were familiar with Newton’s method. Answers were required to three decimal places. Some students only had one correct answer. Others had rounding errors.
+Question 3g.
+Marks | 0 | 1 | Average
+% | 79 | 21 | 0.2
+The solutions to  will give the x values of the turning points of the graph. The tangents to the graph will be horizontal lines and . Hence,  will be undefined.
+There were some good explanations. Some students only mentioned the two solutions.  
+Question 3h.
+Marks | 0 | 1 | 2 | Average
+% | 86 | 12 | 3 | 0.2
+ and , 
+This question was not done well. Many students indicated that  but did not combine it with . Some formulated the question correctly but did not provide an answer. Others found an approximate value for the answer such as . An exact answer was required.
+Question 4a.
+Marks | 0 | 1 | Average
+% | 21 | 79 | 0.8
+
+This question was answered well. There were some rounding errors. 0.1586 was sometimes seen. Some students found  rather than .
+Question 4b.
+Marks | 0 | 1 | Average
+% | 41 | 59 | 0.6
+
+A common error was that students solved , giving as the answer.
+Question 4c.
+Marks | 0 | 1 | Average
+% | 23 | 77 | 0.8
+
+This question was answered well.  was seen occasionally. Students need to be aware that with continuous probability . Some students gave  as the answer, which was the probability of the tennis ball being larger than  cm.
+Question 4d.
+Marks | 0 | 1 | 2 | Average
+% | 28 | 18 | 54 | 1.3
+, 
+Some students gave only the answer. Appropriate working must be shown for questions worth more than one mark. Students needed to give the n and p values. Some students solved  or .
+Question 4e.
+Marks | 0 | 1 | 2 | Average
+% | 31 | 16 | 53 | 1.2
+ = 0.8960
+Most students realised this was a conditional probability question.  was a common incorrect answer.  was also a common incorrect approach.
+Question 4f.
+Marks | 0 | 1 | 2 | Average
+% | 59 | 15 | 26 | 0.7
+ or  or , 
+The maximum value of the standard deviation was not asked for in the question. Hence  and  were accepted.
+,  was a common incorrect approach. Trial and error could be used but students must make sure they show some appropriate working. Drawing a diagram and showing the probabilities was acceptable.
+Question 4g.
+Marks | 0 | 1 | 2 | Average
+% | 66 | 15 | 19 | 0.5
+, , , , 90%
+Many students calculated  incorrectly, and  was often seen. Some had the correct z value but then gave the answer as 95%.
+Question 4h.
+Marks | 0 | 1 | Average
+% | 43 | 57 | 0.6
+
+This question was answered well. There were some rounding errors.
+Question 4i.
+Marks | 0 | 1 | Average
+% | 45 | 55 | 0.6
+
+This question was answered reasonably well. An exact answer was required.
+Question 4j.
+Marks | 0 | 1 | 2 | Average
+% | 89 | 5 | 6 | 0.2
+Method 1 (transform the mean), to maintain area of 1,  or , 
+Method 2 (simultaneous equations),  and , 
+This question was not done well. Some students did not attempt the question. Others were able to recognise that  but were unable to find their values. A common incorrect answer was  and . Many of those who attempted the second method did not multiply the terminals by b.
+
+Question 5a.
+Marks | 0 | 1 | 2 | Average
+% | 18 | 48 | 35 | 1.2
+Reflect in the y-axis and then translate 2 units to the right; or translate 2 units left and then reflect in the y-axis; or translate 2 units to the right only, as f is an even function. 
+This question was done reasonably well. The order of the transformations needed to be correct, as well as the wording. A common incorrect answer was ‘reflect in the y-axis and then translate 2 units to the left’.
+Question 5b.
+Marks | 0 | 1 | 2 | Average
+% | 40 | 21 | 39 | 1.0
+A domain of , with a range of ; or a domain of , with a range of ; or, if  was defined with a domain that is a subset of , then the domain and range of the student’s  was accepted because the question did not ask for the maximal domains.
+Often the domain and range were reversed. Students gave the domain and range of , not .
+Many students appeared to find the notation confusing.
+Question 5ci.
+Marks | 0 | 1 | Average
+% | 45 | 55 | 0.6
+
+This question was answered well. Some students did not realise that P and Q were points on the line  and had different values for x and y. Others substituted their x values back into the equation to find y and made rounding errors. Q was sometimes seen.
+Question 5cii.
+Marks | 0 | 1 | 2 | Average
+% | 65 | 6 | 29 | 0.6
+
+Some students set up the correct definite integral but did not provide an answer. Others did not multiply the 
+definite integral by 2, giving 2.78 as the answer. Some used , which is incorrect. Other 
+students had the correct answer but set up the definite integral incorrectly. 
+
+Question 5d.
+Marks | 0 | 1 | Average
+% | 87 | 13 | 0.1
+
+This question was not done well. A common incorrect answer was .
+Question 5e.
+Marks | 0 | 1 | Average
+% | 96 | 4 | 0.0
+
+This question was not done well. Many students did not attempt the question.
+Question 5f.
+Marks | 0 | 1 | 2 | Average
+% | 86 | 2 | 12 | 0.3
+ 
+There were some good attempts at this question. Those students who set up the correct definite integral generally gave the correct answer. Some students had incorrect terminals of integration. A common incorrect terminal was , which is the x value of the point of intersection of the graphs of  and , not  and h.

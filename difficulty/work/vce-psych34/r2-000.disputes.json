@@ -1,0 +1,92 @@
+{
+ "batch": "difficulty/batches/vce-psych34/r2-000.json",
+ "disputes": [
+  {
+   "id": "psych34a1-con-5",
+   "a": {
+    "id": "psych34a1-con-5",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q1"
+    ],
+    "basis": "Deliberate investigation is clearly conscious; the distractors are less plausible."
+   },
+   "b": {
+    "id": "psych34a1-con-5",
+    "p": 60,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2023-mc-q1"
+    ],
+    "basis": "Telling a deliberate decision from a startle response matches the 40% conscious/unconscious item."
+   }
+  },
+  {
+   "id": "vce-psych34-sp-c1",
+   "a": {
+    "id": "vce-psych34-sp-c1",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-1d",
+     "psychology-2020-e2-3a"
+    ],
+    "basis": "Application of LTP and LTD across practice and cessation; the stopping phase is a common trap."
+   },
+   "b": {
+    "id": "vce-psych34-sp-c1",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-4a"
+    ],
+    "basis": "Practice-driven strengthening versus decline over months, requiring plasticity reasoning beyond recall."
+   }
+  },
+  {
+   "id": "psych34a1-gas-2",
+   "a": {
+    "id": "psych34a1-gas-2",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q4",
+     "psychology-2024-mc-q14"
+    ],
+    "basis": "Eustress as positive stress is a definitional MCQ; stress MCQs score high."
+   },
+   "b": {
+    "id": "psych34a1-gas-2",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q14"
+    ],
+    "basis": "Distinguishing eustress from distress requires understanding of positive versus negative appraisal."
+   }
+  },
+  {
+   "id": "psych34a1-gba-5",
+   "a": {
+    "id": "psych34a1-gba-5",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-2a",
+     "psychology-2023-e2-9"
+    ],
+    "basis": "Stress causing digestive discomfort applies the gut-brain axis to a scenario."
+   },
+   "b": {
+    "id": "psych34a1-gba-5",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q7"
+    ],
+    "basis": "Correlation-versus-causation reasoning about stress and digestive discomfort, a moderate-demand inference."
+   }
+  }
+ ]
+}

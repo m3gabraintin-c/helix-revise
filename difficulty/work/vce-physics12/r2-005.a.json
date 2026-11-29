@@ -1,0 +1,491 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-ref-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "One Snell step with a sign-inversion trap (19.5 deg) and a critical-angle distractor; 2-mark Snell items run 70-75 percent."
+  },
+  {
+   "id": "physics12a1-ref-23",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Conceptual parallel-block result; distractors are plausible but the idea is standard."
+  },
+  {
+   "id": "physics12a1-ref-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Needs the critical-angle comparison and TIR reflection rule; similar TIR decision item averaged 45 percent."
+  },
+  {
+   "id": "physics12a1-ref-25",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Abstract reasoning about why n<1 is impossible; no matching statistic in the pack."
+  },
+  {
+   "id": "physics12a1-ref-26",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "Single Snell calculation, 2 marks; comparable items averaged 70-75 percent."
+  },
+  {
+   "id": "physics12a1-ref-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Two-part calculation with the wavelength-in-glass trap; related wavelength and index items 45-55 percent."
+  },
+  {
+   "id": "physics12a1-ref-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Explanation needs the speed-wavelength link, which students often skip; related item averaged 45 percent."
+  },
+  {
+   "id": "physics12a1-ref-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Critical-angle calculation plus recall of two TIR conditions; comparable TIR items 40-45 percent."
+  },
+  {
+   "id": "physics12a1-ref-30",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2022-e1-Q13a"
+   ],
+   "basis": "Two-index Snell calculation, 2 marks; slightly harder than a single-index step."
+  },
+  {
+   "id": "physics12a1-ref-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q13a",
+    "physics-2022-e1-Q13b"
+   ],
+   "basis": "Four-mark practical description with method and measured quantity; open-response practicals score low."
+  },
+  {
+   "id": "physics12a1-ref-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b"
+   ],
+   "basis": "Fibre TIR explanation, 3 marks; same skill as a comparable item that averaged 40 percent."
+  },
+  {
+   "id": "physics12a1-ref-33",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Familiar refraction phenomenon; explanation needs the speed change and the normal."
+  },
+  {
+   "id": "physics12a1-ref-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b",
+    "physics-2022-e1-Q13a"
+   ],
+   "basis": "Refraction calculation then a TIR check using the critical angle; the check is the trap."
+  },
+  {
+   "id": "physics12a1-ref-35",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q15",
+    "physics-2022-e1-Q14e"
+   ],
+   "basis": "Two trials plus averaging with calculator work; data-analysis items in the pack average 55-67 percent."
+  },
+  {
+   "id": "physics12a1-ref-36",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Four parts with speed, wavelength and frequency-unchanged traps; the multi-step wavelength item averaged 42 percent."
+  },
+  {
+   "id": "physics12a1-ref-37",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q15",
+    "physics-2022-e1-Q13b"
+   ],
+   "basis": "Explaining dispersion needs the refractive index varying with wavelength; the colour-order item averaged 67 percent and the sketch item 57 percent."
+  },
+  {
+   "id": "vce-physics12-rs-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12a",
+    "physics-2021-e1-Q12a"
+   ],
+   "basis": "One-step Snell calculation, 1 mark; comparable single Snell steps averaged 70-75 percent."
+  },
+  {
+   "id": "physics12a2-tir-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Recall of a critical-angle calculation; the distractors are near values, so accuracy is below a one-step recall."
+  },
+  {
+   "id": "physics12a2-tir-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Two-condition recall; the pack shows students confuse which angle must be larger."
+  },
+  {
+   "id": "physics12a2-tir-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q15",
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Dispersion reasoning on a standard prism idea; comparable items 67-71 percent."
+  },
+  {
+   "id": "physics12a2-tir-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a"
+   ],
+   "basis": "One-step air-to-water Snell calculation; distractors reflect common inversions."
+  },
+  {
+   "id": "physics12a2-tir-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b"
+   ],
+   "basis": "Optical fibre TIR as an MCQ; the written version of the same idea averaged 40 percent."
+  },
+  {
+   "id": "physics12a2-tir-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Critical-angle calculation plus a sparkle explanation; the TIR items in the pack average 40-45 percent."
+  },
+  {
+   "id": "physics12a2-tir-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b",
+    "physics-2022-e1-Q13a"
+   ],
+   "basis": "Critical angle at glass-water, then comparing two incident angles; same demand as ref-34."
+  },
+  {
+   "id": "physics12a2-tir-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q15",
+    "physics-2022-e1-Q13b"
+   ],
+   "basis": "Prism dispersion plus rainbow colour order, both needed; combined explanation scores low."
+  },
+  {
+   "id": "vce-physics12-ti-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Direct critical-angle recall with a 42 degree option and an obviously wrong 90 degree distractor."
+  },
+  {
+   "id": "physics12a2-nsi-1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Isotope definition MCQ; the mass-number distractor is a common confusion. No nuclear entries in the pack."
+  },
+  {
+   "id": "physics12a2-nsi-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Neutron number is A minus Z; one subtraction. No nuclear entries in the pack."
+  },
+  {
+   "id": "physics12a2-nsi-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the strong nuclear force role; distractors are clearly weaker."
+  },
+  {
+   "id": "physics12a2-nsi-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that high-Z stable nuclei have more neutrons than protons."
+  },
+  {
+   "id": "physics12a2-nsi-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Binding-energy peak recall; iron is well known but needs the curve in mind."
+  },
+  {
+   "id": "physics12a2-nsi-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Mass defect to energy then per-nucleon division with a unit conversion; the multi-step calculation in the pack averaged 42 percent."
+  },
+  {
+   "id": "physics12a2-nsi-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Neutron counts are easy, but the reason for radioactivity needs stability ideas. No nuclear entries in the pack."
+  },
+  {
+   "id": "physics12a2-nsi-8",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining neutron excess in large nuclei needs two ideas combined. No nuclear entries in the pack."
+  },
+  {
+   "id": "vce-physics12-ns-c1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distractors are clearly wrong; the key idea is recall of the strong force."
+  },
+  {
+   "id": "physics12a2-abg-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Paper stops alpha radiation; standard recall."
+  },
+  {
+   "id": "physics12a2-abg-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alpha decay daughter needs both mass and atomic number change."
+  },
+  {
+   "id": "physics12a2-abg-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta-minus daughter needs Z to increase and A to stay fixed; distractors test this."
+  },
+  {
+   "id": "physics12a2-abg-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamma emission changes neither A nor Z; a common misconception is the reverse."
+  },
+  {
+   "id": "physics12a2-abg-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Infer the source from absorber data; paper and aluminium results point to beta."
+  },
+  {
+   "id": "physics12a2-abg-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two nuclear equations with particle identification; no nuclear entries in the pack."
+  },
+  {
+   "id": "physics12a2-abg-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark comparison of ionising and penetrating power; students often give only one property."
+  },
+  {
+   "id": "physics12a2-abg-8",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining both suitability and safety for americium in a smoke detector; open-response reasoning."
+  },
+  {
+   "id": "physics12a2-abg-9",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alpha particle identity is standard recall."
+  },
+  {
+   "id": "physics12a2-abg-10",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta-minus identity is standard recall."
+  },
+  {
+   "id": "physics12a2-abg-11",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamma radiation identity is standard recall."
+  },
+  {
+   "id": "physics12a2-abg-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alpha-decay daughter with mass and atomic number changes; distractors test each."
+  },
+  {
+   "id": "physics12a2-abg-13",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta-minus daughter; Z increases by one."
+  },
+  {
+   "id": "physics12a2-abg-14",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta and alpha comparison of charge sign and mass; standard recall."
+  },
+  {
+   "id": "physics12a2-abg-15",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamma is uncharged so it is undeflected; standard recall."
+  },
+  {
+   "id": "physics12a2-abg-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta-plus daughter: Z decreases by one with A unchanged; a common sign confusion."
+  },
+  {
+   "id": "physics12a2-abg-17",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Internal hazard of an alpha source is standard recall."
+  },
+  {
+   "id": "physics12a2-abg-18",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lead is the standard gamma shield; aluminium foil is a tempting but wrong option."
+  },
+  {
+   "id": "physics12a2-abg-19",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alpha emission reduces neutron number by two; requires N = A minus Z."
+  },
+  {
+   "id": "physics12a2-abg-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta-minus neutron-to-proton change; the reversed option is a common confusion."
+  },
+  {
+   "id": "physics12a2-abg-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamma follows decay because the daughter is excited; conceptual."
+  },
+  {
+   "id": "physics12a2-abg-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alpha ionising power from charge and speed; conceptual comparison."
+  },
+  {
+   "id": "physics12a2-abg-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Paper thickness gauging needs a beta source; requires applying the penetration property."
+  },
+  {
+   "id": "physics12a2-abg-24",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step decay chain with alpha then two beta-minus; each step must be tracked."
+  },
+  {
+   "id": "physics12a2-abg-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Antineutrino role in beta decay for conservation; conceptual."
+  }
+ ]
+}

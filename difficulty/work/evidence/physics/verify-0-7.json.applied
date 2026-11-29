@@ -1,0 +1,52 @@
+{
+  "patches": {
+    "physics-2023-e1-Q15d": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2023-e1-Q16a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2023-e1-Q16b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2023-e1-Q16c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2023-e1-Q17a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2023-e1-Q17b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2023-e1-Q17c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2023-e1-Q17d": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2023-e1-Q17e": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2023-e1-Q17f": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2023-e1-Q17g": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "physics-2023-e1-Q17h": {
+      "verified": true,
+      "verified_by": "haiku"
+    }
+  }
+}

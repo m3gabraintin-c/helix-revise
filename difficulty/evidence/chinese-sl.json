@@ -1,0 +1,32 @@
+{
+ "subject": "chinese-sl",
+ "built_by": "haiku",
+ "entries": [
+  {
+   "eid": "chinese-sl-2023-written-2a",
+   "year": 2023,
+   "exam": "Written",
+   "question": "Section 1 Part B Q2a",
+   "area": "Listening and responding in Chinese",
+   "skill": "Pick out every festival activity from a spoken Chinese text, including one mentioned late in the audio.",
+   "format": "written",
+   "marks": 4,
+   "pct_correct": null,
+   "mean_mark": null,
+   "examiner_note": "Only a small share of candidates captured the substitute activity that was announced near the end of the recording; fewer than one in six.",
+   "url": "https://www.vcaa.vic.edu.au/Documents/exams/chinese2nd/2023/2023chineseSL-written-report.docx",
+   "verified": true,
+   "verified_by": "haiku",
+   "verify_note": "Checked against 2023chineseSL-written-report.txt (Q2a commentary): the late-mentioned replacement activity was included by fewer than 15% of students, matching the entry. Marks = 4 is taken from the 2023 written exam paper (2023lang-chineseSL-w.txt, Section 1 Q2a line '4 marks'). That paper is not yet listed in index.json, so its VCAA URL is not recorded there; the report is indexed. The report gives no mean mark for Q2a, so mean_mark and pct_correct stay null.",
+   "checked_via": "https://web.archive.org/web/20250329042005id_/https://www.vcaa.vic.edu.au/Documents/exams/chinese2nd/2023/2023chineseSL-written-report.docx"
+  }
+ ],
+ "gaps": "Checked every VCAA Chinese Second Language written examination report the Internet Archive holds: 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023 (text extracted from PDF or docx; copies in difficulty/reports/chinese-sl/). None prints per-question statistics: no MCQ percentages and no mean marks. The reports give only qualitative comments, plus participation counts (2007: 699 students; 2008: 718). Only one performance figure is tied to a question: 2023 written report, Q2a, fewer than 15% of students included the replacement activity (recorded with null numbers; marks 4 confirmed from the 2023 paper). Excluded: 2023 Q6 'only 2%' (topic choice, not performance); 2020 survey percentages (60.4%, 20.6%, 11%) and 2014 '50 per cent' and 2021 '90%'/'30%' (stimulus text content, not candidate performance). The 2020 written report is read from its .docx copy; the 2020 PDF is truncated at 1MB. The 2024 written report is not in the archive (only the 2024 oral report and the 2024 exam paper). The 2020-2024 advanced and oral reports are a separate study or format and contain no per-question statistics. Result: 1 entry; the 150+ target is not reachable from these reports.",
+ "base_rates": {
+  "mcq_mean_pct": null,
+  "written_mean_pct_of_marks": null,
+  "by_area": {},
+  "n_entries": 1,
+  "method": "Recomputed by scripts/apply_evidence_patches.py from verified entries only (written: mean_mark / marks)."
+ }
+}

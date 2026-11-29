@@ -1,0 +1,7 @@
+{
+  "patches": {
+    "psychology-2023-mc-q18": {
+      "examiner_note": "Confusing repeatability with reproducibility, which changes the participants or conditions."
+    }
+  }
+}

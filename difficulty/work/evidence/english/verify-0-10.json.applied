@@ -1,0 +1,72 @@
+{
+  "patches": {
+    "english-2019-eal-A1a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-A1b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-A1c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-A1d": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-A1e": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-A2a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-A2b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-A2c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-A2d": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-A2e": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-B": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-C1a": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-C1b": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-C1c": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-C1d": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-C1e": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2019-eal-C2": {
+      "verified": true,
+      "verified_by": "haiku"
+    }
+  }
+}

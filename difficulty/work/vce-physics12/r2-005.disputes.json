@@ -1,0 +1,109 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-005.json",
+ "disputes": [
+  {
+   "id": "physics12a2-nsi-3",
+   "a": {
+    "id": "physics12a2-nsi-3",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the strong nuclear force role; distractors are clearly weaker."
+   },
+   "b": {
+    "id": "physics12a2-nsi-3",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Strong-force recall with close distractors such as the weak force."
+   }
+  },
+  {
+   "id": "physics12a2-nsi-4",
+   "a": {
+    "id": "physics12a2-nsi-4",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that high-Z stable nuclei have more neutrons than protons."
+   },
+   "b": {
+    "id": "physics12a2-nsi-4",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Neutron-to-proton ratio for heavy nuclei; the less-than-one trap is common."
+   }
+  },
+  {
+   "id": "vce-physics12-ns-c1",
+   "a": {
+    "id": "vce-physics12-ns-c1",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Distractors are clearly wrong; the key idea is recall of the strong force."
+   },
+   "b": {
+    "id": "vce-physics12-ns-c1",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual MCQ; the correct option is clear but needs strong-force reasoning."
+   }
+  },
+  {
+   "id": "physics12a2-abg-12",
+   "a": {
+    "id": "physics12a2-abg-12",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Alpha-decay daughter with mass and atomic number changes; distractors test each."
+   },
+   "b": {
+    "id": "physics12a2-abg-12",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "U-238 alpha daughter needs Z minus 2; thorium-234 must be identified among close options."
+   }
+  },
+  {
+   "id": "physics12a2-abg-15",
+   "a": {
+    "id": "physics12a2-abg-15",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Gamma is uncharged so it is undeflected; standard recall."
+   },
+   "b": {
+    "id": "physics12a2-abg-15",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q3"
+    ],
+    "basis": "Gamma is uncharged so is undeflected; analogous to magnetic deflection of charged particles, verified at 63 percent."
+   }
+  },
+  {
+   "id": "physics12a2-abg-24",
+   "a": {
+    "id": "physics12a2-abg-24",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two-step decay chain with alpha then two beta-minus; each step must be tracked."
+   },
+   "b": {
+    "id": "physics12a2-abg-24",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Multi-step decay chain: one alpha then two beta-minus decays."
+   }
+  }
+ ]
+}

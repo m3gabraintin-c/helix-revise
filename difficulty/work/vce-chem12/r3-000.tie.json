@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "id": "chem12a1-ast-16",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Isotope pair recognition, a one-step MCQ. Distractors A and C share a mass number (isobars) and D is an identical pair, so the student must check the proton number, not the mass number. No verified evidence tests this skill. Judge a's 75 underweights the isobar trap, and judge b's 62 underweights a one-step recognition item. Settled at 68."
+  },
+  {
+   "id": "chem12a1-ast-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": ["chem-2022-wr-Q5cii"],
+   "basis": "Three-term weighted average from abundances, with a calculator. Both judges cite the same entry, which is only a same-area match (isotope abundance from a mass spectrum, mean 0.03 of 2 marks), so it does not test this skill and medium is the ceiling. The 24.2 near-miss and 25.0 trap are real. Judge a's 55 holds; judge b's 42 is too low for a standard calculation. Kept at 55."
+  },
+  {
+   "id": "chem12a1-ec-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Copper configuration exception. The stem says it is an exception to the usual filling order, which cues away from option B (the usual-order answer), so a student still has to recall 3d10 4s1. Judge a's 60 is closer than judge b's 40, which ignores the stem cue. No verified evidence tests this skill. Settled at 62."
+  },
+  {
+   "id": "chem12a1-ec-15",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step recall of the filling order. 4p is the common error from listing 4s then 4p. No verified evidence tests this skill. Neither judge's position is clearly stronger, so the value sits between 75 and 55 at 65."
+  },
+  {
+   "id": "chem12a1-ec-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two steps: sum the configuration to 13 electrons, then identify aluminium (the periodic table is provided). Silicon (14) is a near-miss. Judge a's 80 is slightly high given the near-miss; judge b's 60 underweights a short chain. No verified evidence tests this skill. Settled at 75."
+  },
+  {
+   "id": "chem12a1-ec-22",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Oxygen is 1s2 2s2 2p4, so the 2p subshell holds 4 electrons. Distractor 6 traps students who read the second-shell total as the 2p count, and 2 and 5 are also plausible. Judge a's 55 captures this trap better than judge b's 68, which treats 6 only as subshell capacity. No verified evidence tests this skill. Settled at 58."
+  },
+  {
+   "id": "chem12a1-ec-23",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall of the Pauli exclusion principle, standard Unit 1 content. Option C is the only correct spin statement and the other distractors are clearly off. Judge a's 80 is somewhat high and judge b's 65 is low for one-step recall. No verified evidence tests this skill. Settled at 72."
+  }
+ ]
+}

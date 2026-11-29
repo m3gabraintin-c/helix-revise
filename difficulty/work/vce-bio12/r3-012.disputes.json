@@ -1,0 +1,219 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-012.json",
+ "disputes": [
+  {
+   "id": "bio12a3-ped-17",
+   "a": {
+    "id": "bio12a3-ped-17",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Deduce carrier mother genotype from an affected son in X-linked recessive inheritance."
+   },
+   "b": {
+    "id": "bio12a3-ped-17",
+    "p": 57,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Deducing a carrier mother from an affected son; elimination of XAXA helps but the reasoning is two-step."
+   }
+  },
+  {
+   "id": "bio12a3-ped-22",
+   "a": {
+    "id": "bio12a3-ped-22",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-mark recall definition of carrier."
+   },
+   "b": {
+    "id": "bio12a3-ped-22",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q5a"
+    ],
+    "basis": "One-mark definition recall; same skill type as the verified 2-mark define item (40% of marks), set higher for a shorter answer."
+   }
+  },
+  {
+   "id": "bio12a3-ped-26",
+   "a": {
+    "id": "bio12a3-ped-26",
+    "p": 62,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two-mark reasoning that an affected daughter must inherit the allele from an affected father."
+   },
+   "b": {
+    "id": "bio12a3-ped-26",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q7a"
+    ],
+    "basis": "Two-mark justification that an affected female needs an affected father; short logic that must be stated precisely."
+   }
+  },
+  {
+   "id": "bio12a3-asex-5",
+   "a": {
+    "id": "bio12a3-asex-5",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Comparison MCQ where three distractors are clearly wrong, though the rapid-growth option is wordy."
+   },
+   "b": {
+    "id": "bio12a3-asex-5",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Correct comparison requires weighing a long option; the rapid-growth statement is subtle and the distractors look plausible."
+   }
+  },
+  {
+   "id": "bio12a3-asex-7",
+   "a": {
+    "id": "bio12a3-asex-7",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q7a"
+    ],
+    "basis": "Four marks for two advantages and two disadvantages; verified written diversity item sits at about 43%."
+   },
+   "b": {
+    "id": "bio12a3-asex-7",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q7b"
+    ],
+    "basis": "Four marks across two advantages and two disadvantages with many accepted points; above the 45% advantages benchmark."
+   }
+  },
+  {
+   "id": "bio12a3-asex-11",
+   "a": {
+    "id": "bio12a3-asex-11",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Rhizopus spores are mitotic; the meiosis distractor is common because of zygospore knowledge."
+   },
+   "b": {
+    "id": "bio12a3-asex-11",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Sporangial spores are mitotic, but many students assume fungal spores are meiotic; a conceptual trap."
+   }
+  },
+  {
+   "id": "bio12a3-asex-14",
+   "a": {
+    "id": "bio12a3-asex-14",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Six doublings give 2^6 = 64; 32 and 12 are common errors."
+   },
+   "b": {
+    "id": "bio12a3-asex-14",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Exponential calculation 2^6 = 64 over six 20-minute divisions; the common errors are 12 or 6 from multiplying."
+   }
+  },
+  {
+   "id": "bio12a3-asex-18",
+   "a": {
+    "id": "bio12a3-asex-18",
+    "p": 58,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Grafted scion keeps the donor genotype; students may think scion and rootstock blend genetically."
+   },
+   "b": {
+    "id": "bio12a3-asex-18",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Long four-option statement on grafting; the correct option is long and the distractors are close."
+   }
+  },
+  {
+   "id": "bio12a3-asex-20",
+   "a": {
+    "id": "bio12a3-asex-20",
+    "p": 82,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Fragmentation example recall; Spirogyra is less familiar than yeast or E. coli."
+   },
+   "b": {
+    "id": "bio12a3-asex-20",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Fragmentation example among unicellular and plant options; Spirogyra is less familiar than the distractors."
+   }
+  },
+  {
+   "id": "bio12a3-asex-23",
+   "a": {
+    "id": "bio12a3-asex-23",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-mark definition of clone; direct recall."
+   },
+   "b": {
+    "id": "bio12a3-asex-23",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q5a"
+    ],
+    "basis": "One-mark definition, same skill type as the verified define item, set above its 40% average for a shorter answer."
+   }
+  },
+  {
+   "id": "bio12a3-sex-5",
+   "a": {
+    "id": "bio12a3-sex-5",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recognise sexual-only sources of variation; binary fission is excluded by wording."
+   },
+   "b": {
+    "id": "bio12a3-sex-5",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identifying sexual-only sources of variation; clear once binary fission and budding are rejected."
+   }
+  },
+  {
+   "id": "bio12a3-sex-10",
+   "a": {
+    "id": "bio12a3-sex-10",
+    "p": 82,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Mitosis preserves 2n = 6; the halved value (3) is a common error."
+   },
+   "b": {
+    "id": "bio12a3-sex-10",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Mitosis preserves 2n = 6; the halving error gives 3."
+   }
+  }
+ ]
+}

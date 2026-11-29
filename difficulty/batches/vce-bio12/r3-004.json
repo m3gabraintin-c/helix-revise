@@ -1,0 +1,769 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a1-ap-6",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "Distinguish between the intrinsic (mitochondrial) and extrinsic (death receptor) pathways of apoptosis. (2 marks)",
+   "model_answer": "The intrinsic pathway is triggered by signals from within the cell (e.g. DNA damage) causing mitochondria to release cytochrome c, which activates caspases; the extrinsic pathway is triggered by external signal molecules (e.g. from immune cells) binding to death receptors on the plasma membrane, which activates caspases.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ap-7",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "Explain how a mutation in a proto-oncogene can lead to the formation of a tumour. (3 marks)",
+   "model_answer": "Proto-oncogenes code for proteins that promote normal cell division; a mutation can convert it into an oncogene that is permanently 'switched on' / overactive; cells divide uncontrollably regardless of signals, forming a mass of cells (tumour).",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-ap-8",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "Explain why a balance between mitosis and apoptosis is important in an adult organism. (2 marks)",
+   "model_answer": "Mitosis replaces cells while apoptosis removes old, damaged or unneeded cells; if apoptosis is too low, cells accumulate (e.g. cancer); if too high, tissue is lost (e.g. degenerative disease), so balance maintains a constant, healthy cell number.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ap-9",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Tumour suppressor genes normally code for proteins that",
+   "options": [
+    "stimulate cells to divide whenever growth factors are present.",
+    "inhibit cell division or trigger apoptosis when a cell is damaged.",
+    "break down the extracellular matrix so that cells can move.",
+    "form the spindle fibres that separate chromosomes in mitosis."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-10",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "During apoptosis, what change to the plasma membrane signals phagocytes to engulf the cell?",
+   "options": [
+    "Phosphatidylserine moves to the outer surface of the membrane.",
+    "Glucose transporters are removed from the membrane.",
+    "The membrane ruptures and releases cytoplasm.",
+    "The membrane becomes completely impermeable to all molecules."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-11",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Cytotoxic T cells destroy virus-infected body cells mainly by",
+   "options": [
+    "releasing viral particles to be neutralised by antibodies.",
+    "causing the infected cell to undergo necrosis and burst.",
+    "stimulating the infected cell to undergo mitosis more often.",
+    "triggering apoptosis in the infected cell."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-12",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Which of the following is a chemical carcinogen?",
+   "options": [
+    "X-rays",
+    "Benzene in tobacco smoke",
+    "Ultraviolet-B radiation",
+    "Gamma rays from a radioactive source"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-13",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Why does the risk of many cancers increase with age?",
+   "options": [
+    "Older cells divide less often, so fewer mutations are made.",
+    "Cells accumulate more mutations over time from repeated DNA copying and environmental exposure.",
+    "Caspases become more active in older tissues.",
+    "Older tissues produce fewer stem cells, so tumours cannot form."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-14",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "A tumour starts with 500 cells and the cell number doubles every 2 days. If all cells keep dividing, how many cells are present after 6 days?",
+   "options": [
+    "3 000",
+    "2 000",
+    "4 000",
+    "8 000"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-15",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "A mutagen is best defined as an agent that",
+   "options": [
+    "increases the rate of change in the base sequence of DNA.",
+    "kills cells by necrosis and causes inflammation.",
+    "activates caspases directly in healthy cells.",
+    "increases the rate of mitosis without affecting DNA."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-16",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Angiogenesis, which growing tumours stimulate, is the",
+   "options": [
+    "breakdown of blood vessels by caspases during apoptosis.",
+    "division of blood cells in the bone marrow.",
+    "release of cytochrome c from mitochondria.",
+    "formation of new blood vessels that supply nutrients and oxygen to the tumour."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-17",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Which statement correctly compares mitosis and apoptosis?",
+   "options": [
+    "Apoptosis produces two daughter cells, whereas mitosis destroys the nucleus.",
+    "Both processes are triggered by the release of caspases from mitochondria.",
+    "Mitosis is a form of cell death, whereas apoptosis increases the number of cells.",
+    "Mitosis produces two genetically identical daughter cells, whereas apoptosis is a controlled way for a cell to die."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-18",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Radiotherapy kills cancer cells mainly by",
+   "options": [
+    "causing DNA damage that cells cannot repair, leading to cell death.",
+    "stimulating angiogenesis so that the tumour grows faster.",
+    "increasing the rate of mitosis so cells divide more quickly.",
+    "heating the tumour above 100 °C to denature its proteins."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-19",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Which is a common cause of necrosis?",
+   "options": [
+    "A programmed signal that activates caspases",
+    "Removal of the cells between developing fingers",
+    "Loss of blood supply to a tissue, so its cells run out of oxygen and ATP",
+    "Normal replacement of old cells in the stomach lining"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-20",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Which cell is most likely to be removed by apoptosis?",
+   "options": [
+    "A healthy skin cell that is functioning normally",
+    "A muscle cell that is actively contracting",
+    "A cell with DNA damage that cannot be repaired",
+    "A liver cell that has just been formed by mitosis"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-21",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "Which of the following best describes a tumour?",
+   "options": [
+    "An abnormal mass of cells formed by uncontrolled cell division.",
+    "A group of cells that have been removed by apoptosis.",
+    "A cluster of phagocytes that have engulfed dead cells.",
+    "A mass of red blood cells that has formed in the bone marrow."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ap-22",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "Explain why a benign tumour is usually less dangerous than a malignant tumour. (2 marks)",
+   "model_answer": "A benign tumour stays in one place and does not invade surrounding tissue [1]; a malignant tumour invades nearby tissue and can spread to other parts of the body, disrupting organ function [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ap-23",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "Explain why chemotherapy drugs that target rapidly dividing cells also cause hair loss and nausea. (3 marks)",
+   "model_answer": "The drugs damage DNA or block mitosis, killing cells that divide rapidly [1]; hair follicle cells and the cells lining the digestive tract also divide rapidly [1]; so these healthy cells are damaged too, causing side effects [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-ap-24",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "A tissue produces 12 000 new cells per day by mitosis and loses 9 500 cells per day by apoptosis. Calculate the net change in cell number per day and state whether the tissue is growing or shrinking. (2 marks)",
+   "model_answer": "12 000 − 9 500 = 2 500 cells gained per day [1]; the tissue is growing, as its cell number is increasing [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ap-25",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "In a biopsy of a tumour, 21 of 350 cells counted were in mitosis. Calculate the mitotic index as a percentage. (2 marks)",
+   "model_answer": "Mitotic index = 21 ÷ 350 × 100 [1] = 6% [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ap-26",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "Explain how exposure to ultraviolet radiation can lead to skin cancer. (3 marks)",
+   "model_answer": "UV radiation is absorbed by DNA, forming thymine dimers that distort the DNA [1]; if these are not repaired correctly, the DNA base sequence is changed (a mutation) [1]; mutations in genes controlling the cell cycle or apoptosis can cause cells to divide uncontrollably and form a tumour [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-ap-27",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "Explain why a tumour can become more aggressive over time as further mutations accumulate. (3 marks)",
+   "model_answer": "Cells in a tumour continue to acquire mutations as they divide [1]; cells with mutations that increase division or help them escape apoptosis have a growth advantage and out-compete other cells [1]; this produces a more aggressive population that may spread to other tissues [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-ap-28",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "Explain why cancer cells that have lost contact inhibition continue to divide when they touch neighbouring cells. (2 marks)",
+   "model_answer": "Normal cells receive a signal from neighbouring cells that halts division [1]; cancer cells do not respond to this signal, so they keep dividing and form a mass [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ap-29",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "Explain why a mutation in a gene that codes for a DNA repair enzyme can increase cancer risk. (2 marks)",
+   "model_answer": "Without a working enzyme, DNA errors and damage are not corrected [1]; mutations then accumulate in genes controlling cell division, increasing the likelihood of cancer [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ap-30",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "written",
+   "prompt": "Describe how cancer cells spread from a primary tumour to form secondary tumours elsewhere in the body. (3 marks)",
+   "model_answer": "Cancer cells detach from the primary tumour and invade the surrounding tissue [1]; they enter the blood or lymphatic system [1]; they travel to a distant site, where they settle and divide to form a secondary tumour [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-ap-c1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Apoptosis and cancer",
+   "type": "mcq",
+   "prompt": "A mutation disables a protein that normally triggers apoptosis when a cell's DNA is damaged. The most likely result is that:",
+   "options": [
+    "All cells with damaged DNA die immediately by necrosis instead",
+    "Cells stop dividing completely, so the tissue can no longer repair itself",
+    "Cells with damaged DNA survive and keep dividing, which can lead to a tumour",
+    "The immune system can no longer detect any of the body's own cells"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "A stem cell that can give rise to every cell type in the body, including the placenta, is described as",
+   "options": [
+    "pluripotent.",
+    "multipotent.",
+    "totipotent.",
+    "unipotent."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-2",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Haematopoietic stem cells in bone marrow can produce red blood cells, white blood cells and platelets but not nerve cells. They are",
+   "options": [
+    "totipotent.",
+    "pluripotent.",
+    "fully differentiated.",
+    "multipotent."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-3",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Cells in the same organism become specialised for different functions because they",
+   "options": [
+    "express different genes.",
+    "contain different genes.",
+    "have different numbers of chromosomes.",
+    "lose DNA during differentiation."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-4",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Embryonic stem cells are typically obtained from",
+   "options": [
+    "the inner cell mass of a blastocyst.",
+    "adult bone marrow.",
+    "the umbilical cord only.",
+    "mature skin cells."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-5",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Which two properties define a stem cell?",
+   "options": [
+    "It is specialised and cannot divide.",
+    "It is only found in embryos and carries out photosynthesis.",
+    "It contains no nucleus and can divide by meiosis.",
+    "It can self-renew by mitosis and can differentiate into specialised cells."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-6",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "written",
+   "prompt": "Describe one advantage and one ethical concern of using embryonic stem cells in medical research. (2 marks)",
+   "model_answer": "Advantage: they are pluripotent, so can potentially form any body cell type to treat many diseases (e.g. replace damaged nerve or heart cells); concern: obtaining them destroys an embryo, which some people believe has the moral status of a person.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-sc-7",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "written",
+   "prompt": "Explain how a red blood cell is specialised for its function. (2 marks)",
+   "model_answer": "Function is to transport oxygen; it lacks a nucleus and most organelles so there is more room for haemoglobin, and its biconcave disc shape gives a high SA:V for rapid diffusion of O₂ (and flexibility to pass through capillaries).",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-sc-8",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "written",
+   "prompt": "Explain the hierarchy of organisation from cells to organ systems, using an example. (3 marks)",
+   "model_answer": "Specialised cells of a similar type form tissues (e.g. cardiac muscle cells form cardiac muscle tissue); different tissues work together to form an organ (e.g. the heart contains muscle, nervous and connective tissue); organs work together in an organ system (e.g. heart and blood vessels form the circulatory system).",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-sc-9",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Plant growth continues throughout life in regions called meristems, such as the root and shoot tips. The cells in these regions are best described as",
+   "options": [
+    "stem cells that keep dividing and can differentiate into specialised plant cells.",
+    "fully differentiated cells that have lost the ability to divide.",
+    "gametes that fuse during fertilisation to form a new plant.",
+    "cells that have lost their genes during differentiation."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-10",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Which feature of a root hair cell most directly increases the rate at which it absorbs water and mineral ions from the soil?",
+   "options": [
+    "A thick, lignified cell wall.",
+    "A long, thin extension that greatly increases surface area.",
+    "Many chloroplasts that supply energy for water uptake.",
+    "A large central vacuole that fills most of the cell."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-11",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Mature xylem vessel elements transport water up a plant. Which combination of features is characteristic of them?",
+   "options": [
+    "Living cells with an intact nucleus and end walls.",
+    "Thin walls with cytoplasmic strands and no lignin.",
+    "Hollow, dead cells with lignified walls and no end walls.",
+    "Cells with flagella that push water upwards."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-12",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Motor neurons carry impulses over long distances, such as from the spinal cord to the leg muscles. Which feature is an adaptation for this function?",
+   "options": [
+    "A very short axon, so impulses travel quickly.",
+    "Many chloroplasts in the cell body.",
+    "A membrane that is freely permeable to all ions.",
+    "A long axon, often insulated by a myelin sheath."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-13",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Skeletal muscle fibres are long cells that contain many nuclei. This feature is an advantage because the nuclei",
+   "options": [
+    "store energy as ATP for the whole fibre.",
+    "stop the cell from dividing during contraction.",
+    "together direct the large amount of protein synthesis needed for contraction.",
+    "allow the fibre to exchange gases more rapidly."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-14",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "The epithelial cells lining the small intestine have microvilli on their surface. What is the main function of this feature?",
+   "options": [
+    "To secrete mucus that protects the intestinal wall.",
+    "To make the cells contract so food is pushed along the gut.",
+    "To pump oxygen into the blood.",
+    "To increase surface area for absorption of digested nutrients."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-15",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Guard cells surround each stoma in a leaf. When guard cells take in water and become turgid, the stoma",
+   "options": [
+    "opens, allowing carbon dioxide to enter the leaf.",
+    "closes, reducing water loss from the leaf.",
+    "stays the same size, because water does not move into guard cells.",
+    "closes permanently and stops all gas exchange."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-16",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "The trachea is lined with ciliated epithelial cells. What is the function of the cilia?",
+   "options": [
+    "To produce surfactant that reduces surface tension in the alveoli.",
+    "To sweep mucus and trapped particles up towards the throat.",
+    "To absorb oxygen from the air into the cell.",
+    "To contract and push air into the lungs."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-17",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "In therapeutic cloning, the nucleus of a patient's body cell is placed into an egg cell whose nucleus has been removed, and stem cells are harvested from the resulting embryo. What is the main advantage of this approach?",
+   "options": [
+    "The stem cells will be totipotent, so they can form a placenta.",
+    "The stem cells will be identical to the egg donor, so they cannot be rejected.",
+    "The stem cells are genetically matched to the patient, which reduces the risk of immune rejection.",
+    "No embryo is created, so the procedure raises no ethical concerns."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-18",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Adult skin cells can be reprogrammed to become induced pluripotent stem cells (iPSCs). Which property do iPSCs share with embryonic stem cells?",
+   "options": [
+    "They can form extra-embryonic tissues such as the placenta.",
+    "They are totipotent and can form a whole organism on their own.",
+    "They are fully specialised and can no longer divide.",
+    "They can differentiate into all the cell types of the body."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-19",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Companion cells are closely associated with phloem sieve tubes. Why do companion cells contain many mitochondria?",
+   "options": [
+    "They produce ATP to power active transport of sugars into the sieve tubes.",
+    "They store the water needed by the xylem vessels.",
+    "They synthesise lignin to strengthen the sieve tubes.",
+    "They carry out photosynthesis to supply energy to the sieve tubes."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-20",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Palisade mesophyll cells in a leaf are packed with chloroplasts and lie just beneath the upper epidermis. This arrangement is an adaptation for",
+   "options": [
+    "storing starch for the plant's roots.",
+    "absorbing light energy for photosynthesis.",
+    "transporting water from the roots to the leaf.",
+    "reducing gas exchange with the atmosphere."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-21",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "written",
+   "prompt": "Name the process by which a cell becomes structurally and functionally specialised for a particular role. (1 mark)",
+   "model_answer": "Differentiation [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-22",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "written",
+   "prompt": "Give one advantage of collecting stem cells from umbilical cord blood rather than from bone marrow. (1 mark)",
+   "model_answer": "Collection is non-invasive, so the donor does not need surgery or experience pain [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-sc-23",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "written",
+   "prompt": "Explain why multicellular organisms contain specialised cells rather than every cell performing all functions. (2 marks)",
+   "model_answer": "Division of labour means each cell type can be structurally and functionally adapted to carry out one role efficiently [1]; cells can be grouped into tissues and organs that perform complex tasks no single cell could carry out [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-sc-24",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "written",
+   "prompt": "Explain why embryonic stem cells are more potent than adult stem cells. Refer to the stage of development at which each is found. (3 marks)",
+   "model_answer": "Embryonic stem cells come from the early embryo, before cells have committed to a lineage, so they can form all body cell types (pluripotent) [1]; adult stem cells are found in mature tissues and have become restricted to forming the cell types of that tissue (multipotent) [1]; as development proceeds, the genes for other cell types are progressively switched off [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-sc-25",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "written",
+   "prompt": "Explain how the lining of the small intestine is continually replaced, using the terms 'stem cell' and 'differentiation'. (3 marks)",
+   "model_answer": "Stem cells at the base of intestinal crypts divide by mitosis to produce new daughter cells [1]; some daughter cells differentiate into specialised cells, such as absorptive cells, by switching on particular genes [1]; older cells move up to the tip of the villus, where they are shed, so the lining is replaced about every few days [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-sc-26",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "written",
+   "prompt": "Explain how a small piece of plant tissue can be used to grow many genetically identical plants. Refer to undifferentiated cells in your answer. (3 marks)",
+   "model_answer": "Cells in the tissue are undifferentiated, stem-like cells that can still divide and form new tissues [1]; hormones in the growth medium stimulate them to divide, forming an undifferentiated mass called a callus [1]; cells in the callus then differentiate into roots and shoots, producing genetically identical plants (clones) [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-st-c1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Stem cells and specialisation",
+   "type": "mcq",
+   "prompt": "Which correctly matches each cell with its potency?",
+   "options": [
+    "Zygote: pluripotent; embryonic stem cell: totipotent; bone marrow stem cell: multipotent",
+    "Zygote: totipotent; embryonic stem cell: pluripotent; bone marrow stem cell: multipotent",
+    "Zygote: multipotent; embryonic stem cell: pluripotent; bone marrow stem cell: totipotent",
+    "All three are totipotent"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Xylem tissue in flowering plants transports",
+   "options": [
+    "water and dissolved minerals from roots to leaves.",
+    "sugars from leaves to roots.",
+    "hormones only.",
+    "oxygen from leaves to roots."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-2",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Which force is mainly responsible for pulling water up the xylem of a tall eucalyptus tree?",
+   "options": [
+    "Root pressure",
+    "Gravity",
+    "Active transport by xylem vessels",
+    "Transpiration pull, relying on cohesion and adhesion of water molecules"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-3",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "The movement of sucrose from a source to a sink through phloem is called",
+   "options": [
+    "transpiration.",
+    "translocation.",
+    "guttation.",
+    "osmosis."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-4",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "A potometer experiment showed that water uptake by a leafy shoot was greatest when a fan was blowing on it. The best explanation is that moving air",
+   "options": [
+    "closes stomata.",
+    "lowers the temperature, slowing transpiration.",
+    "increases humidity around the leaf.",
+    "removes water vapour near the leaf, increasing the concentration gradient for evaporation."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-5",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "mcq",
+   "prompt": "Which statement about phloem sieve tube elements is correct?",
+   "options": [
+    "They are dead cells with lignified walls.",
+    "They are living cells with sieve plates, supported by companion cells.",
+    "They transport water only upward.",
+    "They contain many chloroplasts for photosynthesis."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pl-6",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Describe how water moves from the soil into the xylem of a root. (3 marks)",
+   "model_answer": "Water enters root hair cells by osmosis because the cell sap has a lower water potential / higher solute concentration than the soil (minerals are actively transported in); water moves across the cortex via the cell walls and cytoplasm; at the endodermis the Casparian strip forces water through the cytoplasm before it enters the xylem.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-pl-7",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Plant transport systems",
+   "type": "written",
+   "prompt": "Explain why the rate of transpiration of a plant decreases on a hot day when it begins to wilt. (2 marks)",
+   "model_answer": "When water loss exceeds uptake, the plant closes its stomata (guard cells lose turgor) to conserve water; less water vapour can diffuse out of the leaf, so transpiration rate decreases.",
+   "marks": 2
+  }
+ ]
+}

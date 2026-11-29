@@ -1,0 +1,110 @@
+{
+ "batch": "difficulty/batches/physics/r2-006.json",
+ "disputes": [
+  {
+   "id": "physics-4-2-c1",
+   "a": {
+    "id": "physics-4-2-c1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q10a"
+    ],
+    "basis": "Single dilation calculation in MCQ form; the 7.5-year distractor catches inverted gamma."
+   },
+   "b": {
+    "id": "physics-4-2-c1",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q20"
+    ],
+    "basis": "Gamma=1/0.6 then multiply; inverse-factor distractor catches students; relativity MCQs average 49%."
+   }
+  },
+  {
+   "id": "physics-4-3-14",
+   "a": {
+    "id": "physics-4-3-14",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q11"
+    ],
+    "basis": "Recall of why muon detection supports relativity; the classical-prediction contrast is familiar but 2022 Q11 was weak."
+   },
+   "b": {
+    "id": "physics-4-3-14",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q11"
+    ],
+    "basis": "Conceptual MCQ on why muon detection supports relativity; correct option needs the lifetime mismatch idea."
+   }
+  },
+  {
+   "id": "physics-4-3-20",
+   "a": {
+    "id": "physics-4-3-20",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q11b"
+    ],
+    "basis": "Explaining that an observer at rest with the spacecraft measures proper length; rest-frame reasoning was weak in 2020 Q11b."
+   },
+   "b": {
+    "id": "physics-4-3-20",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q11b"
+    ],
+    "basis": "Conceptual one-step reasoning: no contraction is seen in the object's own frame."
+   }
+  },
+  {
+   "id": "physics-4-4-13",
+   "a": {
+    "id": "physics-4-4-13",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q9"
+    ],
+    "basis": "Percentage of mass converted then E = mc squared at a 10^16 scale, with several steps."
+   },
+   "b": {
+    "id": "physics-4-4-13",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q9"
+    ],
+    "basis": "Multi-step: 0.7 percent mass fraction then E=mc²; power-of-ten errors likely."
+   }
+  },
+  {
+   "id": "physics-4-4-22",
+   "a": {
+    "id": "physics-4-4-22",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q11b"
+    ],
+    "basis": "Explaining low-speed agreement via approximation; explanatory reasoning was weak in 2020 Q11b."
+   },
+   "b": {
+    "id": "physics-4-4-22",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q11"
+    ],
+    "basis": "Requires binomial approximation of gamma to show the classical limit; demanding algebraic explanation."
+   }
+  }
+ ]
+}

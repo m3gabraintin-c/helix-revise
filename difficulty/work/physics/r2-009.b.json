@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "physics-6-1-21",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "One-step wave-speed calculation with powers of ten; closest verified evidence is the MCQ wavelength-frequency item."
+  },
+  {
+   "id": "physics-6-1-22",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Recall of transverse versus longitudinal definitions with examples; same skill as a verified MCQ but written format."
+  },
+  {
+   "id": "physics-6-1-23",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of Maxwell's unification and predicted wave speed; no verified statistic for this recall item."
+  },
+  {
+   "id": "physics-6-1-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Requires stating speed down, frequency unchanged and wavelength down on refraction; a verified refraction item sits in the same area."
+  },
+  {
+   "id": "physics-6-1-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13a"
+   ],
+   "basis": "Two-step count using nm to m conversion; unit conversion is a known error source in verified path-difference items."
+  },
+  {
+   "id": "physics-6-1-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Two-part item combining f = c/λ with the rule that frequency is unchanged on refraction; plausible distractors."
+  },
+  {
+   "id": "physics-6-2-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Recall of the constructive condition nλ; a single-concept MCQ in the same wave area."
+  },
+  {
+   "id": "physics-6-2-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Recall of the dark-fringe condition (n − ½)λ; option A (nλ) is a tempting confusion."
+  },
+  {
+   "id": "physics-6-2-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13a",
+    "physics-2020-e1-Q12b"
+   ],
+   "basis": "Single fringe-spacing calculation Δx = λL/d with unit conversion and several close distractors."
+  },
+  {
+   "id": "physics-6-2-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Inverse proportionality of fringe spacing to slit separation; a verified written item tests the same dependency."
+  },
+  {
+   "id": "physics-6-2-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Wavelength dependence of fringe spacing for a shorter wavelength; a common, well-taught conceptual link."
+  },
+  {
+   "id": "physics-6-2-6",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Fringe spacing increases with screen distance; verified item tests the same fringe-geometry dependency in written form."
+  },
+  {
+   "id": "physics-6-2-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Path difference for the third bright fringe (3λ) needs the order-to-path link; distractors near 2.5λ and 2λ."
+  },
+  {
+   "id": "physics-6-2-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Second dark fringe needs (n − ½)λ with n = 2, a step students often misorder compared with bright fringes."
+  },
+  {
+   "id": "physics-6-2-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Requires converting 1.25 µm to 2.5λ, then identifying the third dark fringe; several chained steps with a tempting bright-fringe option."
+  },
+  {
+   "id": "physics-6-2-10",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Recall of why the single slit makes sources coherent; a conceptual item on the same double-slit model."
+  },
+  {
+   "id": "physics-6-2-11",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Application of coherence to headlights; requires recognising non-coherence, with distractors that are not plausible."
+  },
+  {
+   "id": "physics-6-2-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12b"
+   ],
+   "basis": "Rearranging Δx = λL/d for λ with mm to m conversions; the same skill is verified but in a 3-mark written item."
+  },
+  {
+   "id": "physics-6-2-13",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Recall that interference shows wave behaviour; a basic conceptual item with an obviously wrong distractor set."
+  },
+  {
+   "id": "physics-6-2-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Water reduces speed and wavelength, so fringes narrow; needs two linked steps and the inverse dependency."
+  },
+  {
+   "id": "physics-6-2-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Distance to the third dark fringe is 2.5Δx; the half-order step is a frequent slip among similar fringe items."
+  },
+  {
+   "id": "physics-6-2-16",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Recall that destructive interference is a half-cycle phase difference; a very standard definition."
+  },
+  {
+   "id": "physics-6-2-17",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Conceptual point that energy is redistributed, not destroyed; a common misconception the distractor A targets."
+  },
+  {
+   "id": "physics-6-2-18",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12b"
+   ],
+   "basis": "Fourth bright fringe needs Δx then multiplication by 4; the distractors include the first and fifth fringe values, which catch order errors."
+  },
+  {
+   "id": "physics-6-2-19",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Written explanation of bright and dark fringes via path difference; the verified 2-mark version of this skill averages about 45 percent."
+  },
+  {
+   "id": "physics-6-2-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12b"
+   ],
+   "basis": "Single calculation d = λL/Δx with nm and mm conversions; verified fringe-geometry item shows conversion and rearrangement slips."
+  },
+  {
+   "id": "physics-6-2-21",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Single-step path difference of half a wavelength for the first dark fringe; a short, direct calculation."
+  },
+  {
+   "id": "physics-6-2-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Needs two linked points: fringes vanish and a single-slit diffraction envelope remains; written and concept-heavy."
+  },
+  {
+   "id": "physics-6-2-23",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q12b"
+   ],
+   "basis": "Fringe spacing from 10 spacings then λ = Δx d / L with unit conversion; the verified same skill has the dividing-by-four error."
+  },
+  {
+   "id": "physics-6-2-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q15"
+   ],
+   "basis": "Requires describing the white central fringe and the violet-to-red order; colour order is tested in a verified MCQ but not the same demand."
+  },
+  {
+   "id": "physics-6-2-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Explaining why many fringes contradict the particle model needs a comparative argument; verified classification item is in the same area."
+  },
+  {
+   "id": "physics-6-2-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Two-part item: fringe spacing calculation then the effect of shorter wavelength; the spacing step is a single calculation."
+  },
+  {
+   "id": "physics-6-3-1",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Same skill as verified item (diffraction depends on λ/w) in MCQ form; basic recall with clear distractors."
+  },
+  {
+   "id": "physics-6-3-2",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Choosing the slit giving the largest λ/w is the same skill as verified item; the smallest slit is the answer."
+  },
+  {
+   "id": "physics-6-3-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Narrower slit widens the central band; a standard λ/w reasoning item in the same area."
+  },
+  {
+   "id": "physics-6-3-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Contextual sound-around-corner explanation; the correct option is long and the reasoning needs λ/w comparison."
+  },
+  {
+   "id": "physics-6-3-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Red has longer wavelength so spreads more through the same slit; a direct comparison in the same diffraction area."
+  },
+  {
+   "id": "physics-6-3-6",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Requires knowing diffraction leaves wavelength, frequency and speed unchanged in air; the distractors are plausible."
+  },
+  {
+   "id": "physics-6-3-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Context of AM and FM reception around hills; applies λ/w reasoning, with plausible distractors about speed or frequency."
+  },
+  {
+   "id": "physics-6-3-8",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Single ratio calculation λ/w = 3.0/6.0 = 0.50; a quick calculation with no unit traps."
+  },
+  {
+   "id": "physics-6-3-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Compute λ/w (about 2.5 × 10⁻⁴) and interpret as negligible; interpretation step needs care with mm and nm."
+  },
+  {
+   "id": "physics-6-3-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Telescope aperture and reduced diffraction for resolution; a context item in the diffraction area with a clear correct option."
+  },
+  {
+   "id": "physics-6-3-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Wavelength equal to gap width gives λ/w = 1 and strong spreading; a context application of the same ratio."
+  },
+  {
+   "id": "physics-6-3-12",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Doubling both λ and w leaves λ/w unchanged; the 'doubled' distractor catches students who ignore the ratio."
+  },
+  {
+   "id": "physics-6-3-13",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Identify that a longer wavelength increases diffraction; same skill as the verified item with clear distractors."
+  },
+  {
+   "id": "physics-6-3-14",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Intensity does not change the width of the pattern; a common misconception about brightness versus spread."
+  },
+  {
+   "id": "physics-6-3-15",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Recall of the single-slit pattern shape: broad central band with fainter side bands; a standard description."
+  },
+  {
+   "id": "physics-6-3-16",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q16"
+   ],
+   "basis": "Identifying an edge-shadow banding as diffraction matches the verified identify-the-interaction item; recognition with few steps."
+  },
+  {
+   "id": "physics-6-3-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Compare λ/w across four waves; the largest wavelength with a 1.0 m gap gives λ/w = 1, but the sound-frequency options need care."
+  },
+  {
+   "id": "physics-6-3-18",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "Recognising shadow spreading as evidence for waves; verified light-model item is in the same area and the answer stands out."
+  },
+  {
+   "id": "physics-6-3-19",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Stating that diffraction depends on λ/w is a short recall; written, but the verified skill is the same concept."
+  },
+  {
+   "id": "physics-6-3-20",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14b"
+   ],
+   "basis": "Compute λ = 0.125 m and λ/w = 1.0 then comment; the verified item shows students often compute the ratio but do not interpret it."
+  },
+  {
+   "id": "physics-6-3-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14b"
+   ],
+   "basis": "Explain via comparable wavelength to gap for sound versus light; a written judgement of diffraction, with a verified item of the same type."
+  },
+  {
+   "id": "physics-6-3-22",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q16b"
+   ],
+   "basis": "Describe the single-slit pattern and how narrowing changes it; written description of the diffraction envelope in the same area."
+  },
+  {
+   "id": "physics-6-3-23",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14b"
+   ],
+   "basis": "Keep λ/w constant to find a new slit width; a proportional calculation with unit handling and no direct verified match."
+  },
+  {
+   "id": "physics-6-3-24",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q16b"
+   ],
+   "basis": "Explain why shorter UV wavelength reduces diffraction for small features; a short written link between λ/w and resolution."
+  },
+  {
+   "id": "physics-6-3-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Written argument that diffraction supports the wave model over Newton; requires contrasting predictions, which verified items show is a weak point."
+  },
+  {
+   "id": "physics-6-3-c1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Find the combination with the largest λ/w (0.5) by ratio comparison; other options are clearly much smaller."
+  },
+  {
+   "id": "physics-6-4-1",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Polarisation implies a transverse wave; same skill as the verified which-waves-can-be-polarised item with similar demand."
+  },
+  {
+   "id": "physics-6-4-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16"
+   ],
+   "basis": "An ideal polariser passes half of unpolarised intensity; the quarter-intensity distractor is a common confusion in the same polarisation area."
+  }
+ ]
+}

@@ -1,0 +1,775 @@
+{
+ "course": "vce-bio34",
+ "course_name": "Biology (VCE · Units 3 & 4)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio34a2-ps-4",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "A plant is moved from bright light into darkness. In the first few minutes, the rate of the Calvin cycle falls mainly because",
+   "options": [
+    "the supply of ATP and NADPH from the light-dependent stage stops",
+    "CO₂ can no longer diffuse into the leaf",
+    "rubisco is denatured in the dark",
+    "glucose accumulates and inhibits rubisco"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-ps-5",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "A graph shows the rate of photosynthesis of a wheat plant increasing with light intensity until it plateaus at a high light intensity. Raising CO₂ concentration at this high light intensity causes the rate to increase further. What was the limiting factor at the plateau?",
+   "options": [
+    "Light intensity",
+    "Water availability",
+    "CO₂ concentration",
+    "Chlorophyll concentration"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-ps-6",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Photosynthesis",
+   "type": "written",
+   "prompt": "Describe the role of rubisco in photosynthesis and explain why its activity is affected by temperature. (3 marks)",
+   "model_answer": "Rubisco is the enzyme in the stroma that catalyses carbon fixation, combining CO₂ with a 5-carbon compound (RuBP) at the start of the Calvin cycle; like other enzymes it has an optimum temperature; below the optimum, fewer successful collisions occur so the rate is slower, and above the optimum the enzyme begins to denature (and binds O₂ more readily), reducing the rate of carbon fixation.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-ps-7",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Photosynthesis",
+   "type": "written",
+   "prompt": "Write a balanced overall equation for photosynthesis in plants, and name where in the chloroplast each of the reactants is used. (3 marks)",
+   "model_answer": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (in the presence of light and chlorophyll; 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ also accepted); water is split in the light-dependent stage in the thylakoid membranes (grana); carbon dioxide is fixed in the light-independent stage (Calvin cycle) in the stroma.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-ps-8",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Photosynthesis",
+   "type": "written",
+   "prompt": "Explain why the light-dependent and light-independent stages of photosynthesis are described as interdependent. (2 marks)",
+   "model_answer": "The light-dependent stage produces ATP and NADPH, which are required to power and reduce CO₂ in the light-independent stage; the light-independent stage regenerates ADP + Pi and NADP⁺, which must return to the thylakoids for the light-dependent stage to continue, so neither stage can continue for long without the other.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-ph-c1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "A plant is given water labelled with the oxygen isotope ¹⁸O. The label first appears in:",
+   "options": [
+    "Glucose",
+    "Carbon dioxide",
+    "ATP",
+    "Oxygen gas released by the plant"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-c4-1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "C3, C4 and CAM plants",
+   "type": "mcq",
+   "prompt": "Photorespiration in C3 plants occurs when",
+   "options": [
+    "chlorophyll absorbs too much light and is damaged",
+    "rubisco binds oxygen instead of carbon dioxide, reducing the efficiency of carbon fixation",
+    "the plant respires faster than it photosynthesises at night",
+    "PEP carboxylase binds oxygen in the bundle sheath cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-c4-2",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "C3, C4 and CAM plants",
+   "type": "mcq",
+   "prompt": "C4 plants such as maize and kangaroo grass reduce photorespiration by",
+   "options": [
+    "opening their stomata only at night",
+    "storing CO₂ as malic acid in vacuoles during the day",
+    "producing a form of rubisco that cannot bind oxygen",
+    "spatially separating initial CO₂ fixation in mesophyll cells from the Calvin cycle in bundle sheath cells"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-c4-3",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "C3, C4 and CAM plants",
+   "type": "mcq",
+   "prompt": "A pineapple plant has its stomata open at night and closed during the day. Which statement correctly describes carbon fixation in this plant?",
+   "options": [
+    "CO₂ is fixed by rubisco at night and stored as glucose",
+    "CO₂ diffuses directly to rubisco during the day because the stomata are closed",
+    "CO₂ is fixed into a 4-carbon acid at night and released to rubisco for the Calvin cycle during the day",
+    "The Calvin cycle runs only at night when the stomata are open"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-c4-4",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "C3, C4 and CAM plants",
+   "type": "mcq",
+   "prompt": "In which environment would a CAM plant be expected to have the greatest advantage over a C3 plant?",
+   "options": [
+    "A hot, arid desert with very low water availability",
+    "A cool, shaded rainforest floor",
+    "A temperate pasture with regular rainfall",
+    "A freshwater pond"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-c4-5",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "C3, C4 and CAM plants",
+   "type": "mcq",
+   "prompt": "Researchers grew a C3 plant and a C4 plant at 35 °C under bright light. The C4 plant had a much higher rate of photosynthesis. Under cool conditions (15 °C) the C3 plant performed slightly better. The best explanation for the result at 15 °C is that",
+   "options": [
+    "C4 plants cannot photosynthesise below 20 °C",
+    "rubisco is denatured at 15 °C in C4 plants",
+    "C3 plants have more chloroplasts at low temperatures",
+    "at lower temperatures photorespiration in C3 plants is low, so the extra ATP cost of the C4 pathway is not offset"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-c4-6",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "C3, C4 and CAM plants",
+   "type": "written",
+   "prompt": "Explain why hot, dry conditions increase the rate of photorespiration in C3 plants. (3 marks)",
+   "model_answer": "In hot, dry conditions C3 plants close their stomata to reduce water loss by transpiration; this prevents CO₂ from diffusing into the leaf while O₂ produced by the light-dependent stage builds up, so the ratio of O₂ to CO₂ around rubisco increases; rubisco therefore binds O₂ more often (and its affinity for O₂ relative to CO₂ increases at higher temperatures), increasing photorespiration and reducing glucose production.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-c4-7",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "C3, C4 and CAM plants",
+   "type": "written",
+   "prompt": "Compare C4 and CAM plants by describing one similarity and one difference in how they minimise photorespiration. (2 marks)",
+   "model_answer": "Similarity: both first fix CO₂ using PEP carboxylase (which does not bind O₂) into a 4-carbon compound, later releasing CO₂ to rubisco for the Calvin cycle; difference: C4 plants separate the two steps spatially (mesophyll and bundle sheath cells) during the day, whereas CAM plants separate them in time (CO₂ fixed at night, Calvin cycle during the day) within the same cell.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a2-c4-8",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "C3, C4 and CAM plants",
+   "type": "written",
+   "prompt": "A farmer in northern Australia is choosing between a C3 crop and a C4 crop for a hot, sunny region with limited irrigation. Recommend a crop type and justify your choice. (3 marks)",
+   "model_answer": "Recommend the C4 crop; in hot, sunny, dry conditions stomata may partially close, and a C3 crop would suffer high photorespiration, reducing yield; the C4 crop concentrates CO₂ around rubisco in bundle sheath cells, so photorespiration is minimised and it can photosynthesise efficiently with stomata only partly open, giving higher yield and better water use efficiency.",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio34-c4-c1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "C3, C4 and CAM plants",
+   "type": "mcq",
+   "prompt": "How do C4 and CAM plants reduce photorespiration?",
+   "options": [
+    "C4 plants separate initial CO₂ fixation and the Calvin cycle in space; CAM plants separate them in time",
+    "C4 plants separate initial CO₂ fixation and the Calvin cycle in time; CAM plants separate them in space",
+    "Both replace rubisco with an enzyme that cannot bind oxygen, so the Calvin cycle runs without it",
+    "Both open their stomata only at midday, when the CO₂ concentration inside the leaf is highest"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-cr-1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Cellular respiration",
+   "type": "mcq",
+   "prompt": "Glycolysis occurs in the",
+   "options": [
+    "mitochondrial matrix",
+    "cytosol",
+    "inner mitochondrial membrane",
+    "stroma"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-cr-2",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Cellular respiration",
+   "type": "mcq",
+   "prompt": "Which of the following is the net yield of glycolysis per molecule of glucose?",
+   "options": [
+    "6 CO₂, 2 ATP and 6 NADH",
+    "2 pyruvate, 4 ATP and 2 FADH₂",
+    "2 pyruvate, 2 ATP and 2 NADH",
+    "2 lactate, 2 ATP and 2 NAD⁺"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-cr-3",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Cellular respiration",
+   "type": "mcq",
+   "prompt": "Oxygen is required in aerobic cellular respiration because it",
+   "options": [
+    "is the final electron acceptor at the end of the electron transport chain, combining with electrons and H⁺ to form water",
+    "is used to split glucose in glycolysis",
+    "combines with carbon to form CO₂ in the Krebs cycle",
+    "is a coenzyme that carries electrons from the Krebs cycle"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-cr-4",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Cellular respiration",
+   "type": "mcq",
+   "prompt": "A poison blocks the electron transport chain in mitochondria. Which of the following would occur first in an affected cell?",
+   "options": [
+    "The concentration of NAD⁺ in the mitochondrial matrix would increase",
+    "The cell would produce more CO₂",
+    "Glycolysis would stop immediately because it requires oxygen",
+    "The concentration of NADH would increase and ATP production would fall sharply"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-cr-5",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Cellular respiration",
+   "type": "mcq",
+   "prompt": "Which stage of aerobic cellular respiration produces the most ATP per glucose molecule, and where does it occur?",
+   "options": [
+    "Glycolysis, in the cytosol",
+    "Krebs cycle, in the mitochondrial matrix",
+    "Krebs cycle, on the outer mitochondrial membrane",
+    "Electron transport chain, on the inner mitochondrial membrane (cristae)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-cr-6",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Cellular respiration",
+   "type": "written",
+   "prompt": "Outline the Krebs cycle by stating its location, inputs and outputs per glucose molecule. (3 marks)",
+   "model_answer": "Location: mitochondrial matrix; inputs: acetyl CoA (derived from 2 pyruvate), NAD⁺, FAD, ADP + Pi; outputs: CO₂ (released as waste), 2 ATP, loaded coenzymes NADH and FADH₂ (which carry electrons and H⁺ to the electron transport chain).",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-cr-7",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Cellular respiration",
+   "type": "written",
+   "prompt": "Muscle cells of an athlete in training have more mitochondria than those of an untrained person. Explain how this structural difference benefits the athlete during sustained exercise. (2 marks)",
+   "model_answer": "More mitochondria means more sites for the Krebs cycle and electron transport chain (more cristae surface area), so the rate of aerobic respiration increases; more ATP can be produced aerobically to supply energy for muscle contraction during sustained exercise, reducing reliance on anaerobic respiration and lactate build-up.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a2-cr-8",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Cellular respiration",
+   "type": "written",
+   "prompt": "Explain why the folding of the inner mitochondrial membrane into cristae increases the cell's capacity to produce ATP. (2 marks)",
+   "model_answer": "The electron transport chain proteins and ATP synthase are embedded in the inner mitochondrial membrane; folding into cristae greatly increases the surface area of this membrane, so more electron transport chains and ATP synthase enzymes are present and more ATP can be produced per mitochondrion.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-cr2-c1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Cellular respiration",
+   "type": "mcq",
+   "prompt": "Cyanide blocks the electron transport chain. Which other stage of aerobic respiration stops soon after?",
+   "options": [
+    "Glycolysis only, because it happens in the cytosol",
+    "No other stage, because they are independent",
+    "Photosynthesis",
+    "The Krebs cycle, because NAD⁺ and FAD are no longer regenerated"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-an-1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Anaerobic respiration and fermentation",
+   "type": "mcq",
+   "prompt": "During intense sprinting, human muscle cells carry out anaerobic respiration. The products of this pathway are",
+   "options": [
+    "lactate (lactic acid) and 2 ATP",
+    "ethanol, CO₂ and 2 ATP",
+    "CO₂, H₂O and about 30 ATP",
+    "pyruvate, O₂ and 2 ATP"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-an-2",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Anaerobic respiration and fermentation",
+   "type": "mcq",
+   "prompt": "The main purpose of converting pyruvate to lactate or ethanol during anaerobic respiration is to",
+   "options": [
+    "produce additional ATP after glycolysis",
+    "release CO₂ for photosynthesis",
+    "regenerate NAD⁺ so that glycolysis can continue",
+    "remove oxygen from the cell"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-an-3",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Anaerobic respiration and fermentation",
+   "type": "mcq",
+   "prompt": "Anaerobic respiration in yeast occurs in the",
+   "options": [
+    "mitochondrial matrix",
+    "cytosol",
+    "cristae",
+    "nucleus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-an-4",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Anaerobic respiration and fermentation",
+   "type": "mcq",
+   "prompt": "Yeast is placed in a sealed flask containing glucose solution. A CO₂ sensor shows CO₂ being produced throughout the experiment, while an O₂ sensor shows O₂ falling to zero after 20 minutes. After 20 minutes, the yeast is",
+   "options": [
+    "no longer respiring",
+    "producing O₂ by photosynthesis",
+    "respiring anaerobically, producing lactate",
+    "respiring anaerobically, producing ethanol and CO₂"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-an-5",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Anaerobic respiration and fermentation",
+   "type": "mcq",
+   "prompt": "Compared with aerobic respiration, anaerobic respiration of one glucose molecule",
+   "options": [
+    "produces the same amount of ATP but more CO₂",
+    "produces more ATP but more slowly",
+    "produces much less ATP because glucose is only partially broken down",
+    "requires mitochondria to produce ATP"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-an-6",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Anaerobic respiration and fermentation",
+   "type": "written",
+   "prompt": "Bioethanol can be produced by fermenting plant material such as sugarcane. Describe the biological process by which yeast produces ethanol and identify one advantage of bioethanol as a fuel. (3 marks)",
+   "model_answer": "Yeast breaks down glucose by glycolysis in the cytosol into 2 pyruvate, producing 2 ATP and 2 NADH; in the absence of oxygen pyruvate is converted into ethanol and CO₂, which regenerates NAD⁺ so glycolysis can continue; advantage: it is a renewable fuel, and the CO₂ released when it burns was recently absorbed by the crop during photosynthesis, so net CO₂ emissions can be lower than for fossil fuels.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-an-7",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Anaerobic respiration and fermentation",
+   "type": "written",
+   "prompt": "Explain why a sprinter cannot rely on anaerobic respiration for an extended period of time. (2 marks)",
+   "model_answer": "Anaerobic respiration produces only 2 ATP per glucose, which cannot meet a high energy demand for long and rapidly uses up glucose; lactate (and associated H⁺) builds up in the muscle, lowering pH, which affects enzyme function and contributes to fatigue, so oxygen is needed to recover.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a2-an-8",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Anaerobic respiration and fermentation",
+   "type": "written",
+   "prompt": "A baker notices bread dough rises faster at 30 °C than at 15 °C. Explain this observation. (2 marks)",
+   "model_answer": "Dough rises due to CO₂ released by yeast respiration (including fermentation); at 30 °C, closer to the optimum temperature of yeast enzymes, molecules have more kinetic energy and enzyme–substrate collisions are more frequent, so the rate of respiration and CO₂ production is faster than at 15 °C.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-an-c1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Anaerobic respiration and fermentation",
+   "type": "written",
+   "prompt": "Explain why muscle cells short of oxygen convert pyruvate to lactate instead of simply stopping after glycolysis.",
+   "model_answer": "Converting pyruvate to lactate regenerates NAD⁺ from NADH. Glycolysis needs NAD⁺, so it can continue and keep producing 2 ATP per glucose.",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-bt-1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Biotechnology to improve yield",
+   "type": "mcq",
+   "prompt": "Scientists aim to use CRISPR-Cas9 to edit the gene for a subunit of rubisco in a C3 crop. Which outcome would most directly improve crop yield?",
+   "options": [
+    "Rubisco with a reduced tendency to bind O₂ relative to CO₂",
+    "Rubisco with an increased affinity for O₂",
+    "Rubisco that is active only at night",
+    "Rubisco that can no longer bind CO₂"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-bt-2",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Biotechnology to improve yield",
+   "type": "mcq",
+   "prompt": "In CRISPR-Cas9 gene editing, the role of the guide RNA (sgRNA) is to",
+   "options": [
+    "cut both strands of the DNA",
+    "join DNA fragments together",
+    "act as the template for DNA repair",
+    "direct Cas9 to a specific target DNA sequence by complementary base pairing"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-bt-3",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Biotechnology to improve yield",
+   "type": "mcq",
+   "prompt": "Which of the following describes an approach to improve the yield of a C3 crop such as rice?",
+   "options": [
+    "Removing all chlorophyll genes to reduce light absorption",
+    "Inserting genes for the C4 pathway enzymes and bundle sheath anatomy so CO₂ is concentrated around rubisco",
+    "Inserting genes that keep stomata permanently closed",
+    "Knocking out the gene for rubisco"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-bt-4",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Biotechnology to improve yield",
+   "type": "mcq",
+   "prompt": "Second-generation biofuels are made from non-food plant material such as crop stems and woodchips. A key advantage of this approach over first-generation bioethanol made from corn grain is that it",
+   "options": [
+    "releases no CO₂ when burned",
+    "does not require any enzymes",
+    "does not compete directly with food production for crops",
+    "produces petrol rather than ethanol"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-bt-5",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Biotechnology to improve yield",
+   "type": "mcq",
+   "prompt": "Before yeast can ferment cellulose-rich plant waste into ethanol, the cellulose must first be broken down. This is necessary because",
+   "options": [
+    "yeast can only ferment simple sugars such as glucose, and cellulose is a polysaccharide",
+    "cellulose is toxic to yeast",
+    "cellulose contains no carbon",
+    "yeast respires only aerobically"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-bt-6",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Biotechnology to improve yield",
+   "type": "written",
+   "prompt": "Describe how CRISPR-Cas9 could be used to knock out a gene in a crop plant, and suggest one way this could improve yield. (3 marks)",
+   "model_answer": "A guide RNA complementary to the target gene is designed and delivered with Cas9 into plant cells; Cas9 is guided to the target sequence (next to a PAM) and makes a double-stranded cut; the cell repairs the break by non-homologous end joining, often introducing insertions/deletions that disable the gene; e.g. knocking out a gene that makes the plant susceptible to a disease, or a gene that limits grain size/number, could increase yield.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-bt-7",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Biotechnology to improve yield",
+   "type": "written",
+   "prompt": "Scientists are investigating ways to increase the efficiency of photosynthesis in crops to feed a growing population. Identify one factor that limits photosynthesis in C3 crops and explain how a biotechnological approach could address it. (3 marks)",
+   "model_answer": "Factor: photorespiration / the inefficiency of rubisco, which binds O₂ as well as CO₂; approach: gene editing (e.g. CRISPR-Cas9) or genetic modification to produce a rubisco with greater specificity for CO₂, or insert a CO₂-concentrating mechanism (e.g. C4 pathway genes); this would increase the rate of carbon fixation in the Calvin cycle, producing more glucose for growth and increasing yield.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-bt-8",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Biotechnology to improve yield",
+   "type": "written",
+   "prompt": "Evaluate the use of sugarcane-based bioethanol as an alternative to petrol in Australia, giving one advantage and one disadvantage. (2 marks)",
+   "model_answer": "Advantage: it is renewable and the CO₂ released was recently absorbed during photosynthesis, so it can reduce net greenhouse gas emissions compared with fossil fuels; disadvantage: growing sugarcane for fuel uses land, water and fertiliser that could be used for food production, and processing requires energy inputs that reduce the net benefit.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-by-c1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Biotechnology to improve yield",
+   "type": "mcq",
+   "prompt": "Scientists are trying to engineer C4 traits into rice (a C3 plant). The main expected benefit in hot, dry conditions is:",
+   "options": [
+    "Faster cellular respiration, so more ATP is available for growth",
+    "Rice could photosynthesise at night, without needing any light",
+    "Less photorespiration, so more carbon is fixed per unit of water lost",
+    "Rubisco would no longer be needed in the Calvin cycle at all"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-pb-1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Pathogens and physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Which of the following is a non-cellular pathogen?",
+   "options": [
+    "Plasmodium falciparum (a protozoan)",
+    "Staphylococcus aureus (a bacterium)",
+    "Candida albicans (a fungus)",
+    "A prion"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-pb-2",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Pathogens and physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Lysozyme is found in tears and saliva. It is classified as a",
+   "options": [
+    "physical barrier that traps pathogens",
+    "component of the adaptive immune response",
+    "microbiological barrier that outcompetes pathogens",
+    "chemical barrier that breaks down bacterial cell walls"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-pb-3",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Pathogens and physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "A patient takes a long course of broad-spectrum antibiotics and then develops a fungal infection in the mouth. The most likely explanation is that the antibiotics",
+   "options": [
+    "killed many of the normal bacterial flora that usually outcompete fungi",
+    "stimulated fungal growth directly",
+    "destroyed the mucous membranes of the mouth",
+    "acted as an antigen that triggered an allergic reaction"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-pb-4",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Pathogens and physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Which of the following is a physical barrier in plants against pathogen entry?",
+   "options": [
+    "Production of chitinase enzymes",
+    "Production of antimicrobial saponins",
+    "A waxy cuticle on the leaf surface",
+    "Release of hydrogen peroxide at the infection site"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-pb-5",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Pathogens and physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Cells lining the human trachea have cilia and secrete mucus. Smoking damages the cilia. Which effect would be expected in a smoker?",
+   "options": [
+    "Increased stomach acid production",
+    "Pathogens trapped in mucus are less effectively moved out of the airways, increasing the risk of respiratory infection",
+    "Increased production of lysozyme in tears",
+    "Fewer pathogens able to enter the respiratory tract"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-pb-6",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Pathogens and physical and chemical barriers",
+   "type": "written",
+   "prompt": "Distinguish between a pathogen and an antigen, and give an example of each. (2 marks)",
+   "model_answer": "A pathogen is an agent that causes disease, e.g. the influenza virus or the bacterium Mycobacterium tuberculosis; an antigen is a molecule (often a protein or glycoprotein) that is recognised by the immune system and can trigger an immune response, e.g. the haemagglutinin protein on the surface of the influenza virus.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a2-pb-7",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Pathogens and physical and chemical barriers",
+   "type": "written",
+   "prompt": "Describe two physical or chemical barriers a eucalyptus tree could use to prevent infection by a fungal pathogen. (2 marks)",
+   "model_answer": "Physical: thick bark or a waxy cuticle that blocks entry of fungal hyphae, and/or thick cellulose cell walls that are hard to penetrate; chemical: production of antimicrobial/antifungal compounds such as essential oils, or enzymes such as chitinase that break down fungal cell walls (any two, with at least a correct description of each).",
+   "marks": 2
+  },
+  {
+   "id": "bio34a2-pb-8",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Pathogens and physical and chemical barriers",
+   "type": "written",
+   "prompt": "Explain how the acidic environment of the stomach acts as a barrier to infection. (2 marks)",
+   "model_answer": "Gastric juice contains hydrochloric acid giving a pH of about 1.5–3.5; this low pH denatures proteins (including enzymes) of many ingested microorganisms, killing them before they can reach and colonise the intestines.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-pb-c1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Pathogens and physical and chemical barriers",
+   "type": "mcq",
+   "prompt": "Prions differ from all other pathogens because they:",
+   "options": [
+    "Are the smallest cellular pathogens, with a membrane but no nucleus or ribosomes",
+    "Can only infect plants, because they need a cell wall to enter their host cells",
+    "Carry RNA instead of DNA, which they insert into the genome of the host cell",
+    "Contain no nucleic acid; they are misfolded proteins that cause normal proteins to misfold"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inn-1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Innate immunity",
+   "type": "mcq",
+   "prompt": "Which statement best describes the innate immune response?",
+   "options": [
+    "It is specific to particular antigens and produces memory cells",
+    "It only occurs after vaccination",
+    "It is carried out only by B and T lymphocytes",
+    "It is non-specific, responds rapidly and does not produce immunological memory"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inn-2",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Innate immunity",
+   "type": "mcq",
+   "prompt": "Mast cells release histamine during an inflammatory response. The effect of histamine is to",
+   "options": [
+    "engulf and digest bacteria",
+    "produce antibodies against the pathogen",
+    "cause vasodilation and increased permeability of capillaries",
+    "kill virus-infected cells by releasing perforin"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inn-3",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Innate immunity",
+   "type": "mcq",
+   "prompt": "Natural killer (NK) cells are able to recognise and destroy",
+   "options": [
+    "cells that have abnormal or reduced MHC class I markers, such as virus-infected or cancerous cells",
+    "free bacteria in the blood",
+    "antibodies bound to antigens",
+    "only cells displaying MHC class II with antigen"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inn-4",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Innate immunity",
+   "type": "mcq",
+   "prompt": "Interferons are produced by",
+   "options": [
+    "bacteria to protect themselves from viruses",
+    "mast cells to cause vasodilation",
+    "plasma cells to bind to viruses",
+    "virus-infected cells, and they signal neighbouring cells to increase their resistance to viral replication"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inn-5",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Innate immunity",
+   "type": "mcq",
+   "prompt": "A child's body temperature rises to 39 °C during a bacterial infection. Which statement best explains how fever helps fight infection?",
+   "options": [
+    "Higher temperature denatures all of the child's own enzymes",
+    "Higher temperature can slow bacterial reproduction and speed up some immune processes such as phagocytosis",
+    "Fever directly produces antibodies",
+    "Fever causes the skin to become impermeable to bacteria"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inn-6",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Innate immunity",
+   "type": "written",
+   "prompt": "Describe the process of phagocytosis by a neutrophil. (3 marks)",
+   "model_answer": "The neutrophil is attracted to the infection site by chemical signals (chemotaxis) and recognises the pathogen (e.g. via receptors that bind pathogen surface molecules or complement/antibody); it engulfs the pathogen by extending its membrane around it, forming a phagosome (endocytosis); the phagosome fuses with a lysosome and hydrolytic enzymes digest the pathogen, with waste removed by exocytosis.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-inn-7",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Innate immunity",
+   "type": "written",
+   "prompt": "A person steps on a rusty nail and the area becomes red, hot, swollen and painful. Explain how the inflammatory response produces these signs and how it helps clear the infection. (3 marks)",
+   "model_answer": "Damaged cells and mast cells release histamine and other chemicals; histamine causes vasodilation, increasing blood flow (redness and heat), and increases capillary permeability so fluid leaks into tissue (swelling, pressing on nerves to cause pain); increased permeability allows phagocytes (neutrophils, macrophages) and complement proteins to move into the tissue and destroy pathogens, with clotting factors helping to wall off the area.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-inn-8",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Innate immunity",
+   "type": "written",
+   "prompt": "Describe two ways the complement system helps to defend against bacterial infection. (2 marks)",
+   "model_answer": "Complement proteins can form a membrane attack complex that creates pores in the bacterial membrane, causing lysis; they can coat (opsonise) bacteria, making them easier for phagocytes to recognise and engulf; they also act as chemical signals that attract phagocytes to the site (any two).",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-ii-c1",
+   "topic": "Unit 4 AOS 1: Responding to pathogens",
+   "subtopic": "Innate immunity",
+   "type": "mcq",
+   "prompt": "Which sequence best describes inflammation after a splinter breaks the skin?",
+   "options": [
+    "Phagocytes release histamine → vessels constrict and become less permeable → antibodies move into the tissue",
+    "Mast cells release histamine → vessels dilate and become more permeable → phagocytes move into the tissue",
+    "B cells release histamine → vessels dilate and become more permeable → plasma cells move into the tissue",
+    "Mast cells release antibodies → vessels constrict → complement proteins move out of the tissue"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

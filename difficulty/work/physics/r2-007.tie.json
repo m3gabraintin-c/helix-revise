@@ -1,0 +1,41 @@
+{
+ "items": [
+  {
+   "id": "physics-5-1-9",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Conceptual NOT-question. Constant-velocity motion in a uniform field gives no flux change, but three distractors all induce emf, so the 'moving' trap is real. Closest pack item (2023 MCQ on induced current while field changes) scored 59%. Midpoint of the two judges, leaning to the evidence."
+  },
+  {
+   "id": "physics-5-1-c1",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q5a"
+   ],
+   "basis": "Single-step written emf (N*A*dB/dt = 5.0 V) with plain numbers and no unit conversion. Same skill and format as 2023 Section B Q5a, which scored 1.5/2 (75%) despite prefix-conversion errors. Judge b's cited evidence and high confidence hold up. Judge a's 55 misreads 5-1-7 as the same demand, and it is written, not MCQ."
+  },
+  {
+   "id": "physics-5-2-1",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5b",
+    "physics-2020-e1-Q6b"
+   ],
+   "basis": "Recall MCQ: Lenz's law follows from conservation of energy. Distractors (charge, mass) are implausible, and momentum is the only real alternative. Both judges cited application items (direction-finding, 50% and 43%), which test a different skill. Those stats only weakly constrain a recall item, so the judge b figure of 82 is a bit high and judge a's 68 a bit low. Same area, no close match: medium."
+  },
+  {
+   "id": "physics-5-3-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q6"
+   ],
+   "basis": "Orientation of maximum emf in a rotating coil. Two of four options (perpendicular, flux maximum) are flux-maximum positions, so the emf-tracks-flux-change misconception is a strong trap. Closest pack item (2021 rotating-coil waveform MCQ) scored 73%, but it tests a different skill. Judge a's 55 is slightly low and judge b's 68 slightly high."
+  }
+ ]
+}

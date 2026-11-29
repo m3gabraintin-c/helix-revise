@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/000.json",
+ "items": [
+  {
+   "id": "apc-1",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall, plant-only structure; cell wall is well known.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "apc-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall; mitochondria and respiration widely known.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "apc-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ribosome function recall; some confusion with nucleus.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "apc-4",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two features plus explanations; marked 1 mark but demands pairing feature and function; partial credit common.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "apc-5",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common reasoning: no light underground; some write vague answers.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-apc-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Permanent vacuole recall; chloroplast distractor minor.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     86,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-apc-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cellulose is well known; chitin a fungal distractor.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-apc-3",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cytoplasm as reaction site; ribosome only distractor plausible.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-apc-4",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cell membrane function, simple recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-apc-5",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Muscle cells and mitochondria is a standard link.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-apc-6",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Naming chloroplasts is easy for Higher Triple; most also give 'absorb light for photosynthesis', though some lose the explanation mark.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g01-apc-7",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contains DNA and controls activities; vague wording loses marks.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-apc-8",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very common exam item; most give surface area, and some fail to say what is absorbed (water/minerals).",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "bac-1",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Option B is longest and clearly correct; some pick nucleus.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bac-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plasmid definition recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bac-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Flagellum movement is well known.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bac-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "1-mark item; 'no nucleus' and 'cell wall' are well known, so only vague answers miss.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g01-bac-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Prokaryote definition; some students mix terms.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-bac-2",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Both have cell wall; other options clearly wrong.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     87,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-bac-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bacteria much smaller is obvious.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-bac-4",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plasmids carry resistance genes, standard recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-bac-5",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Binary fission recall; mitosis distractor.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     84,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-bac-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs both sides of the comparison; students often describe the bacterial side only or skip the nucleus/chromosome contrast.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g01-bac-7",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple ribosome recall; a minority answer nucleus or plasmid.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g01-bac-8",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Routine 6 divisions then 2^6 for Higher students; errors are linear counting (12) or miscounted divisions, and there is credit for working.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "mic-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple multiplication of lenses.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mic-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same units given, so it is a single division; the inverted-formula distractor catches a few.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "mic-3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit conversion recall; 1 000 000 distractor.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mic-4",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Resolution explanation, standard.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mic-5",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard form with negative exponent; common errors with power.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     52,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-mic-1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "mm to µm by multiplying by 1000 is standard, but direction errors (2 µm, 200 µm) are common.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g01-mic-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rearranging for real size; the 18 000 (multiplied) and 5 mm (inverted) distractors are plausible.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g01-mic-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Resolution definition, option clearly worded.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-mic-4",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Living specimens advantage of light microscope; known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-mic-5",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "nm to µm is less practised than mm to µm, and the 0.000 001 µm distractor is attractive.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g01-mic-6",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark calc with unit conversion; unit errors lose marks.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-mic-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark practical; students often miss coverslip at angle or stain detail.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-mic-8",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Higher magnification and resolution; some give only one or are vague.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "enz-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Enzymes are proteins, very well known.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "enz-2",
+   "p": 87,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specificity via active site shape; clear option.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     84,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "enz-3",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describe lock and key with complementary shape and complex; detail required, partial credit.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-enz-1",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Substrate term; catalyst and product distractors.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-enz-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Biological catalyst definition.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-enz-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Active site definition.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-enz-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Enzyme-substrate complex; fairly clear.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-enz-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific is the obvious term.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-enz-6",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs substrate no longer fits and no complex; vague answers common.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-enz-7",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two valid roles; students may be vague like 'help digestion'.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-enz-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specificity is well known, but full marks need the active-site complementary-shape link and 'cannot bind'; vague 'wrong shape' answers lose a mark.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "fea-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Denaturation recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "fea-2",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Collision theory; clear correct option.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "fea-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rate in s^-1 as 1/time; many choose 20 or 2 wrongly.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "fea-4",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs saturation of active sites; enzyme conc. limiting; commonly vague.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-fea-1",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Different optimum pH; straightforward.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     87,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-fea-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rate decreases from denaturation.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-fea-3",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct proportionality with excess substrate; plateau confusion possible.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-fea-4",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Collision theory, clear answer.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-fea-5",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Volume/time calculation; some invert giving 4.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-fea-6",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark practical design; control variables and method detail often missing.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g01-fea-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark explanation; most get optimum and denaturation, but fewer give the kinetic energy/collisions reason and the change in active-site shape.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

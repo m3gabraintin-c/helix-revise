@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "gcse-bio-synapses-and-reflex-arcs-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: correct option needs the specific fact that transmitter is released presynaptically and receptors sit postsynaptically; option C is clearly wrong but the gap-width and transmitter-destruction distractors are plausible, so the rate sits between the two judges."
+  },
+  {
+   "id": "gcse-bio-the-eye-and-its-defects-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: the focal point and lens type must both be right, and distractor D (in front of retina, convex) targets the known concave/convex confusion, so the rate is moderate."
+  },
+  {
+   "id": "gcse-bio-non-communicable-diseases-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: BMI is not given as a formula, so the student must square 1.75 m and divide 80 kg, then state the category; a common slip (not squaring, or using cm) lowers the rate to about half."
+  },
+  {
+   "id": "gcse-bio-hormones-and-endocrine-glands-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: master-gland role of the pituitary is a standard recall point and the other glands (pancreas, adrenal, nervous control) are clearly distinct, though naming TSH and FSH adds some demand."
+  }
+ ]
+}

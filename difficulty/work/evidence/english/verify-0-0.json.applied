@@ -1,0 +1,199 @@
+{
+  "patches": {
+    "english-2012-eal-A": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.8 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2012-eal-B": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.5 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2012-eal-Cpart1": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.2 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2012-eal-Cpart2": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 4.4 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2013-eal-A": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.7 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2013-eal-B": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.4 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2013-eal-Cpart1": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.4 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2013-eal-Cpart2": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 4.6 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2014-eal-A": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.8 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2014-eal-B": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.6 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2014-eal-Cpart1": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.0 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2014-eal-Cpart2": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 4.7 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2015-eal-A": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.8 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2015-eal-B": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.4 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2015-eal-Cpart1": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.3 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2015-eal-Cpart2": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 4.7 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2016-eal-A": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.9 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2016-eal-B": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.6 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2016-eal-Cpart1": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.5 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2016-eal-Cpart2": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 4.7 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A1a": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 0.9 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A1b": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 0.6 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A1c": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 1.8 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A1d": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 0.8 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A1e": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 0.3 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A1f": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 1.8 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A1g": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 0.6 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A2a": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 1.4 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A2b": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 0.9 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A2c": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 0.5 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A2d": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 1.2 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-A2e": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 1.6 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-B": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.9 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-C1a": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 0.8 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-C1b": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 1.6 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-C1c": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 1.7 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-C1d": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 2.3 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-C1e": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 1.1 could not be checked against it; no pct_correct is printed for this written item."
+    },
+    "english-2017-eal-C2": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report path /Users/TianYu/Documents/GitHub/jq website maxing/helix-revise/MISSING does not exist (report MISSING), so the mean mark 5.2 could not be checked against it; no pct_correct is printed for this written item."
+    }
+  }
+}

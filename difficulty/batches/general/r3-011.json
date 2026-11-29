@@ -1,0 +1,817 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-7-2-11",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "Among 5000 Victorian voters, support moves between party X and party Y each year according to T = [0.85 0.1; 0.15 0.9] (matrices written row by row, rows separated by semicolons) (state 1 = X). In the long term, how many voters support party X?",
+   "options": [
+    "2000",
+    "2500",
+    "3000",
+    "4250"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-12",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "For T = [0.6 0.3; 0.4 0.7] (matrices written row by row, rows separated by semicolons), the long-term percentage in state 1, correct to the nearest whole number, is:",
+   "options": [
+    "60%",
+    "43%",
+    "57%",
+    "30%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-13",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "To find the steady state of T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) as proportions x and y, which pair of equations should be solved?",
+   "options": [
+    "0.8x = 0.7y and x + y = 1",
+    "0.2x = 0.3y and x − y = 0",
+    "0.2x = 0.3y and x + y = 1",
+    "0.8x + 0.3y = 0 and x + y = 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-14",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "When a Markov system has reached steady state, which statement is correct?",
+   "options": [
+    "No individuals move between states",
+    "Every state contains the same number",
+    "The transition matrix becomes the identity matrix",
+    "The number in each state stays constant, but individuals still move between states"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-15",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "The steady-state proportions for T = [0.8 b; 0.2 1−b] (matrices written row by row, rows separated by semicolons) are [0.6; 0.4]. What is the value of b?",
+   "options": [
+    "0.3",
+    "0.2",
+    "0.4",
+    "0.6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-16",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "For a regular transition matrix T, as n becomes very large, Tⁿ approaches a matrix in which:",
+   "options": [
+    "every element is 0",
+    "every column is equal to the steady-state proportions",
+    "every element is 1",
+    "it equals the identity matrix"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-17",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "Commuters follow T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) with S0 = [800; 200] (train, car). The number of train users after n weeks is 600 + 200(0.5)ⁿ. After how many weeks does the number of train users first fall below 610?",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-18",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "A transition matrix has a state from which no individuals ever leave. This state is called:",
+   "options": [
+    "a steady state",
+    "an initial state",
+    "a regular state",
+    "an absorbing state"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-19",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "written",
+   "prompt": "Melbourne households switch internet provider each year according to T = [0.9 0.25; 0.1 0.75] (matrices written row by row, rows separated by semicolons) (columns from A, B; rows to A, B). Find the long-term percentage of households with each provider, correct to one decimal place.",
+   "model_answer": "Provider A: 0.25/0.35 = 5/7 ≈ 71.4%; provider B: 2/7 ≈ 28.6%.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-20",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "written",
+   "prompt": "Show that S = [600; 400] is the steady-state matrix for T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons).",
+   "model_answer": "TS = [0.8×600 + 0.3×400; 0.2×600 + 0.7×400] = [480 + 120; 120 + 280] = [600; 400] = S, so S is a steady state.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-21",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "written",
+   "prompt": "Explain why, after many steps, the state matrix of a regular Markov chain stops changing noticeably.",
+   "model_answer": "The state approaches the steady state, where the number moving into each state equals the number moving out, so TS(n) ≈ S(n) and successive state matrices are almost identical.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-22",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "written",
+   "prompt": "A total of 2500 people move between states A and B according to T = [0.7 0.2; 0.3 0.8] (matrices written row by row, rows separated by semicolons) (state 1 = A). Find the steady-state numbers in A and B.",
+   "model_answer": "A = 1000 and B = 1500.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-23",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "written",
+   "prompt": "For the gym matrix G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) with 500 members, the steady-state proportions are 10/29, 11/29 and 8/29. Find the long-term number in each state (A, O, N), correct to one decimal place.",
+   "model_answer": "A ≈ 172.4, O ≈ 189.7, N ≈ 137.9.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-24",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "written",
+   "prompt": "Café owners model weekly customer choice with T = [0.75 0.4; 0.25 0.6] (matrices written row by row, rows separated by semicolons) (state 1 = Bean). The owner of Bean claims that eventually more than two-thirds of customers will choose Bean. Is the claim correct? Justify.",
+   "model_answer": "No. The long-term proportion at Bean is 0.4/0.65 ≈ 61.5%, which is less than two-thirds (≈ 66.7%).",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-25",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "written",
+   "prompt": "For the skill matrix T = [1 0.2 0.1; 0 0.6 0.3; 0 0.2 0.6] (matrices written row by row, rows separated by semicolons) (states M, L, N) with S0 = [0; 100; 200], how many students are in Mastered after one week?",
+   "model_answer": "40 students (0.2×100 + 0.1×200 = 20 + 20).",
+   "marks": 1
+  },
+  {
+   "id": "general-7-2-c1",
+   "topic": "Transition matrices",
+   "subtopic": "Steady state and long-term behaviour",
+   "type": "mcq",
+   "prompt": "T = [[0.8, 0.3], [0.2, 0.7]] describes 500 people moving between A and B each week (columns are 'from'). In the long term, the number in A is:",
+   "options": [
+    "250",
+    "200",
+    "300",
+    "400"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-1",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "In a Leslie matrix, the first row contains the:",
+   "options": [
+    "birth (fecundity) rates of each age group",
+    "survival rates of each age group",
+    "initial population of each age group",
+    "proportion that die in each age group"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-2",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "In a Leslie matrix, the survival rates appear:",
+   "options": [
+    "in the first row",
+    "on the diagonal directly below the main diagonal (the subdiagonal)",
+    "in the last column",
+    "on the main diagonal"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-3",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "A female possum population in the Dandenong Ranges is modelled with Leslie matrix L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S0 = [200; 100; 50] (age groups 0–1, 1–2, 2–3 years). How many possums are in the 0–1 age group after one year?",
+   "options": [
+    "200",
+    "120",
+    "160",
+    "240"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-4",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S0 = [200; 100; 50], how many are in the 1–2 age group after one year?",
+   "options": [
+    "100",
+    "60",
+    "160",
+    "120"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-5",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S1 = [160; 120; 50], what is the total population after two years (S2)?",
+   "options": [
+    "340",
+    "330",
+    "350",
+    "360"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-6",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S1 = [160; 120; 50], how many possums are aged 0–1 after two years?",
+   "options": [
+    "160",
+    "184",
+    "144",
+    "200"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-7",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "Leslie matrix models usually count only the females in a population because:",
+   "options": [
+    "females live longer than males",
+    "males cannot be counted accurately",
+    "the number of births depends on the number of females",
+    "it makes the matrix square"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-8",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "A population is divided into 4 age groups. What is the order of its Leslie matrix?",
+   "options": [
+    "4 × 1",
+    "3 × 4",
+    "5 × 5",
+    "4 × 4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-9",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "A species has 3 age groups. Females in group 1 do not breed, group 2 females average 1.5 female offspring and group 3 females average 0.4. 70% of group 1 survive to group 2 and 30% of group 2 survive to group 3. The Leslie matrix (matrices written row by row, rows separated by semicolons) is:",
+   "options": [
+    "[0 1.5 0.4; 0.7 0 0; 0 0.3 0]",
+    "[0 0.7 0.3; 1.5 0 0; 0 0.4 0]",
+    "[0.7 0.3 0; 0 1.5 0; 0 0 0.4]",
+    "[0 1.5 0.4; 0 0.7 0; 0 0 0.3]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-10",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "Which statement about Leslie matrices is correct?",
+   "options": [
+    "Their columns must always sum to 1",
+    "Their columns do not need to sum to 1",
+    "All their elements must be less than 1",
+    "The total population never changes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-11",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "For a population modelled with a Leslie matrix, after many time periods the ratio of successive total populations settles to a constant value r. The population will grow in the long term when:",
+   "options": [
+    "r = 1",
+    "0 < r < 1",
+    "r > 1",
+    "r = 0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-12",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "A female kangaroo population totals 1000 one year and 1050 the next. If this ratio stays constant, the yearly growth rate is:",
+   "options": [
+    "50%",
+    "1.05%",
+    "0.5%",
+    "5%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-13",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "A population is modelled with L = [0.2 0.5; 0.6 0] (matrices written row by row, rows separated by semicolons), S0 = [100; 100]. Calculating further state matrices shows that each total is about 0.66 times the one before. In the long term the population will:",
+   "options": [
+    "decline towards zero",
+    "grow without limit",
+    "stay constant",
+    "alternate between two values"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-14",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "A Leslie matrix has survival rate 0.5 from age group 2 to age group 3. If there are 100 females in group 2 now, how many will be in group 3 next period?",
+   "options": [
+    "100",
+    "50",
+    "150",
+    "200"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-15",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "In a standard Leslie matrix, the element in the bottom-right corner is 0 because:",
+   "options": [
+    "the oldest group has no members",
+    "the oldest group always produces the most offspring",
+    "females in the oldest age group do not survive into another age group",
+    "it is the total survival rate"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-16",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "A fish population with 4 age groups has L = [0 0.8 1.4 0.5; 0.7 0 0 0; 0 0.8 0 0; 0 0 0.4 0] (matrices written row by row, rows separated by semicolons) and S0 = [100; 80; 60; 40]. How many fish are in age group 1 after one period?",
+   "options": [
+    "148",
+    "184",
+    "100",
+    "168"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-17",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "For the fish with L = [0 0.8 1.4 0.5; 0.7 0 0 0; 0 0.8 0 0; 0 0 0.4 0] (matrices written row by row, rows separated by semicolons) and S0 = [100; 80; 60; 40], what is the total population after one period?",
+   "options": [
+    "326",
+    "280",
+    "306",
+    "346"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-18",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "mcq",
+   "prompt": "The possums (L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0], S0 = [200; 100; 50]) total 350 initially and 330 after one year. The percentage decrease in the first year, correct to one decimal place, is:",
+   "options": [
+    "6.1%",
+    "5.7%",
+    "2.0%",
+    "5.0%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-19",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "written",
+   "prompt": "For the possum Leslie matrix L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons), interpret the element 0.6.",
+   "model_answer": "60% of female possums aged 0–1 survive to the 1–2 age group the following year.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-20",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "written",
+   "prompt": "For the possum Leslie matrix L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons), interpret the element 1.2.",
+   "model_answer": "On average, each female possum aged 1–2 years produces 1.2 female offspring per year.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-21",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "written",
+   "prompt": "A population is modelled with L = [0.5 2; 0.4 0] (matrices written row by row, rows separated by semicolons) and S0 = [100; 100]. Find S2.",
+   "model_answer": "S1 = [0.5×100 + 2×100; 0.4×100] = [250; 40]; S2 = [0.5×250 + 2×40; 0.4×250] = [205; 100].",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-22",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "written",
+   "prompt": "For the possums with L = [0 1.2 0.8; 0.6 0 0; 0 0.5 0] (matrices written row by row, rows separated by semicolons) and S0 = [200; 100; 50], how many female possums are born during the first year?",
+   "model_answer": "160 (1.2×100 + 0.8×50 = 120 + 40).",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-23",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "written",
+   "prompt": "The possum population totals 330 after one year and 340 after two years. Find the percentage increase from year 1 to year 2, correct to two decimal places.",
+   "model_answer": "(340 − 330)/330 × 100 ≈ 3.03%.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-24",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "written",
+   "prompt": "A population is modelled with L = [0 1.5; s 0] (matrices written row by row, rows separated by semicolons). With S0 = [400; 200] the next state is S1 = [300; 300]. Find s.",
+   "model_answer": "s = 0.75, since s × 400 = 300.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-25",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "written",
+   "prompt": "State two assumptions or limitations of using a Leslie matrix to predict a wild animal population.",
+   "model_answer": "Any two of: birth and survival rates stay constant over time; there is no migration in or out; there are enough males for breeding; food and space do not limit growth (no density effects); the population is grouped into equal-width age groups.",
+   "marks": 1
+  },
+  {
+   "id": "general-7-3-c1",
+   "topic": "Transition matrices",
+   "subtopic": "Leslie matrix population models",
+   "type": "written",
+   "prompt": "A Leslie matrix L = [[0, 2, 1.5], [0.6, 0, 0], [0, 0.5, 0]] acts on S₀ = [100, 50, 20]ᵀ (age groups 1 to 3). Find S₁ and the total population.",
+   "model_answer": "S₁ = [130, 60, 25]ᵀ; total 215",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-1",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "In the matrix recurrence relation S(n+1) = TS(n) + B, the matrix B represents:",
+   "options": [
+    "the initial state of the system",
+    "the steady-state matrix",
+    "a fixed number added to (or removed from) each state every step",
+    "the proportions moving between states"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-2",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "Members of two sporting clubs are modelled by S(n+1) = TS(n) + B, where T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons). What is the first element of S1?",
+   "options": [
+    "700",
+    "746",
+    "850",
+    "750"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-3",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons), what is the second element of S1?",
+   "options": [
+    "320",
+    "300",
+    "324",
+    "220"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-4",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] (matrices written row by row, rows separated by semicolons) and S1 = [750; 320], what is the first element of S2?",
+   "options": [
+    "696",
+    "746",
+    "750",
+    "796"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-5",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons), what is the total of the elements of S2?",
+   "options": [
+    "1070",
+    "1000",
+    "1140",
+    "1210"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-6",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "For S(n+1) = TS(n) + B, where T is a transition matrix, B = [50; 20] (matrices written row by row, rows separated by semicolons) and the elements of S0 total 1000, what is the total after 10 steps?",
+   "options": [
+    "1070",
+    "1500",
+    "1200",
+    "1700"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-7",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "With T = [0.8 0.3; 0.2 0.7], B = [50; 20] and S0 = [800; 200] (matrices written row by row, rows separated by semicolons), a student found the first element of S1 to be 746 instead of 750. The most likely error is that the student calculated:",
+   "options": [
+    "T(S0 + B)",
+    "TS0 − B",
+    "T²S0 + B",
+    "S0 + B"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-8",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "A trout farm is modelled by S(n+1) = TS(n) + B with B = [−30; 10]. This means that every step:",
+   "options": [
+    "30% of fish are removed from pond 1 and 10% added to pond 2",
+    "30 fish are removed from pond 1 and 10 fish are added to pond 2",
+    "30 fish move from pond 1 to pond 2",
+    "10 fish are removed from pond 2 and 30 are added to pond 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-9",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "A female bandicoot population is modelled by S(n+1) = LS(n) + B with L = [0 1.2; 0.5 0], S0 = [100; 80] and B = [0; 20] (matrices written row by row, rows separated by semicolons), where 20 adult females are released each year. What is the second element of S1?",
+   "options": [
+    "50",
+    "90",
+    "70",
+    "96"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-10",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "A system is modelled by S(n+1) = TS(n) + B where T is a transition matrix and B = [50; 20] (matrices written row by row, rows separated by semicolons). Why can this system never reach a steady state?",
+   "options": [
+    "T is not square",
+    "B has no negative elements",
+    "The initial state is not given",
+    "The total increases by 70 every step"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-11",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "Using S(n+1) = TS(n) + B with T = [0.8 0.3; 0.2 0.7], B = [30; −30] (matrices written row by row, rows separated by semicolons) and a total of 1000, the steady-state value in state 1 is:",
+   "options": [
+    "660",
+    "600",
+    "630",
+    "690"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-12",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "Two gyms are modelled by S(n+1) = TS(n) + B. Each month, 40 new members join Gym A only and no-one joins Gym B. Which matrix B is correct?",
+   "options": [
+    "[0; 40]",
+    "[40; 0]",
+    "[40; 40]",
+    "[0.4; 0]"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-13",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "A system with 3 states is modelled by S(n+1) = TS(n) + B. The order of B must be:",
+   "options": [
+    "3 × 3",
+    "1 × 3",
+    "3 × 1",
+    "1 × 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-14",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "Given S(n+1) = TS(n) + B, where T is invertible, which expression gives S0 from S1?",
+   "options": [
+    "T⁻¹S1 − B",
+    "T(S1 − B)",
+    "T⁻¹S1 + B",
+    "T⁻¹(S1 − B)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-15",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "Gym members move according to G = [0.7 0.2 0.1; 0.2 0.6 0.3; 0.1 0.2 0.6] (matrices written row by row, rows separated by semicolons) and S(n+1) = GS(n) + B, where B = [0; 0; 10] and S0 = [200; 150; 150] (A, O, N). How many are in N after one month?",
+   "options": [
+    "150",
+    "140",
+    "160",
+    "10"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-16",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "For the trout farm with T = [0.6 0.2; 0.4 0.8], B = [−30; 10] (matrices written row by row, rows separated by semicolons) and S1 = [370; 610], what is the first element of S2?",
+   "options": [
+    "344",
+    "314",
+    "370",
+    "284"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-17",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "A population is modelled by S(n+1) = LS(n) − H with L = [0.5 2; 0.4 0], H = [0; 10] and S0 = [100; 100] (matrices written row by row, rows separated by semicolons), where 10 adults are harvested each period. What is the second element of S1?",
+   "options": [
+    "40",
+    "50",
+    "30",
+    "90"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-7-4-18",
+   "topic": "Transition matrices",
+   "subtopic": "Recurrence relations S(n+1)=TS(n)+B",
+   "type": "mcq",
+   "prompt": "A wildlife program releases 15 newborn females into a population with 3 age groups each year. Which recurrence relation models this, where L is the Leslie matrix?",
+   "options": [
+    "S(n+1) = LS(n) + [0; 0; 15]",
+    "S(n+1) = L(S(n) + 15)",
+    "S(n+1) = 15LS(n)",
+    "S(n+1) = LS(n) + [15; 0; 0]"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

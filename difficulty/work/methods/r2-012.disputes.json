@@ -1,0 +1,196 @@
+{
+ "batch": "difficulty/batches/methods/r2-012.json",
+ "disputes": [
+  {
+   "id": "methods-8-3-6",
+   "a": {
+    "id": "methods-8-3-6",
+    "p": 72,
+    "confidence": "high",
+    "evidence": [
+     "methods-2021-mc-q6",
+     "methods-2017-mc-q16"
+    ],
+    "basis": "Exact binomial probability after mapping P̂=0.2 to X=2; similar items 88% and 41%."
+   },
+   "b": {
+    "id": "methods-8-3-6",
+    "p": 40,
+    "confidence": "high",
+    "evidence": [
+     "methods-2017-mc-q16"
+    ],
+    "basis": "Exact binomial probability for a sample proportion, same skill as the n=5 item."
+   }
+  },
+  {
+   "id": "methods-8-3-13",
+   "a": {
+    "id": "methods-8-3-13",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q14"
+    ],
+    "basis": "Var(P̂)=p(1-p)/n; variance item averaged 62%, sd/variance confusion is the risk."
+   },
+   "b": {
+    "id": "methods-8-3-13",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-3aiv"
+    ],
+    "basis": "Variance of P-hat requires p(1-p)/n and students often give the standard deviation instead."
+   }
+  },
+  {
+   "id": "methods-8-3-21",
+   "a": {
+    "id": "methods-8-3-21",
+    "p": 72,
+    "confidence": "high",
+    "evidence": [
+     "methods-2022-e2-3ai"
+    ],
+    "basis": "Exact binomial with mapping to X=2; comparable written exact binomial item 0.9 of 1 mark."
+   },
+   "b": {
+    "id": "methods-8-3-21",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "methods-2022-e2-3ai"
+    ],
+    "basis": "Exact binomial probability for a small n written response, requiring X = 2 from P-hat = 0.4."
+   }
+  },
+  {
+   "id": "methods-8-3-25",
+   "a": {
+    "id": "methods-8-3-25",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "methods-2022-e2-3aii"
+    ],
+    "basis": "Exact binomial cumulative P(X≤2) with n=10 and 4dp; similar exact probability item 0.9 of 1."
+   },
+   "b": {
+    "id": "methods-8-3-25",
+    "p": 40,
+    "confidence": "high",
+    "evidence": [
+     "methods-2022-e2-3ai"
+    ],
+    "basis": "Exact cumulative binomial probability for ten tosses, a written exact-value item."
+   }
+  },
+  {
+   "id": "methods-8-3-c1",
+   "a": {
+    "id": "methods-8-3-c1",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-3aiv"
+    ],
+    "basis": "Two-part sd and binomial tail using technology; binomial mean/sd item 70%."
+   },
+   "b": {
+    "id": "methods-8-3-c1",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q8",
+     "methods-2022-e2-3aii"
+    ],
+    "basis": "Binomial tail on n = 50 with a calculator step and a standard deviation alongside."
+   }
+  },
+  {
+   "id": "methods-8-4-2",
+   "a": {
+    "id": "methods-8-4-2",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q5"
+    ],
+    "basis": "Interval width is 2M, not M; conceptual trap in CI structure."
+   },
+   "b": {
+    "id": "methods-8-4-2",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q5"
+    ],
+    "basis": "Recall that the interval width is 2M, with M as a tempting answer."
+   }
+  },
+  {
+   "id": "methods-8-4-5",
+   "a": {
+    "id": "methods-8-4-5",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q3"
+    ],
+    "basis": "Recall z=1.645 for 90%; 1.282 is a close distractor."
+   },
+   "b": {
+    "id": "methods-8-4-5",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-4g"
+    ],
+    "basis": "Recall or compute the 90% z-value (1.645); the wrong-z error is common."
+   }
+  },
+  {
+   "id": "methods-8-4-12",
+   "a": {
+    "id": "methods-8-4-12",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q3"
+    ],
+    "basis": "Conceptual factors affecting CI width; population size does not enter."
+   },
+   "b": {
+    "id": "methods-8-4-12",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q3"
+    ],
+    "basis": "Conceptual: the population size does not enter the width formula for a large population."
+   }
+  },
+  {
+   "id": "methods-8-4-13",
+   "a": {
+    "id": "methods-8-4-13",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q5"
+    ],
+    "basis": "Expected number of covering intervals is 0.95×20=19; conceptual."
+   },
+   "b": {
+    "id": "methods-8-4-13",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-4g"
+    ],
+    "basis": "Expected number of intervals capturing p is 19, with 20 as a tempting answer."
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "patches": {
+    "english-2022-english-A": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2022-english-B": {
+      "verified": true,
+      "verified_by": "haiku"
+    },
+    "english-2022-english-C": {
+      "verified": true,
+      "verified_by": "haiku"
+    }
+  }
+}

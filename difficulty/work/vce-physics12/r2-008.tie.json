@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "vce-physics12-we-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Two linked steps (mgh with g, then divide by time) on a 4-option MCQ. The 2020 power item (56%) is the closest verified match on power as energy per second, but it has no mgh step, so I sit between the judges (45 and 62) at 55. Forgetting g (53 W) and forgetting the division by time (2.1 kW) are the main traps. Caveat: that entry's key is unconfirmed."
+  },
+  {
+   "id": "physics12a3-te-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q1c",
+    "physics-2022-e1-Q7ai"
+   ],
+   "basis": "Torque with an angle needs the perpendicular component. Judge A's 35 is too low and judge B's 50 is too high. The 2023 written item (mean 0.8/2, sine or tangent used instead of cosine) is the closest verified match for the component error. The 2022 resolve-with-trig item (mean 1.6/2) shows that the trig itself is manageable, so the drop comes from choosing the right function. The 15 N m (no angle) and 13 N m (cosine) distractors are strong, which lands it in the 4-star band."
+  },
+  {
+   "id": "vce-physics12-challenge-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Judge A's low confidence with no evidence is too cautious, since a verified one-step MCQ substitution item exists (86%), though it is a different area. Judge B's 60 is a bit low because the stem gives L directly, so only Q = mL is needed. The 8.4e4 J specific-heat distractor is a real trap for students who confuse latent and specific heat, so 65 is a middle value. Caveat: the cited entry's key is unconfirmed, and the area is not a match, which is why confidence stays at medium rather than high."
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-cq-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Four-mark factorise-intercept-sketch chain; pack cubic intercept and stationary-point parts score 90% and 80%."
+  },
+  {
+   "id": "methods12a1-cq-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Builds a cubic from touch and cross conditions plus a y-intercept; pack cubic-parameter tasks run 25% to 59%."
+  },
+  {
+   "id": "methods12a1-cq-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q14",
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Quartic with a repeated factor needs multiplicity reasoning and a sign test; pack quartic tangent item scores 29%."
+  },
+  {
+   "id": "methods12a1-cq-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step end behaviour of an odd-degree negative-leading cubic; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-cq-10",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the maximum intercept count for a cubic; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-cq-11",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the minimum intercept count for a cubic; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-cq-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Requires recognising a stationary point of inflection at an odd repeated root; distractors invite the touching-turning error."
+  },
+  {
+   "id": "methods12a1-cq-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Substitute x = 0 into a factored cubic; intercept-type skill scores 90% in the pack."
+  },
+  {
+   "id": "methods12a1-cq-14",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs x-squared factor and recognising x-squared plus four has no real roots; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-cq-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Quartic end behaviour with positive leading coefficient; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-cq-16",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Single translation of a cubic; pack transformation-of-point items score 48% and 65%."
+  },
+  {
+   "id": "methods12a1-cq-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Read the stationary point of inflection from a shifted cubic; sign errors on the shift are common."
+  },
+  {
+   "id": "methods12a1-cq-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Sign analysis of a three-factor product from factors; pack sign-interval item scores 80%."
+  },
+  {
+   "id": "methods12a1-cq-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Counts distinct intercepts when a factor is repeated; repeated-root reasoning is weak in the pack (25%)."
+  },
+  {
+   "id": "methods12a1-cq-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Identify the cubic with a single inflection-type intercept from its factored form; intercept reasoning in the pack is strong but this needs multiplicity."
+  },
+  {
+   "id": "methods12a1-cq-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q9"
+   ],
+   "basis": "Dilation then translation applied to a quartic rule; pack transformation items score 48% and 57%."
+  },
+  {
+   "id": "methods12a1-cq-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a",
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Four-mark sketch with touch point, cross point, y-intercept and end behaviour; multi-feature cubic sketching is weak in the pack."
+  },
+  {
+   "id": "methods12a1-cq-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q2"
+   ],
+   "basis": "Substitution to a quadratic in x-squared then factoring; the quadratic-solving item in the pack scores 59%."
+  },
+  {
+   "id": "methods12a1-cq-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Quartic built from a touch, two crosses and a point; pack cubic-parameter tasks run 25% to 59%."
+  },
+  {
+   "id": "methods12a1-cq-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "End behaviour of an even-degree and an odd-degree polynomial in two parts; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-cq-26",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d",
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Reflection, translation and a cube-root intercept combined; multi-step transformation work scores low in the pack."
+  },
+  {
+   "id": "methods12a1-cq-27",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci",
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Solving a cubic inequality with inclusive endpoints from factors; pack cubic-line intersection scores 90% but inequality sign reasoning is harder."
+  },
+  {
+   "id": "methods12a1-cq-28",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written explanation linking end behaviour to intercepts; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-cq-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16",
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Fit a cubic from three intercepts and a point, then evaluate the y-intercept; multi-step parameter work is hard."
+  },
+  {
+   "id": "methods12a1-cq-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Open-box volume model; the pack open-top box item scores 63%, and the domain part adds difficulty."
+  },
+  {
+   "id": "methods12a1-cq-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Identify the multiplicity of a root from a factor power; odd-power behaviour is a common error."
+  },
+  {
+   "id": "methods12a1-cq-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Reflect a factored cubic in the y-axis and rewrite the factors; pack transformed-graph item scores 65%."
+  },
+  {
+   "id": "methods12a1-cq-33",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Substitute a point into a squared-factor quartic to find a; one-step parameter work with a cubic-type analog at 59%."
+  },
+  {
+   "id": "methods12a1-cq-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Factorise a cubic to a squared factor times a linear and classify each intercept; multiplicity distinction trips students up."
+  },
+  {
+   "id": "methods12a1-cq-35",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "End behaviour of a quartic with negative leading term and a lower-degree term; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-cq-36",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Two simultaneous equations from factor conditions then a third root from the product of roots; multi-step."
+  },
+  {
+   "id": "methods12a1-cq-37",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Recognise a perfect square quartic, then sketch with repeated-root behaviour and a local maximum; hard multi-feature sketch."
+  },
+  {
+   "id": "vce-methods12-cq-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Pick the correct statement about a factored cubic; distractors test touching versus crossing and the y-intercept."
+  },
+  {
+   "id": "methods12a1-frt-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder theorem by substituting x = 2; one-step evaluation with the remainder theorem analog at 56%."
+  },
+  {
+   "id": "methods12a1-frt-2",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Factor theorem to find a parameter in a cubic; same skill and format as the pack remainder-parameter MCQ (56%)."
+  },
+  {
+   "id": "methods12a1-frt-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Identify the linear factor of a cubic by testing roots, including a non-integer root in the 2x minus 1 form."
+  },
+  {
+   "id": "methods12a1-frt-4",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder theorem to find a parameter; same skill and format as the pack item at 56%."
+  },
+  {
+   "id": "methods12a1-frt-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder for a linear divisor with leading coefficient 2 needs the root -1/2; fractional substitution errors are common."
+  },
+  {
+   "id": "methods12a1-frt-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Show a factor by substitution then factorise a cubic fully; standard two-step factor-theorem work."
+  },
+  {
+   "id": "methods12a1-frt-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Two simultaneous conditions from factor and remainder statements to find two parameters; multi-step."
+  },
+  {
+   "id": "methods12a1-frt-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Polynomial division by hand to a quotient and remainder, then the given form; long division errors are common."
+  },
+  {
+   "id": "methods12a1-frt-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder by a linear divisor x plus 2 via substitution; routine application of the remainder theorem."
+  },
+  {
+   "id": "methods12a1-frt-10",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Factor theorem to find a parameter in a cubic; same skill and format as the pack item at 56%."
+  },
+  {
+   "id": "methods12a1-frt-11",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the factor theorem statement; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-frt-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder for a cubic at x = 1 by substitution; routine remainder work with sign care."
+  },
+  {
+   "id": "methods12a1-frt-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Test each option as a factor of a cubic; checking x = 1 is quick but options test sign errors."
+  },
+  {
+   "id": "methods12a1-frt-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder for a quartic at x = -1 by substitution; sign handling of even powers is the main risk."
+  },
+  {
+   "id": "methods12a1-frt-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder with divisor 3x minus 2 needs x = 2/3 and fraction arithmetic; errors are common."
+  },
+  {
+   "id": "methods12a1-frt-16",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder theorem to find a parameter; same skill and format as the pack item at 56%."
+  },
+  {
+   "id": "methods12a1-frt-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Quotient from synthetic or long division by x minus 3; students often confuse quotient with remainder."
+  },
+  {
+   "id": "methods12a1-frt-18",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that P(2) = 0 implies x minus 2 is a factor; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-frt-19",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Factor theorem to find a parameter in a cubic; same skill and format as the pack item at 56%."
+  },
+  {
+   "id": "methods12a1-frt-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder for divisor 2x minus 1 with fraction result; fractional substitution is error-prone."
+  },
+  {
+   "id": "methods12a1-frt-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder of a high-power polynomial via x = -1 needs the power rule for negatives; a shortcut for many students."
+  },
+  {
+   "id": "methods12a1-frt-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Complete factorisation given the three roots; mostly recognition of linear factors from roots."
+  },
+  {
+   "id": "methods12a1-frt-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Two factor conditions produce a two-by-two linear system for a and b; multi-step."
+  },
+  {
+   "id": "methods12a1-frt-24",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that the remainder on division by a linear factor is a constant; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-frt-25",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Factor theorem to find a parameter in a cubic; same skill and format as the pack item at 56%."
+  },
+  {
+   "id": "methods12a1-frt-26",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual link between remainder and a factor of P(x) minus R; no close pack statistic."
+  },
+  {
+   "id": "methods12a1-frt-27",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Two-mark remainder by substitution at x = -1; routine application of the remainder theorem."
+  }
+ ]
+}

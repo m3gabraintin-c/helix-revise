@@ -1,0 +1,1233 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-001.json",
+ "items": [
+  {
+   "id": "methods12a2-tan-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q5"
+   ],
+   "basis": "Single-statement recognition that tan is odd, not even. Judge b's symmetry-class analogue (q5, 73 percent) is the closer skill match; judge a's period analogue is a different skill. Set just below the analogue because one even-function distractor catches students who mix tan with cos.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-tan-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1",
+    "methods-2024-mc-q15"
+   ],
+   "basis": "Asymptotes of a shifted tangent need x + pi/3 = pi/2 + k pi; the sign of the shift is a common slip; transformed-tangent analogue at 53 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-15",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Vertical dilation leaves period and asymptotes unchanged; the branch-steepness reasoning is conceptual with plausible distractors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "One Pythagorean step plus the quadrant sign for tan; sign errors are common; quadrant-based exact-value analogue at 31 percent is harder.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-17",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period of tan(pi x) is 1 after scaling; pi and 1/pi are common errors; basic tangent-period analogue at 67 percent.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-18",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Sign reflection of tan on the principal branch; needs both decreasing and passes through origin; one conceptual step.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-19",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19",
+    "methods-2023-mc-q18"
+   ],
+   "basis": "Counting zeros of tan(2x) on a closed interval; endpoint inclusion is error-prone; counting analogue at 29 percent.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-20",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period pi/3 after horizontal scaling by 3; the vertical shift is a distractor; one-step with a common pi/b slip.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q11",
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Work back from asymptotes at +/- pi/6 to b = 3; tan-parameter-from-asymptote analogue at 26 percent, this one more direct.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1",
+    "methods-2021-mc-q16"
+   ],
+   "basis": "tan(3pi/2) = sin/cos with cos = 0 so undefined; 0 and -1 are conceptual traps; recall-level tangent item.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1",
+    "methods-2021-mc-q10"
+   ],
+   "basis": "Domain of tan as x not equal to pi/2 + k pi; recall with a plausible 2k pi distractor; domain analogue at 70 percent.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-24",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19",
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Solving tan x = 1/sqrt3 on [-pi, pi] needs the reference angle and the quadrant-3 solution; tan-equation analogue at 25 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-25",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1",
+    "methods-2024-mc-q15"
+   ],
+   "basis": "Evaluate tan(pi/4) + 1 at x = 0; short substitution in a tangent-graph context, analogue at 53 percent.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-26",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1",
+    "methods-2023-e2-2a"
+   ],
+   "basis": "Three marks: period pi/4, asymptotes pi/8 + k pi/4, two in domain; partial credit likely; written trig analogue at 75 percent.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-27",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Two marks: reference angle pi/3 with quadrants 2 and 4; standard tan equation; general-solutions analogue at 67 percent.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19"
+   ],
+   "basis": "Shifted argument over [0, 2pi] needs the interval for u transformed first; domain trap over three marks; analogue at 25 percent.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-29",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4c",
+    "methods-2023-e2-2a"
+   ],
+   "basis": "Standard identity proof that tan is odd; two marks; closest analogue is show-odd-by-algebra at 70 percent.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-30",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2e",
+    "methods-2024-mc-q15"
+   ],
+   "basis": "Four-mark written item with period, two asymptote values, two x-intercepts and a y-intercept over a restricted interval. The written multi-mark analogue (q2e, mean 1.6 of 4, 40 percent) sets the level. The transformed-tangent MCQ (q15, 53 percent) confirms the topic is familiar but only tests one mark. Placed slightly under the written analogue for the number of linked parts and the range check.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-tan-31",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2a",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Period gives b = 2, then substitution with tan(pi/4) = 1 gives a = 3; two linked steps, moderate.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Pythagoras plus third-quadrant sign gives tan = 5/12; sign and quadrant errors are common; quadrant analogue at 31 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-33",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1",
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Three-mark conceptual explanation from the unit circle; reasoning-based written response; explanation analogue at 20 percent.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-34",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19",
+    "methods-2023-mc-q18"
+   ],
+   "basis": "Scaled argument gives three solutions on [0, 3pi]; partial credit likely; counting analogue at 29 percent.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-35",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Rearrange to tan x = -1/sqrt3, then quadrants 2 and 4 within [-pi, pi] including a negative angle; general-solutions analogue at 67 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-36",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q13",
+    "methods-2024-mc-q13"
+   ],
+   "basis": "Four marks: order of dilations and translation for tan(x/3) with stretch, shift and period; transformation analogue at 45 percent.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-37",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Evaluate -2 tan(3pi/4) = 2 using tan(3pi/4) = -1; short but no close verified evidence in the pack.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-38",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19",
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Two marks: calculator value in radians and the second solution at x + pi; degree-mode and missing-solution errors are common.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-tf-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q11",
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period pi/2 and asymptotes pi/4 + k pi/2 for tan(2x); one option confuses asymptotes with zeros; asymptote analogue at 26 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "2 sin x = sqrt3 on [0, 2pi] needs one division, then the pi/3 reference with two quadrant solutions. The general-solutions analogue (q4, 67 percent) is harder because it needs the periodic form, so this sits above it. Judge a's 65 is too low and judge b's 80 ignores the extra division step and the pi/6 distractor.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-sol-2",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Argument doubled so 2x runs over [0, 2pi]; forgetting to halve the solutions is a common error; analogue at 67 percent.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-3",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2023-mc-q18"
+   ],
+   "basis": "Count solutions of 2 sin(3x) = 1 on [0, 2pi]: three cycles with two solutions each gives 6; counting trap; analogue at 29 percent.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "tan x = -1 with solutions in quadrants 2 and 4 on [0, 2pi]; standard recall with mixed-quadrant distractors.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-5",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Factorise cos x (2cos x - 1) and find four solutions; missing the cos x = 0 pair is common; general-solutions analogue at 67 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-6",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Factorise (2sin x - 1)(sin x + 1) for three solutions on [0, 2pi]; four marks; written trig-solve analogue at 30 percent.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-7",
+   "p": 22,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Shift to theta in [-pi/3, 5pi/3], discard 7pi/4, then halve after adding pi/3; many steps, most students lose marks.",
+   "judges": {
+    "a": [
+     20,
+     "medium"
+    ],
+    "b": [
+     25,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2ai",
+    "methods-2022-e2-2d",
+    "methods-2022-e2-2e"
+   ],
+   "basis": "Solve cos = -1/2 for t, then interpret the duration when T exceeds 23; interpretation step; model-time analogue at 60 percent.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-9",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "sin x = 1/2 on [0, 2pi] gives pi/6 and 5pi/6; recognition-level with a common pi/3 distractor.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "cos x = sqrt2/2 with reference pi/4 in quadrants 1 and 4; mostly recall with mixed-quadrant distractors.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Solutions of cos x = -1 on [-2pi, 2pi] require the negative value -pi; moderate with a domain check.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Doubled argument: 2x in [0, 2pi] for x in [0, pi]; halving errors are common; analogue at 67 percent.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-13",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19"
+   ],
+   "basis": "tan(2x) = 1 on [0, pi] gives two solutions after halving, with distractors; double-angle tan analogue at 25 percent.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-14",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19",
+    "methods-2020-mc-q4"
+   ],
+   "basis": "2cos(x/2) = 1 on [0, 4pi] needs x/2 in [0, 2pi], then doubling; scaled-argument analogue at 25 percent.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "sin^2 x = 1/2 needs both signs of the root for four solutions on [0, 2pi]; losing the negative root is common.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Factor sin x (sin x - 1) for four values including endpoints; endpoint losses are common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-17",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Quadratic in cos factorised as (2cos x - 1)(cos x + 1) with three solutions; multi-step with a domain check.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19",
+    "methods-2023-mc-q18"
+   ],
+   "basis": "tan x = 2 over [0, 3pi] has three solutions; endpoint counting is error-prone; counting analogue at 29 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-19",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "sin x = -sqrt3/2 in quadrants 3 and 4 with the pi/3 reference; standard recall.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-20",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "cos x = 1/2 on [-pi, pi] needs the negative solution; pi/3 only and 5pi/3 are out of range distractors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-21",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "sin x = -1/2 on [-pi, pi] with negative principal angles; 7pi/6 is out of range; moderate.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-22",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q18"
+   ],
+   "basis": "cos(2x) = 0.3 on [0, 2pi] gives four solutions across two cycles; counting trap where answer 2 is common.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19",
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Sine with argument x - pi/6 on [0, 2pi]; the domain shift is the main trap; analogue at 25 percent.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-24",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Conceptual question on dividing by sin x and losing solutions; a standard error students tend to recognise.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-25",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "sin x = -3/2 has no solutions since |sin x| <= 1; range recognition, sine range analogue at 89 percent.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-26",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2022-e2-2ai"
+   ],
+   "basis": "Two marks: divide by 2, then quadrants 2 and 3 with the pi/3 reference; standard.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-27",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Three marks: sin of doubled argument with a negative value, solve on [0, 2pi], then halve; written trig-solve analogue at 30 percent.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-28",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Factorise (2cos x - 1)(cos x - 1) for four solutions including endpoints 0 and 2pi; partial credit likely.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-29",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Divide by cos x with a justification that cos x = 0 is not a solution; three marks, moderate.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-30",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Needs identity substitution, a quadratic in sin x and three solutions; four marks, multi-step.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-31",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Phase shift to theta in [-3pi/4, 5pi/4] gives two solutions which are then shifted back; three marks with interval transformation.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2d",
+    "methods-2022-e2-2e"
+   ],
+   "basis": "Tide model: solve sin = 1/2 for t, then the duration above 2.75 m; interpretation step; model analogue at 60 percent.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sol-33",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19",
+    "methods-2023-mc-q18"
+   ],
+   "basis": "Reasoned count of solutions of tan x = 5/3 over four periods without solving; counting analogue at 29 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

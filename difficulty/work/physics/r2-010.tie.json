@@ -1,0 +1,50 @@
+{
+ "items": [
+  {
+   "id": "physics-7-1-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q16"
+   ],
+   "basis": "Threshold frequency f = W/h needs one rearrangement and a unit handling step (2.30 eV / 4.14e-15 eV s). Evidence is a conceptual work-function proportionality MCQ at 78%, so it covers the area but not the calculation. Distractors are plausible (power-of-ten slips, inverted division), which pulls down from the 78% anchor. Both judges agree on medium. Judge A (68) overstates the calculation step; judge B (55) understates the evidence. Midpoint 65."
+  },
+  {
+   "id": "physics-7-1-20",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q14f"
+   ],
+   "basis": "Judge B is right on confidence: the 2022 item tests the same skill (photoelectric evidence for the particle model), same written format, 1 mark, at 70%. The question asks for an explanation, not just evidence, and the 2021 2-mark item (45%, weak reasons) suggests explanation is harder, so adjust down from 70 to 60. Judge A (48) leaned on the 2021 item alone, which is a 2-mark question and a weaker match."
+  },
+  {
+   "id": "physics-7-1-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q15c"
+   ],
+   "basis": "Two linked outputs (Ek = hc/lambda - W = 0.80 eV, then stopping voltage = 0.80 V) in a multi-step calculation. The batch records 1 mark for two answers, so full marks need both. Q15c is a 2-mark photoelectric calculation at 75%, the closest skill match. Q15d (decision about emission, 57%) is a different skill, so it is dropped. Judge A (42) under-weights Q15c; judge B (55) is the better-supported value."
+  },
+  {
+   "id": "physics-7-2-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14c"
+   ],
+   "basis": "Equal kinetic energy needs p = sqrt(2mE), so lambda ratio = sqrt(m_p/m_e), about 43, with the electron longer. The 2023 Q14c item compares two particles with equal wavelength (mass-velocity relation, 65%, 2 marks). The constraint differs and the square-root step is extra, so it is a same-area match, not a close one. Distractors A (reversed ratio) and C (1836, missing square root) are strong traps. Judge A (50) gives too little weight to the sqrt step; judge B (35) is slightly low. Take 40."
+  },
+  {
+   "id": "physics-7-2-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17b",
+    "physics-2023-mc-Q17"
+   ],
+   "basis": "Requires lambda proportional to 1/sqrt(V), so quadrupling V halves lambda. The 2022 Q17b item tests the same concept (de Broglie wavelength vs speed) at 63% for 3 marks, and its examiner note records the rises-with-speed misconception. The 2023 MCQ (78%) is the same format but tests velocity, not voltage. Judge A (65) reads the 2022 item as the close match; judge B (50) overweights the quarters trap. Both are plausible, so take the middle. Medium, no close match."
+  }
+ ]
+}

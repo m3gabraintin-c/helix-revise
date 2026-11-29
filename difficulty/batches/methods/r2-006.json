@@ -1,0 +1,817 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-5-1-7",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "The function f(x) = x²e^x has stationary points at",
+   "options": [
+    "x = 0 only",
+    "x = 0 and x = 2",
+    "x = 0 and x = −2",
+    "x = −2 only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-8",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "A twice-differentiable function has f′(a) = 0 and f″(a) = −5. At x = a the graph of f has a",
+   "options": [
+    "local minimum",
+    "stationary point of inflection",
+    "non-stationary point of inflection",
+    "local maximum"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-9",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "For f(x) = x³, the stationary point at the origin is a",
+   "options": [
+    "stationary point of inflection",
+    "local minimum",
+    "local maximum",
+    "point where f is not differentiable"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-10",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "For y = 2x³ + 3x² − 12x + 1, the local minimum is at",
+   "options": [
+    "(−2, 21)",
+    "(1, −6)",
+    "(1, 6)",
+    "(−2, −6)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-11",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "For f(x) = sin(x) + cos(x), 0 ≤ x ≤ 2π, the stationary points occur at",
+   "options": [
+    "x = 3π/4 and x = 7π/4",
+    "x = π/4 and x = 3π/4",
+    "x = π/4 and x = 5π/4",
+    "x = π/2 and x = 3π/2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-12",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "The maximum value of f(x) = sin(x) + cos(x) is",
+   "options": [
+    "2",
+    "1",
+    "1/√2",
+    "√2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-13",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "The function f(x) = x³ + kx has exactly two stationary points when",
+   "options": [
+    "k < 0",
+    "k > 0",
+    "k ≤ 0",
+    "k ≠ 0"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-14",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "For f(x) = (x − 2)²(x + 1), the local maximum is at",
+   "options": [
+    "(2, 0)",
+    "(0, 4)",
+    "(−1, 0)",
+    "(0, −4)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-15",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "The function f(x) = e^(2x) − 4x has a stationary point at x =",
+   "options": [
+    "log_{e}(2)",
+    "2 log_{e}(2)",
+    "½ log_{e}(2)",
+    "log_{e}(½)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-16",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "For y = x + 4/x, x > 0, the minimum turning point is",
+   "options": [
+    "(4, 5)",
+    "(1, 5)",
+    "(−2, −4)",
+    "(2, 4)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-17",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "If f′(x) = (x − 1)²(x + 3), then at x = 1 the graph of f has a",
+   "options": [
+    "stationary point of inflection",
+    "local maximum",
+    "local minimum",
+    "non-stationary point of inflection"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-18",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "If f′(x) = (x − 1)²(x + 3), then at x = −3 the graph of f has a",
+   "options": [
+    "local maximum",
+    "local minimum",
+    "stationary point of inflection",
+    "non-stationary point of inflection"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-19",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "written",
+   "prompt": "Find the coordinates and nature of the stationary points of f(x) = x³ − 6x² + 9x + 2.",
+   "model_answer": "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3). Local maximum at (1, 6) and local minimum at (3, 2).",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-20",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "written",
+   "prompt": "The curve y = x³ + ax² + b has a stationary point at (2, −3). Find a and b.",
+   "model_answer": "a = −3, b = 1",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-21",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "written",
+   "prompt": "Show that f(x) = x³ + 3x + 1 has no stationary points.",
+   "model_answer": "f′(x) = 3x² + 3 ≥ 3 > 0 for all x, so f′(x) = 0 has no solutions.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-22",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "written",
+   "prompt": "A student claims: 'If f′(a) = 0 and f″(a) = 0 then x = a must be a point of inflection.' Give a counterexample.",
+   "model_answer": "f(x) = x⁴ at x = 0: f′(0) = 0 and f″(0) = 0, but x = 0 is a local minimum.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-23",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "written",
+   "prompt": "Find the coordinates and nature of the stationary point of f(x) = cos(2x) for 0 < x < π.",
+   "model_answer": "Local minimum at (π/2, −1).",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-24",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "written",
+   "prompt": "Find the stationary point of y = log_{e}(x) − x and determine its nature.",
+   "model_answer": "Local maximum at (1, −1).",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-25",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "written",
+   "prompt": "The function f(x) = x³ − 3px has a local minimum at x = 2. Find p and the local minimum value.",
+   "model_answer": "p = 4; the local minimum value is −16.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-1-c1",
+   "topic": "Applications of differentiation",
+   "subtopic": "Stationary points and their nature",
+   "type": "mcq",
+   "prompt": "The graph of \\(f(x) = x^3 - 6x^2 + kx\\) has two distinct stationary points if and only if:",
+   "options": [
+    "\\(k < 12\\)",
+    "\\(k > 12\\)",
+    "\\(k \\le 12\\)",
+    "\\(k < 0\\)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-1",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "Two positive numbers have a sum of 20. The maximum value of their product is",
+   "options": [
+    "100",
+    "96",
+    "75",
+    "200"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-2",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "A rectangle has a perimeter of 40 m. Its maximum possible area is",
+   "options": [
+    "96 m²",
+    "100 m²",
+    "400 m²",
+    "80 m²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-3",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "A farmer near Echuca has 200 m of fencing to enclose a rectangular paddock against a straight river bank (no fence along the river). The maximum area is",
+   "options": [
+    "2500 m²",
+    "10 000 m²",
+    "5000 m²",
+    "4000 m²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-4",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "An open box is made from a 12 cm by 12 cm sheet by cutting squares of side x cm from each corner. The volume is maximised when x =",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-5",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "For the open box made from a 12 cm by 12 cm sheet by cutting squares of side x cm from the corners, the maximum volume is",
+   "options": [
+    "128 cm³",
+    "108 cm³",
+    "144 cm³",
+    "96 cm³"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-6",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "A business's weekly profit is P(x) = −2x² + 120x − 1000 dollars, where x is the number of units sold. The maximum weekly profit is",
+   "options": [
+    "$1000",
+    "$800",
+    "$1800",
+    "$3600"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-7",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "For profit P(x) = −2x² + 120x − 1000, the number of units that maximises profit is",
+   "options": [
+    "60",
+    "40",
+    "30",
+    "20"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-8",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "If x + 2y = 12 with x, y > 0, the maximum value of xy is",
+   "options": [
+    "36",
+    "12",
+    "24",
+    "18"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-9",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "The absolute maximum of f(x) = x³ − 3x on the interval [0, 3] is",
+   "options": [
+    "18",
+    "2",
+    "0",
+    "−2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-10",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "The absolute minimum of f(x) = x³ − 3x on the interval [−2, 2] is",
+   "options": [
+    "−8",
+    "−2",
+    "−14",
+    "0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-11",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "A closed cylindrical can has volume 16π cm³. The radius that minimises its total surface area is",
+   "options": [
+    "4 cm",
+    "2∛2 cm",
+    "2 cm",
+    "1 cm"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-12",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "The minimum distance from the point (0, 2) to the curve y = x² is",
+   "options": [
+    "√2",
+    "2",
+    "3/2",
+    "√7/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-13",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "A cricket ball is hit vertically so that its height is h(t) = 20t − 5t² metres after t seconds. Its maximum height is",
+   "options": [
+    "20 m",
+    "40 m",
+    "10 m",
+    "15 m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-14",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "The total cost of a truck trip from Melbourne to Albury is C(v) = 8v + 28 800/v dollars, where v km/h is the average speed. The cost is minimised when v =",
+   "options": [
+    "50",
+    "60",
+    "72",
+    "80"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-15",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "A rectangle has its base on the x-axis and its upper corners on y = 12 − x². The maximum area of the rectangle is",
+   "options": [
+    "48",
+    "24",
+    "32",
+    "16√2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-16",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "To find the absolute maximum of a differentiable function on a closed interval [a, b], you must check",
+   "options": [
+    "only the stationary points",
+    "only the endpoints",
+    "only the points where f″(x) = 0",
+    "the stationary points in the interval and the endpoints"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-17",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "The revenue from selling tickets at a Bendigo festival is R(p) = p(500 − 10p) dollars, where p is the ticket price in dollars. The maximum revenue is",
+   "options": [
+    "$6250",
+    "$12 500",
+    "$2500",
+    "$5000"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-18",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "mcq",
+   "prompt": "Two numbers have a sum of 10. The minimum value of the sum of their squares is",
+   "options": [
+    "25",
+    "50",
+    "100",
+    "0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-19",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "written",
+   "prompt": "A rectangular garden bed of area 72 m² is built against a house wall, so fencing is needed on only three sides. Find the dimensions that minimise the length of fencing, and the minimum length.",
+   "model_answer": "6 m (perpendicular to the wall) by 12 m (parallel to the wall); minimum fencing is 24 m.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-20",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "written",
+   "prompt": "An open-topped box with a square base has volume 32 000 cm³. Find the base length that minimises the surface area, and the minimum surface area.",
+   "model_answer": "Base 40 cm by 40 cm (height 20 cm); minimum surface area 4800 cm².",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-21",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "written",
+   "prompt": "Find the absolute maximum and minimum values of f(x) = 2x³ − 9x² + 12x on [0, 3].",
+   "model_answer": "Absolute maximum 9 (at x = 3); absolute minimum 0 (at x = 0).",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-22",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "written",
+   "prompt": "A possum population in a Gippsland reserve is modelled by P(t) = 100 + 30te^(−0.5t), t ≥ 0 years. Find when the population is greatest and the maximum population (nearest whole number).",
+   "model_answer": "At t = 2 years; maximum population ≈ 122 possums.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-23",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "written",
+   "prompt": "A rectangle is inscribed in a semicircle of radius 10 cm with one side on the diameter. Find the maximum area of the rectangle.",
+   "model_answer": "100 cm²",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-24",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "written",
+   "prompt": "The depth of water in a tank is d(t) = t³ − 12t² + 36t + 10 cm for 0 ≤ t ≤ 8 hours. Find the maximum depth and when it occurs.",
+   "model_answer": "Maximum depth 42 cm, at t = 2 and at t = 8 hours.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-25",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "written",
+   "prompt": "Explain why solving f′(x) = 0 alone may not give the absolute maximum of f on a closed interval.",
+   "model_answer": "The absolute maximum may occur at an endpoint of the interval, and a stationary point may be a minimum or an inflection point, so the endpoint values must also be compared.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-2-c1",
+   "topic": "Applications of differentiation",
+   "subtopic": "Optimisation problems",
+   "type": "written",
+   "prompt": "A rectangle has its base on the \\(x\\)-axis and its two upper vertices on the parabola \\(y = 12 - x^2\\). Find the maximum area of the rectangle.",
+   "model_answer": "32 square units",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-1",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "The function f(x) = x² − 6x + 5 is strictly decreasing on",
+   "options": [
+    "(−∞, 3]",
+    "[3, ∞)",
+    "(−∞, 5]",
+    "[1, 5]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-2",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "The function f(x) = x³ − 12x is strictly increasing on each of the intervals",
+   "options": [
+    "[−2, 2] only",
+    "(−∞, −2] and [2, ∞)",
+    "(−∞, −2√3] and [2√3, ∞)",
+    "[2, ∞) only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-3",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "The function f(x) = e^(−x²) is strictly increasing on",
+   "options": [
+    "[0, ∞)",
+    "R",
+    "(−∞, 0]",
+    "[−1, 1]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-4",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "The function f(x) = log_{e}(x) − 2x, x > 0, is strictly increasing on",
+   "options": [
+    "[1/2, ∞)",
+    "(0, 2]",
+    "[2, ∞)",
+    "(0, 1/2]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-5",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "If f′(x) > 0 for all x in (a, b), then",
+   "options": [
+    "f is strictly increasing on (a, b)",
+    "f(x) > 0 for all x in (a, b)",
+    "f has a local maximum in (a, b)",
+    "f″(x) > 0 for all x in (a, b)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-6",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "The graph of a cubic y = f(x) with positive leading coefficient has turning points at x = −1 and x = 3. The graph of y = f′(x) is",
+   "options": [
+    "an inverted parabola with x-intercepts −1 and 3",
+    "an upright parabola with x-intercepts −1 and 3",
+    "a straight line with x-intercept 1",
+    "a cubic with x-intercepts −1 and 3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-7",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "At a local maximum of y = f(x), the graph of y = f′(x)",
+   "options": [
+    "crosses the x-axis from below to above",
+    "touches the x-axis without crossing",
+    "crosses the x-axis from above to below",
+    "has a turning point above the x-axis"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-8",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "At a stationary point of inflection of y = f(x), the graph of y = f′(x)",
+   "options": [
+    "crosses the x-axis from above to below",
+    "crosses the x-axis from below to above",
+    "has a vertical asymptote",
+    "touches the x-axis at a turning point"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-9",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "The graph of the derivative of f(x) = 1/x is",
+   "options": [
+    "entirely below the x-axis, with asymptotes x = 0 and y = 0",
+    "entirely above the x-axis, with asymptotes x = 0 and y = 0",
+    "a straight line through the origin",
+    "identical to the graph of y = 1/x"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-10",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "A quadratic function f has a maximum turning point at x = 2. The graph of y = f′(x) is",
+   "options": [
+    "a straight line with positive gradient and x-intercept 2",
+    "a straight line with negative gradient and x-intercept 2",
+    "a straight line with negative gradient and y-intercept 2",
+    "the horizontal line y = 2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-11",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "For f(x) = sin(x), 0 ≤ x ≤ 2π, the graph of y = f′(x) has x-intercepts at",
+   "options": [
+    "x = 0, π and 2π",
+    "x = π only",
+    "x = π/2 and x = 3π/2",
+    "x = π/4 and x = 5π/4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-12",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "For f(x) = √x, the graph of y = f′(x) is",
+   "options": [
+    "defined for x ≥ 0, always positive and increasing",
+    "defined for x > 0, always negative",
+    "a straight line",
+    "defined for x > 0, always positive and decreasing"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-13",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "For f(x) = x³ + 3x² + 3x, which statement is true?",
+   "options": [
+    "f is strictly increasing on R",
+    "f is strictly decreasing on (−∞, −1]",
+    "f has a local minimum at x = −1",
+    "f has two stationary points"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-14",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = f′(x) is a straight line through (0, −4) and (2, 0). The graph of f has",
+   "options": [
+    "a local maximum at x = 2",
+    "a local minimum at x = 2",
+    "a local minimum at x = 0",
+    "a stationary point of inflection at x = 2"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

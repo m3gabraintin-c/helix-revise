@@ -1,0 +1,89 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-006.json",
+ "disputes": [
+  {
+   "id": "methods12a2-expg-11",
+   "a": {
+    "id": "methods12a2-expg-11",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-5a"
+    ],
+    "basis": "Reflection in the y-axis replaces x with -x; the -3^x distractor confuses reflection types."
+   },
+   "b": {
+    "id": "methods12a2-expg-11",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q12"
+    ],
+    "basis": "Reflection in the y-axis of an exponential; 3^(-x) must be chosen over the -3^(-x) distractor."
+   }
+  },
+  {
+   "id": "methods12a2-expg-13",
+   "a": {
+    "id": "methods12a2-expg-13",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q1"
+    ],
+    "basis": "Count x-intercepts of an exponential above its asymptote; the answer 0 needs the asymptote idea."
+   },
+   "b": {
+    "id": "methods12a2-expg-13",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q4"
+    ],
+    "basis": "Recognise that 3^x + 2 stays above 2 so has no x-intercept; conceptual rather than computational."
+   }
+  },
+  {
+   "id": "methods12a2-expg-18",
+   "a": {
+    "id": "methods12a2-expg-18",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q1"
+    ],
+    "basis": "Limit of a decaying exponential shifted down; needs the asymptote of 2^(-x) as x grows."
+   },
+   "b": {
+    "id": "methods12a2-expg-18",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q5"
+    ],
+    "basis": "The limit of 2^(-x) as x grows is 0 so the asymptote is -3; the reversed exponent misleads intuition."
+   }
+  },
+  {
+   "id": "methods12a2-expg-20",
+   "a": {
+    "id": "methods12a2-expg-20",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q3"
+    ],
+    "basis": "Intersection of an exponential and its reflection; the point on the y-axis is a standard result."
+   },
+   "b": {
+    "id": "methods12a2-expg-20",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-5ci"
+    ],
+    "basis": "Equate 2^x and 2^(-x) to find the intersection at x = 0; four options with plausible pairs."
+   }
+  }
+ ]
+}

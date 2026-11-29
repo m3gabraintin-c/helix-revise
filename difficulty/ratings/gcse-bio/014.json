@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/014.json",
+ "items": [
+  {
+   "id": "bv-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "1 mark but model answer wants thin wall plus narrow/large network; students usually give thin wall only, which likely scores.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bv-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall; artery clearly the answer.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bv-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lumen-resistance reasoning; distractor 'thicker walls' and pressure ones tempt.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bv-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very common capillary adaptation.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bv-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core recall for Higher Triple, but the pulmonary artery distractor (the 'arteries carry oxygenated blood' heuristic) is a well-known trap.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     86,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g16-bv-5",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Coronary artery well known; distractors implausible.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bv-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Need stretch and recoil linked to pressure; many say only 'withstand pressure'.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-bv-7",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Low pressure and backflow are well rehearsed; the arteries contrast for the third mark is often missing.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g16-bv-8",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Most get the less oxygen to heart muscle point; the respiration/energy link and the contraction or death link are often left vague.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "hrt-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hrt-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hrt-3",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Familiar explanation; needs body vs lungs contrast.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-hrt-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Right atrium recall; some pick right ventricle.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     86,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-hrt-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Valve function widely known.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-hrt-3",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sequence including lungs; moderate care needed.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-hrt-4",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Only one option is a node-like structure, and the other distractors are weak, so this is an easy MCQ.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     84,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g16-hrt-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Septum function fairly standard.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-hrt-6",
+   "p": 44,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Double circulation explanations are often incomplete; 3 marks needs twice through heart plus pressure.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     42,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-hrt-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students give the atria-to-ventricles sequence but often omit or confuse the valve actions, especially the semilunar valves.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g16-hrt-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2 marks need the thinner right ventricle wall plus the short distance to the lungs; students often give only one, and some wrongly name the artery wall.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     52,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "res-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "res-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "res-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exothermic term confuses; 'takes in energy' distractor.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "res-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs oxygen debt/lactic acid breakdown; many only say more oxygen needed.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-res-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard equation.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-res-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Yeast fermentation known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-res-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Incomplete breakdown concept; reasonable distractors.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-res-4",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitochondria well known.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-res-5",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious correct option.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-res-6",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common uses; 2 marks may include vague answers.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-res-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equation plus fatigue explanation; equation often incorrect or incomplete.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g16-res-8",
+   "p": 36,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Oxygen debt repayment with liver step is commonly poorly explained.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     38,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "co-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equation recall, maths-skills equation.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "co-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple multiplication; distractors plausible.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     84,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "co-3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-mark rearrangement with a clean whole-number answer; a minority multiply or misremember the equation.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g17-co-1",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Units; distractors like cm3 attractive.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-co-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "72 x 75 calculation, calculator available.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-co-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-co-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious option.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-co-5",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reasoning about training; clear correct option.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-co-6",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same rearrangement for 2 marks with an exact answer; method and answer marks are usually both gained, and errors are rare for Higher tier.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g17-co-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard explanation; the heart rate increase and oxygen demand are usually given, but the stroke volume or equation link is often dropped.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g17-co-8",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The two calculations (2 marks) are mostly secure; the training-adaptation explanation marks are often partial, which pulls the mean to the middle.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     52,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "eco-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall, clear option.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "eco-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straightforward definition.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "eco-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straightforward definition.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "eco-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ordering; community/population confusion possible.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-eco-1",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Includes abiotic, so ecosystem; community distractor.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-eco-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Easy.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-eco-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Easy definition.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-eco-4",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ordering with near-identical distractors.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-eco-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear longest correct option.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-eco-6",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Both definitions needed; species vs different species wording.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-eco-7",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three examples; community often confused with a list.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-eco-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Photosynthesis is usually named; the light-to-chemical energy conversion and the flow to other organisms are less often both stated.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "abf-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Easy classification.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "abf-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Food availability biotic; water and light distractors.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "abf-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "abf-4",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs enzyme/metabolism link to temperature; vague answers common.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-abf-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Light intensity clearly abiotic.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

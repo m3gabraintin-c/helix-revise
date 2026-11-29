@@ -1,0 +1,745 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a2-cg-24",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "Approximately what proportion of Asch's (1951) participants conformed at least once on the critical trials?",
+   "options": [
+    "about 25%",
+    "about 50%",
+    "about 75%",
+    "about 100%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-25",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "According to Janis, groupthink is most likely to develop when a group is",
+   "options": [
+    "highly cohesive, isolated from outside opinions and under time pressure",
+    "made up of members with very different backgrounds who are encouraged to debate freely",
+    "led by a leader who asks for independent written opinions before discussion",
+    "small, with clearly defined roles and an outside facilitator"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-26",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Outline the procedure of Asch's (1951) line-judgement experiment. (3 marks)",
+   "model_answer": "A naive participant was seated among confederates who had been instructed in advance to give answers [1]; the group judged which of three comparison lines matched a standard line over 18 trials [1]; on the 12 critical trials the confederates unanimously gave the same incorrect answer, and the participant usually answered last [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-cg-27",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Outline how compliance, identification and internalisation differ as processes of social influence. (4 marks)",
+   "model_answer": "Compliance: changing behaviour to gain a reward or avoid punishment, without private acceptance [1]; identification: adopting behaviour to maintain a satisfying relationship with a respected person or group, with private beliefs possibly unchanged [1]; internalisation: genuinely accepting the belief or behaviour, so it is maintained even when no one is watching [1]; the key difference is motivation and permanence, as compliance and identification depend on the social context while internalisation depends on the person's own values [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-cg-28",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Explain why an individual is less likely to help a person in distress when other people are present. (2 marks)",
+   "model_answer": "Diffusion of responsibility: each bystander feels less personally responsible for acting, so responsibility is shared among those present [1]; informational influence: bystanders look to one another, see no one acting, and conclude that help is not needed [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-cg-29",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Explain how deindividuation can lead to antisocial behaviour in a crowd. (3 marks)",
+   "model_answer": "Anonymity in a crowd reduces a person's sense of individual identity and accountability [1]; lower self-awareness weakens normal self-restraint and personal moral standards [1]; the crowd's emotional arousal and norms can then encourage behaviour, such as vandalism, that the person would not normally perform [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-cg-30",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "A company board unanimously approves a risky plan. Two directors privately have doubts but say nothing, and the chair describes anyone who questions the plan as disloyal. Identify three symptoms of groupthink shown in this scenario. (3 marks)",
+   "model_answer": "Self-censorship: the directors with doubts keep quiet [1]; pressure on dissenters: the chair labels critics as disloyal [1]; illusion of unanimity: the board treats silence as agreement [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-cg-31",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Explain the difference between conformity and obedience, using one example of each. (4 marks)",
+   "model_answer": "Conformity: changing behaviour or beliefs to match a group or social norm, without a direct order [1]; obedience: following a direct order from an authority figure [1]; example of conformity: a student wears the same style of clothing as her friends to fit in [1]; example of obedience: a nurse gives a patient a medication dose because a doctor instructs it [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-cg-32",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Describe what Sherif's (1935) autokinetic studies showed about the persistence of group norms. (3 marks)",
+   "model_answer": "An estimate formed through group interaction continued to be used by participants when they were later tested alone [1]; this showed the norm had been accepted privately, not just displayed for others [1]; participants relied on the group's estimate as a guide to accuracy because the task was ambiguous [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-cg-33",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Define the term 'confederate' as used in Asch's research. (1 mark)",
+   "model_answer": "An actor who secretly works with the researcher and gives pre-arranged answers [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-34",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Four students each produce 10 units of work when working alone. When they work together on a group task, the group produces 28 units in total. Calculate the average output per student in the group, and explain whether this shows social loafing. (3 marks)",
+   "model_answer": "Average output = 28 ÷ 4 = 7 units per student [1]; this is less than the 10 units each student produced alone [1]; the reduction in individual effort in a group is consistent with social loafing [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-cg-35",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Evaluate Asch's line-judgement experiment as a measure of conformity in everyday life. (4 marks)",
+   "model_answer": "Limitation: the task was artificial and low-stakes, so it has low ecological validity [1]; limitation: the sample was an all-male group of American college students, so the findings may not generalise to women or other cultures [1]; strength: the controlled procedure and clear measure of incorrect answers allowed reliable comparison across conditions [1]; limitation: participants were deceived by confederates and may have experienced stress, raising ethical concerns [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-cg-36",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Describe two strategies a team leader could use to reduce groupthink, and explain how each would work. (4 marks)",
+   "model_answer": "Appointing a devil's advocate to challenge the proposal [1], which encourages critical discussion and reduces the pressure to agree [1]; asking members to form and record independent views before the group discusses the issue [1], so that doubts are voiced rather than suppressed [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych12-cg-c1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "In Asch's line-judgement experiments, conformity dropped sharply when:",
+   "options": [
+    "The group was made larger than 15",
+    "The lines were made easier to see",
+    "One other group member (a confederate) gave the correct answer",
+    "Participants wrote answers in front of the group"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-1",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Sensation is best defined as",
+   "options": [
+    "the storage of information in memory",
+    "the selection of which stimuli to pay attention to",
+    "the interpretation and organisation of sensory information",
+    "the detection and initial registration of stimulus energy by sensory receptors"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-2",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Which structure of the eye contains the photoreceptors that detect light?",
+   "options": [
+    "Cornea",
+    "Lens",
+    "Retina",
+    "Optic nerve"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-3",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Compared with cones, rods are",
+   "options": [
+    "responsible for sharp detail and colour vision",
+    "absent from the retina",
+    "concentrated in the fovea and detect colour",
+    "more sensitive to low light and found mainly in the periphery of the retina"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-4",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "The process by which the lens changes shape to focus light from objects at different distances onto the retina is called",
+   "options": [
+    "transduction",
+    "adaptation",
+    "convergence",
+    "accommodation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-5",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "A person walks from bright sunlight into a dark cinema and initially cannot see, but gradually their vision improves. This is best explained by",
+   "options": [
+    "accommodation of the lens",
+    "dark adaptation as rods become more sensitive",
+    "light adaptation as cones become more active",
+    "a damaged optic nerve"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-6",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "Trace the pathway of light from the cornea to the visual cortex, naming the key structures involved. (4 marks)",
+   "model_answer": "Light enters through the cornea and passes through the pupil and lens (focused by accommodation); falls on the retina where rods and cones detect it (transduction into neural signals); signals travel via bipolar and ganglion cells through the optic nerve; to the thalamus and then the visual cortex in the occipital lobe.",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-sv-7",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "Explain why a person with damage to the fovea would have difficulty reading but could still detect movement at the edge of their visual field. (3 marks)",
+   "model_answer": "The fovea contains a high density of cones, which provide sharp detail and colour vision, so reading is impaired; the periphery of the retina has mostly rods, which remain intact; rods detect motion and low-light stimuli in the periphery.",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-sv-8",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "Distinguish between sensation and perception, using the visual system as an example. (2 marks)",
+   "model_answer": "Sensation: detection of light by photoreceptors and conversion into neural signals; perception: the brain's organisation and interpretation of these signals, e.g. recognising a face.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-sv-9",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Which structure is the transparent, curved layer at the front of the eye that provides most of the eye's focusing power?",
+   "options": [
+    "cornea",
+    "lens",
+    "pupil",
+    "retina"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-10",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "The pupil is best described as",
+   "options": [
+    "the coloured muscular ring that changes the shape of the lens",
+    "the opening in the iris through which light passes into the eye",
+    "the layer of photoreceptors at the back of the eye",
+    "the transparent jelly that fills the eyeball"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-11",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "The blind spot exists because",
+   "options": [
+    "the lens casts a shadow on part of the retina",
+    "the fovea contains many rods, which are insensitive to detail",
+    "the optic nerve leaves the eye at a point with no photoreceptors",
+    "the retina is thickest at the centre of the eye"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-12",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Which layer of the eyeball is the tough white outer coat that protects the eye and helps maintain its shape?",
+   "options": [
+    "choroid",
+    "iris",
+    "retina",
+    "sclera"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-13",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "A person looks at a book held close to their eyes. Which change in the ciliary muscles and lens is needed to focus the image on the retina?",
+   "options": [
+    "the ciliary muscles contract, making the lens thicker and more curved",
+    "the ciliary muscles relax, making the lens thinner and flatter",
+    "the ciliary muscles contract, making the lens thinner and flatter",
+    "the ciliary muscles relax, causing both eyes to turn inward"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-14",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "The fovea is best described as",
+   "options": [
+    "an area of the retina with a high density of rods, giving high sensitivity in dim light",
+    "the central region of the retina with the highest concentration of cones and the sharpest vision",
+    "an area at the edge of the retina that contains mostly rods",
+    "a region at the back of the eye that contains no photoreceptors and is where the lens is attached"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-15",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Walking into a kitchen, you notice the hum of the fridge for a few minutes, then stop noticing it even though it is still running. This is an example of",
+   "options": [
+    "transduction",
+    "accommodation",
+    "sensory adaptation",
+    "perceptual constancy"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-16",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "What distinguishes the three types of cone photoreceptors from one another?",
+   "options": [
+    "the size of the cell body",
+    "the location of the cell within the retina",
+    "the speed at which they adapt to darkness",
+    "the wavelengths of light each type responds to most strongly"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-17",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "At the optic chiasm, which of the following occurs?",
+   "options": [
+    "fibres from the nasal half of each retina cross to the opposite side of the brain",
+    "all fibres from each eye travel to the same side of the brain",
+    "the signal is converted from neural activity back into light energy",
+    "fibres from the fovea are sent directly to the frontal lobe"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-18",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "A person who lacks functional medium-wavelength cones would most likely have difficulty distinguishing",
+   "options": [
+    "blue from yellow",
+    "red from green",
+    "light from dark",
+    "sharp from blurry images"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-19",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Which statement about light adaptation is correct?",
+   "options": [
+    "It takes about 30 minutes to complete, as rods slowly lose sensitivity.",
+    "It occurs when the pupil enlarges to let in more light.",
+    "It occurs quickly, as photoreceptors reduce their sensitivity in bright light.",
+    "It is the same process as dark adaptation, only slower."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-20",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Many rods in the periphery of the retina may send their signals through a single ganglion cell, whereas a cone at the fovea often has its own ganglion cell. What is the most likely consequence?",
+   "options": [
+    "greater detail in the periphery but reduced sensitivity to dim light",
+    "better colour perception in the periphery than at the fovea",
+    "faster dark adaptation at the fovea than in the periphery",
+    "greater sensitivity to dim light but poorer detail in the periphery"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-21",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "In the retina, bipolar cells",
+   "options": [
+    "receive signals from photoreceptors and pass them on to ganglion cells",
+    "carry signals from the brain back to the photoreceptors",
+    "produce the photopigment that is bleached by bright light",
+    "send visual information straight to the thalamus"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-22",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "The primary visual cortex, where visual information first arrives in the cerebral cortex, is located in the",
+   "options": [
+    "frontal lobe",
+    "occipital lobe",
+    "temporal lobe",
+    "parietal lobe"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-23",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Before reaching the primary visual cortex, signals from the optic nerve are relayed through which structure?",
+   "options": [
+    "hypothalamus",
+    "hippocampus",
+    "lateral geniculate nucleus of the thalamus",
+    "cerebellum"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-24",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "The inward turning of both eyes so that the images of a near object fall on corresponding points of each retina is called",
+   "options": [
+    "accommodation",
+    "transduction",
+    "adaptation",
+    "convergence"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-25",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Which statement about the arrangement of the retina is correct?",
+   "options": [
+    "Light must pass through the ganglion and bipolar cell layers before reaching the photoreceptors.",
+    "Photoreceptors lie in front of the other retinal layers, closest to the incoming light.",
+    "The optic nerve is made up of the axons of rod cells.",
+    "Bipolar cells are found only in the fovea."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-26",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "The clear, jelly-like substance that fills the large chamber behind the lens and helps maintain the shape of the eyeball is the",
+   "options": [
+    "aqueous humour",
+    "vitreous humour",
+    "choroid",
+    "cornea"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-27",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Which of the following describes the function of the optic nerve?",
+   "options": [
+    "converts light into neural signals",
+    "focuses light onto the retina",
+    "carries neural signals from the retina to the brain",
+    "controls how much light enters the eye"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-28",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "Describe how the iris and pupil regulate the amount of light that enters the eye. (2 marks)",
+   "model_answer": "The iris contracts or relaxes its muscles to change the size of the pupil [1]; the pupil constricts in bright light to limit the light entering, and dilates in dim light to admit more [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-sv-29",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "Explain how the cornea and lens work together to focus an image on the retina. (3 marks)",
+   "model_answer": "The cornea bends incoming light and provides most of the eye's focusing power [1]; the lens makes fine adjustments to the focus [1]; the ciliary muscles change the shape of the lens so that light from objects at different distances is focused on the retina [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-sv-30",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "Explain why most people do not notice the blind spot in their everyday vision when both eyes are open. (2 marks)",
+   "model_answer": "The blind spot in each eye falls in a different part of the visual field, so the other eye detects that region [1]; the brain also fills in the gap using information from the surrounding visual field [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-sv-31",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "A faint star is often easier to see when looked at slightly to one side rather than directly. Explain why. (3 marks)",
+   "model_answer": "Faint light is detected mainly by rods [1]; rods are concentrated in the periphery of the retina and are largely absent from the fovea [1]; looking to the side places the image of the star on the rod-rich periphery, increasing sensitivity [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-sv-32",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "A person has damage to the right primary visual cortex. Explain which part of the visual field is affected, referring to the optic chiasm. (3 marks)",
+   "model_answer": "The right visual cortex receives information from the left visual field of both eyes [1]; at the optic chiasm, fibres from the nasal half of each retina cross to the opposite hemisphere, sending left visual field signals to the right hemisphere [1]; damage therefore causes loss of vision in the left visual field of both eyes [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-sv-33",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "Distinguish between transduction and accommodation in the eye. (2 marks)",
+   "model_answer": "Transduction is the conversion of light energy into neural signals by photoreceptors in the retina [1]; accommodation is the change in lens shape that allows light from objects at different distances to be focused on the retina [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-sv-34",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "Define the term 'visual field'. (1 mark)",
+   "model_answer": "The area of the external world that can be seen at one moment when the eyes are fixed on a single point [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sv-35",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "A person has no functional cones but has normal rods. Describe two effects this would have on their vision. (2 marks)",
+   "model_answer": "Loss of colour vision, because cones are required to detect colour [1]; reduced visual acuity and detail, because cones are concentrated in the fovea and are needed for sharp vision [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-sv-36",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "A student claims: 'You can see colours at night because your rods detect colour in the dark.' Evaluate this claim. (3 marks)",
+   "model_answer": "The claim is incorrect [1]; rods do not detect colour, as colour vision requires cones [1]; in low light cones are much less active, so colours appear faded and the scene is seen mainly in shades of grey [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-sv-37",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "written",
+   "prompt": "When moving from a bright room into a dim one, the pupil changes quickly but overall sensitivity takes much longer to adjust. Explain why, referring to the iris and pupil and to the photoreceptors. (4 marks)",
+   "model_answer": "The iris muscles dilate the pupil within seconds, letting more light reach the retina [1]; this is a fast reflex that changes the amount of light entering the eye [1]; rods and cones increase their sensitivity through regeneration of photopigment, which takes minutes to around 30 minutes [1]; so overall sensitivity adjusts much more slowly than the pupil does [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych12-sv-c1",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Sensation and the visual system",
+   "type": "mcq",
+   "prompt": "Which order correctly describes the stages of visual sensation and perception?",
+   "options": [
+    "Transduction, reception, organisation, transmission, selection, interpretation",
+    "Reception, transduction, transmission, selection, organisation, interpretation",
+    "Selection, reception, transduction, interpretation, organisation, transmission",
+    "Reception, selection, transduction, transmission, interpretation, organisation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-1",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "Bottom-up processing begins with",
+   "options": [
+    "the raw sensory input from a stimulus",
+    "a decision about what to attend to",
+    "stored memories only",
+    "a person's expectations and prior knowledge"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-2",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "A person reading a sentence with a missing letter easily understands it because of the context of the surrounding words. This is mostly an example of",
+   "options": [
+    "transduction",
+    "bottom-up processing",
+    "top-down processing",
+    "sensory adaptation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-3",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "A researcher shows participants an unfamiliar abstract pattern and asks them to describe exactly what they see, line by line. This task relies mostly on",
+   "options": [
+    "bottom-up processing, because there is little prior knowledge to guide interpretation",
+    "perceptual set",
+    "confirmation bias",
+    "top-down processing, because participants use prior expectations"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-4",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "Which factor is most likely to influence top-down processing?",
+   "options": [
+    "The number of photoreceptors in the retina",
+    "The intensity of the stimulus",
+    "The wavelength of the light",
+    "The person's expectations, motivation and past experience"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-5",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "A woman sees a blurry shape in the dark and perceives it as a burglar because she is anxious about break-ins. A calmer friend sees it as a coat on a hook. The difference is best explained by",
+   "options": [
+    "different sensory receptors in the eye",
+    "top-down processing influenced by expectation and emotion",
+    "bottom-up processing only",
+    "damage to the optic nerve"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-6",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "Distinguish between top-down processing and bottom-up processing in perception, using one example of each. (4 marks)",
+   "model_answer": "Bottom-up: perception built from the sensory features of the stimulus upward to recognition; example, e.g. noticing the shapes, edges and colours of an unfamiliar object; top-down: perception guided by prior knowledge, context and expectation; example, e.g. reading messy handwriting by using context.",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-td-7",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "Two people look at the same ambiguous drawing. One sees a duck and the other sees a rabbit. Explain how top-down processing may account for this. (2 marks)",
+   "model_answer": "Their perception is influenced by expectations, prior experience or context (e.g. recent priming or interests) rather than only the stimulus; this leads to different interpretations of the same sensory input.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-td-8",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "Explain why both top-down and bottom-up processing are usually needed to perceive a familiar object accurately in a cluttered room. (3 marks)",
+   "model_answer": "Bottom-up processing registers the visual features of the object (shape, colour, edges); top-down processing uses knowledge and context (e.g. a kitchen setting) to interpret the features and recognise it quickly; together they allow efficient, accurate perception, especially when input is incomplete.",
+   "marks": 3
+  }
+ ]
+}

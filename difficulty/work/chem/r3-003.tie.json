@@ -1,0 +1,171 @@
+{
+  "items": [
+    {
+      "id": "chem-3-1-2",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-wr-Q8fi",
+        "chem-2021-wr-Q8c"
+      ],
+      "basis": "Concentration raises collision frequency; the written concentration explanations scored 20-40%, so students struggle to articulate it, but this is a recognition item and the energy-proportion distractor is the main trap."
+    },
+    {
+      "id": "chem-3-1-5",
+      "p": 78,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-wr-Q8fi"
+      ],
+      "basis": "Halving volume doubles gas concentration so collision frequency rises; the kinetic-energy distractor is a misconception but the stem's 'mainly' keeps it manageable."
+    },
+    {
+      "id": "chem-3-1-22",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q2a",
+        "chem-2020-mc-Q19"
+      ],
+      "basis": "Temperature is the only option that raises both frequency and proportion; the temperature-rate evidence (57% written, 22% MCQ mixing equilibrium) pulls p below the single-factor distractors' appeal."
+    },
+    {
+      "id": "chem-3-1-23",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q2a"
+      ],
+      "basis": "Orientation is the standard reason for ineffective energetic collisions; students in the pack tend to reason from collision counts, but no direct statistic exists for this recall."
+    },
+    {
+      "id": "chem-3-1-24",
+      "p": 58,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-wr-Q8c",
+        "chem-2021-mc-Q25"
+      ],
+      "basis": "A one-mark shape explanation (reactant used up, rate falls) is more direct than the graph-reading items, which scored 13-34%, so p sits between the two judges' bases."
+    },
+    {
+      "id": "chem-3-1-25",
+      "p": 52,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q2a"
+      ],
+      "basis": "A written correction must say Ea is unchanged and cite the distribution; the pack's temperature-rate item scored 57% and students often cite only more collisions."
+    },
+    {
+      "id": "chem34a1-ctr-2",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q9b"
+      ],
+      "basis": "Identifying the variable that does not change rate is standard (Q9b scored 90%), but the NOT stem and the volume distractor reduce it."
+    },
+    {
+      "id": "chem34a1-ctr-3",
+      "p": 66,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q2a",
+        "chem-2020-mc-Q19"
+      ],
+      "basis": "The collisions-per-second distractor is the documented trap (students cite only more collisions), so p stays in the 60s."
+    },
+    {
+      "id": "chem-3-1-c1",
+      "p": 74,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-mc-Q19",
+        "chem-2018-wr-Q2a"
+      ],
+      "basis": "The stem states frequency rises only a few percent, which removes the main distractor; the remaining traps are weaker than in chem34a1-ctr-3."
+    },
+    {
+      "id": "chem-3-2-1",
+      "p": 72,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Total area equals particle number is standard recall; the 'particles above Ea' distractor is the only real trap. No matching statistic."
+    },
+    {
+      "id": "chem-3-2-3",
+      "p": 76,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Area beyond Ea as particles with enough energy; the other three options are easy to eliminate. No matching statistic."
+    },
+    {
+      "id": "chem-3-2-8",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q2b",
+        "chem-2021-mc-Q24"
+      ],
+      "basis": "One-mark catalyst role scored 90% (Q2b), but requiring the MB distribution link and the energy-profile item (38%) lowers p."
+    },
+    {
+      "id": "chem-3-2-10",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-mc-Q21"
+      ],
+      "basis": "Solid catalysts in a gas reaction are heterogeneous; the distractors are clearly weaker. The catalysis MCQ scored 66%, a related but different skill."
+    },
+    {
+      "id": "chem-3-2-11",
+      "p": 74,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-wr-Q6e"
+      ],
+      "basis": "Denaturation is the cause; the written structural explanation scored 35%, but this MCQ asks only for the main cause and the distractors are weak."
+    },
+    {
+      "id": "chem-3-2-13",
+      "p": 64,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Total area is the particle count and does not change; the peak-height and average-energy distractors change, but the proportion-above-Ea option is a tempting trap in a NOT stem. No matching statistic."
+    },
+    {
+      "id": "chem-3-2-14",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Comparing two MB curves needs both height and position; the total-area distractor is easy to reject, leaving a two-way choice. No matching statistic."
+    },
+    {
+      "id": "chem-3-2-17",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-wr-Q1di"
+      ],
+      "basis": "Sulfuric acid in the liquid esterification is the only non-solid option, but the closest pack item (acid catalyst for esterification) scored 40%."
+    },
+    {
+      "id": "chem-3-2-23",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q2a"
+      ],
+      "basis": "The stem's 3% KE hint helps, but the high-energy tail argument is needed; the rate-temperature item scored 57% and many students cite only collisions."
+    },
+    {
+      "id": "chem34a1-mbc-1",
+      "p": 72,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Area to the right of Ea equals particles with at least Ea energy; the total-number distractor is a plausible confusion. No matching statistic."
+    }
+  ]
+}

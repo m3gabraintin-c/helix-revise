@@ -1,0 +1,1132 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-008.json",
+ "items": [
+  {
+   "id": "bio12a2-wb-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4a",
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Three-step hormonal feedback chain; similar multi-step physiology explanation scored about 58%, lowered for ADH mechanism detail.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-7",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Kidney loop-of-Henle adaptation with no matching statistic; specialised, unfamiliar context.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-8",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2c",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Short causal explanation linking a physiological change to a visible outcome; similar predict-and-justify demand scored about 45%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-9",
+   "p": 83,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall of nephron filtration site; no matching statistic.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-10",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q21"
+   ],
+   "basis": "Tie-break: judge a's cited pack item is the closest verified skill type (4-option sequence ordering). Its 44% reflects a harder fossil-date context, and the nephron order is more familiar, so p is raised from 44 to 62. Judge b's low/80 cites no evidence. Units 1&2 has no VCAA statistic, so confidence is capped at medium.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a2-wb-11",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires linking active salt pumping to filtrate dilution and medulla concentration; no matching statistic.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-12",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Osmolarity calculation needs ion dissociation (NaCl gives two particles); no matching statistic.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-13",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Ordering the stages of a hormone response loop; similar sequencing item scored 57%, lifted for a clear correct option.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Osmoregulation in freshwater fish, applied context; no matching statistic.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-15",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of diabetes insipidus cause, confusable with diabetes mellitus; no matching statistic.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-16",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage calculation with decimal-place distractors; no matching statistic.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of microvillus function; common knowledge in the topic.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-18",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of plasma versus urine composition; no matching statistic.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-19",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Quantitative recall of maximum urine concentration; the options are close in plausibility.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-20",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Concentration effect of water loss in sweat; requires reasoning about hypotonic sweat, no matching statistic.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-21",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-name recall of the nephron region; no matching statistic.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1bii",
+    "biology-2021-e1-q2c"
+   ],
+   "basis": "Tie-break: two verified 2-mark written items give 55% (vesicle exit, two-point description) and 50% (mean 1.0 of 2, repeats given information). Judge a's 40 is below both and rests on a failure mode that is partly matched. The midpoint of the two stats is 50, so p=50.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a2-wb-23",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adaptation of the descending limb needs two linked points on osmosis; no matching statistic.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Diffusion across a membrane down a gradient in a novel context; similar membrane-transport explanation scored about 35%, raised for a familiar gradient idea.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-25",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of two water-loss routes; the answer set is broad.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-26",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Precise definition with units; no matching statistic.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-wb-27",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step thirst and dilution explanation; no matching statistic.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-wb-c1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Applied ADH response after dehydration; two distractors are clear opposites, no matching statistic.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of type 1 diabetes cause; no matching statistic.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of insulin resistance in early type 2 diabetes; no matching statistic.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-3",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q18",
+    "biology-2023-mc-q24"
+   ],
+   "basis": "Reading glucose and insulin data to infer a diagnosis; similar graph-reading item scored 77%, lowered for applying two concepts together.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of Graves' disease symptoms; no matching statistic.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-5",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reasoning that glucose exceeds carrier capacity; no matching statistic.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c",
+    "biology-2023-e1-q6b"
+   ],
+   "basis": "Three-part comparison of two conditions; similar 3-mark compare item scored about 63%, lowered for two distinct causes and management plans.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b",
+    "biology-2023-e1-q6b"
+   ],
+   "basis": "Predict and justify a physiological outcome over several steps; similar item scored about 45%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-8",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negative feedback applied to an iodine-deficiency goitre, a reversed-logic chain; no matching statistic.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-9",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glucagon response to insulin excess; no matching statistic.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-10",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exercise and glucose uptake explanation with a clearly wrong distractor set; no matching statistic.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-11",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Iodine as a component of thyroxine; recall with obvious distractors.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Test-result inference to tell diabetes insipidus from mellitus; no matching statistic.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ketoacidosis from fat breakdown without insulin; no matching statistic.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-14",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fever as a raised set point; a common misconception, no matching statistic.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-15",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Diffusion of urea during dialysis; no matching statistic.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-16",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage decrease calculation with a common mistake (absolute versus relative change); no matching statistic.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-17",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Osmotic effect of glucose in filtrate on water reabsorption; no matching statistic.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-18",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of wastes that accumulate in kidney failure; no matching statistic.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6a",
+    "biology-2023-e1-q6b"
+   ],
+   "basis": "Explaining an insulin delivery method by onset and duration; similar insulin-justification item scored about 77%, lowered for pump-specific mechanism.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b",
+    "biology-2023-e1-q6a"
+   ],
+   "basis": "Three-step glucose response plus a reason for absence; similar glucose-uptake explanation scored about 45%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b",
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Four-mark explanation spanning waste, water and dialysis; similar multi-part explanation scored about 58%, lowered for breadth.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-22",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1bii",
+    "biology-2021-e1-q2b"
+   ],
+   "basis": "Two-mark description of a mechanism causing a change; similar 2-mark description scored about 55%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-23",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3a",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Four-mark multi-step explanation of a failed homeostatic response; similar 4-mark item scored about 45%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-24",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Set-point shift explained for two opposite responses; no matching statistic.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-25",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulin resistance leading to beta cell exhaustion over time; no matching statistic.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-mal-26",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3a"
+   ],
+   "basis": "Explaining why glucose is needed by brain cells plus a hormonal response; similar glucose-need item scored about 45%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-mh-c1",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Antibody-driven thyroid stimulation that bypasses negative feedback; conceptually demanding, no matching statistic.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gen-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of genome definition; no matching statistic.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gen-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of allele definition; no matching statistic.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gen-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific genome statistics with plausible distractors; no matching statistic.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gen-4",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Heterozygote identification from allele copies; no matching statistic.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gen-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Allele difference as base sequence variation; no matching statistic.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gen-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "Three-part definition task; a similar 2-mark definitional item scored about 65%, lowered for three distinct terms.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gen-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3c",
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "Comparing prokaryote and eukaryote features; a similar cell-type comparison scored about 65%, lowered for genome detail.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gen-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Allele to protein to phenotype chain in two marks; no matching statistic.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gen-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamete chromosome number recall with simple distractors; no matching statistic.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a2-gen-10",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of homologous pair definition; no matching statistic.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

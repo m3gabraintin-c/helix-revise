@@ -1,0 +1,168 @@
+{
+ "patches": {
+  "specialist-2018-e2-1a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-1b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-1c": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-1d": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-1ei": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-1eii": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-1eiii": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-2a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-2b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-2c": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-2d": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-2e": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-3a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-3b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-3ci": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-3cii": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-3d": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-3e": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-3f": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-4a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-4b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-4c": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-4d": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-4e": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-5a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-5bi": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-5bii": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-5c": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-5d": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-5ei": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-5eii": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-6a": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-6b": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-6c": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-6d": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-6e": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-6f": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-e2-6g": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2018-mc-1": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true,
+   "key_note": "Section A Q1 row shows 85% for option E, matching pct_correct 85; keyed option is shaded in the report and not recoverable from text."
+  },
+  "specialist-2018-mc-2": {
+   "verified": true,
+   "verified_by": "haiku",
+   "key_unconfirmed": true,
+   "key_note": "Section A Q2 row shows 60% for option B, matching pct_correct 60; keyed option is shaded in the report and not recoverable from text."
+  }
+ }
+}

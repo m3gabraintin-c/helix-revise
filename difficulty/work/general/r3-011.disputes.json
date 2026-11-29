@@ -1,0 +1,68 @@
+{
+ "batch": "difficulty/batches/general/r3-011.json",
+ "disputes": [
+  {
+   "id": "general-7-3-12",
+   "a": {
+    "id": "general-7-3-12",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-26"
+    ],
+    "basis": "Converting a change from 1000 to 1050 into a yearly growth rate; the percentage-to-factor item scored 76%."
+   },
+   "b": {
+    "id": "general-7-3-12",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-19"
+    ],
+    "basis": "Converting a ratio of 1.05 into a 5% growth rate is a simple percentage conversion, similar in demand to the 2024 growth-factor item at 72%."
+   }
+  },
+  {
+   "id": "general-7-3-c1",
+   "a": {
+    "id": "general-7-3-c1",
+    "p": 42,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-9b"
+    ],
+    "basis": "Three-element matrix-vector product for S1 plus a total; the product skill scored 0.8."
+   },
+   "b": {
+    "id": "general-7-3-c1",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-9c"
+    ],
+    "basis": "A 3x3 Leslie matrix applied once to a state vector, plus a total, is a routine matrix-rule application; the related 2024 state-finding item averaged 0.7."
+   }
+  },
+  {
+   "id": "general-7-4-18",
+   "a": {
+    "id": "general-7-4-18",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-30"
+    ],
+    "basis": "Placing newborn releases into the first age group of a Leslie recurrence; the Leslie-entry item scored 78%."
+   },
+   "b": {
+    "id": "general-7-4-18",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-30"
+    ],
+    "basis": "Choosing the constant vector that adds newborns to group 1 is a Leslie-model conceptual recognition, with plausible distractors; the 2024 Leslie item is 78%."
+   }
+  }
+ ]
+}

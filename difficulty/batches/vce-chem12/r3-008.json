@@ -1,0 +1,775 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a2-hc-24",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "written",
+   "prompt": "Give the IUPAC name for each of the following: (a) CH₂=CHCH₂CH₃, (b) CH₃CH(CH₃)CH₂CH₂CH₃, (c) CH₃C≡CCH₃. (3 marks)",
+   "model_answer": "(a) but-1-ene [1]; (b) 2-methylpentane [1]; (c) but-2-yne [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-hc-25",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "written",
+   "prompt": "Write a condensed structural formula for each of the following: (a) 2-methylbut-2-ene, (b) 3-methylpent-1-yne. (2 marks)",
+   "model_answer": "(a) CH₃C(CH₃)=CHCH₃ [1]; (b) HC≡CCH(CH₃)CH₂CH₃ [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-hc-26",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "written",
+   "prompt": "Hexane does not dissolve in water. Explain why in terms of intermolecular forces. (3 marks)",
+   "model_answer": "Hexane is non-polar and has only weak dispersion forces between its molecules [1]; water molecules are held by strong hydrogen bonds [1]; the forces that hexane could form with water are much weaker than the hydrogen bonds that would be broken, so hexane does not dissolve [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-hc-27",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "written",
+   "prompt": "Propane burns completely in excess oxygen: C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l). Calculate the mass of carbon dioxide produced when 11.0 g of propane burns completely. (3 marks)",
+   "model_answer": "n(C₃H₈) = 11.0 ÷ 44.0 = 0.250 mol [1]; n(CO₂) = 3 × 0.250 = 0.750 mol [1]; m(CO₂) = 0.750 × 44.0 = 33.0 g [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-hc-28",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "written",
+   "prompt": "Describe a simple test that distinguishes but-1-ene from butane, including the observations for each. (3 marks)",
+   "model_answer": "Add bromine water (a few drops, shaking) to a sample of each [1]; but-1-ene decolourises the orange-brown bromine water quickly because it is unsaturated [1]; butane causes no colour change in the dark because it is saturated [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-hc-29",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂CH(CH₃)CH₂CH₂CH₃?",
+   "options": [
+    "3-methylhexane",
+    "4-methylhexane",
+    "3-ethylpentane",
+    "2-ethylpentane"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-30",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "How many moles of oxygen are needed for the complete combustion of 1 mol of but-1-ene, C₄H₈?",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-hc-31",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "written",
+   "prompt": "Ethane burns completely in oxygen: 2C₂H₆(g) + 7O₂(g) → 4CO₂(g) + 6H₂O(l). Calculate the volume of carbon dioxide, at SLC, produced by burning 5.00 g of ethane. (C = 12.0; H = 1.0; molar volume at SLC = 24.8 L mol⁻¹) (3 marks)",
+   "model_answer": "n(C₂H₆) = 5.00 ÷ 30.0 = 0.167 mol [1]; n(CO₂) = 2 × 0.167 = 0.333 mol [1]; V(CO₂) = 0.333 × 24.8 = 8.27 L [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-chem12-hc-c1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Hydrocarbons and IUPAC naming",
+   "type": "mcq",
+   "prompt": "The correct IUPAC name for CH₃C(CH₃)₂CH₂CH₃ is:",
+   "options": [
+    "3,3-dimethylbutane",
+    "2-ethyl-2-methylpropane",
+    "2,2-dimethylbutane",
+    "1,1,1-trimethylpropane"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "Which functional group is present in ethanoic acid, CH₃COOH?",
+   "options": [
+    "Hydroxyl group, –OH, only",
+    "Carbon–carbon double bond",
+    "Carboxyl group, –COOH",
+    "Halo group"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-2",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂CH₂OH?",
+   "options": [
+    "propan-1-ol",
+    "propan-2-ol",
+    "propanoic acid",
+    "1-hydroxypropane"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-3",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "Which statement about the members of a homologous series is correct?",
+   "options": [
+    "They all have the same molecular formula",
+    "They all have the same boiling point",
+    "They are structural isomers of one another",
+    "Successive members differ by a –CH₂– unit and have similar chemical properties"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-4",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "Which compound is a haloalkane?",
+   "options": [
+    "CH₃COOH",
+    "CH₃CH₂Cl",
+    "CH₂=CH₂",
+    "CH₃OH"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-5",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "The following compounds have similar molar masses. Which has the highest boiling point?",
+   "options": [
+    "Butane, C₄H₁₀ (58.0 g mol⁻¹)",
+    "Chloroethane, C₂H₅Cl (64.5 g mol⁻¹)",
+    "Propan-1-ol, C₃H₇OH (60.0 g mol⁻¹)",
+    "Propene, C₃H₆ (42.0 g mol⁻¹)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-6",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "Explain why ethanol, CH₃CH₂OH, is miscible with water but ethane, CH₃CH₃, is almost insoluble in water. (3 marks)",
+   "model_answer": "Ethanol has a polar –OH group with H bonded to highly electronegative O; it can form hydrogen bonds with water molecules, which release enough energy to compensate for breaking hydrogen bonds between water molecules, so ethanol mixes with water; ethane is non-polar with only dispersion forces, so it cannot form hydrogen bonds with water and would disrupt the water hydrogen-bond network without compensating attractions, so it does not dissolve.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-fg-7",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "The alkanols (primary alcohols) form a homologous series with the general formula CₙH₂ₙ₊₁OH, starting with methanol. Give the molecular formula and molar mass of the fifth member of the series. (2 marks)",
+   "model_answer": "Fifth member has n = 5: pentan-1-ol, C₅H₁₁OH (C₅H₁₂O); M = 5(12.0) + 12(1.0) + 16.0 = 88.0 g mol⁻¹.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-fg-8",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "For each compound, name the functional group present and give the IUPAC name of the compound: (a) CH₃CH₂COOH, (b) CH₃CHBrCH₃, (c) CH₂=CHCH₃. (3 marks)",
+   "model_answer": "(a) carboxyl group, propanoic acid; (b) bromo (halo) group, 2-bromopropane; (c) carbon–carbon double bond, propene (prop-1-ene).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-fg-9",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "Which functional group is present in methyl ethanoate, CH₃COOCH₃?",
+   "options": [
+    "Carboxyl group, –COOH",
+    "Ester group, –COO–",
+    "Amide group, –CONH–",
+    "Hydroxyl group, –OH"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-10",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "Which molecular formula could represent an acyclic alkene with one carbon–carbon double bond?",
+   "options": [
+    "C₅H₁₀",
+    "C₅H₁₂",
+    "C₅H₁₁",
+    "C₅H₈"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-11",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "Which functional group is present in ethylamine, CH₃CH₂NH₂?",
+   "options": [
+    "Amide group, –CONH₂",
+    "Hydroxyl group, –OH",
+    "Amino group, –NH₂",
+    "Carboxyl group, –COOH"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-12",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "Which pair of compounds belongs to the same homologous series?",
+   "options": [
+    "CH₃OH and CH₃CH₂OH",
+    "CH₃CH₂OH and CH₃COOH",
+    "CH₃CH₃ and CH₂=CH₂",
+    "CH₃Cl and CH₃OH"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-13",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "Which statement best explains why the boiling points of the alkanes increase from methane to decane?",
+   "options": [
+    "The covalent C–C bonds become stronger",
+    "Hydrogen bonds form between the molecules",
+    "The molecules become more polar",
+    "Dispersion forces increase as the molecules have more electrons"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-14",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "What is the molar mass of propanoic acid, CH₃CH₂COOH? (C = 12.0, H = 1.0, O = 16.0)",
+   "options": [
+    "60.0 g mol⁻¹",
+    "74.0 g mol⁻¹",
+    "88.0 g mol⁻¹",
+    "72.0 g mol⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-15",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂CH₂COOH?",
+   "options": [
+    "butanoic acid",
+    "propanoic acid",
+    "butan-1-ol",
+    "pentanoic acid"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-16",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH(CH₃)CH₂OH?",
+   "options": [
+    "1-methylpropan-2-ol",
+    "2-methylpropan-1-ol",
+    "methylpropan-3-ol",
+    "butan-1-ol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-17",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "What is the molecular formula of hexanoic acid?",
+   "options": [
+    "C₆H₁₂O",
+    "C₆H₁₄O₂",
+    "C₆H₁₂O₂",
+    "C₅H₁₀O₂"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-18",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of BrCH₂CH₂Br?",
+   "options": [
+    "2-dibromoethane",
+    "bromoethane",
+    "1,1-dibromoethane",
+    "1,2-dibromoethane"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-19",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "Which two functional groups are present in aminoethanoic acid, H₂NCH₂COOH?",
+   "options": [
+    "Amide and hydroxyl",
+    "Amino and carboxyl",
+    "Amino and ester",
+    "Amide and carboxyl"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-20",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "Write the structural formulas and IUPAC names of the two structural isomers with molecular formula C₃H₇Cl. (2 marks)",
+   "model_answer": "CH₃CH₂CH₂Cl is 1-chloropropane [1]; CH₃CHClCH₃ is 2-chloropropane [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-fg-21",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "An alkane contains 22 hydrogen atoms per molecule. Determine its molecular formula and name. (2 marks)",
+   "model_answer": "General formula CₙH₂ₙ₊₂, so 2n + 2 = 22 and n = 10, giving C₁₀H₂₂ [1]; the name is decane [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-fg-22",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "Describe how the structures of an alkane and an alkene differ, and how bromine water could be used to distinguish between hexane and hex-1-ene. (3 marks)",
+   "model_answer": "Alkanes contain only C–C single bonds whereas alkenes contain a C=C double bond [1]; hex-1-ene decolourises the orange/brown bromine water [1]; hexane does not react so the bromine water stays orange/brown [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-fg-23",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "Explain why butane (boiling point −1 °C) has a higher boiling point than propane (boiling point −42 °C). (2 marks)",
+   "model_answer": "Both are non-polar, so the only intermolecular forces are dispersion forces [1]; butane has more electrons (larger molecules), so stronger dispersion forces that require more energy to overcome [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-fg-24",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "The compound HOCH₂CH₂COOH contains two functional groups. Name each group and give its formula. (2 marks)",
+   "model_answer": "Hydroxyl group, –OH [1]; carboxyl group, –COOH [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-fg-25",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "Calculate the molar mass of 1-chlorobutane and the percentage by mass of chlorine in it. (C = 12.0, H = 1.0, Cl = 35.5) (3 marks)",
+   "model_answer": "Molecular formula is C₄H₉Cl [1]; M = 4(12.0) + 9(1.0) + 35.5 = 92.5 g mol⁻¹ [1]; %Cl = 35.5 ÷ 92.5 × 100 = 38.4% [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-fg-26",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "Methyl propanoate has the structural formula CH₃CH₂COOCH₃. Name its functional group and state the names of the alkanol and carboxylic acid from which it can be made. (3 marks)",
+   "model_answer": "Ester group, –COO– [1]; carboxylic acid is propanoic acid [1]; alkanol is methanol [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-fg-27",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "Explain why the solubility of the primary alkanols in water decreases as the length of the carbon chain increases, with reference to methanol and decan-1-ol. (3 marks)",
+   "model_answer": "The –OH group forms hydrogen bonds with water, so methanol, with a small non-polar part, mixes with water [1]; decan-1-ol has a long non-polar hydrocarbon chain that forms only dispersion forces with water [1]; the energy released by hydrogen bonding is not enough to disrupt the hydrogen bonds between water molecules, so decan-1-ol is insoluble [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-fg-28",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "The general formula for the alkanoic (carboxylic) acids, where n is the number of carbon atoms, is",
+   "options": [
+    "CₙH₂ₙ₊₁OH",
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ₊₁Cl",
+    "CₙH₂ₙO₂"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-29",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "Which compound is a structural isomer of butanoic acid, C₃H₇COOH?",
+   "options": [
+    "Methyl propanoate, CH₃CH₂COOCH₃",
+    "Methyl ethanoate, CH₃COOCH₃",
+    "Pentanoic acid, C₄H₉COOH",
+    "Butan-1-ol, C₄H₉OH"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-fg-30",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "Give the IUPAC name and name the functional group of each compound: (a) CH₃CH(Cl)CH₂CH₃ and (b) CH₃CH₂CH(OH)CH₂CH₃. (2 marks)",
+   "model_answer": "(a) 2-chlorobutane, a haloalkane (chloro group, –Cl) [1]; (b) pentan-3-ol, an alkanol (hydroxyl group, –OH) [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-fg-31",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "written",
+   "prompt": "Methylamine, CH₃NH₂ (boiling point −6 °C), has a much higher boiling point than ethane, CH₃CH₃ (boiling point −89 °C), although their molar masses are almost the same. Explain why. (2 marks)",
+   "model_answer": "Methylamine has an N–H group, so its molecules form hydrogen bonds with each other, whereas ethane molecules are held together only by weak dispersion forces [1]; more energy is needed to overcome the hydrogen bonds, so methylamine has the higher boiling point [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-chem12-fg-c1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Functional groups and homologous series",
+   "type": "mcq",
+   "prompt": "The molecular formula of the carboxylic acid with five carbon atoms (pentanoic acid) is:",
+   "options": [
+    "C₅H₁₂O₂",
+    "C₅H₁₀O₂",
+    "C₅H₁₀O",
+    "C₅H₁₂O"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "Which structural feature must a monomer have to undergo addition polymerisation?",
+   "options": [
+    "A carbon–carbon double bond",
+    "A hydroxyl group",
+    "At least two carboxyl groups",
+    "A halogen atom"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-2",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "Chloroethene, CH₂=CHCl, is polymerised to form PVC. Which represents the repeating unit of the polymer?",
+   "options": [
+    "–CH₂–CH₂–",
+    "–CH=CCl–",
+    "–CHCl–CHCl–",
+    "–CH₂–CHCl–"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-3",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "A polymer has the repeating unit –CH₂–CH(CH₃)–. Its monomer is:",
+   "options": [
+    "ethene",
+    "propene",
+    "but-2-ene",
+    "propane"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-4",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "High-density polyethene (HDPE) has a higher density and softening temperature than low-density polyethene (LDPE). The best explanation is that HDPE:",
+   "options": [
+    "contains covalent cross-links between chains",
+    "is made from a different monomer",
+    "has little chain branching, so chains pack closely and have stronger dispersion forces between them",
+    "has hydrogen bonds between its chains"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-5",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "A sample of polyethene has an average molar mass of 2.80 × 10⁵ g mol⁻¹. On average, how many ethene monomer units are in each chain?",
+   "options": [
+    "1.00 × 10³",
+    "1.00 × 10⁴",
+    "2.80 × 10⁴",
+    "1.00 × 10⁵"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-6",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "written",
+   "prompt": "Polytetrafluoroethene (PTFE) is used to coat non-stick frying pans. Give the structural formula of its monomer, the structure of its repeating unit, and explain why its formation is classified as addition polymerisation. (3 marks)",
+   "model_answer": "Monomer is tetrafluoroethene, CF₂=CF₂; repeating unit is –CF₂–CF₂–; the C=C double bond of each monomer breaks and monomers join end to end with no other product (no small molecule such as water is lost), so it is addition polymerisation.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-ap-7",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "written",
+   "prompt": "Explain why a sample of polyethene with very long chains has a higher softening temperature than a sample with much shorter chains. (2 marks)",
+   "model_answer": "Longer chains have more electrons and greater contact area between chains, so the dispersion forces between chains are stronger in total; more energy is needed for the chains to slide past each other, so the polymer softens at a higher temperature.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-ap-8",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "written",
+   "prompt": "Polystyrene is made from styrene (phenylethene), C₆H₅CH=CH₂. Write an equation showing n monomers forming the polymer, and state one property of polystyrene that relates to its structure. (3 marks)",
+   "model_answer": "n CH₂=CH(C₆H₅) → –[CH₂–CH(C₆H₅)]ₙ–; the repeating unit shows the double bond opened and a benzene ring (phenyl group) on every second carbon; e.g. it is rigid/brittle at room temperature because the bulky phenyl groups restrict chain movement (or it is a thermoplastic that softens on heating because there are no cross-links).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-ap-9",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "Which statement about the products of addition polymerisation of ethene is correct?",
+   "options": [
+    "The polymer is the only product; no small molecule is released",
+    "Water is released for every bond formed",
+    "Hydrogen gas is released as the chain grows",
+    "Carbon dioxide is released as a by-product"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-10",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "Which of the following compounds could NOT be used as a monomer in addition polymerisation?",
+   "options": [
+    "Propene",
+    "Hexane",
+    "Chloroethene",
+    "Tetrafluoroethene"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-11",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "What is the systematic name of the monomer used to make PVC?",
+   "options": [
+    "Chloroethane",
+    "Dichloroethene",
+    "Chloroethene",
+    "Chloroethyne"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-12",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "14.0 g of ethene is completely converted into polyethene by addition polymerisation. What is the mass of polyethene formed?",
+   "options": [
+    "7.00 g",
+    "28.0 g",
+    "12.6 g",
+    "14.0 g"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-13",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "In the radical addition polymerisation of ethene, the role of the initiator is to:",
+   "options": [
+    "supply the hydrogen atoms needed for the chain",
+    "produce a reactive radical that attacks the C=C and starts the chain",
+    "remove water from the monomers",
+    "cross-link the finished chains"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-14",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "Polyethene softens and can be moulded when heated. This is because:",
+   "options": [
+    "the covalent bonds along each chain break at low temperatures",
+    "the C=C bonds reform on heating",
+    "ionic lattices in the polymer collapse",
+    "the weak dispersion forces between chains are overcome while the covalent bonds within chains stay intact"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-15",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "Acrylonitrile (propenenitrile), CH₂=CH–CN, is polymerised by addition polymerisation. Which represents its repeating unit?",
+   "options": [
+    "–CH₂–CH(CN)–",
+    "–CH=C(CN)–",
+    "–CH₂–CH₂–CN–",
+    "–CH₂–CH₂–"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-16",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "A polyethene chain contains 500 ethene monomer units. How many carbon atoms are in its backbone?",
+   "options": [
+    "500",
+    "1000",
+    "1500",
+    "2000"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-17",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "Which equation correctly represents the formation of polyethene?",
+   "options": [
+    "n CH₂=CH₂ → CH₂=CH₂ + nH₂",
+    "n CH₃CH₃ → –[CH₂–CH₂]ₙ– + nH₂",
+    "n CH₂=CH₂ → –[CH₂–CH₂]ₙ–",
+    "n CH₂=CH₂ → –[CH=CH]ₙ– + nH₂"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-18",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "PVC is harder and has a higher softening temperature than polyethene of similar chain length. The best explanation is that PVC has:",
+   "options": [
+    "a higher number of C=C bonds in each chain",
+    "hydrogen bonds between the Cl atoms of neighbouring chains",
+    "a lower average molar mass",
+    "polar C–Cl bonds, giving dipole–dipole forces in addition to dispersion forces between chains"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-19",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "Aqueous bromine is added to a sample of polyethene and to a sample of ethene. What is observed?",
+   "options": [
+    "The polyethene does not decolourise the bromine, but ethene does",
+    "Both decolourise the bromine",
+    "Only polyethene decolourises the bromine",
+    "Neither decolourises the bromine"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

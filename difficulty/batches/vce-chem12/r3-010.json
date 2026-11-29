@@ -1,0 +1,769 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a2-wat-16",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Methane (CH₄, M = 16) boils at −162 °C but water (H₂O, M = 18) boils at 100 °C. The main reason for this difference is that:",
+   "options": [
+    "methane has a higher molar mass than water",
+    "methane molecules are polar and water molecules are not",
+    "methane has stronger dispersion forces than water",
+    "water molecules form hydrogen bonds, whereas methane has only weak dispersion forces"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-17",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "The molar heat of vaporisation of water is 40.7 kJ mol⁻¹. What mass of water can be vaporised at 100 °C by 100 kJ of energy?",
+   "options": [
+    "44.2 g",
+    "2.46 g",
+    "4 070 g",
+    "0.137 g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-18",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "In liquid water, a hydrogen bond forms between:",
+   "options": [
+    "the oxygen atom of one molecule and the oxygen atom of another molecule",
+    "the two hydrogen atoms of the same molecule",
+    "the δ+ hydrogen of one molecule and a lone pair on the oxygen of a neighbouring molecule",
+    "the hydrogen atom and oxygen atom within the same molecule"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-19",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Propane (C₃H₈, M = 44), dimethyl ether (CH₃OCH₃, M = 46) and ethanol (CH₃CH₂OH, M = 46) have similar molar masses. Which has the highest boiling point?",
+   "options": [
+    "propane, because it has the most hydrogen atoms",
+    "ethanol, because its molecules form hydrogen bonds",
+    "dimethyl ether, because it has a polar C–O bond",
+    "all are equal because their molar masses are similar"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-20",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Equal masses of water (c = 4.18 J g⁻¹ °C⁻¹) and ethanol (c = 2.44 J g⁻¹ °C⁻¹) at the same starting temperature absorb the same amount of energy. Which statement is correct?",
+   "options": [
+    "The ethanol temperature rises by more, because it has a lower specific heat capacity",
+    "The water temperature rises by more, because it has hydrogen bonds",
+    "Both temperatures rise by the same amount",
+    "The ethanol temperature rises by less, because its molar mass is higher"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-21",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Liquid water has a density of 1.00 g mL⁻¹ and ice has a density of 0.92 g mL⁻¹. What volume of ice forms when 100 mL of liquid water freezes?",
+   "options": [
+    "92.0 mL",
+    "100 mL",
+    "109 mL",
+    "8.00 mL"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-22",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Which statement about the strength of the bonds and forces in water is correct?",
+   "options": [
+    "The covalent O–H bonds within a molecule are weaker than the hydrogen bonds between molecules",
+    "Hydrogen bonds are weaker than the covalent bonds within molecules but stronger than dispersion forces between similar-sized non-polar molecules",
+    "Hydrogen bonds and covalent bonds have approximately the same strength",
+    "Hydrogen bonds are the weakest of all intermolecular forces"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-23",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "A water strider insect can walk on the surface of a pond without sinking. Explain this, referring to the intermolecular forces in water. (2 marks)",
+   "model_answer": "Water molecules at the surface are attracted inwards and sideways by hydrogen bonds to neighbouring molecules, producing high surface tension [1]; this forms a skin that can support the small mass of the insect without the surface breaking [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-wat-24",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "Ammonia (NH₃) boils at −33 °C whereas phosphine (PH₃), which has a larger molar mass, boils at −88 °C. Explain this difference. (3 marks)",
+   "model_answer": "Nitrogen is small and highly electronegative, so the N–H bonds are very polar and NH₃ molecules form hydrogen bonds between them [1]; phosphorus is larger and less electronegative, so PH₃ cannot form hydrogen bonds and is held only by weaker dispersion forces and weak dipole–dipole attractions [1]; hydrogen bonds are stronger, so more energy is needed to separate NH₃ molecules, giving ammonia the higher boiling point despite its smaller molar mass [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-wat-25",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "Calculate the total energy needed to heat 500 g of water from 15.0 °C to 100 °C and then vaporise all of it at 100 °C. (c = 4.18 J g⁻¹ °C⁻¹; molar heat of vaporisation = 40.7 kJ mol⁻¹; M(H₂O) = 18.0 g mol⁻¹) (4 marks)",
+   "model_answer": "Heating: q = mcΔT = 500 × 4.18 × 85.0 = 1.78 × 10⁵ J [1]; = 178 kJ [1]; n(H₂O) = 500 ÷ 18.0 = 27.8 mol, vaporisation energy = 27.8 × 40.7 = 1.13 × 10³ kJ [1]; total = 178 + 1130 = 1.31 × 10³ kJ [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-wat-26",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "An electric kettle with a power output of 2.00 kW (2000 J s⁻¹) heats 1.50 kg of water from 22.0 °C to 100 °C. Assuming all the energy heats the water, calculate the time taken. (c = 4.18 J g⁻¹ °C⁻¹) (3 marks)",
+   "model_answer": "q = mcΔT = 1500 × 4.18 × 78.0 [1] = 4.89 × 10⁵ J [1]; time = 4.89 × 10⁵ ÷ 2000 = 245 s (about 4.1 minutes) [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-wat-27",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "In cold climates, lakes freeze from the top down, and fish can survive in the liquid water beneath the ice. Explain why the ice forms at the surface, referring to hydrogen bonding. (3 marks)",
+   "model_answer": "In ice, hydrogen bonds hold the molecules in a rigid, open lattice with more space between molecules than in liquid water [1]; so ice has a lower density than liquid water and floats at the surface [1]; the floating layer of ice insulates the water below, so it remains liquid and aquatic life can survive [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-wat-28",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "Explain why a water molecule is polar. (3 marks)",
+   "model_answer": "Oxygen is much more electronegative than hydrogen, so each O–H bond is polar with O partially negative (δ−) and H partially positive (δ+) [1]; the molecule is bent (about 104.5°) because of the two lone pairs on oxygen [1]; because of the bent shape, the bond dipoles do not cancel, so the molecule has a net dipole [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-wat-29",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "Distinguish between the covalent bonds in a water molecule and the hydrogen bonds between water molecules, and state which type is broken when water evaporates. (2 marks)",
+   "model_answer": "Covalent O–H bonds are strong bonds within a molecule formed by sharing of electrons, whereas hydrogen bonds are much weaker intermolecular attractions between δ+ H and a lone pair on O of a neighbouring molecule [1]; when water evaporates only the hydrogen bonds between molecules are broken, and the covalent bonds remain intact [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-wat-30",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "100 g of water at 80.0 °C is mixed with 200 g of water at 20.0 °C in an insulated container. Calculate the final temperature of the mixture. (c = 4.18 J g⁻¹ °C⁻¹) (3 marks)",
+   "model_answer": "Energy lost by the hot water equals energy gained by the cold water [1]; 100 × 4.18 × (80.0 − T) = 200 × 4.18 × (T − 20.0) [1]; 8000 − 100T = 200T − 4000, so T = 40.0 °C [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-wat-31",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "Explain, in terms of intermolecular forces, why methanol, CH₃OH, is miscible with water but pentane, C₅H₁₂, is not. (3 marks)",
+   "model_answer": "Methanol has a polar O–H group that can form hydrogen bonds with water molecules [1]; the new methanol–water hydrogen bonds are comparable in strength to those broken in water and in methanol, so the two mix [1]; pentane is non-polar and can form only weak dispersion forces with water, which cannot compensate for the hydrogen bonds that would be broken between water molecules, so it does not mix [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-chem12-pw-c1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Ice floats on liquid water because:",
+   "options": [
+    "Ice contains trapped air bubbles that make it less dense than the liquid water around it",
+    "Water molecules in ice are lighter, because some hydrogen atoms are lost on freezing",
+    "Hydrogen bonds hold the molecules in an open lattice, so they are further apart than in the liquid",
+    "Covalent bonds within each molecule break on freezing, so the molecules spread further apart"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Which compound is insoluble in water?",
+   "options": [
+    "NaNO₃",
+    "AgCl",
+    "K₂SO₄",
+    "NH₄Cl"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-2",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Solutions of barium chloride and sodium sulfate are mixed and a white precipitate forms. The ionic equation is:",
+   "options": [
+    "Na⁺(aq) + Cl⁻(aq) → NaCl(s)",
+    "BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq)",
+    "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+    "Ba²⁺(aq) + 2Cl⁻(aq) → BaCl₂(s)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-3",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "When silver nitrate solution is added to sodium chloride solution, which ions are spectator ions?",
+   "options": [
+    "Na⁺ and NO₃⁻",
+    "Ag⁺ and Cl⁻",
+    "Ag⁺ and NO₃⁻",
+    "Na⁺ and Cl⁻"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-4",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "The solubility of potassium nitrate is about 110 g per 100 g of water at 60 °C and about 32 g per 100 g of water at 20 °C. A saturated solution containing 100 g of water is cooled from 60 °C to 20 °C. What mass of KNO₃ crystallises?",
+   "options": [
+    "110 g",
+    "32 g",
+    "142 g",
+    "78 g"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-5",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Which pair of solutions forms a precipitate when mixed?",
+   "options": [
+    "NaCl(aq) and KNO₃(aq)",
+    "Pb(NO₃)₂(aq) and KI(aq)",
+    "K₂CO₃(aq) and NaNO₃(aq)",
+    "NH₄Cl(aq) and NaNO₃(aq)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-6",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "written",
+   "prompt": "Explain, in terms of the particles involved, how solid sodium chloride dissolves in water. (3 marks)",
+   "model_answer": "Water molecules are polar; the δ− oxygen ends are attracted to Na⁺ ions and the δ+ hydrogen ends to Cl⁻ ions at the surface of the lattice (ion–dipole attractions); these attractions are strong enough to overcome the ionic bonding, so ions are pulled from the lattice and become surrounded by water molecules (hydrated), dispersing through the solution as Na⁺(aq) and Cl⁻(aq).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-sol-7",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "written",
+   "prompt": "Copper(II) sulfate solution is mixed with sodium hydroxide solution. Write the ionic equation with states, describe what is observed, and name the spectator ions. (3 marks)",
+   "model_answer": "Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s); a pale blue precipitate forms (and the blue colour of the solution fades); the spectator ions are Na⁺ and SO₄²⁻.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-sol-8",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "written",
+   "prompt": "A water sample is known to contain either Ag⁺ or Ba²⁺ ions. Adding dilute Na₂SO₄ solution gives a white precipitate, but adding NaCl solution to a fresh portion gives no precipitate. Identify the ion and explain, including an ionic equation. (3 marks)",
+   "model_answer": "The ion is Ba²⁺; barium sulfate is insoluble, so Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) explains the white precipitate; if Ag⁺ were present, adding chloride would have formed a white precipitate of AgCl, but none formed (BaCl₂ is soluble).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-sol-9",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Lead(II) nitrate solution is mixed with sodium chloride solution. What is the formula of the precipitate?",
+   "options": [
+    "PbCl₂",
+    "NaNO₃",
+    "PbCl",
+    "Pb₂Cl"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-10",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Iron(III) nitrate solution is added to sodium hydroxide solution and a brown solid forms. Which is the correct ionic equation?",
+   "options": [
+    "Fe(NO₃)₃(aq) + 3NaOH(aq) → Fe(OH)₃(s) + 3NaNO₃(aq)",
+    "Fe³⁺(aq) + OH⁻(aq) → Fe(OH)(s)",
+    "Fe³⁺(aq) + 3OH⁻(aq) → Fe(OH)₃(s)",
+    "Na⁺(aq) + NO₃⁻(aq) → NaNO₃(s)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-11",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Which pair of solutions does NOT form a precipitate when mixed?",
+   "options": [
+    "AgNO₃(aq) and KBr(aq)",
+    "Na₂S(aq) and Zn(NO₃)₂(aq)",
+    "CaCl₂(aq) and Na₃PO₄(aq)",
+    "KOH(aq) and NaNO₃(aq)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-12",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Excess sodium sulfate solution is added to 50.0 mL of 0.100 mol L⁻¹ barium chloride solution. What mass of barium sulfate (M = 233.4 g mol⁻¹) precipitates?",
+   "options": [
+    "1.17 g",
+    "2.33 g",
+    "0.583 g",
+    "11.7 g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-13",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Which equation correctly represents the dissolving of solid sodium sulfate in water?",
+   "options": [
+    "Na₂SO₄(s) → Na₂(aq) + SO₄(aq)",
+    "Na₂SO₄(s) → Na⁺(aq) + SO₄²⁻(aq)",
+    "Na₂SO₄(s) → 2Na⁺(aq) + 2SO₄²⁻(aq)",
+    "Na₂SO₄(s) → 2Na⁺(aq) + SO₄²⁻(aq)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-14",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Which statement best describes a saturated solution?",
+   "options": [
+    "It contains a very large amount of dissolved solute.",
+    "It contains no undissolved solute.",
+    "It contains the maximum amount of solute that can dissolve at that temperature, so any extra solute remains undissolved.",
+    "It has a concentration greater than 1 mol L⁻¹."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-15",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "The solubility of sodium nitrate is about 88 g per 100 g of water at 20 °C. If 100 g of NaNO₃ is stirred into 100 g of water at 20 °C, which outcome is expected?",
+   "options": [
+    "All 100 g dissolves to form an unsaturated solution.",
+    "A saturated solution forms with about 12 g of solid remaining undissolved.",
+    "A saturated solution forms with about 88 g of solid remaining undissolved.",
+    "A supersaturated solution forms with no solid remaining."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-16",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Which anion, added as its sodium salt, would precipitate all of the Mg²⁺, Ca²⁺ and Ba²⁺ ions from a solution?",
+   "options": [
+    "Cl⁻",
+    "NO₃⁻",
+    "CO₃²⁻",
+    "SO₄²⁻"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-17",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Silver nitrate solution is added to sodium carbonate solution. Which is the correct ionic equation for the reaction?",
+   "options": [
+    "Ag⁺(aq) + CO₃²⁻(aq) → AgCO₃(s)",
+    "2Ag⁺(aq) + CO₃²⁻(aq) → Ag₂CO₃(s)",
+    "Na⁺(aq) + NO₃⁻(aq) → NaNO₃(s)",
+    "2Na⁺(aq) + CO₃²⁻(aq) → Na₂CO₃(s)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-18",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Which is the main reason an insoluble ionic compound such as CaCO₃ does not dissolve in water?",
+   "options": [
+    "The ionic bonds in the lattice are stronger than the ion–dipole attractions that water molecules could form with the ions.",
+    "Water molecules are non-polar and cannot interact with ions.",
+    "The ions are too small to be surrounded by water molecules.",
+    "Calcium carbonate is a covalent network solid."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-19",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Which is the correct ionic equation for the precipitation of magnesium phosphate when magnesium chloride and sodium phosphate solutions are mixed?",
+   "options": [
+    "Mg²⁺(aq) + PO₄³⁻(aq) → MgPO₄(s)",
+    "Mg²⁺(aq) + 2PO₄³⁻(aq) → Mg(PO₄)₂(s)",
+    "2Mg²⁺(aq) + 3PO₄³⁻(aq) → Mg₂(PO₄)₃(s)",
+    "3Mg²⁺(aq) + 2PO₄³⁻(aq) → Mg₃(PO₄)₂(s)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-20",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Which combination of solutions would form TWO different precipitates when mixed?",
+   "options": [
+    "Ba(OH)₂(aq) and CuSO₄(aq)",
+    "NaOH(aq) and CuSO₄(aq)",
+    "BaCl₂(aq) and Na₂SO₄(aq)",
+    "KNO₃(aq) and NaCl(aq)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-21",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "When sodium chloride dissolves in water, how are the water molecules oriented around each Na⁺ ion?",
+   "options": [
+    "The δ+ hydrogen ends point towards the Na⁺ ion.",
+    "The δ− oxygen ends point towards the Na⁺ ion.",
+    "The molecules are oriented randomly with no preferred direction.",
+    "The water molecules form covalent bonds with the Na⁺ ion."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-sol-22",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "written",
+   "prompt": "Solutions of calcium chloride and sodium carbonate are mixed. Write the ionic equation with states, state the colour of the precipitate, and name the spectator ions. (3 marks)",
+   "model_answer": "Ca²⁺(aq) + CO₃²⁻(aq) → CaCO₃(s) [1] A white precipitate forms [1] The spectator ions are Na⁺ and Cl⁻ [1]",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-sol-23",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "written",
+   "prompt": "A 25.0 mL sample of 0.200 mol L⁻¹ silver nitrate solution is added to excess sodium chloride solution. Calculate the mass of silver chloride (M = 143.4 g mol⁻¹) that precipitates. (3 marks)",
+   "model_answer": "n(AgNO₃) = 0.0250 × 0.200 = 0.00500 mol [1] Ag⁺ : AgCl = 1 : 1, so n(AgCl) = 0.00500 mol [1] m(AgCl) = 0.00500 × 143.4 = 0.717 g [1]",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-sol-24",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "written",
+   "prompt": "You are given three colourless solutions labelled X, Y and Z. They are sodium chloride, sodium nitrate and sodium sulfate in an unknown order. Using only barium nitrate solution and silver nitrate solution, describe a procedure to identify each solution. (4 marks)",
+   "model_answer": "Add barium nitrate solution to a sample of each solution [1] The one that forms a white precipitate is sodium sulfate, because Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) [1] Add silver nitrate solution to samples of the other two solutions [1] The one that forms a white precipitate (AgCl) is sodium chloride and the one with no precipitate is sodium nitrate [1]",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-sol-25",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "written",
+   "prompt": "Silver chloride is insoluble in water, but sodium chloride is soluble. Explain this difference in terms of the attractions involved. (2 marks)",
+   "model_answer": "For an ionic compound to dissolve, the energy released by ion–dipole attractions between the ions and water molecules must be enough to overcome the attractions between ions in the lattice [1] In AgCl the attractions between the Ag⁺ and Cl⁻ ions in the lattice are stronger than the ion–dipole attractions with water, so it stays solid, whereas for NaCl the ion–dipole attractions are sufficient so it dissolves [1]",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-sol-26",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "written",
+   "prompt": "The solubility of potassium chloride is about 34 g per 100 g of water at 20 °C and about 46 g per 100 g of water at 60 °C. A saturated solution is made using 250 g of water at 60 °C and is then cooled to 20 °C. Calculate the mass of KCl that crystallises. (3 marks)",
+   "model_answer": "Mass dissolved at 60 °C = 46 × 2.5 = 115 g [1] Mass that can stay dissolved at 20 °C = 34 × 2.5 = 85 g [1] Mass crystallising = 115 − 85 = 30 g [1]",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-sol-27",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "written",
+   "prompt": "Water from a mine is contaminated with dissolved lead(II) ions. Describe how adding sodium carbonate solution could be used to remove the lead, including an ionic equation with states, and state how the solid would be separated. (3 marks)",
+   "model_answer": "Add sodium carbonate solution so that carbonate ions react with lead(II) ions: Pb²⁺(aq) + CO₃²⁻(aq) → PbCO₃(s) [1] Lead(II) carbonate is insoluble so the lead is removed from solution as a precipitate, while the Na⁺ ions remain in solution as spectator ions [1] The precipitate is separated from the water by filtration [1]",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-sol-28",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "written",
+   "prompt": "50.0 mL of 0.100 mol L⁻¹ barium chloride solution is mixed with 50.0 mL of 0.100 mol L⁻¹ sodium sulfate solution. Write the ionic equation and calculate the concentrations of Na⁺ and Cl⁻ in the final solution after the precipitate is removed. (4 marks)",
+   "model_answer": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) [1] Ba²⁺ and SO₄²⁻ are each 0.00500 mol, so they react completely with none in excess [1] n(Na⁺) = 2 × 0.00500 = 0.0100 mol and n(Cl⁻) = 2 × 0.00500 = 0.0100 mol, in a total volume of 0.100 L [1] [Na⁺] = [Cl⁻] = 0.0100 ÷ 0.100 = 0.100 mol L⁻¹ [1]",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-sol-29",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "written",
+   "prompt": "Aluminium nitrate solution is mixed with potassium hydroxide solution. Write the balanced full (molecular) equation with states, and then the ionic equation. (3 marks)",
+   "model_answer": "Al(NO₃)₃(aq) + 3KOH(aq) → Al(OH)₃(s) + 3KNO₃(aq) [1] Ionic form: Al³⁺(aq) + 3NO₃⁻(aq) + 3K⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s) + 3K⁺(aq) + 3NO₃⁻(aq) [1] Cancelling spectator ions K⁺ and NO₃⁻ gives Al³⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s) [1]",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-sol-30",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "50.0 mL of 0.200 mol L⁻¹ Pb(NO₃)₂(aq) is added to an excess of NaCl(aq). What mass of PbCl₂ (M = 278.2 g mol⁻¹) precipitates?",
+   "options": [
+    "5.56 g",
+    "2.78 g",
+    "1.39 g",
+    "0.278 g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-sp-c1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Solubility and precipitation reactions",
+   "type": "mcq",
+   "prompt": "Solutions of lead(II) nitrate and potassium iodide are mixed. The ionic equation for the reaction is:",
+   "options": [
+    "K⁺(aq) + NO₃⁻(aq) → KNO₃(s)",
+    "Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq)",
+    "Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)",
+    "Pb²⁺(aq) + I⁻(aq) → PbI(s)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "According to the Brønsted–Lowry theory, an acid is a:",
+   "options": [
+    "proton donor",
+    "proton acceptor",
+    "electron-pair donor",
+    "substance that produces OH⁻ ions in water"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-2",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "What is the conjugate base of H₂PO₄⁻?",
+   "options": [
+    "H₃PO₄",
+    "PO₄³⁻",
+    "HPO₄²⁻",
+    "H₂PO₄²⁻"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-3",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "Which species is amphiprotic?",
+   "options": [
+    "Cl⁻",
+    "HCO₃⁻",
+    "NH₄⁺",
+    "CO₃²⁻"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-4",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "In the reaction NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq), water acts as:",
+   "options": [
+    "a base, because it accepts a proton",
+    "a spectator",
+    "a conjugate base of OH⁻",
+    "an acid, because it donates a proton to NH₃"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-5",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "Which acid is diprotic?",
+   "options": [
+    "CH₃COOH",
+    "HNO₃",
+    "H₂SO₄",
+    "H₃PO₄"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-6",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "The hydrogen carbonate ion, HCO₃⁻, is amphiprotic. Write balanced equations, with states, showing HCO₃⁻ reacting as (a) an acid with hydroxide ions and (b) a base with hydronium ions, and explain the term amphiprotic. (3 marks)",
+   "model_answer": "(a) HCO₃⁻(aq) + OH⁻(aq) → CO₃²⁻(aq) + H₂O(l); (b) HCO₃⁻(aq) + H₃O⁺(aq) → H₂CO₃(aq) + H₂O(l) (or → CO₂(g) + 2H₂O(l)); an amphiprotic species can act as either a proton donor (acid) or a proton acceptor (base) depending on what it reacts with.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-bl-7",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "Identify the two conjugate acid–base pairs in: CH₃COOH(aq) + H₂O(l) ⇌ CH₃COO⁻(aq) + H₃O⁺(aq). (2 marks)",
+   "model_answer": "CH₃COOH / CH₃COO⁻ (acid / conjugate base); H₃O⁺ / H₂O (conjugate acid / base).",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-bl-8",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "written",
+   "prompt": "Write balanced full equations, with states, for the reaction of hydrochloric acid with (a) solid magnesium carbonate and (b) zinc metal. State one observation common to both reactions. (3 marks)",
+   "model_answer": "(a) MgCO₃(s) + 2HCl(aq) → MgCl₂(aq) + H₂O(l) + CO₂(g); (b) Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g); in both, bubbles of gas (effervescence) are seen and the solid dissolves.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-bl-9",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "What is the conjugate acid of NH₃?",
+   "options": [
+    "NH₄⁺",
+    "NH₂⁻",
+    "OH⁻",
+    "NH₃⁺"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-10",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "What is the conjugate base of H₂O?",
+   "options": [
+    "H₃O⁺",
+    "OH⁻",
+    "O²⁻",
+    "H₂"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-11",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "What is the conjugate acid of CO₃²⁻?",
+   "options": [
+    "H₂CO₃",
+    "CO₂",
+    "HCO₃⁻",
+    "HCO₃²⁻"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-bl-12",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Brønsted-Lowry acids and bases",
+   "type": "mcq",
+   "prompt": "Which of the following is a monoprotic acid?",
+   "options": [
+    "H₂CO₃",
+    "H₂S",
+    "H₃PO₄",
+    "HCl"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

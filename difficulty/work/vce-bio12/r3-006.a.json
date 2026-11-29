@@ -1,0 +1,452 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-endex-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Three named processes with descriptions; closest pack item is a membrane-transport description (35%), so mid-band."
+  },
+  {
+   "id": "bio12a2-endex-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Receptor-specificity reasoning; pack item on locating a peptide hormone receptor scored 69%."
+  },
+  {
+   "id": "bio12a2-endex-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Two-part explanation of pituitary and hypothalamic control; signal-pathway item scored 57%, multi-part so lower."
+  },
+  {
+   "id": "bio12a2-endex-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of islet beta cells; no pack statistic, recall items usually high."
+  },
+  {
+   "id": "bio12a2-endex-10",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall link between iodine and thyroxine; no pack statistic."
+  },
+  {
+   "id": "bio12a2-endex-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Sequencing a feedback pathway among distractors; hormone-pathway sequencing item scored 57%."
+  },
+  {
+   "id": "bio12a2-endex-12",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Response to water loss in an MCQ; no pack statistic, moderate reasoning."
+  },
+  {
+   "id": "bio12a2-endex-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Target site of ADH needs nephron detail; no pack statistic, common confusion of nephron regions."
+  },
+  {
+   "id": "bio12a2-endex-14",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Loop of Henle function requires nephron detail; no pack statistic, commonly confused."
+  },
+  {
+   "id": "bio12a2-endex-15",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of urea origin (amino acid breakdown in liver); no pack statistic."
+  },
+  {
+   "id": "bio12a2-endex-16",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dialysis principle among four options; no pack statistic, correct option is clear-ish."
+  },
+  {
+   "id": "bio12a2-endex-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Type 1 diabetes cause among four plausible options; no pack statistic."
+  },
+  {
+   "id": "bio12a2-endex-18",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adrenaline effects recall MCQ; no pack statistic, distractors are plausible but recognisable."
+  },
+  {
+   "id": "bio12a2-endex-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adrenal cortex vs medulla recall; no pack statistic, a common confusion."
+  },
+  {
+   "id": "bio12a2-endex-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classifying excretion vs egestion needs a concept distinction; no pack statistic."
+  },
+  {
+   "id": "bio12a2-endex-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Location of greatest water reabsorption; no pack statistic, detail-dependent."
+  },
+  {
+   "id": "bio12a2-endex-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4c"
+   ],
+   "basis": "Hormone classification by receptor location; the hydrophilic-molecule item scored 60%, similar reasoning."
+  },
+  {
+   "id": "bio12a2-endex-23",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Origin of anterior vs posterior pituitary hormones is a frequent misconception; no pack statistic."
+  },
+  {
+   "id": "bio12a2-endex-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4b"
+   ],
+   "basis": "Three-step ordered sequence; ordering a signalling pathway scored 57% of 3 marks."
+  },
+  {
+   "id": "bio12a2-endex-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark reason about insulin digestion; no pack statistic, familiar concept."
+  },
+  {
+   "id": "bio12a2-endex-26",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Naming two other excretory organs with wastes; no pack statistic, widely taught."
+  },
+  {
+   "id": "bio12a2-endex-27",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of urea accumulation; no pack statistic, requires linking kidney function."
+  },
+  {
+   "id": "bio12a2-endex-28",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single term (glycogenesis); no pack statistic, term recall moderate."
+  },
+  {
+   "id": "bio12a2-endex-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "Three-mark explanation chaining ADH response to urine volume; regulation-explanation item scored 33%."
+  },
+  {
+   "id": "bio12a2-endex-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Four-mark detection-and-correction description with named cells and hormone; multi-step describe item scored 58% of 5 marks, lowered for chain length."
+  },
+  {
+   "id": "bio12a2-endex-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Two-mark structure-function link for tubule cells; organelle-function item scored 55%."
+  },
+  {
+   "id": "vce-bio12-en-c1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-concept MCQ: receptor complementarity; one distractor clearly implausible."
+  },
+  {
+   "id": "bio12a2-srm-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ordering stimulus-response model components; no pack statistic, standard sequence."
+  },
+  {
+   "id": "bio12a2-srm-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of negative feedback; no pack statistic, familiar concept."
+  },
+  {
+   "id": "bio12a2-srm-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Role of medulla in the pathway; receptor vs modulator confusion is common, no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify positive feedback example; no pack statistic, one example clearly different."
+  },
+  {
+   "id": "bio12a2-srm-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q18"
+   ],
+   "basis": "Interpreting temperature data against tolerance range; data-judgment MCQ scored 59%."
+  },
+  {
+   "id": "bio12a2-srm-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark distinction between feedback types; no pack statistic, familiar content."
+  },
+  {
+   "id": "bio12a2-srm-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4ai"
+   ],
+   "basis": "Five components identified in a reflex example; identifying pathway components in a diagram scored 65%, five items lowers it."
+  },
+  {
+   "id": "bio12a2-srm-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q3a"
+   ],
+   "basis": "Same skill: why a variable must stay in a narrow range for cell function; greenhouse-temperature version scored 35% of 2 marks."
+  },
+  {
+   "id": "bio12a2-srm-9",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of set point term; no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of receptor among plausible options; no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sweat glands as effector; receptor vs effector confusion, no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Classifying a glucose feedback loop; signal-pathway MCQ scored 57%."
+  },
+  {
+   "id": "bio12a2-srm-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Blood clotting as positive feedback; common misclassification, no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-14",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Numeric range check; one value clearly outside range."
+  },
+  {
+   "id": "bio12a2-srm-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "ADH effect on kidney and blood, two linked consequences; no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-16",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reason for negative feedback; no pack statistic, one distractor clearly wrong."
+  },
+  {
+   "id": "bio12a2-srm-17",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying the stimulus in a pathway; glucagon distractor plausible, no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-18",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguishing response from stimulus; no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-19",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Overshoot classified as negative feedback; common misconception, no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-20",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Purpose of positive feedback; no pack statistic, one clear answer."
+  },
+  {
+   "id": "bio12a2-srm-21",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying the effector in a cold response; no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-22",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition of stimulus; no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-23",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark modulator role; receptor/effector confusion possible, no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition of tolerance range; no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of negative feedback in sweating; no pack statistic, requires explicit reversal reasoning."
+  },
+  {
+   "id": "bio12a2-srm-26",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark stimulus and response for pH during exercise; no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-27",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark reason modulator compares with set point; abstract reasoning, no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-28",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark reason slow or weak responses fail; abstract reasoning, no pack statistic."
+  },
+  {
+   "id": "bio12a2-srm-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4b"
+   ],
+   "basis": "Three-mark pathway naming receptor, modulator and effector; ordered-steps item scored 57%, multi-component lowers it."
+  },
+  {
+   "id": "vce-bio12-sr-c1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Positive feedback example among negative feedback distractors; no pack statistic."
+  },
+  {
+   "id": "bio12a2-thermo-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the thermoregulatory centre; no pack statistic."
+  },
+  {
+   "id": "bio12a2-thermo-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vasoconstriction reduces heat loss; one clearly distinct correct answer."
+  },
+  {
+   "id": "bio12a2-thermo-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Shivering effectors are skeletal muscles; no pack statistic."
+  }
+ ]
+}

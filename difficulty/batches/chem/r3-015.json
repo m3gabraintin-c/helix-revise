@@ -1,0 +1,793 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-8-1-24",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "written",
+   "prompt": "A chemical plant stores large quantities of a toxic, flammable solvent. Suggest two changes, based on green chemistry principles, that would reduce the risk of a serious accident.",
+   "model_answer": "Replace the solvent with a safer one such as water or supercritical CO₂ (safer solvents), and minimise the quantity stored by generating or ordering it as needed (inherently safer chemistry for accident prevention).",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-25",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "written",
+   "prompt": "Explain why producing hydrogen from natural gas by steam reforming (CH₄ + H₂O → CO + 3H₂) is less consistent with green chemistry than producing hydrogen by electrolysis of water powered by solar energy.",
+   "model_answer": "Steam reforming uses a non-renewable fossil fuel feedstock, needs high temperatures (often from burning fossil fuels) and produces carbon monoxide/carbon dioxide. Solar-powered electrolysis uses a renewable energy source and water, and produces only oxygen as a by-product.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-1-c1",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Green chemistry principles",
+   "type": "mcq",
+   "prompt": "Which change to an industrial process best follows the green chemistry principle of designing for energy efficiency?",
+   "options": [
+    "Increasing the temperature to speed up the reaction",
+    "Adding an excess of one reactant",
+    "Using a catalyst that lets the reaction run at room temperature and pressure",
+    "Using a solvent that must be distilled off afterwards"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-1",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Atom economy is calculated as:",
+   "options": [
+    "(actual mass of product ÷ theoretical mass of product) × 100",
+    "(mass of waste ÷ mass of desired product) × 100",
+    "(molar mass of desired product ÷ total molar mass of all reactants) × 100, using coefficients from the balanced equation",
+    "(moles of product ÷ moles of limiting reactant) × 100"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-2",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Ethanol can be made by fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Given M(C₆H₁₂O₆) = 180.0 g/mol and M(C₂H₅OH) = 46.0 g/mol, the atom economy for ethanol is:",
+   "options": [
+    "25.6%",
+    "48.9%",
+    "100%",
+    "51.1%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-3",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "The atom economy for ethanol made by hydration of ethene, C₂H₄ + H₂O → C₂H₅OH, is:",
+   "options": [
+    "100%",
+    "60.9%",
+    "39.1%",
+    "50.0%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-4",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "written",
+   "prompt": "Chloromethane is made by CH₄ + Cl₂ → CH₃Cl + HCl. Calculate the atom economy for chloromethane. M(CH₄) = 16.0, M(Cl₂) = 71.0, M(CH₃Cl) = 50.5 g/mol.",
+   "model_answer": "AE = 50.5 ÷ (16.0 + 71.0) × 100 = 50.5 ÷ 87.0 × 100 = 58.0%",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-5",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Which type of reaction always has an atom economy of 100% for the single product formed?",
+   "options": [
+    "Substitution reaction",
+    "Addition reaction",
+    "Condensation reaction",
+    "Elimination reaction"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-6",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Hydrogen can be produced by steam reforming: CH₄ + H₂O → CO + 3H₂. Using M(CH₄) = 16.0, M(H₂O) = 18.0 and M(H₂) = 2.0 g/mol, the atom economy for hydrogen is:",
+   "options": [
+    "5.9%",
+    "82.4%",
+    "17.6%",
+    "37.5%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-7",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Lime is made by heating limestone: CaCO₃ → CaO + CO₂. Given M(CaCO₃) = 100.1 g/mol and M(CaO) = 56.1 g/mol, the atom economy for CaO is:",
+   "options": [
+    "44.0%",
+    "78.6%",
+    "100%",
+    "56.0%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-8",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "written",
+   "prompt": "Aspirin can be made from salicylic acid (M = 138.0 g/mol) using either ethanoic anhydride (M = 102.0 g/mol, by-product ethanoic acid) or ethanoic acid (M = 60.0 g/mol, by-product water). M(aspirin) = 180.0 g/mol. Calculate the atom economy for each route and state which is greener on this basis.",
+   "model_answer": "With anhydride: 180.0 ÷ 240.0 × 100 = 75.0%. With ethanoic acid: 180.0 ÷ 198.0 × 100 = 90.9%. The ethanoic acid route has the higher atom economy.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-9",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Iron is extracted in a blast furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Given M(Fe₂O₃) = 159.6, M(CO) = 28.0 and M(Fe) = 55.8 g/mol, the atom economy for iron is:",
+   "options": [
+    "45.8%",
+    "22.9%",
+    "69.9%",
+    "59.5%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-10",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Ethyl ethanoate is made by esterification: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. Given M(CH₃COOH) = 60.0, M(C₂H₅OH) = 46.0 and M(CH₃COOC₂H₅) = 88.0 g/mol, the atom economy for the ester is:",
+   "options": [
+    "17.0%",
+    "83.0%",
+    "100%",
+    "91.7%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-11",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Chloroethane can be made by two routes. Route 1: C₂H₄ + HCl → C₂H₅Cl. Route 2: C₂H₆ + Cl₂ → C₂H₅Cl + HCl. Given M(C₂H₅Cl) = 64.5, M(C₂H₆) = 30.0 and M(Cl₂) = 71.0 g/mol, the atom economies of Routes 1 and 2 respectively are:",
+   "options": [
+    "63.9% and 100%",
+    "100% and 36.1%",
+    "100% and 63.9%",
+    "50.0% and 50.0%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-12",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "written",
+   "prompt": "Explain why atom economy is described as a 'theoretical' measure while percentage yield is an 'experimental' measure.",
+   "model_answer": "Atom economy is calculated only from the balanced equation and molar masses, assuming complete reaction, so it shows the maximum fraction of reactant atoms that can end up in the product. Percentage yield compares the mass of product actually obtained with the theoretical maximum, so it requires experimental data.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-13",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Electrolysis of brine: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂. Given M(NaCl) = 58.5, M(H₂O) = 18.0, M(NaOH) = 40.0 and M(Cl₂) = 71.0 g/mol, the atom economy if both NaOH and Cl₂ are considered useful products is:",
+   "options": [
+    "52.3%",
+    "46.4%",
+    "100%",
+    "98.7%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-14",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "The atom economy for hydrogen produced by electrolysis of water, 2H₂O → 2H₂ + O₂, is:",
+   "options": [
+    "11.1%",
+    "88.9%",
+    "5.6%",
+    "66.7%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-15",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Which change would increase the effective atom economy of a process?",
+   "options": [
+    "Increasing the reaction temperature",
+    "Finding a use for, and selling, the by-product",
+    "Adding a catalyst",
+    "Increasing the pressure of gaseous reactants"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-16",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "written",
+   "prompt": "Explain how selling the CO₂ produced in the fermentation of glucose (C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂) to the beverage industry affects the atom economy of the process.",
+   "model_answer": "If CO₂ is also a useful product, its mass is included in the numerator, so the effective atom economy rises from 51.1% (ethanol only) to 100%, because all the mass of the reactant ends up in useful products.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-17",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Aspirin (M = 180.0 g/mol) is made from salicylic acid (M = 138.0 g/mol) and ethanoic anhydride (M = 102.0 g/mol), with ethanoic acid (M = 60.0 g/mol) as by-product. The atom economy for aspirin is:",
+   "options": [
+    "130.4%",
+    "25.0%",
+    "75.0%",
+    "56.6%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-18",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Copper can be obtained by reducing copper(II) oxide with hydrogen: CuO + H₂ → Cu + H₂O. Given M(CuO) = 79.5, M(H₂) = 2.0 and M(Cu) = 63.5 g/mol, the atom economy for copper is:",
+   "options": [
+    "79.9%",
+    "22.1%",
+    "63.5%",
+    "77.9%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-19",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Ethene can be made by dehydrating ethanol: C₂H₅OH → C₂H₄ + H₂O. Given M(C₂H₅OH) = 46.0 g/mol and M(C₂H₄) = 28.0 g/mol, the atom economy for ethene is:",
+   "options": [
+    "60.9%",
+    "39.1%",
+    "164%",
+    "100%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-20",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "written",
+   "prompt": "Ethene can be made by dehydrating ethanol or by cracking ethane (C₂H₆ → C₂H₄ + H₂). Calculate the atom economy for ethene in the cracking reaction. M(C₂H₆) = 30.0, M(C₂H₄) = 28.0 g/mol.",
+   "model_answer": "AE = 28.0 ÷ 30.0 × 100 = 93.3%",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-21",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Which statement about atom economy is correct?",
+   "options": [
+    "Atom economy can be measured experimentally by weighing the product.",
+    "A reaction can have a high percentage yield but a low atom economy.",
+    "Atom economy depends on how much reactant is used.",
+    "Atom economy is always equal to percentage yield for a single-step reaction."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-22",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Methanol is produced industrially by CO + 2H₂ → CH₃OH. A student claims this reaction is 'perfectly green'. Which is the best response?",
+   "options": [
+    "The student is correct because 100% atom economy means no environmental impact.",
+    "The student is wrong because the atom economy is only 50%.",
+    "Its atom economy is 100%, but its greenness also depends on the source of feedstocks and energy, e.g. syngas from natural gas.",
+    "The student is correct because methanol is a renewable fuel no matter how it is made."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-23",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "mcq",
+   "prompt": "Thermite reaction: Fe₂O₃ + 2Al → 2Fe + Al₂O₃. Given M(Fe₂O₃) = 159.6, M(Al) = 27.0 and M(Fe) = 55.8 g/mol, the atom economy for iron is:",
+   "options": [
+    "47.8%",
+    "26.1%",
+    "69.9%",
+    "52.2%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-24",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "written",
+   "prompt": "Explain why addition polymerisation (e.g. making polyethene from ethene) has a higher atom economy than condensation polymerisation (e.g. making a polyester).",
+   "model_answer": "In addition polymerisation all monomer atoms are incorporated into the polymer, giving 100% atom economy. In condensation polymerisation a small molecule such as water is eliminated each time a link forms, so some reactant mass is lost as by-product and atom economy is less than 100%.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-25",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "written",
+   "prompt": "Calculate the atom economy for sodium hydroxide alone in the electrolysis of brine: 2NaCl + 2H₂O → 2NaOH + H₂ + Cl₂. M(NaCl) = 58.5, M(H₂O) = 18.0, M(NaOH) = 40.0 g/mol.",
+   "model_answer": "AE = (2 × 40.0) ÷ (2 × 58.5 + 2 × 18.0) × 100 = 80.0 ÷ 153.0 × 100 = 52.3%",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-2-c1",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Atom economy calculations",
+   "type": "written",
+   "prompt": "Calculate the atom economy for making ethanol by fermentation, C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, and compare it with making ethanol by hydration of ethene.",
+   "model_answer": "51.1% for fermentation; 100% for hydration",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-1",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "Percentage yield is calculated as:",
+   "options": [
+    "(actual mass of product ÷ theoretical mass of product) × 100",
+    "(molar mass of product ÷ molar mass of reactants) × 100",
+    "(theoretical mass of product ÷ actual mass of product) × 100",
+    "(mass of product ÷ total mass of reactants added) × 100"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-2",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "10.0 g of glucose is fermented: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, producing 4.20 g of ethanol. M(glucose) = 180.0, M(ethanol) = 46.0 g/mol. The percentage yield is:",
+   "options": [
+    "42.0%",
+    "82.2%",
+    "91.3%",
+    "164%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-3",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "In the Haber process, 28.0 kg of N₂ reacts with excess H₂ (N₂ + 3H₂ → 2NH₃) and 5.10 kg of NH₃ is collected. M(N₂) = 28.0, M(NH₃) = 17.0 g/mol. The percentage yield is:",
+   "options": [
+    "30.0%",
+    "18.2%",
+    "15.0%",
+    "7.5%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-4",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "written",
+   "prompt": "A two-step synthesis has step yields of 85% and 60%. Calculate the overall yield and explain why reducing the number of steps in a synthesis is consistent with green chemistry.",
+   "model_answer": "Overall yield = 0.85 × 0.60 × 100 = 51%. Fewer steps means less product lost overall, fewer reagents and solvents used and less waste and energy consumed.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-5",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "6.00 g of ethanoic acid (M = 60.0 g/mol) reacts with excess ethanol, giving 5.72 g of ethyl ethanoate (M = 88.0 g/mol). The percentage yield is:",
+   "options": [
+    "95.3%",
+    "68.2%",
+    "83.0%",
+    "65.0%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-6",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "12.0 g of ethanoic acid (M = 60.0 g/mol) is mixed with 6.90 g of ethanol (M = 46.0 g/mol), and 9.90 g of ethyl ethanoate (M = 88.0 g/mol) is obtained. The percentage yield is:",
+   "options": [
+    "75.0%",
+    "56.3%",
+    "52.3%",
+    "100%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-7",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "A synthesis has three steps with yields of 90%, 80% and 70%. The overall percentage yield is:",
+   "options": [
+    "80%",
+    "50.4%",
+    "240%",
+    "70%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-8",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "written",
+   "prompt": "Give two reasons why the actual yield of an industrial reaction is usually less than the theoretical yield.",
+   "model_answer": "Any two of: the reaction reaches equilibrium and does not go to completion; side reactions form unwanted products; product is lost during separation and purification (e.g. filtration, distillation); reactants are impure.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-9",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "A student calculates a percentage yield of 108% for a crystallised product. The most likely reason is:",
+   "options": [
+    "some product was lost during filtration.",
+    "the reaction did not go to completion.",
+    "the product was not fully dried and still contained solvent.",
+    "a side reaction produced a by-product."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-10",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "Which factor would NOT cause a percentage yield below 100%?",
+   "options": [
+    "Loss of product during transfer between containers",
+    "The reaction reaching equilibrium before completion",
+    "Competing side reactions forming other products",
+    "Recording the mass of a product that is still damp"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-11",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "50.0 g of CaCO₃ (M = 100.1 g/mol) is heated and 25.2 g of CaO (M = 56.1 g/mol) is collected. The percentage yield is:",
+   "options": [
+    "89.9%",
+    "50.4%",
+    "56.0%",
+    "98.4%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-12",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "written",
+   "prompt": "Explain why a chemical engineer would aim to improve both the atom economy and the percentage yield of a process.",
+   "model_answer": "High atom economy means the reaction itself produces little by-product, while high yield means most of the possible product is actually obtained. Improving both minimises wasted raw materials and waste disposal, lowering cost and environmental impact.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-13",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "2.76 g of salicylic acid (M = 138.0 g/mol) gives 2.70 g of aspirin (M = 180.0 g/mol). The 1:1 reaction ratio applies. The percentage yield is:",
+   "options": [
+    "97.8%",
+    "75.0%",
+    "102%",
+    "57.5%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-14",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "Methanol is produced by CO + 2H₂ → CH₃OH. 56.0 kg of CO (M = 28.0 g/mol) reacts with excess H₂, and 48.0 kg of CH₃OH (M = 32.0 g/mol) is produced. The percentage yield is:",
+   "options": [
+    "85.7%",
+    "37.5%",
+    "75.0%",
+    "150%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-15",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "A company needs 23.0 g of ethanol (M = 46.0 g/mol) from C₂H₄ + H₂O → C₂H₅OH, which has an 80.0% yield. The minimum mass of ethene (M = 28.0 g/mol) required is:",
+   "options": [
+    "14.0 g",
+    "11.2 g",
+    "28.8 g",
+    "17.5 g"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-16",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "written",
+   "prompt": "In an esterification, 0.250 mol of propanoic acid (M = 74.0 g/mol) reacts with excess methanol to form methyl propanoate (M = 88.0 g/mol). If 15.4 g of ester is collected, calculate the percentage yield.",
+   "model_answer": "Theoretical ester = 0.250 × 88.0 = 22.0 g. Yield = 15.4 ÷ 22.0 × 100 = 70.0%.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-17",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "In the Contact process, 2SO₂ + O₂ → 2SO₃. 128.2 g of SO₂ (M = 64.1 g/mol) gives 155.4 g of SO₃ (M = 80.1 g/mol). The percentage yield is:",
+   "options": [
+    "97.0%",
+    "82.5%",
+    "48.5%",
+    "121%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-18",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "200 g of CaCO₃ (M = 100.1 g/mol) is decomposed with a 95.0% yield. The mass of CaO (M = 56.1 g/mol) obtained is closest to:",
+   "options": [
+    "112 g",
+    "106 g",
+    "190 g",
+    "118 g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-19",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "How does a catalyst affect the percentage yield of an equilibrium reaction once equilibrium is reached?",
+   "options": [
+    "It increases the equilibrium yield by shifting the equilibrium to the right.",
+    "It decreases the yield because it is consumed.",
+    "It does not change the equilibrium yield, but the maximum yield is reached in less time.",
+    "It increases the yield only for exothermic reactions."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-20",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "written",
+   "prompt": "Explain why unreacted N₂ and H₂ are recycled in the Haber process, referring to percentage yield.",
+   "model_answer": "Only about 15% conversion occurs in a single pass because the reaction reaches equilibrium. Recycling the unreacted gases back to the reactor means they eventually react, giving an overall yield of about 98% and reducing waste of feedstock.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-21",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "For the exothermic reaction N₂ + 3H₂ ⇌ 2NH₃, which change increases the equilibrium yield of ammonia?",
+   "options": [
+    "Adding an iron catalyst",
+    "Decreasing the pressure",
+    "Adding argon at constant volume",
+    "Lowering the temperature"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-22",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "16.0 g of Fe₂O₃ (M = 159.6 g/mol) reacts with excess aluminium (Fe₂O₃ + 2Al → 2Fe + Al₂O₃), forming 9.50 g of iron (M = 55.8 g/mol). The percentage yield is closest to:",
+   "options": [
+    "84.9%",
+    "59.4%",
+    "42.4%",
+    "170%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-23",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "mcq",
+   "prompt": "A reaction has a 100% atom economy but only a 40% percentage yield. Which statement is correct?",
+   "options": [
+    "60% of the reactant atoms formed by-products according to the balanced equation.",
+    "In theory every reactant atom could end up in the product, but in practice only 40% of the maximum product mass was obtained.",
+    "The reaction must be an elimination reaction.",
+    "The reaction is fully green because atom economy is 100%."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-24",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "written",
+   "prompt": "A student needs 5.00 g of aspirin (M = 180.0 g/mol). The reaction of salicylic acid (M = 138.0 g/mol) to aspirin is 1:1 and has a 70.0% yield. Calculate the mass of salicylic acid needed.",
+   "model_answer": "Theoretical aspirin needed = 5.00 ÷ 0.700 = 7.14 g = 0.0397 mol. Mass of salicylic acid = 0.0397 × 138.0 = 5.48 g.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-25",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "written",
+   "prompt": "Explain why a percentage yield greater than 100% indicates an experimental error, and give one possible cause.",
+   "model_answer": "Mass cannot be created, so the mass of pure product cannot exceed the theoretical maximum from the limiting reactant. A yield over 100% means the product contains extra mass, e.g. residual water/solvent from incomplete drying or impurities.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-3-c1",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Percentage yield calculations",
+   "type": "written",
+   "prompt": "5.00 g of magnesium is added to 0.150 mol of HCl: Mg + 2HCl → MgCl₂ + H₂. 0.0600 mol of H₂ is collected. Find the percentage yield.",
+   "model_answer": "80.0%",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-1",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which statement best describes a circular economy?",
+   "options": [
+    "An economy in which raw materials are extracted, made into products and disposed of after use",
+    "An economy that only uses products made from recycled materials",
+    "An economy in which materials are kept in use for as long as possible through reuse, repair, remanufacture and recycling, with waste designed out",
+    "An economy in which all waste is burned to generate electricity"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-2",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "A linear economy is best described as:",
+   "options": [
+    "reduce, reuse, recycle",
+    "make, use, recycle, remake",
+    "design, use, repair, reuse",
+    "take, make, use, dispose"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-3",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which of the following is the best example of a circular economy approach to PET drink bottles?",
+   "options": [
+    "Collecting bottles through the Victorian container deposit scheme and reprocessing them into new food-grade bottles",
+    "Sending used bottles to landfill lined with clay",
+    "Making bottles thinner so they weigh less",
+    "Exporting used bottles to other countries"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-4",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "written",
+   "prompt": "Explain the difference between a linear economy and a circular economy.",
+   "model_answer": "A linear economy follows a take–make–use–dispose model in which resources are extracted, made into products and discarded as waste. A circular economy designs out waste and keeps materials in use for as long as possible through reuse, repair and recycling, with materials recovered at the end of a product's life.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-5",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Why is burning a plastic waste to generate electricity considered less circular than recycling it?",
+   "options": [
+    "Burning produces no useful energy.",
+    "The material is permanently lost and the carbon is released as CO₂, so new raw materials are needed for future plastics.",
+    "Recycling releases more CO₂ than burning.",
+    "Burning plastic is not allowed anywhere in Australia."
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

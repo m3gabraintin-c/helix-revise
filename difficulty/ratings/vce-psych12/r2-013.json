@@ -1,0 +1,1184 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-013.json",
+ "items": [
+  {
+   "id": "vce-psych12-di-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Perception and illusions are not covered by the pack; the answer requires knowing that automatic processing persists despite knowledge, and distractors are plausible.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q17",
+    "psychology-2023-e2-4a"
+   ],
+   "basis": "Identifying the IV is a definitional MCQ on the research-methods variable skill; the pack's research-methods MCQs average about 47 percent, but this is one of the easier variable items.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q17"
+   ],
+   "basis": "Choosing a testable hypothesis with IV, DV and direction; the analogous pack item (testable hypothesis linking IV to DV) scored 43 percent, and the correct option is clear among the distractors.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q37"
+   ],
+   "basis": "Recognising a correlational design with no manipulation; the analogous pack item scored 61 percent, and the classification-study distractor adds some confusion.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-4",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q37"
+   ],
+   "basis": "Naming a systematically varying uncontrolled variable as a confounder; the analogous uncontrolled-variable item scored 13 percent, but this definitional recall is easier than spotting it in a scenario.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q37"
+   ],
+   "basis": "Tie-break: judge a p is kept, judge b is right that verified evidence exists on the same skill (recognising a non-experimental design), so confidence is medium, not low. The stem explicitly rules out random allocation, which helps, but classification versus case study and literature review remain easily confused.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-smv-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3c",
+    "psychology-2023-e2-4a"
+   ],
+   "basis": "Written identification of IV, DV and an extraneous variable; the analogous extraneous-variable item averaged 1.3 of 3 marks, though IV and DV are straightforward.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q23"
+   ],
+   "basis": "Distinguishing a case study from a controlled experiment across three marks; the analogous case-study item scored 42 percent, and the comparison requires two contrasting descriptions.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2a"
+   ],
+   "basis": "Explaining the difference between an aim and a hypothesis with an example; the analogous hypothesis-writing item averaged 2.2 of 3 marks, but the aim/hypothesis contrast is a separate skill.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-9",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q28"
+   ],
+   "basis": "Identifying the placebo as the control group's treatment; the analogous control-group choice item scored 59 percent, and this item is more direct.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Stating the purpose of random allocation; the analogous sampling-versus-allocation item scored 28 percent because the two are confused.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Recognising the definition of random sampling; the analogous item scored 28 percent because sampling and allocation are often confused, though this definition is explicit.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-12",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising naturalistic observation as a non-intervening method; the analogous recognition item scored 61 percent and this one has a clear answer.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Identifying reliability from consistent scores across repeated testing; the analogous repeatability item scored 29 percent, though this one is more direct.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-14",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q30"
+   ],
+   "basis": "A test measuring attention instead of memory lacks validity; the analogous validity item scored 40 percent, and reliability is a close distractor.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-15",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining a correlation without causation via a third variable; the analogous correlational item scored 61 percent and the correct option is widely known.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-16",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Demand characteristics are not covered by any verified pack entry; the term is standard but its recognition needs specific knowledge.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-17",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q10"
+   ],
+   "basis": "Choosing a controlled experiment to establish cause; the analogous design-decision item scored 54 percent, and this choice is more direct.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-18",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying low ecological validity from artificial laboratory tasks; the analogous validity item scored 40 percent, and the four options are distinct types of validity.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-19",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recalling the term for the group receiving the tested IV level; the analogous IV identification item was answered poorly, but this is a direct definition.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-20",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3c",
+    "psychology-2021-mc-q37"
+   ],
+   "basis": "Naming variables kept constant as controlled variables; the analogous extraneous-variable item averaged 1.3 of 3 marks, but this is a direct vocabulary item.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-21",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recalling the placebo effect as improvement from belief in an inert treatment; the term is common and the distractors are clearly unrelated.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-blind is easily confused with double-blind; the analogous ethics-terminology item scored 75 percent, but blinding terms are a finer distinction.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-23",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ordering the steps of the scientific method is a recall item with a clear sequence; the analogous hypothesis item scored 43 percent but this is simpler.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-24",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Explaining why replication matters for reliability; the analogous reproducibility item scored 55 percent and the distractors are fairly plausible.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-25",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Identifying a repeated measures design from the description; the analogous within-subjects counterbalancing item scored 45 percent, and this item is a direct label.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-26",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "A one-mark definition of reliability; the analogous repeatability item scored 29 percent, but a short written definition is easier than the MCQ distractor set.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Three marks for a threat, its effect and a reduction strategy; the analogous questionnaire-limitation item averaged 1.5 of 2 marks, but this item needs three linked parts.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-7"
+   ],
+   "basis": "Outlining four steps of the scientific method applied to a study; the analogous research-methods extended response averaged 45 percent of marks.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-29",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e",
+    "psychology-2024-e2-4d"
+   ],
+   "basis": "Explaining why a non-representative sample limits generalisation; the analogous population and sampling item averaged 0.5 of 3 marks, but this item asks for only one reason.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-30",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3c"
+   ],
+   "basis": "Explaining how to control a situational extraneous variable across sessions; the analogous extraneous-variable item averaged 1.3 of 3 marks, and the control strategy is standard.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Three marks covering an advantage, a disadvantage and a reduction for repeated measures; the analogous within-subjects counterbalancing item scored 45 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-32",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3c",
+    "psychology-2021-e2-3d"
+   ],
+   "basis": "Four marks identifying two confounds in a school study with explanations and a control; the analogous validity-factors item averaged 0.7 of 2 marks.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-33",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining the purpose of a pilot study across two marks; the analogous reproducibility item averaged 0.8 of 2 marks, and pilot testing is a less familiar term.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-34",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q23"
+   ],
+   "basis": "Naming the case study method with a strength and a limitation across three marks; the analogous case-study item scored 42 percent, and the strength and limitation are standard.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-smv-35",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q30"
+   ],
+   "basis": "A one-mark definition of validity; the analogous validity item scored 40 percent, but a definition is easier than the MCQ distinction.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-sm-c1",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q37"
+   ],
+   "basis": "Explaining why a correlational finding cannot show causation, including reverse causation; the analogous correlational item scored 61 percent and the correct option is clearly the most complete.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Tie-break: judge a p is kept. The analogous sampling-versus-allocation item scored 28 percent, so the random allocation distractor is a strong trap for this term pair. The scenario cues (full list, random number generator) help, but not enough to push above 55.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-sed-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Recognising stratified sampling by proportional selection; the analogous item scored 28 percent because sampling types are confused, but this one has a distinctive description.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-3",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Naming drawing numbers from a hat for allocation; random sampling is a close distractor, and the analogous item scored 28 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Identifying a within-subjects design from the same participants in every condition; the analogous within-subjects item scored 45 percent, but the definition is direct.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-5",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Naming order effects as the disadvantage of within-subjects designs; the answer is recognisable, and the analogous within-subjects item scored 45 percent.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4d"
+   ],
+   "basis": "Naming convenience sampling and one limitation across two marks; the analogous sampling item averaged 0.5 of 3 marks, but this method is commonly known.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Three marks distinguishing random sampling from random allocation with purposes; the analogous item scored 28 percent because the two are confused.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-8",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describing a between-subjects design and a strength over within-subjects across three marks; the analogous condition-choice item averaged 1.3 of 3 marks.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e",
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Recognising that representative samples allow generalisation; the analogous reproducibility and validity item scored 55 percent, and this purpose is standard.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Naming counterbalancing for half-and-half task order; the analogous counterbalancing item scored 45 percent, but this one describes the technique directly.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-11",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a mixed design combining between-group allocation and repeated testing; the analogous design-decision item scored 54 percent, and combining two designs is harder.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q28"
+   ],
+   "basis": "Tie-break: between the two judges, a plain recall of the placebo purpose is easier than the analogous control-group choice (59 percent) in a longer scenario. The distractors are clearly off-topic, so p is set at 75, not 65 or 80.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-sed-13",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying who is blinded in a double-blind design; the analogous terminology item scored 75 percent, but blinding who is kept unaware is a finer distinction.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-14",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining that larger samples reduce sampling error; the analogous sample-variability item scored 62 percent, and the distractors are clearly wrong.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4d"
+   ],
+   "basis": "Identifying the population from a sample of 400 Year 12 students; the analogous population item averaged 0.5 of 3 marks, though this one is a direct MCQ.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-16",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Recognising that within-subjects designs need fewer participants; the analogous within-subjects item scored 45 percent, and the answer follows from the design.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e",
+    "psychology-2023-mc-q25"
+   ],
+   "basis": "Spotting over-representation of regular exercisers from a fitness-app sample; the analogous sample-limitation item scored 35 percent, but the bias here is recognisable.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-18",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A proportional stratified-sample calculation (60 times 400 over 1200 = 20) is not covered by any verified pack entry; the arithmetic is simple but distractors are close.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q37",
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Identifying a participant variable that random allocation spreads evenly; the analogous uncontrolled-variable item scored 13 percent, but this item is more direct.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-20",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Defining sampling bias in one mark; the analogous sampling item scored 28 percent because sampling terms are confused, though a short definition is easier.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Tie-break: the cited counterbalancing item (45 percent) tests a different skill, so it only sets a rough floor. Two standard definitions in two marks are familiar, but vague answers often lose a mark, so p is set at 60, between the two judges.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-sed-22",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Explaining counterbalancing to control order effects in two marks; the analogous counterbalancing item scored 45 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-sed-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-6d",
+    "psychology-2024-e2-6e"
+   ],
+   "basis": "Four marks covering two designs, an advantage and a disadvantage for a walking study; the analogous condition-choice item averaged 1.3 of 3 marks, and this multi-part answer is demanding.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

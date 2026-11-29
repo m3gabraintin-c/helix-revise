@@ -1,0 +1,104 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-000.json",
+ "disputes": [
+  {
+   "id": "physics12a1-tkp-17",
+   "a": {
+    "id": "physics12a1-tkp-17",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Direction of net energy flow from temperature difference, with a mass-based distractor."
+   },
+   "b": {
+    "id": "physics12a1-tkp-17",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q3"
+    ],
+    "basis": "Heat flows from hotter to cooler; the 'more internal energy' distractor is a well-known misconception."
+   }
+  },
+  {
+   "id": "physics12a1-tkp-18",
+   "a": {
+    "id": "physics12a1-tkp-18",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q3"
+    ],
+    "basis": "Explaining pressure rise in a compressed gas; the distractor about greater force per collision is also tempting."
+   },
+   "b": {
+    "id": "physics12a1-tkp-18",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q3"
+    ],
+    "basis": "Pressure from collision frequency at constant temperature; the greater-force distractor is plausible."
+   }
+  },
+  {
+   "id": "physics12a1-shc-1",
+   "a": {
+    "id": "physics12a1-shc-1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-mc-Q8"
+    ],
+    "basis": "Two-step energy calculation Q = mcΔT with a unit-free but multi-term arithmetic."
+   },
+   "b": {
+    "id": "physics12a1-shc-1",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q2"
+    ],
+    "basis": "One-step Q = mcΔT with a ΔT subtraction; distractors reflect common slips."
+   }
+  },
+  {
+   "id": "physics12a1-shc-9",
+   "a": {
+    "id": "physics12a1-shc-9",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the SI unit of specific heat capacity; the distractors are close but distinguishable."
+   },
+   "b": {
+    "id": "physics12a1-shc-9",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q13"
+    ],
+    "basis": "Recall of the SI unit; the near-miss kg notation distractor is the main trap."
+   }
+  },
+  {
+   "id": "physics12a1-shc-19",
+   "a": {
+    "id": "physics12a1-shc-19",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Experimental technique: stirring for uniform temperature, a conceptual reason."
+   },
+   "b": {
+    "id": "physics12a1-shc-19",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q19"
+    ],
+    "basis": "Stirring for uniform temperature; the other options are clearly wrong for an experienced student."
+   }
+  }
+ ]
+}

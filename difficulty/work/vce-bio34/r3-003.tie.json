@@ -1,0 +1,11 @@
+{"items": [
+  {"id": "vce-bio34-hi-c1", "p": 70, "confidence": "medium",
+   "evidence": ["biology-2023-e1-q3c", "biology-2023-e1-q3d"],
+   "basis": "Tie-break: both judges cite written consequence items that scored 70 percent, and the MCQ needs the same two-arm link, so the cited figure is the anchor. Distractor C (B cells normal) is a real trap, which keeps it from going higher; the clearly wrong options offset that."},
+  {"id": "bio34a3-tiv-4", "p": 75, "confidence": "medium",
+   "evidence": ["biology-2023-mc-q31"],
+   "basis": "Tie-break: the vaccine-immunity MCQ (same area, same vaccine concept) scored 78 percent, so judge b's evidence holds. The mRNA mechanism itself is not directly tested there, and the three distractors are real misconceptions (live virus, passive antibodies, gene insertion), so it sits a little under 78, not at 80."},
+  {"id": "vce-bio34-ed-c1", "p": 65, "confidence": "medium",
+   "evidence": ["biology-2023-mc-q27", "biology-2021-mc-q19"],
+   "basis": "Tie-break: both monoclonal antibody MCQs in the same area (75 and 63 percent) bracket the estimate, and the stem states the mechanism. It is set to match sibling bio34a3-edi-4 (both judges agreed on 55), raised slightly because this version has clearer distractors (C and D are clearly wrong)."}
+]}

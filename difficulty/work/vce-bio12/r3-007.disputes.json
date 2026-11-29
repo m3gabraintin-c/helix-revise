@@ -1,0 +1,263 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-007.json",
+ "disputes": [
+  {
+   "id": "bio12a2-thermo-8",
+   "a": {
+    "id": "bio12a2-thermo-8",
+    "p": 52,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three-mark stimulus-response answer with two effectors and feedback type; many students drop a component."
+   },
+   "b": {
+    "id": "bio12a2-thermo-8",
+    "p": 38,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "3-mark stimulus-response model with two effectors; multi-part reasoning with no close statistic."
+   }
+  },
+  {
+   "id": "bio12a2-thermo-10",
+   "a": {
+    "id": "bio12a2-thermo-10",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Correct sequence is identifiable by eliminating options with out-of-order steps."
+   },
+   "b": {
+    "id": "bio12a2-thermo-10",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q14"
+    ],
+    "basis": "Sequencing a feedback response; the closest verified item is a hormone signal-pathway MCQ at 57%."
+   }
+  },
+  {
+   "id": "bio12a2-thermo-12",
+   "a": {
+    "id": "bio12a2-thermo-12",
+    "p": 86,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Huddling as a behavioural heat-loss response is a clear, direct match."
+   },
+   "b": {
+    "id": "bio12a2-thermo-12",
+    "p": 68,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Classifying huddling as a behavioural response; moderate abstraction."
+   }
+  },
+  {
+   "id": "bio12a2-thermo-14",
+   "a": {
+    "id": "bio12a2-thermo-14",
+    "p": 68,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Surface area to volume reasoning is taught but the mouse-versus-elephant framing adds a step."
+   },
+   "b": {
+    "id": "bio12a2-thermo-14",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Surface area to volume reasoning; common error of blaming metabolic rate."
+   }
+  },
+  {
+   "id": "bio12a2-thermo-17",
+   "a": {
+    "id": "bio12a2-thermo-17",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reduced sweat from dehydration is a direct link; the other distractors are clearly off."
+   },
+   "b": {
+    "id": "bio12a2-thermo-17",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Link between water loss and reduced evaporative cooling; one distractor is close."
+   }
+  },
+  {
+   "id": "bio12a2-thermo-21",
+   "a": {
+    "id": "bio12a2-thermo-21",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q5bii"
+    ],
+    "basis": "Enzyme rate falling with temperature is analogous to a written enzyme-temperature explanation scored at half marks in the pack."
+   },
+   "b": {
+    "id": "bio12a2-thermo-21",
+    "p": 52,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q20"
+    ],
+    "basis": "2-mark link from temperature to enzyme-controlled respiration; verified enzyme-temperature MCQ at 91% is an easier format."
+   }
+  },
+  {
+   "id": "bio12a2-thermo-25",
+   "a": {
+    "id": "bio12a2-thermo-25",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Evaporation from panting surfaces is a known idea, but the cooling link is often left implicit."
+   },
+   "b": {
+    "id": "bio12a2-thermo-25",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "2-mark explanation linking panting, evaporation and heat removal in an unfamiliar animal."
+   }
+  },
+  {
+   "id": "vce-bio12-th-c1",
+   "a": {
+    "id": "vce-bio12-th-c1",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identifying the response that does not occur in the cold; vasodilation is the one to rule out."
+   },
+   "b": {
+    "id": "vce-bio12-th-c1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Negative-wording MCQ (which would NOT occur); requires full response recall."
+   }
+  },
+  {
+   "id": "bio12a2-bgr-6",
+   "a": {
+    "id": "bio12a2-bgr-6",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q4b"
+    ],
+    "basis": "Ordered multi-step feedback explanation is analogous to the pack's three-mark pathway ordering item."
+   },
+   "b": {
+    "id": "bio12a2-bgr-6",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q14"
+    ],
+    "basis": "3-mark negative feedback sequence for glucose; similar hormone-pathway MCQ at 57%, but written multi-step recall."
+   }
+  },
+  {
+   "id": "bio12a2-bgr-12",
+   "a": {
+    "id": "bio12a2-bgr-12",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Insulin resistance definition is directly recalled."
+   },
+   "b": {
+    "id": "bio12a2-bgr-12",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q14"
+    ],
+    "basis": "Definition of insulin resistance; hormone-pathway MCQ at 57%, with a clear correct option."
+   }
+  },
+  {
+   "id": "bio12a2-bgr-15",
+   "a": {
+    "id": "bio12a2-bgr-15",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Exercise lowering glucose is reasoned from hormone roles; the correct option pairs two changes."
+   },
+   "b": {
+    "id": "bio12a2-bgr-15",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q14"
+    ],
+    "basis": "Hormonal change during exercise requires applying two hormones together; similar hormone-pathway MCQ at 57%."
+   }
+  },
+  {
+   "id": "bio12a2-bgr-26",
+   "a": {
+    "id": "bio12a2-bgr-26",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q6b"
+    ],
+    "basis": "Four-mark insulin and glucagon comparison; the pack's insulin written item is related but not the same skill."
+   },
+   "b": {
+    "id": "bio12a2-bgr-26",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q3b"
+    ],
+    "basis": "4-mark comparison of two hormones with triggers; closest multi-mark glucose item scores about 45%."
+   }
+  },
+  {
+   "id": "bio12a2-wb-3",
+   "a": {
+    "id": "bio12a2-wb-3",
+    "p": 84,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Osmoreceptors in the hypothalamus detect osmolarity; the other receptor types are clearly unrelated."
+   },
+   "b": {
+    "id": "bio12a2-wb-3",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Osmoreceptor location recall; baroreceptor distractor is the main trap."
+   }
+  },
+  {
+   "id": "bio12a2-wb-5",
+   "a": {
+    "id": "bio12a2-wb-5",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Alcohol inhibiting ADH leads to more urine and dehydration; a direct chain of reasoning."
+   },
+   "b": {
+    "id": "bio12a2-wb-5",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q14"
+    ],
+    "basis": "Alcohol inhibits ADH, so a reversed-direction prediction; hormone-pathway MCQ at 57%."
+   }
+  }
+ ]
+}

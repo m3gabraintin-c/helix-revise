@@ -1,0 +1,40 @@
+{
+ "items": [
+  {
+   "id": "general-2-4-4",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Tie-break: B holds. e1-10 (73%) tests the same skill, solving a regression equation for a predicted value, but the reciprocal step lowers the rate. Distractor 260 is a misplaced multiplication. Judge A's 76 ignores that extra step."
+  },
+  {
+   "id": "general-2-4-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Tie-break: B's evidence choice holds, A's does not. e1-12 tests comparing fits, not prediction, so it is a poor match. e1-10 is the closest skill match, but the squaring and square-root steps are not covered, so the rate sits between the two judges. Distractor 49 catches students who forget the root."
+  },
+  {
+   "id": "general-2-4-16",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Tie-break: B's 75 is closer, with a small upward nudge. Same skill as e1-12 (comparing fits by r-squared), but this item only needs the largest r-squared given directly, so demand is much lower than the 48% item. Judge A's 62 underweights that."
+  },
+  {
+   "id": "general-3-1-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Tie-break: midpoint leaning to B. Two distractors are annual series, which cannot show seasonality by definition, and the AFL series has no periodic pattern. Only the monthly electricity series can show a within-year pattern. e2-4b (time-series feature, 0.7/1) is the closest verified evidence, but it is a written item, so the rate is held below B's 85."
+  }
+ ]
+}

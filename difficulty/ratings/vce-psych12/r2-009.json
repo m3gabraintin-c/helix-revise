@@ -1,0 +1,1188 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-009.json",
+ "items": [
+  {
+   "id": "psych12a2-hc-31",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5b",
+    "psychology-2024-e2-4a"
+   ],
+   "basis": "One-mark definition of a single term; the closest pack item is a one-mark term-naming task near half correct.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a",
+    "psychology-2020-e2-5c",
+    "psychology-2023-e2-4c",
+    "psychology-2023-e2-6b"
+   ],
+   "basis": "Four-mark definition plus description applied to judgement; pack definitions and four-mark descriptions run around 40-60%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-33",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e",
+    "psychology-2022-e2-2b",
+    "psychology-2024-e2-6b"
+   ],
+   "basis": "Two-mark explain-with-example; a comparable two-mark explain item is about 65%, discounted for the less familiar term.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-hc-34",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c",
+    "psychology-2022-e2-3a",
+    "psychology-2023-e2-4c",
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Four-mark contrast of two heuristics with two new examples; distinguish items are easy but multi-part four-mark descriptions are harder.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-hb-c1",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12",
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Scenario MCQ applying one bias term to a media-driven judgement; 4-option scenario items sit around two-thirds correct.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a basic definition; the most common distractor is compliance-style wording.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a specific Milgram figure; students often confuse it with other percentages.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of which variation reduced obedience; the answer is a single well-known change among plausible distractors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-4",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the most-cited ethical concern in Milgram's study; psychological harm is a standard point.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-5",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q29",
+    "psychology-2023-mc-q20"
+   ],
+   "basis": "Recognising a legitimate, uniformed authority as the factor that raises obedience; the other options are weaker. Judge a's key-knowledge recognition analogues (87-89%) are from sleep items, so I discount them a little. Judge b's 60 undervalues a one-step recognition item.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e",
+    "psychology-2022-e2-1a",
+    "psychology-2024-e2-6b"
+   ],
+   "basis": "Two-mark outline of factors from a study; a comparable three-mark outline item is about 53%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1a",
+    "psychology-2023-e2-1b",
+    "psychology-2023-e2-3",
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Three-mark scenario application with two reasons; comparable three-mark scenario items run around 40-50%.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b",
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Three-mark describe-breach-and-fix item. Judge a's ethics analogues (75% and 60% on two-mark items) are on the same skill. Judge b's H-index item is an unrelated research-method explanation, so it is not used.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q13",
+    "psychology-2022-mc-q15"
+   ],
+   "basis": "Defined study role with a confusable option (volunteer teacher). Key-knowledge MCQ precedents of 79-86% fit. Judge b's 85 is at the top of the range and is low confidence with no evidence.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19",
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Specific procedural detail of the allocation. The pack's allocation-confusion item (28%) is the closest analogue, which supports judge a's direction. The computer-random distractor is plausible, so I set it at the boundary rather than at 45. Judge b's 60 is not supported by evidence.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q27",
+    "psychology-2023-mc-q26"
+   ],
+   "basis": "One-step division (450/15) with a numeric answer. Judge a's comparable numerical MCQ precedent (62%) is a cautious anchor, and the one-step demand supports a higher figure. Judge b's 40 counts the switches by hand, which overstates the difficulty.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific detail of the baseline sample with no pack analogue. Two options share the number 40, which helps guessing, so the estimate is near the middle of the two judges' range.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-13",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific Hofling result with no pack analogue. The 21-of-22 figure is the only numeric option, but the plausible refusal and contrast options lower the estimate. Midpoint of the two judges.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Definition matched to a description of an abstract term. Judge a's concept MCQ precedents (45-84%) are wide, so the estimate sits in the middle. The moral-values distractor is plausible, so judge b's 50 is too low but not far off.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-15",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scenario identifying conformity to peers on a quiz; the everyday example is familiar.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the female-participant result; the finding is a specific detail among similar results.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-17",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Ethics-approval body in Australia with three clearly wrong options. The pack's ethics MCQ precedent (75%) is the closest analogue. Judge b's 50 gives no evidence and overlooks how distinct the wrong options are.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-18",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scenario applying the effect of a responsibility assurance on obedience; requires transferring the concept.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-19",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Recognising observable stress signs with three clearly wrong options. Nervous-system key-knowledge MCQ precedents (87-88%) fit the skill type. Judge b's 70 is low confidence with no evidence.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-20",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of how obedience was measured in the baseline study; the maximum shock level is the standard measure.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-21",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the individual-difference explanation proposed by Adorno and colleagues; the authoritarian personality idea is specific.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-22",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a strength of Milgram's procedure; standardisation and replicability are common points.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-23",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b",
+    "psychology-2023-e2-3",
+    "psychology-2024-e2-1d"
+   ],
+   "basis": "Two-mark explanation of why people kept going; a comparable two-mark explain item is about 65%, reduced for the conceptual demand.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-24",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Two definitions and two examples across 3 marks. The distinguish-with-example precedents (57-90%) span a wide range; the obedience-conformity confusion is common, so the estimate is in the middle. Judge a's 65 and judge b's 40 are close to the two ends of this range.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c",
+    "psychology-2023-e2-1b",
+    "psychology-2023-e2-2d",
+    "psychology-2024-e2-2a",
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Four-mark evaluation of strengths and limitations; comparable evaluate items run around 25-50%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b",
+    "psychology-2022-e2-3b",
+    "psychology-2024-e2-6e"
+   ],
+   "basis": "Two-mark explanation of the purpose of a standard procedure; explain items sit near half to two-thirds.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-27",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of a replication stopped at a specific point; the stopping point and result must both be recalled.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-28",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5b",
+    "psychology-2024-e2-4a"
+   ],
+   "basis": "One-mark definition of a term; the comparable one-mark term-naming item is about half.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-29",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-6b",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Two-mark mechanism explanation. Judge a's comparable two- and three-mark explanation items (about 55-57%) are the closer analogues. Judge b's 35 rests on one item and penalises the two-mark length too heavily.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ob-30",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3b",
+    "psychology-2023-e2-8c"
+   ],
+   "basis": "Two-mark advantage and limitation of a method; a comparable reason-and-limitation item is about 45%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ob-31",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-4c",
+    "psychology-2023-e2-6d",
+    "psychology-2024-e2-7a"
+   ],
+   "basis": "Three-mark explanation of situation versus personality; multi-part explanations with terminology typically sit around 40-60%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-ob-c1",
+   "p": 59,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Variation-based MCQ on what drove a large drop in obedience; requires remembering the specific condition.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-1",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a basic definition; the correct term is distinct from the close distractors.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Asch condition that produced conforming errors; the majority-wrong condition is central to the study.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scenario identifying conformity with private disagreement; some students may choose compliance.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-4",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q8",
+    "psychology-2024-mc-q29"
+   ],
+   "basis": "Identifying the factor that reduces conformity, with three distractors that each increase conformity. Key-knowledge MCQ precedents (87-88%) are a clear anchor, so the estimate is slightly below. Judge b's 60 has no evidence.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-cg-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the definition of social loafing; the effort-reduction idea is standard.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2022-e2-3b",
+    "psychology-2024-e2-6b"
+   ],
+   "basis": "Two-mark list of factors; a comparable two-mark give-and-limit item is about 45%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2c",
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Three-mark identification and two strategies in a group-work scenario; a comparable three-mark scenario item is about 50%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2022-e2-4b",
+    "psychology-2023-e2-4c"
+   ],
+   "basis": "Three-mark distinction with an example for each; distinguish items are easy but example-based multi-part answers are harder.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-9",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Application of the Sherif convergence result to informational influence; requires linking the result to a concept.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-10",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the cross-cultural finding on conformity rates; the direction of the cultural difference is a specific detail.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-11",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Latané result on group size and individual effort; the direction of the effect is the key point.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-12",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the definition of group polarisation; the shift to more extreme views is a standard point.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q12",
+    "psychology-2024-mc-q14"
+   ],
+   "basis": "Groupthink symptom where the other three options describe anti-groupthink practices, so elimination is easy. Stress and coping MCQ precedents (71% and 95%) bracket this. Judge b's 55 is low confidence with no evidence.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-cg-14",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36",
+    "psychology-2023-mc-q39"
+   ],
+   "basis": "Deindividuation conditions, with the other three options clearly the opposite of the answer. Key-knowledge MCQ precedents (88-90%) fit. Judge b's 60 is low confidence with no evidence.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-cg-15",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Application of an Asch variation; private responses reduce conformity, a result students can reason from.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of Moscovici's minority-influence conditions; the consistency condition is specific and easily confused.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-17",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the number of critical trials in Asch's design; a specific numeric detail.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-18",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step percentage calculation (4 of 12, one-third); the arithmetic is simple.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-19",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scenario identifying pluralistic ignorance; requires applying a less-familiar concept to a bystander case.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-20",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Asch interview finding with no pack analogue. The normative explanation (avoid looking foolish) is a standard point, and the other options are off-topic. Judge a's 70 and judge b's 55 are both low confidence, so the estimate sits in between, leaning toward judge a.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-cg-21",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a condition that reduces social loafing; identifiable individual contribution is a standard answer.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-22",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scenario identifying compliance (public behaviour without private agreement); compliance and conformity are close terms.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-cg-23",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the second need in Deutsch and Gerard's model; normative social approval is the standard term.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

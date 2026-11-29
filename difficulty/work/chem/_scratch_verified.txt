@@ -1,0 +1,352 @@
+verified 351 of 364
+chem-2023-mc-Q1 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 67 |mean None | Classifying a cellular reaction of glucose with oxygen by its energy change. | 
+chem-2023-mc-Q2 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 40 |mean None | Comparing the energy outputs of galvanic cells and fuel cells. | 
+chem-2023-mc-Q3 | 2023 | Organic compounds: structure a | mcq |m 1 |pct 70 |mean None | Relating the degree of unsaturation in fatty acid chains to how tightly molecules pack and melt. | 
+chem-2023-mc-Q4 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 79 |mean None | Recognising which features of an electrochemical cell's electrodes stay fixed during operation. | 
+chem-2023-mc-Q5 | 2023 | Organic compounds: structure a | mcq |m 1 |pct 42 |mean None | Identifying properties of coenzymes | 
+chem-2023-mc-Q6 | 2023 | Analysis: spectroscopy, chroma | mcq |m 1 |pct 43 |mean None | Judging how HPLC retention times support identifying sample components. | 
+chem-2023-mc-Q7 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 73 |mean None | Evaluating environmental trade-offs of biofuel production, such as land use and emissions. | 
+chem-2023-mc-Q8 | 2023 | Yield and rate: equilibrium, r | mcq |m 1 |pct 52 |mean None | Reading an equilibrium constant expression for an ammonia synthesis reaction, including units. | 
+chem-2023-mc-Q9 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 54 |mean None | Recalling the main component of coal seam gas and its approximate share of the mixture. | 
+chem-2023-mc-Q10 | 2023 | Yield and rate: equilibrium, r | mcq |m 1 |pct 26 |mean None | Interpreting the size of an equilibrium constant as the balance between products and reactants. | 
+chem-2023-mc-Q11 | 2023 | Yield and rate: equilibrium, r | mcq |m 1 |pct 63 |mean None | Applying the definition of reaction rate as change in amount over time. | 
+chem-2023-mc-Q12 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 88 |mean None | Explaining the role of a catalyst in energy terms | 
+chem-2023-mc-Q13 | 2023 | Organic compounds: structure a | mcq |m 1 |pct 59 |mean None | Recognising the cis and trans naming convention for alkenes. | 
+chem-2023-mc-Q14 | 2023 | Yield and rate: equilibrium, r | mcq |m 1 |pct 44 |mean None | Predicting how raising temperature changes forward and reverse rates in an equilibrium. | 
+chem-2023-mc-Q15 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 41 |mean None | Tracing energy transformations in a petrol-powered device such as a drone. | 
+chem-2023-mc-Q16 | 2023 | Organic compounds: structure a | mcq |m 1 |pct 43 |mean None | Naming an ester from its structure | 
+chem-2023-mc-Q17 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 57 |mean None | Calculating useful energy delivered by a power station from its efficiency. | 
+chem-2023-mc-Q18 | 2023 | Yield and rate: equilibrium, r | mcq |m 1 |pct 37 |mean None | Reading a concentration from a calibration curve for a diluted solution. | 
+chem-2023-mc-Q19 | 2023 | Organic compounds: structure a | mcq |m 1 |pct 59 |mean None | Locating a double bond in an omega fatty acid from its naming convention. | 
+chem-2023-mc-Q21 | 2023 | Yield and rate: equilibrium, r | mcq |m 1 |pct 65 |mean None | Explaining factors other than heat that disrupt protein structure. | 
+chem-2023-mc-Q22 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 41 |mean None | Writing half-equations for electrochemical reactions | 
+chem-2023-mc-Q23 | 2023 | Organic compounds: structure a | mcq |m 1 |pct 89 |mean None | Naming an alkene from its structure | 
+chem-2023-mc-Q24 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 61 |mean None | Writing half-equations for a fuel cell using an alcohol fuel and an acid electrolyte. | 
+chem-2023-mc-Q25 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 44 |mean None | Identifying components and reactions in a galvanic cell | 
+chem-2023-mc-Q26 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 50 |mean None | Identifying which quantities a student deliberately alters in an experimental investigation. | 
+chem-2023-mc-Q27 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 45 |mean None | Interpreting how a fuel's viscosity relates to its flow rate. | 
+chem-2023-mc-Q28 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 45 |mean None | Using standard half-cell potentials to work out the overall cell voltage. | 
+chem-2023-mc-Q29 | 2023 | Analysis: spectroscopy, chroma | mcq |m 1 |pct 46 |mean None | Describing how mass spectrometry ionises molecules before analysis. | 
+chem-2023-mc-Q30 | 2023 | Energy options: fuels, galvani | mcq |m 1 |pct 48 |mean None | Ordering oxidising and reducing species on the electrochemical series to predict reactions. | 
+chem-2023-wr-Q1a | 2023 | Organic compounds: structure a | written |m 1 |pct None |mean 1 | Handling a question with contradictory information, so the mark went to every candidate. | 
+chem-2023-wr-Q1b | 2023 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.6 | Naming a feature of coconut oil's fatty acid makeup that links to rancidity. | 
+chem-2023-wr-Q1c | 2023 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.6 | Naming a hydrolysis product of a triglyceride | 
+chem-2023-wr-Q1d | 2023 | Organic compounds: structure a | written |m 1 |pct None |mean 0.3 | Rebuilding a triglyceride's formula from its glycerol and fatty acid parts. | Few students could rebuild the triglyceride from its component molecules.
+chem-2023-wr-Q1e | 2023 | Organic compounds: structure a | written |m 2 |pct None |mean 0.7 | Explaining why a vitamin dissolves in an oil using intermolecular forces. | 
+chem-2023-wr-Q1fi | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.3 | Writing a correctly stated reduction half-equation for oxygen in an alkaline fuel cell. | Reported as hard for students, pointing to ongoing trouble with redox questions.
+chem-2023-wr-Q1fii | 2023 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.5 | Identifying design features that increase the active surface of a cathode. | 
+chem-2023-wr-Q1g | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.5 | Comparing fuel cell efficiency with that of direct combustion. | 
+chem-2023-wr-Q1h | 2023 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.4 | Giving a valid property of a fuel and linking it to its practical effect in a fuel cell. | A strong answer names a property of the fuel, then explains how it would affect operation of the cell.
+chem-2023-wr-Q2a | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.8 | Naming the bond that joins monosaccharide units | 
+chem-2023-wr-Q2bi | 2023 | Organic compounds: structure a | written |m 2 |pct None |mean 0.9 | Defining the glycaemic index of a food and explaining its link to blood glucose changes. | 
+chem-2023-wr-Q2bii | 2023 | Organic compounds: structure a | written |m 1 |pct None |mean 0.5 | Identifying the sugar units that result from breaking down lactose. | Common error: believing lactose breakdown yields two glucose molecules instead of glucose and a different sugar.
+chem-2023-wr-Q2ci | 2023 | Organic compounds: structure a | written |m 1 |pct None |mean 0.9 | Classifying proline as non-essential | 
+chem-2023-wr-Q2cii | 2023 | Organic compounds: structure a | written |m 1 |pct None |mean 0.4 | Showing the nitrogen's hydrogen count and placing the positive charge correctly in a structure. | Marks were withheld when the positive charge was placed on the hydrogens rather than the nitrogen.
+chem-2023-wr-Q2ciii | 2023 | Organic compounds: structure a | written |m 2 |pct None |mean 0.9 | Recalling chemical reactions that proline can take part in within proteins. | 
+chem-2023-wr-Q2civ | 2023 | Organic compounds: structure a | written |m 2 |pct None |mean 0.8 | Identifying a chiral centre and describing the isomers it produces. | 
+chem-2023-wr-Q2cv | 2023 | Organic compounds: structure a | written |m 2 |pct None |mean 0.7 | Explaining how a wrong optical isomer in an enzyme affects its active site and substrate fit. | Candidates often treated proline as the substrate rather than as part of the enzyme's amino acid sequence.
+chem-2023-wr-Q3ai | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.7 | Using a heat of combustion and a molar mass to find energy released for a given fuel mass. | Units such as kJ per gram were commonly written but earned no marks.
+chem-2023-wr-Q3aii | 2023 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.3 | Writing a balanced thermochemical equation with states and a correctly signed enthalpy change. | Well answered overall, though some used a per-gram enthalpy value that does not fit a thermochemical equation.
+chem-2023-wr-Q3aiii | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.8 | Reading an energy profile to show that the reaction releases energy. | 
+chem-2023-wr-Q3aiv | 2023 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.5 | Explaining why partly oxidised products must hold more energy than fully oxidised ones. | Learners often blame incomplete combustion for the energy gap; the term that matters is incomplete oxidation.
+chem-2023-wr-Q3bi | 2023 | Energy options: fuels, galvani | written |m 3 |pct None |mean 2.3 | Converting a given mass of ethanol into an amount in moles using its molar mass. | 
+chem-2023-wr-Q3bii | 2023 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.7 | Comparing the flashpoints of two fuels and relating the result to their handling hazards. | 
+chem-2023-wr-Q4ai | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.7 | Classifying an organic reaction type | 
+chem-2023-wr-Q4aii | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.5 | Naming a secondary alcohol | 
+chem-2023-wr-Q4c | 2023 | Organic compounds: structure a | written |m 2 |pct None |mean 0.8 | Drawing an amide linkage correctly within a product structure. | 
+chem-2023-wr-Q4d | 2023 | Organic compounds: structure a | written |m 2 |pct None |mean 1.5 | Applying the percentage atom economy formula to a reaction. | 
+chem-2023-wr-Q5a | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.9 | Naming a source of methane that comes from decomposing organic material. | 
+chem-2023-wr-Q5bi | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.8 | Writing an equilibrium constant expression | 
+chem-2023-wr-Q5bii | 2023 | Energy options: fuels, galvani | written |m 4 |pct None |mean 2.4 | Calculating an equilibrium constant from an ICE table | 
+chem-2023-wr-Q5c | 2023 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.5 | Describing how a peak changes in width and height when conditions change. | 
+chem-2023-wr-Q6a | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.8 | Identifying energy conversion in a battery | 
+chem-2023-wr-Q6b | 2023 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.9 | Identifying a suitable oxidising agent from a given redox system. | 
+chem-2023-wr-Q6ci | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.5 | Writing a reduction half-equation for an organic electrode | 
+chem-2023-wr-Q6cii | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.5 | Identifying electrode polarity during discharge | 
+chem-2023-wr-Q6ciii | 2023 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.4 | Explaining that electrode polarity stays fixed during recharging. | Many learners claim polarity swaps during recharge; that statement is inaccurate.
+chem-2023-wr-Q7ai | 2023 | Analysis: spectroscopy, chroma | written |m 2 |pct None |mean 1.3 | Deriving a molecular formula from given structural or spectral information. | 
+chem-2023-wr-Q7aii | 2023 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.7 | Explaining the origin of a small peak one mass unit above the molecular ion. | 
+chem-2023-wr-Q7b | 2023 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.5 | Linking a doublet in a spectrum to neighbouring hydrogen atoms through the n+1 rule. | 
+chem-2023-wr-Q7c | 2023 | Analysis: spectroscopy, chroma | written |m 3 |pct None |mean 1.3 | Drawing an isomer of a given molecular formula that fits the data. | 
+chem-2023-wr-Q7d | 2023 | Organic compounds: structure a | written |m 3 |pct None |mean 0.9 | Explaining which bonds or functional groups produce distinct spectral features. | 
+chem-2023-wr-Q8a | 2023 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.5 | Explaining how increased surface area speeds heat transfer in a combustion experiment. | 
+chem-2023-wr-Q8b | 2023 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.5 | Naming a measured quantity used to calculate energy released in calorimetry. | 
+chem-2023-wr-Q8c | 2023 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.8 | Identifying a procedural step and the precaution taken during it. | 
+chem-2023-wr-Q8d | 2023 | Energy options: fuels, galvani | written |m 4 |pct None |mean 2.1 | Calculating a temperature change from initial and final readings. | 
+chem-2023-wr-Q8ei | 2023 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.5 | Calculating energy content per gram from measured heat and mass data. | A common slip is to report a value that ignores that the masses were averages.
+chem-2023-wr-Q8eii | 2023 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.5 | Proposing a realistic experimental error that would inflate a measured energy value. | Acceptable answers named a realistic error that would push the measured value above the expected figure.
+chem-2023-wr-Q8f | 2023 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.9 | Proposing a method change that would improve the accuracy of results. | Suggestions to seal the can or remove holes were a frequent wrong answer.
+chem-2023-wr-Q8g | 2023 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.7 | Relating the energy content of two fuel samples to a conclusion drawn from the data. | Recognising an error in one sample's results could still support a valid conclusion.
+chem-2023-wr-Q9a | 2023 | Energy options: fuels, galvani | written |m 5 |pct None |mean 1.2 | Defining electrolysis in terms of an electric current driving a non-spontaneous reaction. | 
+chem-2023-wr-Q9b | 2023 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.2 | Calculating the charge passed through a cell from current and time. | 
+chem-2022-mc-Q1 | 2022 | Scientific investigation: meth | mcq |m 1 |pct 93 |mean None | Locating the statement of purpose in an experimental write-up. | 
+chem-2022-mc-Q2 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 65 |mean None | Recognising that combustion releases energy, judged from the sign of an enthalpy change. | 
+chem-2022-mc-Q3 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 78 |mean None | Identifying the products when a hydrocarbon burns incompletely. | 
+chem-2022-mc-Q4 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 56 |mean None | Identifying which species is oxidised and which is reduced in a fuel cell. | 
+chem-2022-mc-Q5 | 2022 | Scientific investigation: meth | mcq |m 1 |pct 67 |mean None | Recognising sources of bias in an investigation's method or interpretation. | 
+chem-2022-mc-Q6 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 56 |mean None | Comparing the energy conversions in galvanic cells and fuel cells. | 
+chem-2022-mc-Q7 | 2022 | Organic compounds: structure a | mcq |m 1 |pct 78 |mean None | Recognising which level of protein structure does not involve hydrogen bonding. | 
+chem-2022-mc-Q8 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 65 |mean None | Explaining why electrochemical cells must keep their reactants apart. | 
+chem-2022-mc-Q9 | 2022 | Organic compounds: structure a | mcq |m 1 |pct 81 |mean None | Using a reference data table efficiently to answer an applied question. | 
+chem-2022-mc-Q10 | 2022 | Organic compounds: structure a | mcq |m 1 |pct 46 |mean None | Identifying the products of triglyceride hydrolysis. | 
+chem-2022-mc-Q11 | 2022 | Analysis: spectroscopy, chroma | mcq |m 1 |pct 63 |mean None | Interpreting energy diagrams for an exothermic equilibrium system. | 
+chem-2022-mc-Q12 | 2022 | Organic compounds: structure a | mcq |m 1 |pct 42 |mean None | Explaining how acidic conditions alter amino acid side groups in enzymes. | 
+chem-2022-mc-Q13 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 29 |mean None | Predicting the electrode product from the strongest oxidising agent present. | 
+chem-2022-mc-Q14 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 53 |mean None | Writing the recharging reaction as the reverse of the discharge reaction. | 
+chem-2022-mc-Q15 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 55 |mean None | Recalling the thermochemical equation for the respiration of glucose. | 
+chem-2022-mc-Q16 | 2022 | Organic compounds: structure a | mcq |m 1 |pct 87 |mean None | Naming a branched chloro-alcohol by locating the principal chain, functional group and substituent positions. | 
+chem-2022-mc-Q17 | 2022 | Organic compounds: structure a | mcq |m 1 |pct 56 |mean None | Identifying structural isomers | 
+chem-2022-mc-Q18 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 44 |mean None | Applying standard electrode potentials to decide which half-reactions occur in a galvanic or electrolytic cell. | 
+chem-2022-mc-Q19 | 2022 | Organic compounds: structure a | mcq |m 1 |pct 72 |mean None | Recognising a stereogenic carbon from the arrangement of its substituents. | 
+chem-2022-mc-Q20 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 34 |mean None | Using the electrochemical series to predict products | 
+chem-2022-mc-Q21 | 2022 | Organic compounds: structure a | mcq |m 1 |pct 66 |mean None | Recognising which statements about enzyme and coenzyme behaviour in catalysis are accurate. | 
+chem-2022-mc-Q22 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 65 |mean None | Identifying the reaction at each electrode | 
+chem-2022-mc-Q23 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 63 |mean None | Writing the reversal half-equation for a lithium ion battery during recharging. | 
+chem-2022-mc-Q24 | 2022 | Analysis: spectroscopy, chroma | mcq |m 1 |pct 50 |mean None | Relating analyte polarity to retention in chromatography using polar and non-polar phases. | 
+chem-2022-mc-Q25 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 33 |mean None | Evaluating statements about the water-absorbing properties of biodiesel relative to other fuels. | 
+chem-2022-mc-Q26 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 57 |mean None | Interpreting calorimeter calibration data to work out relative calibration factors. | 
+chem-2022-mc-Q27 | 2022 | Organic compounds: structure a | mcq |m 1 |pct 46 |mean None | Calculating percentage atom economy | 
+chem-2022-mc-Q28 | 2022 | Analysis: spectroscopy, chroma | mcq |m 1 |pct 42 |mean None | Interpreting carbon-13 NMR spectra to deduce molecular symmetry or structural information. | 
+chem-2022-mc-Q29 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 54 |mean None | Using bond enthalpy reasoning for an exothermic halogenation of methane. | 
+chem-2022-mc-Q30 | 2022 | Energy options: fuels, galvani | mcq |m 1 |pct 34 |mean None | Using standard electrode potentials to judge the relative strengths of oxidising and reducing agents. | 
+chem-2022-wr-Q1a | 2022 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.6 | Classifying the reaction type of an alkene conversion | 
+chem-2022-wr-Q1b | 2022 | Organic compounds: structure a | written |m 1 |pct None |mean 0.5 | Drawing the organic product of a stated reaction, using the regiochemistry the reagents imply. | Many candidates drew a product that the specified reaction cannot produce, such as a straight-chain isomer.
+chem-2022-wr-Q1c | 2022 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.4 | Identifying the reagent for a base-promoted step | 
+chem-2022-wr-Q1di | 2022 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.4 | Identifying an acid catalyst for esterification | 
+chem-2022-wr-Q1dii | 2022 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 1.0 | Writing the ester formed from a named alcohol and formic acid, using the alcohol from an earlier part. | A frequent error was carrying over the wrong alcohol from the previous part of the question.
+chem-2022-wr-Q1diii | 2022 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.6 | Naming an ester product | 
+chem-2022-wr-Q2a | 2022 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 1.3 | Calculating the amount of a gas in moles from its mass, as the first step of a gas-production problem. | Candidates often tried to find the mass of the gas rather than working with its amount in moles.
+chem-2022-wr-Q2bii | 2022 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 0.4 | Explaining what a selective membrane in an electrochemical set-up allows to pass through it. | Some candidates described the membrane as a barrier that keeps reactants apart, which missed its ion-transport role.
+chem-2022-wr-Q2ci | 2022 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.5 | Writing the water electrolysis equation | 
+chem-2022-wr-Q2cii | 2022 | Yield and rate: equilibrium, r | written |m 3 |pct None |mean 1.9 | Calculating the reaction quotient from the equilibrium concentrations supplied. | 
+chem-2022-wr-Q3ai | 2022 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.7 | Writing an equilibrium constant expression | 
+chem-2022-wr-Q3aii | 2022 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.7 | Stating units of an equilibrium constant | 
+chem-2022-wr-Q3bi | 2022 | Yield and rate: equilibrium, r | written |m 4 |pct None |mean 2.1 | Predicting how the equilibrium constant changes after a stated change to the system. | Several candidates did not state clearly that concentrations of both reactants and products had altered.
+chem-2022-wr-Q3bii | 2022 | Yield and rate: equilibrium, r | written |m 3 |pct None |mean 1.7 | Reasoning about how a change in conditions alters the forward reaction rate relative to the reverse rate. | 
+chem-2022-wr-Q4ai | 2022 | Organic compounds: structure a | written |m 1 |pct None |mean 0.7 | Classifying a hydrolysis reaction | 
+chem-2022-wr-Q4aii | 2022 | Organic compounds: structure a | written |m 3 |pct None |mean 0.9 | Explaining the nutritional role of essential amino acids that the body cannot synthesise itself. | A typical error was proposing that gelatin could simply undergo condensation to rebuild collagen.
+chem-2022-wr-Q4bi | 2022 | Organic compounds: structure a | written |m 2 |pct None |mean 1.1 | Identifying how a dietary antioxidant such as vitamin C is obtained by the body. | 
+chem-2022-wr-Q4bii | 2022 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.4 | Explaining the chemical mechanism by which vitamin C protects other substances from oxidation. | Simply stating that vitamin C is an antioxidant was insufficient; the mechanism had to be explained.
+chem-2022-wr-Q4ci | 2022 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.0 | Comparing energy content per gram of two fuels using their stated energy values. | Many candidates wrongly argued that a longer carbon chain stores more energy per gram.
+chem-2022-wr-Q4cii | 2022 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.7 | Calculating the energy released when a stated mass of fuel is burned. | 
+chem-2022-wr-Q5a | 2022 | Organic compounds: structure a | written |m 1 |pct None |mean 0.9 | Identifying functional groups in a reaction product | 
+chem-2022-wr-Q5b | 2022 | Organic compounds: structure a | written |m 2 |pct None |mean 0.8 | Identifying the compound class formed | 
+chem-2022-wr-Q5ci | 2022 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.1 | Explaining a peak at a given mass-to-charge value in a mass spectrum from an isotope. | 
+chem-2022-wr-Q5cii | 2022 | Analysis: spectroscopy, chroma | written |m 2 |pct None |mean 0.03 | Using the pair of peaks in a mass spectrum to determine the relative abundance of isotopes. | Many candidates discussed base peaks or fragmentation rather than how the peak pattern gives isotope ratios.
+chem-2022-wr-Q5d | 2022 | Analysis: spectroscopy, chroma | written |m 2 |pct None |mean 1.3 | Counting the distinct proton environments in a molecule from its structural information. | 
+chem-2022-wr-Q5e | 2022 | Scientific investigation: meth | written |m 2 |pct None |mean 0.8 | Drawing a structural formula consistent with a given molecular formula and its data. | 
+chem-2022-wr-Q6a | 2022 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.5 | Calculating energy released per 100 g of a food sample from its energy values. | 
+chem-2022-wr-Q6b | 2022 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.2 | Calculating temperature change in calorimetry | 
+chem-2022-wr-Q6c | 2022 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.2 | Selecting valid reasons from a set of options that the data clearly supports. | 
+chem-2022-wr-Q6d | 2022 | Organic compounds: structure a | written |m 3 |pct None |mean 1.6 | Ranking several compounds in order according to a property linked to their structure. | 
+chem-2022-wr-Q6e | 2022 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 0.7 | Explaining why heating an enzyme-catalysed reaction stops it, in terms of protein structure. | 
+chem-2022-wr-Q6f | 2022 | Yield and rate: equilibrium, r | written |m 3 |pct None |mean 1.6 | Linking the level of unsaturation in fatty acids to a property described in the question. | 
+chem-2022-wr-Q7a | 2022 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.1 | Writing a balanced thermochemical equation for complete combustion of a hydrocarbon, including its enthalpy change. | 
+chem-2022-wr-Q7b | 2022 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.1 | Calculating a mass of fuel from a stated energy value and a molar enthalpy of combustion. | 
+chem-2022-wr-Q7c | 2022 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.7 | Identifying electrode polarity in a fuel cell | 
+chem-2022-wr-Q7d | 2022 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.0 | Writing an oxidation half-equation for propane | 
+chem-2022-wr-Q7e | 2022 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.4 | Choosing valid responses from a list of options relevant to the energy context. | 
+chem-2022-wr-Q8a | 2022 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.2 | Explaining why repeated, consistent titre readings indicate that a procedure yields precise data. | 
+chem-2022-wr-Q8b | 2022 | Energy options: fuels, galvani | written |m 3 |pct None |mean 0.8 | Calculating the mass of a component in a given mass of a solution from its percentage composition. | 
+chem-2022-wr-Q8c | 2022 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.7 | Identifying a valid precaution in a titration | 
+chem-2022-wr-Q8d | 2022 | Organic compounds: structure a | written |m 2 |pct None |mean 0.8 | Explaining why an aliquot needs less base for neutralisation after a sample's acid content changes. | 
+chem-2022-wr-Q8e | 2022 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.2 | Identifying the organic product formed when a primary alcohol is oxidised. | 
+chem-2022-wr-Q8fi | 2022 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.2 | Explaining how a changing reactant concentration affects the rate of an oxidation reaction. | 
+chem-2022-wr-Q8fii | 2022 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.1 | Naming two correct items from a list of possible answers for a fuel or energy question. | 
+chem-2022-wr-Q9a | 2022 | Organic compounds: structure a | written |m 4 |pct None |mean 1.6 | Stating the accurate meaning of flashpoint for a flammable substance. | 
+chem-2021-mc-Q1 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 82 |mean None | Distinguishing how a rechargeable battery behaves as a galvanic cell versus an electrolytic cell. | 
+chem-2021-mc-Q2 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 92 |mean None | Comparing the molecular polarity and size of biofuel and petroleum components. | 
+chem-2021-mc-Q3 | 2021 | Organic compounds: structure a | mcq |m 1 |pct 53 |mean None | Understanding what lactose intolerance means in terms of digesting lactose. | 
+chem-2021-mc-Q4 | 2021 | Scientific investigation: meth | mcq |m 1 |pct 62 |mean None | Telling systematic errors apart from random errors in repeated titrations. | 
+chem-2021-mc-Q6 | 2021 | Organic compounds: structure a | mcq |m 1 |pct 61 |mean None | Identifying which protein structural levels are disrupted during denaturation. | 
+chem-2021-mc-Q7 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 77 |mean None | Skill not recoverable from the pack; re-read the question paper | 
+chem-2021-mc-Q8 | 2021 | Organic compounds: structure a | mcq |m 1 |pct 71 |mean None | Predicting the products formed when a triglyceride undergoes hydrolysis. | 
+chem-2021-mc-Q9 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 62 |mean None | Calculating charge from moles of electrons | 
+chem-2021-mc-Q10 | 2021 | Scientific investigation: meth | mcq |m 1 |pct 17 |mean None | Using the electrochemical series to predict the reactions at each electrode of a metal cell. | 
+chem-2021-mc-Q11 | 2021 | Analysis: spectroscopy, chroma | mcq |m 1 |pct 69 |mean None | Matching a molecular structure to combined evidence from several spectroscopy techniques. | 
+chem-2021-mc-Q12 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 70 |mean None | Converting a given mass of butane into an amount in moles using molar mass. | 
+chem-2021-mc-Q13 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 62 |mean None | Tracking lead oxidation number changes at each electrode during lead-acid discharge. | 
+chem-2021-mc-Q14 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 46 |mean None | Identifying the electrode reactant in a lead-acid battery | 
+chem-2021-mc-Q15 | 2021 | Organic compounds: structure a | mcq |m 1 |pct 56 |mean None | Relating the flashpoint of organic substances to the strength of forces between molecules. | 
+chem-2021-mc-Q16 | 2021 | Analysis: spectroscopy, chroma | mcq |m 1 |pct 15 |mean None | Skill not recoverable from the pack; re-read the question paper | 
+chem-2021-mc-Q17 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 67 |mean None | Using the ideal gas law to find amount of oxygen | 
+chem-2021-mc-Q18 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 73 |mean None | Matching energy profiles to equations | 
+chem-2021-mc-Q19 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 66 |mean None | Calculating energy from calorimeter calibration | 
+chem-2021-mc-Q20 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 52 |mean None | Writing a reduction half-equation for nickel | 
+chem-2021-mc-Q21 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 31 |mean None | Writing electrode reactions for an electroplating cell and identifying anode and cathode. | 
+chem-2021-mc-Q22 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 37 |mean None | Calculating efficiency of an electrochemical process | 
+chem-2021-mc-Q23 | 2021 | Yield and rate: equilibrium, r | mcq |m 1 |pct 49 |mean None | Reasoning about titre volumes when the titrant concentration is the same across samples. | 
+chem-2021-mc-Q24 | 2021 | Yield and rate: equilibrium, r | mcq |m 1 |pct 38 |mean None | Identifying the energy profile diagram that shows the effect of a catalyst on activation energy. | 
+chem-2021-mc-Q25 | 2021 | Yield and rate: equilibrium, r | mcq |m 1 |pct 34 |mean None | Interpreting concentration-time graphs | 
+chem-2021-mc-Q26 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 41 |mean None | Using the electrochemical series to rank species | 
+chem-2021-mc-Q27 | 2021 | Yield and rate: equilibrium, r | mcq |m 1 |pct 13 |mean None | Reading concentration-time graphs to identify a change in conditions at a given time. | 
+chem-2021-mc-Q28 | 2021 | Yield and rate: equilibrium, r | mcq |m 1 |pct 22 |mean None | Recalling which factors do and do not alter the value of an equilibrium constant. | 
+chem-2021-mc-Q29 | 2021 | Energy options: fuels, galvani | mcq |m 1 |pct 48 |mean None | Applying the rules for connecting galvanic cells in series to get the intended voltage. | 
+chem-2021-mc-Q30 | 2021 | Analysis: spectroscopy, chroma | mcq |m 1 |pct 47 |mean None | Interpreting 1H NMR spectra | 
+chem-2021-wr-Q1a | 2021 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.7 | Comparing two energy sources on the timescale over which each one forms. | A response covering only one of the two fuels could not earn this mark.
+chem-2021-wr-Q1bi | 2021 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.0 | Writing a balanced thermochemical equation with state symbols and enthalpy for methane combustion. | 
+chem-2021-wr-Q1bii | 2021 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.6 | Calculating an amount of biogas from a supplied energy value and a per-mole energy figure. | Several candidates misread the stem and applied a given mass figure in the wrong place.
+chem-2021-wr-Q1ci | 2021 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.2 | Applying the specific heat relationship to find energy absorbed by water from a temperature change. | Some candidates wrongly used the density of water in the energy calculation.
+chem-2021-wr-Q1cii | 2021 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.7 | Suggesting a plausible explanation for energy being lost to the surroundings in a calorimetry set-up. | 
+chem-2021-wr-Q2aii | 2021 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.7 | Writing an oxidation half-equation for magnesium | 
+chem-2021-wr-Q2b | 2021 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.7 | Explaining two safety hazards linked to using a magnesium-sodium hybrid cell. | 
+chem-2021-wr-Q2c | 2021 | Energy options: fuels, galvani | written |m 3 |pct None |mean 0.7 | Justifying why an electrolyte must be molten for magnesium production by electrolysis. | Several candidates missed the need for a molten electrolyte and justified their answer with unsuitable reasoning.
+chem-2021-wr-Q3a | 2021 | Organic compounds: structure a | written |m 1 |pct None |mean 0.7 | Defining an essential amino acid and explaining why it must come from the diet. | 
+chem-2021-wr-Q3bi | 2021 | Organic compounds: structure a | written |m 1 |pct None |mean 0.8 | Identifying the bond or atom group that marks a peptide linkage in a structure. | 
+chem-2021-wr-Q3bii | 2021 | Organic compounds: structure a | written |m 1 |pct None |mean 0.6 | Identifying an essential amino acid from its structure | 
+chem-2021-wr-Q3c | 2021 | Organic compounds: structure a | written |m 2 |pct None |mean 0.9 | Explaining how conditions such as pH or temperature affect protein shape. | A frequent error was assuming that acid alone automatically denatures a protein.
+chem-2021-wr-Q3di | 2021 | Organic compounds: structure a | written |m 1 |pct None |mean 0.6 | Identifying a feature of unsaturated fats | 
+chem-2021-wr-Q3dii | 2021 | Organic compounds: structure a | written |m 3 |pct None |mean 1.8 | Naming an unsaturated fatty acid from its structural description and justifying the choice. | Candidates generally grasped the underlying concept but gave too little detail in their answers.
+chem-2021-wr-Q3e | 2021 | Organic compounds: structure a | written |m 3 |pct None |mean 1.7 | Describing two shared structural features of two carbohydrates built from glucose units. | Many candidates did not clearly describe how the glucose units are joined in the two compounds.
+chem-2021-wr-Q4a | 2021 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.2 | Describing features of a chemical energy process | 
+chem-2021-wr-Q4bi | 2021 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.4 | Representing a reaction on an energy diagram | 
+chem-2021-wr-Q4bii | 2021 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.7 | Drawing a reaction arrow correctly within a labelled box as instructed. | 
+chem-2021-wr-Q4c | 2021 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.3 | Writing a balanced equation for a cell process | 
+chem-2021-wr-Q4d | 2021 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.4 | Calculating energy released from a measured quantity, giving the answer with correct units. | Many candidates had the right number but wrong units.
+chem-2021-wr-Q4e | 2021 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.7 | Recognising an accepted response about an energy process | 
+chem-2021-wr-Q4f | 2021 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.5 | Recognising an accepted response about energy output | 
+chem-2021-wr-Q5a | 2021 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.6 | Summing energy contributions from several components to find a total energy value. | Performance was strong; the main slip was writing incorrect units in the answer.
+chem-2021-wr-Q5b | 2021 | Organic compounds: structure a | written |m 3 |pct None |mean 0.6 | Linking vitamin properties from the study design to their chemical behaviour, a weaker area for candidates. | A frequent mistake was describing the denaturation of a vitamin.
+chem-2021-wr-Q5c | 2021 | Organic compounds: structure a | written |m 2 |pct None |mean 1.2 | Calculating moles of iodine from a known concentration and titre volume. | 
+chem-2021-wr-Q5d | 2021 | Organic compounds: structure a | written |m 2 |pct None |mean 0.9 | Giving one of two acceptable explanations for a result in a titration-based analysis. | 
+chem-2021-wr-Q6a | 2021 | Scientific investigation: meth | written |m 2 |pct None |mean 1.3 | Proposing reasonable synthesis routes for a target organic compound from given starting materials. | Numerous candidates drew an incorrect halogenoalkane structure in place of the intended one.
+chem-2021-wr-Q6bi | 2021 | Organic compounds: structure a | written |m 2 |pct None |mean 1.3 | Writing one of several valid equations for producing an alcohol from a given reactant. | The broad wording of 'sodium salt' caused some candidates to misidentify the reactant.
+chem-2021-wr-Q6bii | 2021 | Organic compounds: structure a | written |m 3 |pct None |mean 2.0 | Calculating percentage atom economy from the masses of desired product and reactants or products. | Candidates could still earn marks here if their earlier equation was wrong but used consistently.
+chem-2021-wr-Q6c | 2021 | Organic compounds: structure a | written |m 1 |pct None |mean 0.7 | Naming a carboxylic acid | 
+chem-2021-wr-Q6d | 2021 | Organic compounds: structure a | written |m 1 |pct None |mean 0.2 | Recognising an amide group and drawing it correctly in a skeletal structure. | 
+chem-2021-wr-Q7a | 2021 | Organic compounds: structure a | written |m 1 |pct None |mean 0.5 | Identifying a compound from its data | 
+chem-2021-wr-Q7b | 2021 | Analysis: spectroscopy, chroma | written |m 3 |pct None |mean 1.3 | Using spectral evidence to rule out candidate compounds by the functional groups they lack. | Many candidates failed to tie the spectral feature to the specific bond in an alcohol.
+chem-2021-wr-Q7ci | 2021 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.5 | Identifying fragment ions in a mass spectrum that match a given molecular structure. | 
+chem-2021-wr-Q7cii | 2021 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.3 | Naming what the horizontal axis of a mass spectrum measures. | Understanding the underlying principles of instrumental analysis techniques proved difficult for many students.
+chem-2021-wr-Q7ciii | 2021 | Analysis: spectroscopy, chroma | written |m 2 |pct None |mean 0.8 | Explaining why a particular ionic species is needed for a spectral peak to appear. | 
+chem-2021-wr-Q8a | 2021 | Yield and rate: equilibrium, r | written |m 4 |pct None |mean 2.3 | Constructing a stepwise equilibrium-based argument; more than one valid approach was possible. | A sample response is shown to illustrate one of several acceptable routes.
+chem-2021-wr-Q8b | 2021 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 1.0 | Naming the two essential points a complete response needed to include. | 
+chem-2021-wr-Q8c | 2021 | Yield and rate: equilibrium, r | written |m 3 |pct None |mean 1.2 | Linking a reaction change to how a reactant's concentration responds over time. | Supplementing the written link with a concentration-time graph was not required but helped some students.
+chem-2021-wr-Q9a | 2021 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.2 | Stating two points about a measurement method | 
+chem-2021-wr-Q9bi | 2021 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.7 | Stating an operating change for an instrument | 
+chem-2021-wr-Q9bii | 2021 | Analysis: spectroscopy, chroma | written |m 3 |pct None |mean 0.5 | Ordering the steps of an analytical procedure | 
+chem-2021-wr-Q9ci | 2021 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.1 | Stating a valid adjustment to an instrument's operating settings; several answers accepted. | Repeating trials was a frequent wrong answer, since it does not alter the instrument's operating conditions.
+chem-2021-wr-Q9cii | 2021 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.2 | Explaining how overlapping signal peaks introduce error into a measurement. | Overlapping peaks were the main issue candidates needed to identify.
+chem-2021-wr-Q9d | 2021 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.7 | Stating one acceptable scientific concept; any single one earned the mark. | 
+chem-2021-wr-Q9ei | 2021 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.3 | Identifying experimental variables that were left uncontrolled in the described procedure. | 
+chem-2021-wr-Q9eii | 2021 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.4 | Connecting an uncontrolled variable's effect to the validity of experimental results. | 
+chem-2021-wr-Q10a | 2021 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.3 | Listing the required points in a multi-part explanation of an energy-producing process. | Many candidates omitted cellular respiration even though the question clearly asked for it.
+chem-2021-wr-Q10b | 2021 | Yield and rate: equilibrium, r | written |m 5 |pct None |mean 1.3 | Listing the points required for full marks on a multi-part question. | 
+chem-2020-mc-Q1 | 2020 | Organic compounds: structure a | mcq |m 1 |pct 73 |mean None | Recognising the type of polymerisation that forms a carbohydrate storage molecule from glucose units. | 
+chem-2020-mc-Q3 | 2020 | Energy options: fuels, galvani | mcq |m 1 |pct 86 |mean None | Tracking electron flow between the oxidation and reduction sites of a galvanic cell. | 
+chem-2020-mc-Q4 | 2020 | Organic compounds: structure a | mcq |m 1 |pct 63 |mean None | Naming a compound by applying functional group priority rules to a molecule with two functional groups. | 
+chem-2020-mc-Q5 | 2020 | Organic compounds: structure a | mcq |m 1 |pct 67 |mean None | Identifying which reactions in a set involve water as a reactant. | 
+chem-2020-mc-Q7 | 2020 | Organic compounds: structure a | mcq |m 1 |pct 46 |mean None | Naming a dihaloalkane from its structure | 
+chem-2020-mc-Q9 | 2020 | Yield and rate: equilibrium, r | mcq |m 1 |pct 28 |mean None | Interpreting a temperature-versus-time graph | 
+chem-2020-mc-Q14 | 2020 | Energy options: fuels, galvani | mcq |m 1 |pct 45 |mean None | Using an equilibrium constant to predict the new value after the equation is rescaled. | 
+chem-2020-mc-Q16 | 2020 | Organic compounds: structure a | mcq |m 1 |pct 20 |mean None | Ranking molecular substances by boiling point using their intermolecular force strengths. | 
+chem-2020-mc-Q17 | 2020 | Yield and rate: equilibrium, r | mcq |m 1 |pct 60 |mean None | Interpreting how a gradual graph response after a change indicates which variable was altered. | 
+chem-2020-mc-Q18 | 2020 | Energy options: fuels, galvani | mcq |m 1 |pct 67 |mean None | Calculating energy transferred to water from a temperature rise using specific heat capacity. | 
+chem-2020-mc-Q19 | 2020 | Yield and rate: equilibrium, r | mcq |m 1 |pct 22 |mean None | Predicting how a temperature change affects both the speed of reaction and the equilibrium position. | 
+chem-2020-mc-Q20 | 2020 | Analysis: spectroscopy, chroma | mcq |m 1 |pct 47 |mean None | Explaining how changing a mobile-phase property affects separation speed in chromatography. | 
+chem-2020-mc-Q21 | 2020 | Organic compounds: structure a | mcq |m 1 |pct 48 |mean None | Matching an absorption peak position in an infrared spectrum to a bond type. | 
+chem-2020-mc-Q23 | 2020 | Analysis: spectroscopy, chroma | mcq |m 1 |pct 30 |mean None | Working out the stoichiometric ratio of base to acid from the number of acidic groups in a molecule. | 
+chem-2020-mc-Q24 | 2020 | Analysis: spectroscopy, chroma | mcq |m 1 |pct 45 |mean None | Calculating an unknown concentration from a titration using a known aliquot volume and titrant concentration. | 
+chem-2020-mc-Q26 | 2020 | Energy options: fuels, galvani | mcq |m 1 |pct 38 |mean None | Explaining why an electrochemical energy source releases heat alongside electrical output. | 
+chem-2020-mc-Q27 | 2020 | Energy options: fuels, galvani | mcq |m 1 |pct 53 |mean None | Interpreting what a fuel's combustion energy value says about its usable energy output. | 
+chem-2020-mc-Q28 | 2020 | Energy options: fuels, galvani | mcq |m 1 |pct 22 |mean None | Writing and balancing a combustion equation for a carboxylic acid. | 
+chem-2020-mc-Q29 | 2020 | Organic compounds: structure a | mcq |m 1 |pct 61 |mean None | Distinguishing bonding types in protein structure | 
+chem-2020-mc-Q30 | 2020 | Energy options: fuels, galvani | mcq |m 1 |pct 55 |mean None | Using the electrochemical series to predict a reaction | 
+chem-2020-wr-Q1a | 2020 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.9 | Drawing a line on a graph with correct start and end points | 
+chem-2020-wr-Q1bi | 2020 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 1.3 | Applying Le Chatelier's principle to temperature and yield | 
+chem-2020-wr-Q1bii | 2020 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 1.3 | Identifying conditions that shift an equilibrium position, and explaining the shift. | Many candidates reasoned through rates or yield instead of applying Le Chatelier's principle.
+chem-2020-wr-Q1c | 2020 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.8 | Writing an equilibrium constant expression from a balanced equation, including the correct species. | A frequent error was substituting the wrong carbon oxide into the expression.
+chem-2020-wr-Q1d | 2020 | Yield and rate: equilibrium, r | written |m 3 |pct None |mean 1.6 | Calculating an equilibrium constant from initial amounts | 
+chem-2020-wr-Q2a | 2020 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.8 | Identifying the electrode where reduction occurs | 
+chem-2020-wr-Q2b | 2020 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.1 | Deciding the minimum cell voltage needed to drive a non-spontaneous electrolysis reaction. | Most candidates did not recognise that the calculated value had to exceed the threshold for electrolysis to occur.
+chem-2020-wr-Q2c | 2020 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.5 | Writing a balanced half-equation for the electrolysis reaction, with the correct direction. | A frequent problem was writing the reaction backwards, pointing to confusion over which way the process runs.
+chem-2020-wr-Q2d | 2020 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.7 | Identifying the correct oxidising agent in a described electrolysis reaction. | Some candidates named the element rather than the compound that acts as the oxidising agent.
+chem-2020-wr-Q2e | 2020 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.4 | Working through a multi-step charge calculation that includes an efficiency percentage. | Candidates often skipped converting between substance and electron amounts, and misapplying the efficiency percentage was the bigger problem.
+chem-2020-wr-Q3a | 2020 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.6 | Naming a branched haloalkane using IUPAC conventions for numbering and punctuation. | Hyphens belong only between numbers and letters, not between two parts of a name made of letters.
+chem-2020-wr-Q3b | 2020 | Organic compounds: structure a | written |m 1 |pct None |mean 0.4 | Identifying reagents for an alkene hydration | 
+chem-2020-wr-Q3c | 2020 | Organic compounds: structure a | written |m 1 |pct None |mean 0.5 | Drawing a structure for a stated molecule; several valid drawn forms were credited. | 
+chem-2020-wr-Q3d | 2020 | Organic compounds: structure a | written |m 1 |pct None |mean 0.5 | Naming reagents that would produce a given intermediate in an organic synthesis sequence. | Many candidates misread the reagents that were used to make the intermediate in the sequence.
+chem-2020-wr-Q3ei | 2020 | Organic compounds: structure a | written |m 1 |pct None |mean 0.4 | Predicting the organic product of a secondary alcohol oxidation and choosing which structures are possible. | Oxidation of a secondary alcohol gives only a ketone, yet many responses drew every candidate structure in the blank spaces.
+chem-2020-wr-Q3eii | 2020 | Organic compounds: structure a | written |m 1 |pct None |mean 0.6 | Naming a ketone product | 
+chem-2020-wr-Q3f | 2020 | Organic compounds: structure a | written |m 1 |pct None |mean 0.6 | Classifying an oxidation reaction | 
+chem-2020-wr-Q4a | 2020 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.4 | Writing the overall equation for the recharge reaction of a lithium-based cell. | Several candidates reversed one or more half-equations, misjudging which way each reaction runs when the cell is recharged.
+chem-2020-wr-Q4b | 2020 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.0 | Explaining how repeated recharging degrades a battery's usefulness over time. | 
+chem-2020-wr-Q4c | 2020 | Energy options: fuels, galvani | written |m 3 |pct None |mean 0.7 | Answering a battery-related question by applying one of two valid lines of reasoning. | 
+chem-2020-wr-Q4d | 2020 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.5 | Judging whether a gas taken in during one stage of a battery cycle is retained, and justifying the decision. | 
+chem-2020-wr-Q5a | 2020 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.6 | Writing the balanced equation for the aerobic breakdown of glucose in cells. | 
+chem-2020-wr-Q5bii | 2020 | Organic compounds: structure a | written |m 1 |pct None |mean 0.9 | Naming monosaccharides formed by hydrolysis | 
+chem-2020-wr-Q5biii | 2020 | Organic compounds: structure a | written |m 1 |pct None |mean 0.7 | Explaining a biological limit on human digestion of a plant polysaccharide, using enzymes. | Answers that said the substrate's shape did not suit human digestive enzymes were also accepted.
+chem-2020-wr-Q5c | 2020 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.9 | Calculating the energy content of a 100 g food sample from its macronutrient masses and per-gram energy values. | Most candidates managed this well; the main slip was giving the final value without the rounding the question specified.
+chem-2020-wr-Q5di | 2020 | Organic compounds: structure a | written |m 1 |pct None |mean 0.7 | Classifying a reaction that breaks peptide bonds | 
+chem-2020-wr-Q5dii | 2020 | Organic compounds: structure a | written |m 1 |pct None |mean 0.3 | Drawing the ionised structure of a molecule with two basic amino groups. | 
+chem-2020-wr-Q6a | 2020 | Organic compounds: structure a | written |m 1 |pct None |mean 0.8 | Writing a balanced equation for the incomplete combustion of methane. | 
+chem-2020-wr-Q6b | 2020 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 1.5 | Converting a given mass of methane to an amount in moles using molar mass. | A common slip was failing to convert the temperature into kelvin before using it in the calculation.
+chem-2020-wr-Q6c | 2020 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.9 | Calculating energy released from a given mass of methane using a per-gram energy value. | Generally well answered; some candidates wrongly applied water's density (0.997 g/mL) when converting water's mass.
+chem-2020-wr-Q6d | 2020 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.8 | Comparing two fuel sources on their environmental effects. | Many answers made two sound points, but most did not contrast the environmental impact of the two sources.
+chem-2020-wr-Q7a | 2020 | Organic compounds: structure a | written |m 3 |pct None |mean 0.6 | Explaining how heat alters protein structure when an egg is cooked. | Many left out that heat from hot water is what triggered the denaturation.
+chem-2020-wr-Q7bi | 2020 | Analysis: spectroscopy, chroma | written |m 3 |pct None |mean 0.8 | Explaining how chromatography separates a mixture by differences in how strongly components interact with a stationary phase. | The examiners listed several recurring causes of lost marks on this part.
+chem-2020-wr-Q7bii | 2020 | Organic compounds: structure a | written |m 4 |pct None |mean 1.5 | Identifying a fatty acid that meets a stated condition, using melting point data. | Some candidates restricted their answers to fatty acids for which melting point values were actually given.
+chem-2020-wr-Q7ci | 2020 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.9 | Deducing the molecular formula of a triglyceride formed from three fatty acids and glycerol. | Arithmetic slips were common but much rarer once candidates first set out the right working.
+chem-2020-wr-Q7cii | 2020 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.3 | Calculating an amount in moles from a given mass and molar mass, then relating it to the iodine needed. | Some struggled to count the C=C double bonds and so to link them to the iodine required.
+chem-2020-wr-Q8a | 2020 | Organic compounds: structure a | written |m 2 |pct None |mean 1.0 | Deciding whether a compound is an alcohol, using its infrared spectral data and structural features. | Plenty of responses wrongly read the C-H peak as an O-H peak, and so concluded the compound was an alcohol.
+chem-2020-wr-Q8b | 2020 | Organic compounds: structure a | written |m 2 |pct None |mean 1.3 | Identifying spectral features of a compound | 
+chem-2020-wr-Q8c | 2020 | Analysis: spectroscopy, chroma | written |m 3 |pct None |mean 1.3 | Identifying features of the data that rule out or support candidate structures. | Some candidates, though, forced their chosen structure to fit the data instead of reading it first.
+chem-2020-wr-Q9a | 2020 | Analysis: spectroscopy, chroma | written |m 2 |pct None |mean 0.6 | Identifying a standard safety resource and precaution to consult before a practical involving hazardous chemicals. | 
+chem-2020-wr-Q9b | 2020 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.9 | Identifying a variable that affects reaction rate | 
+chem-2020-wr-Q9c | 2020 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 1.5 | Identifying variables measured or controlled in an experiment | 
+chem-2020-wr-Q9di | 2020 | Yield and rate: equilibrium, r | written |m 3 |pct None |mean 1.5 | Describing how temperature affects reaction rate, using correct scientific terminology and reference to the measured time. | Most scored the opening point readily, while many missed the terminology needed for later points.
+chem-2020-wr-Q9dii | 2020 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.2 | Identifying a measured quantity in a rate experiment | 
+chem-2020-wr-Q9e | 2020 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 0.9 | Identifying two valid aims or features of a practical testing how temperature affects reaction rate. | Most answers missed the point of the practical, which was to find out how temperature changed the reaction rate.
+chem-2020-wr-Q9f | 2020 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 0.6 | Suggesting suitable improvements to a rate experiment | 
+chem-2020-wr-Q10a | 2020 | Organic compounds: structure a | written |m 3 |pct None |mean 0.5 | Describing a qualitative test, including the observation that would confirm a result. | Many also seemed unaware that a qualitative test has to rest on something observed.
+chem-2020-wr-Q10b | 2020 | Analysis: spectroscopy, chroma | written |m 4 |pct None |mean 1.0 | Describing the principle of IR spectroscopy | 
+chem-2018-wr-Q1ai | 2018 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.8 | Drawing a structural formula that shows a functional group | The most common error was not showing the O–H bond.
+chem-2018-wr-Q1aii | 2018 | Organic compounds: structure a | written |m 1 |pct None |mean 0.8 | Distinguishing molecular and structural formulas | 
+chem-2018-wr-Q1aiii | 2018 | Organic compounds: structure a | written |m 1 |pct None |mean 0.3 | Naming a branched alkane systematically | Systematic naming steps (longest chain, numbering, substituents) were a challenge.
+chem-2018-wr-Q1bi | 2018 | Organic compounds: structure a | written |m 1 |pct None |mean 0.6 | Identifying an alkene product of a reaction | 
+chem-2018-wr-Q1bii | 2018 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.5 | Identifying a reagent for oxidising a primary alcohol | 
+chem-2018-wr-Q1biii | 2018 | Organic compounds: structure a | written |m 1 |pct None |mean 0.5 | Drawing an amide structure from a reaction | Common errors were a wrong amide group and extra O or H atoms.
+chem-2018-wr-Q2a | 2018 | Yield and rate: equilibrium, r | written |m 3 |pct None |mean 1.7 | Explaining temperature effects on reaction rate in terms of time | Many ignored the time link and referred only to more collisions.
+chem-2018-wr-Q2b | 2018 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.9 | Explaining the role of a catalyst | 
+chem-2018-wr-Q2c | 2018 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 0.8 | Calculating amount of hydrogen peroxide from a gas volume | Many did not account for the stated fact that 1.00 L of solution gives 10.0 L of oxygen.
+chem-2018-wr-Q2d | 2018 | Yield and rate: equilibrium, r | written |m 3 |pct None |mean 1 | Designing a method to measure decomposition rate | Some read the question as asking how quickly the solution decomposes at different temperatures, which was wrong.
+chem-2018-wr-Q3a | 2018 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.9 | Identifying bonds from IR absorptions | Some named one bond as O–H although the compound contains only C, N and H.
+chem-2018-wr-Q3bi | 2018 | Analysis: spectroscopy, chroma | written |m 2 |pct None |mean 1.4 | Interpreting the molecular ion peak in mass spectrometry | Many did not refer to the m/z 73 peak on the spectrum.
+chem-2018-wr-Q3bii | 2018 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.5 | Distinguishing the base peak from the parent ion | Students could not tell the base peak from the parent ion peak.
+chem-2018-wr-Q3biii | 2018 | Scientific investigation: meth | written |m 2 |pct None |mean 1.5 | Drawing structures for a formula from fragment data | Most drew two structures, but some missed atoms, miscounted atoms or repeated structures.
+chem-2018-wr-Q3ci | 2018 | Scientific investigation: meth | written |m 2 |pct None |mean 1.5 | Classifying compounds from NMR or IR data | Answered well by many students.
+chem-2018-wr-Q3cii | 2018 | Organic compounds: structure a | written |m 2 |pct None |mean 0.5 | Drawing a structure with given carbon environments | Some thought there was an extra carbon in the amine link.
+chem-2018-wr-Q4a | 2018 | Organic compounds: structure a | written |m 1 |pct None |mean 0.3 | Using proline's structure to draw functional groups | Attempts to draw its full structure were unnecessary and mostly unsuccessful.
+chem-2018-wr-Q4b | 2018 | Organic compounds: structure a | written |m 3 |pct None |mean 1.2 | Explaining how a vitamin affects enzyme activity | Challenging for some students.
+chem-2018-wr-Q4ci | 2018 | Organic compounds: structure a | written |m 1 |pct None |mean 0.5 | Defining optical isomers | Some gave cis/trans isomers or double-bond features instead.
+chem-2018-wr-Q4cii | 2018 | Organic compounds: structure a | written |m 2 |pct None |mean 0.8 | Explaining coenzyme specificity through active-site fit | Many gave a bare statement about structure without explaining the fit.
+chem-2018-wr-Q4d | 2018 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 0.9 | Explaining why unsaturated fats differ from saturated fats | Many said 'double bonds' without specifying C=C.
+chem-2018-wr-Q5a | 2018 | Organic compounds: structure a | written |m 2 |pct None |mean 1.2 | Interpreting chromatogram peaks for identification | 
+chem-2018-wr-Q5b | 2018 | Analysis: spectroscopy, chroma | written |m 3 |pct None |mean 0.9 | Explaining retention time in terms of intermolecular attraction | Many answered about the data rather than the general principles of retention.
+chem-2018-wr-Q5ci | 2018 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.2 | Calculating product mass in a multi-step biofuel process | The range of errors suggested difficulty in using the data provided.
+chem-2018-wr-Q5cii | 2018 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.4 | Calculating energy released by a fuel mass | 
+chem-2018-wr-Q5d | 2018 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.8 | Linking hydroxyl groups to viscosity | Many recognised the -OH group but struggled to link it to higher viscosity.
+chem-2018-wr-Q6ai | 2018 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.9 | Writing an oxidation half-equation for ethanol | 
+chem-2018-wr-Q6aii | 2018 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.7 | Explaining the redox role of NAD+ | 
+chem-2018-wr-Q6bi | 2018 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.9 | Identifying electrodes in a galvanic cell | 
+chem-2018-wr-Q6bii | 2018 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.8 | Calculating cell potential from standard potentials | 
+chem-2018-wr-Q6biii | 2018 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.8 | Identifying direction of electron flow in a cell diagram | 
+chem-2018-wr-Q6biv | 2018 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.3 | Describing observable changes at electrodes | Mass changes were common but were not accepted as visible changes.
+chem-2018-wr-Q6c | 2018 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.7 | Explaining why half-cells must be separated | Many did not consider half-cell separation, which is essential for electrical rather than heat energy.
+chem-2018-wr-Q7a | 2018 | Yield and rate: equilibrium, r | written |m 3 |pct None |mean 1.6 | Predicting colour change from a temperature shift | Some read the exothermic forward reaction as endothermic and predicted a lighter colour.
+chem-2018-wr-Q7bi | 2018 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 1.1 | Calculating an equilibrium constant from concentrations | Many used the equilibrium law but misread concentrations or omitted units.
+chem-2018-wr-Q7bii | 2018 | Yield and rate: equilibrium, r | written |m 3 |pct None |mean 1.4 | Predicting equilibrium shift after a concentration change | 
+chem-2018-wr-Q8ai | 2018 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.6 | Explaining electrical connections in a fuel cell | Many did not link oxidation of H2 at the negative electrode to the connection rule.
+chem-2018-wr-Q8aii | 2018 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.4 | Writing an oxygen reduction half-equation for alkaline conditions | Many copied the acidic oxygen half-equation from the series rather than the one for this environment.
+chem-2018-wr-Q8bi | 2018 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.6 | Calculating charge from current and time | Errors included ignoring that there were four cells and not converting time into seconds.
+chem-2018-wr-Q8bii | 2018 | Yield and rate: equilibrium, r | written |m 1 |pct None |mean 0.6 | Using the ideal gas law to find pressure | 
+chem-2018-wr-Q8ci | 2018 | Energy options: fuels, galvani | written |m 2 |pct None |mean 0.9 | Calculating mass of fuel from energy values | Many did not realise that kJ divided by kJ g–1 gives a mass in grams.
+chem-2018-wr-Q8cii | 2018 | Energy options: fuels, galvani | written |m 2 |pct None |mean 1.1 | Calculating CO2 moles from combustion stoichiometry | Many did not recognise that 1 mol of fuel produces 12 mol of CO2.
+chem-2018-wr-Q8ciii | 2018 | Energy options: fuels, galvani | written |m 1 |pct None |mean 0.7 | Comparing CO2 output of two energy systems | 
+chem-2018-wr-Q9a | 2018 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.5 | Identifying a calibration method | 
+chem-2018-wr-Q9b | 2018 | Analysis: spectroscopy, chroma | written |m 1 |pct None |mean 0.5 | Identifying a systematic error in an electrical calibration | The question targeted systematic errors that apply only to the electrical calibration method.
+chem-2018-wr-Q9c | 2018 | Scientific investigation: meth | written |m 2 |pct None |mean 0.4 | Identifying limitations that affect accuracy but not reliability | Challenging for many students.
+chem-2018-wr-Q9d | 2018 | Yield and rate: equilibrium, r | written |m 2 |pct None |mean 1.2 | Comparing two students' calibration results | 
+chem-2018-wr-Q9e | 2018 | Energy options: fuels, galvani | written |m 3 |pct None |mean 1.5 | Calculating moles of a calibration standard and interpreting data | The results showed many students were unfamiliar with chemical calibration.
+chem-2018-wr-Q10a | 2018 | Organic compounds: structure a | written |m 4 |pct None |mean 1.3 | Drawing a triglyceride structure with ester groups | Many could not show the triglyceride structure or the correct placement of ester groups.
+chem-2018-wr-Q10b | 2018 | Organic compounds: structure a | written |m 3 |pct None |mean 1.3 | Explaining glycaemic index and how food form matters | Some assumed the form in which coconut is eaten made no difference.

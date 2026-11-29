@@ -1,0 +1,77 @@
+{
+ "items": [
+  {
+   "id": "chem34a3-ir-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q8a",
+    "chem-2018-wr-Q3a"
+   ],
+   "basis": "Two-part IR written item (judge the claim, name one absorption). Judge A's 72 ignores the 2020 Q8a examiner note that many students misread C-H as O-H, and that item is the closest IR-judgement skill in the pack (mean 1.0/2). Judge B's 40 leans on that note too heavily: the ester's absence of O-H and presence of C=O is standard recall, and 2018 Q3a (mean 0.9/1) shows bond identification from IR is usually well done. Settled at 60."
+  },
+  {
+   "id": "chem-6-3-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5d"
+   ],
+   "basis": "Same skill as 2022 Q5d (counting distinct proton environments, mean 1.3/2 = 65%), but that item is written, so confidence stays medium. Judge A's 75 is slightly high for a four-option check that needs equivalence reasoning. Judge B's 58 uses 2021 Q30 (47%), a general NMR interpretation item that tests a different skill and is a weaker match, and it underrates the 1-in-4 guessing floor. Settled at 70."
+  },
+  {
+   "id": "chem-6-3-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7b"
+   ],
+   "basis": "Closest match is 2023 Q7b (n+1 neighbour counting, mean 0.5/1 = 50%), which is the same n+1 skill though written. Judge A's 50 holds up. Judge B's 35 cites 2021 Q30, a general NMR item, so it is a weaker anchor. The quintet distractor catches off-by-one counting, but the 4-option MCQ format sets a 25% guessing floor and keeps the rating near the middle. Settled at 50."
+  },
+  {
+   "id": "chem-6-3-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "No TMS-specific statistic in the pack, so the only anchor is 2021 Q30 (same NMR area, mean 47%). That is an interpretation item, not recall, so it is a loose match. Judge A's low confidence is more honest about the missing match, but the rubric accepts same-area evidence as medium. The recall of single signal and inertness is familiar, but the item asks for two reasons and the model answer says 'any two of', which needs care. Settled at 65."
+  },
+  {
+   "id": "chem-6-3-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7b"
+   ],
+   "basis": "The item needs an ethyl group inferred from both triplet and quartet, so the n+1 rule is applied in both directions. 2023 Q7b (n+1, mean 50%) is the closest skill. Judge B's 35 cites 2023 Q7d, a 3-mark item on explaining functional-group spectral features, which is a different skill and demand, so it is a weak anchor. Judge A's 60 is slightly high for an inverse-reasoning step. Settled at 55."
+  },
+  {
+   "id": "chem34a3-nmr-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7b"
+   ],
+   "basis": "This is the same 1-chloropropane sextet item as chem-6-3-13 with options reordered, so it takes the same rating for consistency. The 2023 Q7b n+1 anchor is the closest evidence. Judge B's 2021 Q30 anchor is weaker. Settled at 50."
+  },
+  {
+   "id": "chem-6-4-6",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q6"
+   ],
+   "basis": "2023 Q6 tests the same skill (judging how HPLC retention times identify a component) in the same MCQ format; it recorded 43% correct. Judge B's citation is the right one, and high confidence is justified. Judge A's 2018 Q5a is a written chromatogram item, so it is a different format, and the high label was not justified. The correct option is the clearest of the four, and the distractors are obviously wrong, so the item sits a little above 43. Settled at 50."
+  },
+  {
+   "id": "chem-6-4-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Same 2023 Q18 entry for both judges. That item is an MCQ calibration reading (37% correct), and this one is a written single-step proportion with the numbers given, so format differs and confidence is medium, not high. Judge A's 45 rests on the MCQ's 37% too strictly, since this item gives the proportion directly. Judge B's 60 fits the single-step calculation better. Settled at 60."
+  }
+ ]
+}

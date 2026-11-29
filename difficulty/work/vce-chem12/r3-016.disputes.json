@@ -1,0 +1,58 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-016.json",
+ "disputes": [
+  {
+   "id": "chem12a3-go-20",
+   "a": {
+    "id": "chem12a3-go-20",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual link between surface temperature and the wavelength of emitted radiation."
+   },
+   "b": {
+    "id": "chem12a3-go-20",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual: Earth's cooler surface radiates infrared; the distractors are easy to rule out."
+   }
+  },
+  {
+   "id": "chem12a3-go-27",
+   "a": {
+    "id": "chem12a3-go-27",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Mechanism of shell dissolution via an equilibrium shift, where the correct option is the only one with a sound mechanism."
+   },
+   "b": {
+    "id": "chem12a3-go-27",
+    "p": 38,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q1bii"
+    ],
+    "basis": "Equilibrium explanation of CO3^2- removal shifting CaCO3 dissolution; D is correct among plausible wrong reasons."
+   }
+  },
+  {
+   "id": "vce-chem12-challenge-1",
+   "a": {
+    "id": "vce-chem12-challenge-1",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Weighted-average relative atomic mass, where the simple-mean 64.0 distractor pulls students off."
+   },
+   "b": {
+    "id": "vce-chem12-challenge-1",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Weighted average of isotopic masses; a percentage-weighted calculation that students often estimate wrongly."
+   }
+  }
+ ]
+}

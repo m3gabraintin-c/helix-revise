@@ -1,0 +1,575 @@
+{
+ "items": [
+  {
+   "id": "specialist-4-2-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-2",
+    "specialist-2020-e1-8"
+   ],
+   "basis": "MCQ logistic integral needs partial fractions, a 1/100 factor and the sign; multi-mark partial-fraction evidence sits near 48-50%."
+  },
+  {
+   "id": "specialist-4-2-24",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-2",
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Repeated-factor partial fractions, 2 steps, 1 mark; easier than the 4-5 mark evidence items."
+  },
+  {
+   "id": "specialist-4-2-25",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-2",
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Identity is given by the show step and the integral is a routine log form."
+  },
+  {
+   "id": "specialist-4-2-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-2",
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Log of a ratio with |x-1|/|x+1| sign traps; the two near-identical log options split weaker students."
+  },
+  {
+   "id": "specialist-4-3-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Standard sin^-1 recognition; distractors differ only by a scale factor."
+  },
+  {
+   "id": "specialist-4-3-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Arctan with a 1/3 factor; omitting the factor is the common error."
+  },
+  {
+   "id": "specialist-4-3-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Routine definite arctan integral with a familiar answer pi/4."
+  },
+  {
+   "id": "specialist-4-3-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Arctan with sqrt(3) scaling and exact simplification of the result."
+  },
+  {
+   "id": "specialist-4-3-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Definite arcsin evaluation at 1/2; the 1/6 distractor catches students who skip the inverse function."
+  },
+  {
+   "id": "specialist-4-3-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Sign of the antiderivative for -1/sqrt(1-x^2) is the discriminator among options."
+  },
+  {
+   "id": "specialist-4-3-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Arcsin with 3x inside needs the 1/3 factor; both the factor and argument are tested."
+  },
+  {
+   "id": "specialist-4-3-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b",
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Split into log and arctan parts with a numerator adjustment; two-part answer."
+  },
+  {
+   "id": "specialist-4-3-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Complete the square then arctan with a 1/2 factor; distractors exploit the factor."
+  },
+  {
+   "id": "specialist-4-3-10",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Factor 4 pulled out, arctan with 1/2 scale, then definite evaluation to pi/2."
+  },
+  {
+   "id": "specialist-4-3-11",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Complete the square under a root and recognise an arcsin with scale 3; several close distractors."
+  },
+  {
+   "id": "specialist-4-3-12",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Complete the square then arctan with a 1/2 factor, written and one mark."
+  },
+  {
+   "id": "specialist-4-3-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Arctan with scale 2 and the 1/2 factor; the factor is the usual error."
+  },
+  {
+   "id": "specialist-4-3-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8"
+   ],
+   "basis": "Reverse recognition of a log-type antiderivative; the correct integrand is a simple rational form."
+  },
+  {
+   "id": "specialist-4-3-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-8",
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Split numerator into log and arctan parts; the combined form is the discriminator."
+  },
+  {
+   "id": "specialist-4-3-16",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Definite arcsin with sqrt(2) scaling; evaluates to pi/4 after simplification."
+  },
+  {
+   "id": "specialist-4-3-17",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-3c",
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Area under an arctan-type curve needs the 6/9 factor and the tan^-1(sqrt3) value."
+  },
+  {
+   "id": "specialist-4-3-18",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-1a",
+    "specialist-2017-e1-10b"
+   ],
+   "basis": "Domain of a root-reciprocal needs open-interval reasoning; closed-interval distractor is common."
+  },
+  {
+   "id": "specialist-4-3-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Shifted arctan; students must keep the scale 3 and the shift in the argument."
+  },
+  {
+   "id": "specialist-4-3-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Split then recognise sqrt term and arcsin; two-part antiderivative."
+  },
+  {
+   "id": "specialist-4-3-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Definite arcsin over a symmetric interval; doubling the factor is the trap."
+  },
+  {
+   "id": "specialist-4-3-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Factor 2 from the denominator then arctan with scale 1/2; several factor distractors."
+  },
+  {
+   "id": "specialist-4-3-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Arcsin with 2x/3 argument and 1/2 factor; the factor is easy to miss."
+  },
+  {
+   "id": "specialist-4-3-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-5",
+    "specialist-2017-e1-1"
+   ],
+   "basis": "Verify a derivative by product rule, then evaluate an inverse-trig integral; the hence step needs insight."
+  },
+  {
+   "id": "specialist-4-3-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2"
+   ],
+   "basis": "Substitution u=x^2 reduces to arctan(u) with a 1/2 factor; several steps."
+  },
+  {
+   "id": "specialist-4-3-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Arctan with scale 2 over [0,2]; the 1/2 factor and tan^-1(1) evaluation."
+  },
+  {
+   "id": "specialist-4-4-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-8",
+    "specialist-2017-e1-10c"
+   ],
+   "basis": "Disc volume of sqrt(x) reduces to pi times integral of x; standard with pi-factor risk."
+  },
+  {
+   "id": "specialist-4-4-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-8",
+    "specialist-2017-e1-10c"
+   ],
+   "basis": "Disc volume of x^2 squared gives x^4; the pi/5 result is routine but a few steps."
+  },
+  {
+   "id": "specialist-4-4-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-9c",
+    "specialist-2018-e2-3a"
+   ],
+   "basis": "Rotation about the y-axis needs x^2 written as y; the axis change is the discriminator."
+  },
+  {
+   "id": "specialist-4-4-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-8",
+    "specialist-2017-e1-10c"
+   ],
+   "basis": "Volume of sin(x) needs the sin^2 double-angle integral; one mark but a trig step."
+  },
+  {
+   "id": "specialist-4-4-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-8"
+   ],
+   "basis": "Recall of the sphere disc formula with the squared radius; the options differ mainly by the squared term."
+  },
+  {
+   "id": "specialist-4-4-6",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-10",
+    "specialist-2020-e1-9b"
+   ],
+   "basis": "Arc length of x^(3/2) needs the root simplification; the exact form is hard to recognise."
+  },
+  {
+   "id": "specialist-4-4-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-3bi",
+    "specialist-2023-e1-7"
+   ],
+   "basis": "Recall of the surface area of revolution formula; the factor 2 pi and the sqrt term are the tests."
+  },
+  {
+   "id": "specialist-4-4-8",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-1fii"
+   ],
+   "basis": "Arc length of (2/3)x^(3/2) reduces to sqrt(1+x) with a clean result; same skill and marks as the evidence item."
+  },
+  {
+   "id": "specialist-4-4-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-8"
+   ],
+   "basis": "Cone volume by disc method with 2x; the pi factor and limits are the checks."
+  },
+  {
+   "id": "specialist-4-4-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-7"
+   ],
+   "basis": "Arc length of a line is routine via sqrt(1+m^2); the distractors reward a wrong formula."
+  },
+  {
+   "id": "specialist-4-4-11",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-10c",
+    "specialist-2018-e1-9c"
+   ],
+   "basis": "Washer volume between two curves with squared difference; several steps."
+  },
+  {
+   "id": "specialist-4-4-12",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-3bi",
+    "specialist-2023-e1-7"
+   ],
+   "basis": "Exact surface area of sqrt(x) needs the sqrt(x+1/4) simplification and exact evaluation; demanding for one mark."
+  },
+  {
+   "id": "specialist-4-4-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-3c",
+    "specialist-2023-e2-3bi"
+   ],
+   "basis": "Sphere surface area by revolution; students must recall or evaluate 4 pi r^2."
+  },
+  {
+   "id": "specialist-4-4-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-8",
+    "specialist-2018-e1-9c"
+   ],
+   "basis": "Volume of e^x gives integral of e^(2x); the 1/2 factor is the common error."
+  },
+  {
+   "id": "specialist-4-4-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-8"
+   ],
+   "basis": "Volume of sec(x) needs the sec^2 antiderivative tan(x) at pi/4; recall-based."
+  },
+  {
+   "id": "specialist-4-4-16",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-8",
+    "specialist-2017-e1-10c"
+   ],
+   "basis": "Washer volume between x^2 and 2x needs the intersection points and two squared terms."
+  },
+  {
+   "id": "specialist-4-4-17",
+   "p": 22,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-9c",
+    "specialist-2018-e2-3a"
+   ],
+   "basis": "Rotation about the y-axis of a log curve needs x^2 = e^(2y); the setup is hard."
+  },
+  {
+   "id": "specialist-4-4-18",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-10",
+    "specialist-2020-e1-9b"
+   ],
+   "basis": "Arc length simplifies to (x^2+1)^2 under the root; the simplification is the hard step."
+  },
+  {
+   "id": "specialist-4-4-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-3ai",
+    "specialist-2023-e2-3bi"
+   ],
+   "basis": "Curved surface of a cone-type line by revolution; the sqrt(5) factor and 2 pi factor."
+  },
+  {
+   "id": "specialist-4-4-20",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-9c",
+    "specialist-2019-e1-8"
+   ],
+   "basis": "Volume about the y-axis of x^2/4 needs x^2 = 4y and an exact then rounded answer."
+  },
+  {
+   "id": "specialist-4-4-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-8"
+   ],
+   "basis": "Volume of 1/x about the x-axis is pi times integral of 1/x^2; the arithmetic is short."
+  },
+  {
+   "id": "specialist-4-4-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-7",
+    "specialist-2020-e1-9b"
+   ],
+   "basis": "Recall of the arc length formula for sin(x); the sqrt(1+cos^2) form is the test."
+  },
+  {
+   "id": "specialist-4-4-23",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-9c"
+   ],
+   "basis": "Volume about the y-axis of 4-y^2 by discs in y; setup and integration are multi-step."
+  },
+  {
+   "id": "specialist-4-4-24",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-1fi",
+    "specialist-2023-e2-1fii"
+   ],
+   "basis": "Arc length of ln(cos x) with a given sec integral; one mark, the derivative and sec+tan are the steps."
+  },
+  {
+   "id": "specialist-4-4-25",
+   "p": 18,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-7",
+    "specialist-2023-e2-3d"
+   ],
+   "basis": "Exact surface area of x^3 needs sqrt(1+9x^4) and a non-trivial exact result; very demanding."
+  },
+  {
+   "id": "specialist-4-4-c1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-1fii"
+   ],
+   "basis": "Arc length of (2/3)x^(3/2) from 0 to 3 reduces to sqrt(1+x); same skill and marks as the evidence item."
+  },
+  {
+   "id": "specialist-5-1-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-1",
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Separable with exponential; the general solution is recognised among options; routine."
+  },
+  {
+   "id": "specialist-5-1-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-1",
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Separable dy/dx=y/x with initial condition gives y=Cx; the answer 6 is the check."
+  },
+  {
+   "id": "specialist-5-1-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-1",
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Separable e^(-y) gives e^y = x+1 and a log; the sign in the log option is the discriminator."
+  },
+  {
+   "id": "specialist-5-1-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-3bi",
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Recognising separability by factorising to x(y+1); distractors are obviously non-separable."
+  }
+ ]
+}

@@ -1,0 +1,1206 @@
+{
+ "batch": "difficulty/batches/specialist/r3-012.json",
+ "items": [
+  {
+   "id": "specialist-7-4-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Velocity at one instant then speed; cited same-skill item averaged 50% and this one is shorter.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-7-4-20",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1biii",
+    "specialist-2020-e2-1d"
+   ],
+   "basis": "Helix speed is constant so distance is speed times time; cited distance item averaged 60% but needs integration.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-7-4-21",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-1c",
+    "specialist-2020-e2-1c"
+   ],
+   "basis": "Projectile maximum height via v_y=0 and constant-acceleration formulas; cited formula item averaged 50%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-7-4-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1bii",
+    "specialist-2020-e2-5d"
+   ],
+   "basis": "Two integrations with initial conditions then recognising a unit circle; multi-step with one mark.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-7-4-23",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2020-e2-1a"
+   ],
+   "basis": "Judge b holds. The cited 2020 entry tests the same skill (Cartesian equation of a parametric path), written, 2 marks, mean 1.6/2 = 80%. Judge a's cited 2019 entry is a particle-collision item on a different skill. Held below 80 because this 1-mark item also requires the domain x >= -2, which is the commonly missed step.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-7-4-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2023-e1-10d"
+   ],
+   "basis": "Perpendicular velocity and acceleration gives a linear condition; cited same-skill item averaged 30% at two marks.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-7-4-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-4b",
+    "specialist-2019-e1-4"
+   ],
+   "basis": "Show no collision by checking both components at one time, then find a distance; cited collision items averaged 73% and 80%.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-7-4-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1biii"
+   ],
+   "basis": "Acceleration magnitude from a circular position vector needs two differentiations; cited item averaged 55%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b",
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Linearity of expectation for E(3X-2), one step; sign or scale slips are the only traps.",
+   "judges": {
+    "a": [
+     86,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Variance of 3X-2 needs the scale factor squared; the 12 option is the common error.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b",
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Neither judge's citation matches exactly. Judge a's 2017 entry (scaled sum variance, 70%) is the closer skill, but judge b's 2023 entry is about adding SDs, not scaling. Single-step MCQ scaling by |-2| with a sign distractor (-6) and a variance-like distractor (36). Set between the two judges' values.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-8-1-4",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Variances of independent X and Y add before rooting; subtracting variances gives the sqrt(7) trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b",
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Linear expectation with a negative coefficient; the sign slip gives 32.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Var(4X-Y) = 16x2 + 5; subtracting variances (27) is a clear trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Sd of a five-term independent sum needs variances summed; adding sds (10) is common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b",
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Comparing Var(X1+X2) with Var(2X1) under independence; all options are close.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Sd of a six-apple total is 10 sqrt(6); the 60 g sum-of-sds trap is attractive.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Independent normal masses: variances add to 25 so sd is 5; the 7 option adds sds.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Pr(X>Y) reduces to a normal with mean 5 and sd 5; sign and tail choice cause slips.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Distribution of a linear combination of independent normals; the subtracted-variance option is the trap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Solve a squared 5 = 45 with a<0; the sign is decided by the constraint, and +3 is a trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Sd of a 40-car total is 200 sqrt(40), about 1265 kg; the 8000 kg option is a sum-of-sds trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Judge a holds. Judge b's rationale is wrong: 2 x 35/12 = 35/6 is the correct answer, while 35/3 = 4 x 35/12 is the Var(2X) scaling trap. Both judges cite the same 2017 entry (70%, examiner note on miscalculated variance of a scaled sum). Plausible distractor and a known error pattern pull it below 70.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-8-1-16",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Sum of independent normals then a tail probability with sd 5; 0.8413 versus 0.1587 confusion.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-17",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Difference of two normals with sd 0.05 and a positive-difference probability; sign flips are easy.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-18",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b",
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Variance additivity needs independence while mean additivity does not; the distinction is often misremembered.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-19",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a",
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Neither judge is fully right. Judge b's 'high' overstates the match: the 2017 entry is a mean-and-variance of a sum item, not a linear transform, so medium is correct. Judge a's 65 sits below both cited entries (85% and 70%). The mean (-19) is routine and the SD needs |-2| x 3 = 6, so 75 is the midpoint of the evidence.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-8-1-20",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a",
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Sum of independent normals then a probability; cited items show sd and probability slips.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-21",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6b",
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Explaining why variances add for a difference; cited difference-of-variables item shows students neglect negative terms.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-22",
+   "p": 69,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Mean and sd of a sum of independent normals for eight bars plus a box; variances must be summed before rooting.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6b",
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Pr(A>2B) needs A-2B with variance 64+36; the cited difference item averaged 23%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-24",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6b"
+   ],
+   "basis": "Var(X) from E(X^2) minus squared mean, then scaled by 9; cited variance item averaged 70%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a",
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Total of four swimmers is N(240, 3^2) then a tail probability; sd of the sum and the probability are both needed.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-1-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Pr(2X-Y>20) needs mean 14 and variance 25 before standardising; cited probability item averaged 45%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "sd of the sample mean is sigma over root n; cited sample-mean item shows students misusing the sd.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-2",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "E(X-bar) equals mu from the sampling distribution; very low demand.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "CLT statement; the population-becomes-normal misconception is the main distractor.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Halving the sd needs n multiplied by 4 since sd is proportional to 1/root n; root 2 and 2 are traps.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-5",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Normal population gives exact normality at any n; the n<30 misconception is the trap.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Pr(X-bar > 20.5) with sd 0.5 gives z=1; using sd 4 gives the 0.4503 trap.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Pr(X-bar < 19) with sd 0.5 gives z=-2; complement and sd slips are common.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6d",
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "Smallest n with sigma over root n at most 0.5 gives n of at least 144; 72 is an arithmetic trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-9",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising a population parameter versus a sample statistic; no matching verified statistic.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "Var(X-bar) = sigma^2/n; the sigma^2 over root n option is the main error.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "Sd of the mean of 16 adults is 8/4 = 2; the 4 and 0.5 options are traps.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-12",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Pr(X-bar > 173) with sd 2 gives z=1.5 and 0.0668; the 0.9332 complement is a trap.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing n for a normal approximation under skew; the largest option is the most reasonable.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-14",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Effect of increasing n: mean stays at mu while sd falls; the mean-change options are clear traps.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-15",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Sampling distribution of a sum: mean 400 and sd 2 root 50 about 14.1; sum-versus-mean and sd-addition errors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a",
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Non-normal population with n=100 gives sd 0.5 and z=2; the 0.1587 option is a z=1 trap.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "Sd of the mean of 105 die rolls is 1/6; the variance 1/36 option is the trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-18",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "Middle 95% of sample means with sd 3 gives about plus or minus 5.88; population-width intervals are traps.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of the sampling distribution; full credit needs all possible samples of size n.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Interval probability for a sample mean with sd 1 gives Pr(-2<Z<1); two tails must be combined.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-6a"
+   ],
+   "basis": "Judge b's evidence is the better choice, though its cited entry is a calculation rather than an explanation. Judge a's 'low, no evidence' is not right: a verified same-area entry exists (sampling distribution, 45%), and the course's probability and statistics area averages 60.1%. Written CLT explanations need several elements (large n, mean mu, sd sigma/root n, approximate normality) and students often misstate the CLT as making the population normal, so p is set at 45, below both judges' values.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-8-2-22",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6d",
+    "specialist-2019-e2-6a",
+    "specialist-2023-e2-6c"
+   ],
+   "basis": "Strict inequality 1.8/root n below 0.2 gives n above 81, so n=82; n=81 is a boundary trap.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Sd of the sample mean is 1 so Pr(X-bar < 174) is a z=-1 tail probability.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-24",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguish sigma, sigma over root n and s; cited item shows population versus sample sd confusion at 50%.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-25",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Invert sigma over root 25 = 3 to get sigma = 15; dividing instead of multiplying is the slip.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-8-2-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-6b"
+   ],
+   "basis": "Pr(X-bar > 53) with sd 2 gives z=1.5 and 0.0668; a wrong sd gives 0.1587 or 0.0228.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

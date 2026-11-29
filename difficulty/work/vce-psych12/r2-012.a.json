@@ -1,0 +1,762 @@
+{
+ "items": [
+  {
+   "id": "psych12a3-gp-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "4-option MCQ linking papillae density to supertaster status; recall-level with a clear answer, near the MCQ base rate."
+  },
+  {
+   "id": "psych12a3-gp-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Four-step pathway ordering that students can confuse with a plausible distractor."
+  },
+  {
+   "id": "psych12a3-gp-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-mark sweet-taste description requiring a full chain from tongue to cortex."
+  },
+  {
+   "id": "psych12a3-gp-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Two-mark explanation linking smell to flavour; many students describe only one sense."
+  },
+  {
+   "id": "psych12a3-gp-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Two-mark comparison of supertasters and non-tasters needing a stated difference and its effect."
+  },
+  {
+   "id": "psych12a3-gp-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Direct recall that sour taste is detected by hydrogen ions; distractors are clearly wrong."
+  },
+  {
+   "id": "psych12a3-gp-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Recall of circumvallate papillae location, a detail often confused with other papillae."
+  },
+  {
+   "id": "psych12a3-gp-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Requires knowing filiform papillae lack taste buds, a counter-intuitive fact."
+  },
+  {
+   "id": "psych12a3-gp-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Numeric recall of taste receptor lifespan with a close distractor, so many students guess."
+  },
+  {
+   "id": "psych12a3-gp-13",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Recognition of adaptation as decline in sensitivity to a constant taste; a common term."
+  },
+  {
+   "id": "psych12a3-gp-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Scenario clearly describes conditioned taste aversion; distractors are obviously off-topic."
+  },
+  {
+   "id": "psych12a3-gp-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Recall that newborns prefer sweet; a basic fact with a familiar answer."
+  },
+  {
+   "id": "psych12a3-gp-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Recall that bitter sensitivity varies with a gene; the link is less commonly taught."
+  },
+  {
+   "id": "psych12a3-gp-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Recognition that the tongue map is a myth; the wording of distractors is close."
+  },
+  {
+   "id": "psych12a3-gp-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Recall of age-related taste decline; plausible distractors about sensitivity."
+  },
+  {
+   "id": "psych12a3-gp-19",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Recall of glutamate as the umami substance, linked to MSG in the stem."
+  },
+  {
+   "id": "psych12a3-gp-20",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Application of evolutionary reasoning that bitterness signals toxins; a moderately familiar idea."
+  },
+  {
+   "id": "psych12a3-gp-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Distinguishing somatosensory temperature from taste; a conceptual but direct item."
+  },
+  {
+   "id": "psych12a3-gp-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Applies sensory interaction to a colour-taste scenario; students must link vision and taste."
+  },
+  {
+   "id": "psych12a3-gp-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Clear definition-level distinction between sensation and perception."
+  },
+  {
+   "id": "psych12a3-gp-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Numeric recall of adult taste bud count; the magnitudes are close together."
+  },
+  {
+   "id": "psych12a3-gp-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Long option wording describing taste receptor cells; the correct option needs careful reading."
+  },
+  {
+   "id": "psych12a3-gp-26",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "One-mark recall of a taste bud location other than the tongue."
+  },
+  {
+   "id": "psych12a3-gp-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "One-mark description of fungiform papillae location and shape."
+  },
+  {
+   "id": "psych12a3-gp-28",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Two-mark role of the thalamus, a structure students often omit from the pathway."
+  },
+  {
+   "id": "psych12a3-gp-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Two-mark explanation of chemical senses requiring a conceptual link to receptor activation."
+  },
+  {
+   "id": "psych12a3-gp-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Two-mark survival reasoning that sourness signals unripe or spoiled food."
+  },
+  {
+   "id": "psych12a3-gp-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Two-mark comparison of taste and olfactory receptor locations requiring two precise locations."
+  },
+  {
+   "id": "psych12a3-gp-32",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-mark application of receptor processes plus a second factor; multi-step."
+  },
+  {
+   "id": "psych12a3-gp-33",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-step transduction outline with precise sequencing; the hardest recall in the batch."
+  },
+  {
+   "id": "vce-psych12-gu-c1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Everyday scenario with a clearly correct answer on smell's role in flavour."
+  },
+  {
+   "id": "psych12a3-dpi-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Recognition of the Muller-Lyer fins as the cause; a classic, widely known illusion."
+  },
+  {
+   "id": "psych12a3-dpi-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Ames room scenario with a distractor about room size; requires the distorted-room concept."
+  },
+  {
+   "id": "psych12a3-dpi-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Identifies the Ponzo illusion from a familiar railway image."
+  },
+  {
+   "id": "psych12a3-dpi-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Definition-level distinction between an illusion and a hallucination."
+  },
+  {
+   "id": "psych12a3-dpi-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Conceptual item on perception as constructive, with a clear correct option."
+  },
+  {
+   "id": "psych12a3-dpi-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-mark moon illusion explanation requiring depth cues and a contrast between positions."
+  },
+  {
+   "id": "psych12a3-dpi-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-mark description and explanation of the Muller-Lyer illusion; familiar content."
+  },
+  {
+   "id": "psych12a3-dpi-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Two-mark definition plus an example; accessible but requires precise wording."
+  },
+  {
+   "id": "psych12a3-dpi-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Hering illusion needs knowing the background distorts line straightness; less familiar."
+  },
+  {
+   "id": "psych12a3-dpi-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Penrose triangle reasoning about inconsistent depth cues is conceptually demanding."
+  },
+  {
+   "id": "psych12a3-dpi-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Ambiguous figure identified from the description of alternating cube views."
+  },
+  {
+   "id": "psych12a3-dpi-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Simultaneous brightness contrast; distractors include similar-sounding illusions."
+  },
+  {
+   "id": "psych12a3-dpi-13",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Zollner illusion mechanism; less familiar than Muller-Lyer and easily confused."
+  },
+  {
+   "id": "psych12a3-dpi-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Shading cue for bulges versus hollows; a conceptual application of depth cues."
+  },
+  {
+   "id": "psych12a3-dpi-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Horizontal-vertical illusion, a commonly taught illusion with a clear explanation option."
+  },
+  {
+   "id": "psych12a3-dpi-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "McGurk effect identified from a scenario; the correct option is recognisable."
+  },
+  {
+   "id": "psych12a3-dpi-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Size-weight illusion needs the expectation-based explanation, against a plausible density distractor."
+  },
+  {
+   "id": "psych12a3-dpi-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Autokinetic effect in darkness; the explanation needs lack of reference points."
+  },
+  {
+   "id": "psych12a3-dpi-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Phi phenomenon as apparent motion; distractors include motion aftereffect."
+  },
+  {
+   "id": "psych12a3-dpi-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Shepard tone is an uncommon auditory illusion; few students will know the name."
+  },
+  {
+   "id": "psych12a3-dpi-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q5",
+    "psychology-2024-mc-q19",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Poggendorff illusion requires reasoning about the edges distorting the angle."
+  },
+  {
+   "id": "psych12a3-dpi-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Two-mark waterfall illusion with both the percept and the neural fatigue mechanism."
+  },
+  {
+   "id": "psych12a3-dpi-23",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Four-mark hollow-face explanation requiring top-down processing reasoning across three points."
+  },
+  {
+   "id": "psych12a3-dpi-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Two-mark Kanizsa triangle description plus a closure explanation."
+  },
+  {
+   "id": "psych12a3-dpi-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-mark Shepard table explanation requiring perspective and size-distance scaling."
+  },
+  {
+   "id": "psych12a3-dpi-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Two-mark cross-cultural finding with a suggested implication; specific study detail needed."
+  },
+  {
+   "id": "psych12a3-dpi-27",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "One-mark figure-ground definition with a familiar example."
+  },
+  {
+   "id": "psych12a3-dpi-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-mark Ebbinghaus illusion with the size-contrast explanation."
+  },
+  {
+   "id": "psych12a3-dpi-29",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2b",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Four-mark perceptual set explanation requiring a two-viewer example; multi-part."
+  }
+ ]
+}

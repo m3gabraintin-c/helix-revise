@@ -1,0 +1,508 @@
+{
+ "items": [
+  {
+   "id": "specialist-1-3-9",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs recognising 30031 as composite; the other products give primes, so elimination is available."
+  },
+  {
+   "id": "specialist-1-3-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrapositive of a simple parity statement; the converse-of-negation distractor is a common error."
+  },
+  {
+   "id": "specialist-1-3-11",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parity contradiction (even versus odd); three distractors are easy to eliminate."
+  },
+  {
+   "id": "specialist-1-3-12",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written contradiction proof about rationals; the assumption must be set up and the contradiction reached."
+  },
+  {
+   "id": "specialist-1-3-13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Next step after assuming N is the largest even integer: N+2 is even and larger."
+  },
+  {
+   "id": "specialist-1-3-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires the contrapositive (x and y rational implies xy rational); the wording invites confusion."
+  },
+  {
+   "id": "specialist-1-3-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrapositive case analysis on residues mod 3; the cases are routine but must be identified."
+  },
+  {
+   "id": "specialist-1-3-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written contradiction or contrapositive proof with a short algebraic step."
+  },
+  {
+   "id": "specialist-1-3-17",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parity contradiction on 4a + 6b; the key observation that the left side is even must be spotted."
+  },
+  {
+   "id": "specialist-1-3-18",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs prime-divisor reasoning from p^2 = 3q^2, a conceptual step students often skip."
+  },
+  {
+   "id": "specialist-1-3-19",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negation trap: the assumption must be a < 10 and b < 10, not an 'or' statement."
+  },
+  {
+   "id": "specialist-1-3-20",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written contradiction proof of an irrationality statement."
+  },
+  {
+   "id": "specialist-1-3-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must identify which facts (irrationality of sqrt 3, closure of rationals) complete the argument."
+  },
+  {
+   "id": "specialist-1-3-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify the invalid proof method; requires knowing direct, contrapositive and contradiction forms."
+  },
+  {
+   "id": "specialist-1-3-23",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pigeonhole reasoning for 13 students and 12 months; a standard argument."
+  },
+  {
+   "id": "specialist-1-3-24",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written contrapositive proof on integer parity."
+  },
+  {
+   "id": "specialist-1-3-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written proof using factorisation (x - y)(x + y) = 1 with positivity constraints."
+  },
+  {
+   "id": "specialist-1-3-c1",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written contradiction proof of an irrationality statement with a parity argument."
+  },
+  {
+   "id": "specialist-1-4-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Base step is a direct substitution at n = 1; same skill type as 2023-e1-8 but much easier."
+  },
+  {
+   "id": "specialist-1-4-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Recognising what the inductive step must show is conceptual and routine."
+  },
+  {
+   "id": "specialist-1-4-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Algebraic simplification to the target factorised form; errors common, similar to 2023-e1-8."
+  },
+  {
+   "id": "specialist-1-4-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Standard sum-of-integers induction; routine compared with 2023-e1-8."
+  },
+  {
+   "id": "specialist-1-4-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Identifying the added term 2k + 1 is routine."
+  },
+  {
+   "id": "specialist-1-4-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Rewriting 3^(k+1) - 1 to use the hypothesis; a key step students may miss."
+  },
+  {
+   "id": "specialist-1-4-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Rewriting 7^(k+1) - 1 to exhibit the factor 6; key step."
+  },
+  {
+   "id": "specialist-1-4-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Written divisibility induction; same skill type as 2023-e1-8 with similar algebra."
+  },
+  {
+   "id": "specialist-1-4-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Requires checking small n and an inequality induction; moderately demanding."
+  },
+  {
+   "id": "specialist-1-4-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Smallest n with n! > 2^n needs checking small cases; moderate demand."
+  },
+  {
+   "id": "specialist-1-4-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Recurrence evaluation to a5 is short arithmetic."
+  },
+  {
+   "id": "specialist-1-4-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Written cube-sum induction; heavy algebra, close in demand to 2023-e1-8 (52%)."
+  },
+  {
+   "id": "specialist-1-4-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Identifying the closed form and proving it by induction."
+  },
+  {
+   "id": "specialist-1-4-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Identifying the telescoping closed form n/(n+1) is manageable."
+  },
+  {
+   "id": "specialist-1-4-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Conceptual: locating the flaw in a classic invalid induction; many students know it."
+  },
+  {
+   "id": "specialist-1-4-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Written inequality induction for n >= 2; needs an inequality step."
+  },
+  {
+   "id": "specialist-1-4-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Conclusion about which n are guaranteed; requires careful reading of the base."
+  },
+  {
+   "id": "specialist-1-4-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Rewriting 4^(k+1) + 5 to use the hypothesis; key step."
+  },
+  {
+   "id": "specialist-1-4-19",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Applying a given formula with n = 10; short evaluation."
+  },
+  {
+   "id": "specialist-1-4-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Written divisibility induction; similar to 1-4-8."
+  },
+  {
+   "id": "specialist-1-4-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Identifying the common divisor requires checking n = 1 and reasoning; moderate."
+  },
+  {
+   "id": "specialist-1-4-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Identifying the trig identities needed in de Moivre's induction."
+  },
+  {
+   "id": "specialist-1-4-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Recognising the condition 1 + x > 0 needed to keep the inequality valid."
+  },
+  {
+   "id": "specialist-1-4-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Written recurrence induction with a closed form; standard but multi-step."
+  },
+  {
+   "id": "specialist-1-4-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Written divisibility induction for n^3 + 2n; algebra-heavy."
+  },
+  {
+   "id": "specialist-1-4-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same written divisibility induction as 1-4-8; similar algebra to 2023-e1-8."
+  },
+  {
+   "id": "specialist-2-1-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Modulus of 3 - 4i is a one-step calculation; area-level evidence (polar conversion 80%)."
+  },
+  {
+   "id": "specialist-2-1-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Principal argument in the second quadrant; the quadrant trap is noted in 2017-e2-4a (80%)."
+  },
+  {
+   "id": "specialist-2-1-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Principal argument in the third quadrant is a common error, per 2017-e2-4a (80%)."
+  },
+  {
+   "id": "specialist-2-1-4",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Polar conversion with principal argument in the second quadrant; same skill as 2017-e2-4a (80%) with a quadrant trap."
+  },
+  {
+   "id": "specialist-2-1-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Polar-to-Cartesian conversion is routine; same area as 2017-e2-4a."
+  },
+  {
+   "id": "specialist-2-1-6",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-2a"
+   ],
+   "basis": "Expanding and simplifying a product of complex numbers; same area as 2020-e2-2a (83%)."
+  },
+  {
+   "id": "specialist-2-1-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-2a"
+   ],
+   "basis": "Division by a complex number needs the conjugate; same area as 2020-e2-2a (83%)."
+  },
+  {
+   "id": "specialist-2-1-8",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2020-e2-2a"
+   ],
+   "basis": "Equating real and imaginary parts to solve for a and b; same skill as 2020-e2-2a (83%)."
+  },
+  {
+   "id": "specialist-2-1-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-2b"
+   ],
+   "basis": "Conjugate of a polar form changes the sign of the argument; same area as 2018-e1-2b (70%)."
+  },
+  {
+   "id": "specialist-2-1-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-2b"
+   ],
+   "basis": "Multiplying polar forms adds arguments; same area as 2018-e1-2b (70%)."
+  },
+  {
+   "id": "specialist-2-1-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-2b"
+   ],
+   "basis": "Dividing polar forms with a principal-argument adjustment; same area as 2018-e1-2b (70%)."
+  },
+  {
+   "id": "specialist-2-1-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-2a"
+   ],
+   "basis": "Simplifying z over its conjugate needs multiplication by the conjugate; same area as 2020-e2-2a (83%)."
+  },
+  {
+   "id": "specialist-2-1-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-2b"
+   ],
+   "basis": "Reciprocal of a polar form inverts modulus and negates argument; same area as 2018-e1-2b (70%)."
+  },
+  {
+   "id": "specialist-2-1-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-7b"
+   ],
+   "basis": "Reducing a power of i by its cycle; same area as the de Moivre power in 2019-e1-7b (85%)."
+  },
+  {
+   "id": "specialist-2-1-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4d"
+   ],
+   "basis": "Deriving z times its conjugate as a^2 + b^2 is algebra-based; same area as 2017-e2-4d (75%)."
+  },
+  {
+   "id": "specialist-2-1-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4b"
+   ],
+   "basis": "Square root of a complex number is a multi-step written task; same area as 2017-e2-4b (50%)."
+  }
+ ]
+}

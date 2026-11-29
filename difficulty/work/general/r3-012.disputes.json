@@ -1,0 +1,152 @@
+{
+ "batch": "difficulty/batches/general/r3-012.json",
+ "disputes": [
+  {
+   "id": "general-8-1-20",
+   "a": {
+    "id": "general-8-1-20",
+    "p": 68,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-34"
+    ],
+    "basis": "Odd-vertex trail condition with a written reason; matches the trail item (85%)."
+   },
+   "b": {
+    "id": "general-8-1-20",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-34"
+    ],
+    "basis": "Written explanation using the odd-degree count of K4."
+   }
+  },
+  {
+   "id": "general-8-1-22",
+   "a": {
+    "id": "general-8-1-22",
+    "p": 80,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-34"
+    ],
+    "basis": "Even degrees and connectivity justify an Euler circuit; matches the trail item (85%)."
+   },
+   "b": {
+    "id": "general-8-1-22",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-34"
+    ],
+    "basis": "Justifies an Euler circuit from connectivity and even degrees."
+   }
+  },
+  {
+   "id": "general-8-2-6",
+   "a": {
+    "id": "general-8-2-6",
+    "p": 58,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-36"
+    ],
+    "basis": "MST weight on five vertices with cycle checks; same method, more steps."
+   },
+   "b": {
+    "id": "general-8-2-6",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-36"
+    ],
+    "basis": "MST on a seven-edge graph with several cycle checks and close distractors."
+   }
+  },
+  {
+   "id": "general-8-2-16",
+   "a": {
+    "id": "general-8-2-16",
+    "p": 58,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-36"
+    ],
+    "basis": "Identify the edge left out of the MST; same method, requires building the tree."
+   },
+   "b": {
+    "id": "general-8-2-16",
+    "p": 40,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-36"
+    ],
+    "basis": "Requires building the MST and identifying the rejected edge."
+   }
+  },
+  {
+   "id": "general-8-2-17",
+   "a": {
+    "id": "general-8-2-17",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-37"
+    ],
+    "basis": "Shortest road distance from a few towns; same skill as the 40% shortest-route item."
+   },
+   "b": {
+    "id": "general-8-2-17",
+    "p": 42,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-37"
+    ],
+    "basis": "Compares a few routes between four towns; the shortest is not the direct link."
+   }
+  },
+  {
+   "id": "general-8-2-21",
+   "a": {
+    "id": "general-8-2-21",
+    "p": 66,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-15a"
+    ],
+    "basis": "Written shortest path with length; matches the shortest-path written item (70%)."
+   },
+   "b": {
+    "id": "general-8-2-21",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-15a"
+    ],
+    "basis": "Lists a shortest path in a five-edge network by comparing routes."
+   }
+  },
+  {
+   "id": "general-8-2-25",
+   "a": {
+    "id": "general-8-2-25",
+    "p": 58,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-15a"
+    ],
+    "basis": "Written shortest path over seven edges; matches the shortest-path written item (70%)."
+   },
+   "b": {
+    "id": "general-8-2-25",
+    "p": 38,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-15a"
+    ],
+    "basis": "Compares several routes in a seven-edge network to find the shortest."
+   }
+  }
+ ]
+}

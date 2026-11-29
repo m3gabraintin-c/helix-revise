@@ -1,0 +1,349 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-013.json",
+ "disputes": [
+  {
+   "id": "bio12a3-sex-13",
+   "a": {
+    "id": "bio12a3-sex-13",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Oogenesis vs spermatogenesis comparison; two distractors clearly wrong; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-sex-13",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Oogenesis vs spermatogenesis comparison with confusable distractors; no pack item on gametogenesis."
+   }
+  },
+  {
+   "id": "bio12a3-sex-14",
+   "a": {
+    "id": "bio12a3-sex-14",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q11b"
+    ],
+    "basis": "Mutation as source of new alleles; same area as a mutation-inheritance item (70%); recombination distractors."
+   },
+   "b": {
+    "id": "bio12a3-sex-14",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q7bii"
+    ],
+    "basis": "Mutation as the source of new alleles is recall, but crossing over is a tempting distractor; analogous to mutation-in-population item."
+   }
+  },
+  {
+   "id": "bio12a3-sex-19",
+   "a": {
+    "id": "bio12a3-sex-19",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Klinefelter cause by meiotic non-disjunction; other options clearly off-topic; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-sex-19",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Klinefelter cause via non-disjunction; several plausible distractors and no pack item."
+   }
+  },
+  {
+   "id": "bio12a3-sex-21",
+   "a": {
+    "id": "bio12a3-sex-21",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Polar body chromosome number needs haploid reasoning; 40 and 10 are common errors; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-sex-21",
+    "p": 35,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Polar body from 40-chromosome somatic cell needs halving to 20; the 40 distractor is a common trap."
+   }
+  },
+  {
+   "id": "bio12a3-sex-24",
+   "a": {
+    "id": "bio12a3-sex-24",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q11b"
+    ],
+    "basis": "Explain gamete mutations reach offspring; analogous explain-mutation-inheritance 2-mark item 70%."
+   },
+   "b": {
+    "id": "bio12a3-sex-24",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q7bii"
+    ],
+    "basis": "Explaining why gamete mutations pass on is a two-mark reasoning item, analogous to the mutation-in-population entry."
+   }
+  },
+  {
+   "id": "bio12a3-clone-2",
+   "a": {
+    "id": "bio12a3-clone-2",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Dolly's nuclear DNA source; egg-donor and combination distractors; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-clone-2",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q9"
+    ],
+    "basis": "Dolly's nuclear DNA donor is a recall trap with the egg donor as a distractor; same area only."
+   }
+  },
+  {
+   "id": "bio12a3-clone-6",
+   "a": {
+    "id": "bio12a3-clone-6",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q7d"
+    ],
+    "basis": "4-mark outline of a biotech method sequence; analogous 4-mark method item 55%."
+   },
+   "b": {
+    "id": "bio12a3-clone-6",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q10c"
+    ],
+    "basis": "Four-mark outline of SCNT steps; analogous to the 3-mark cloning-steps outline at about 40%."
+   }
+  },
+  {
+   "id": "bio12a3-clone-11",
+   "a": {
+    "id": "bio12a3-clone-11",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reprogramming meaning; the keyed option is the only sensible long option; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-clone-11",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q9"
+    ],
+    "basis": "Reprogramming of donor nucleus is a conceptual item with a mutation distractor; same area only."
+   }
+  },
+  {
+   "id": "bio12a3-clone-12",
+   "a": {
+    "id": "bio12a3-clone-12",
+    "p": 62,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Compare embryo splitting with SCNT; needs both outcomes; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-clone-12",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q9"
+    ],
+    "basis": "Comparing embryo splitting with SCNT needs both mechanisms; same area only."
+   }
+  },
+  {
+   "id": "bio12a3-clone-16",
+   "a": {
+    "id": "bio12a3-clone-16",
+    "p": 62,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Sex of an SCNT clone; egg-determines-sex distractor; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-clone-16",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q9"
+    ],
+    "basis": "Sex of clone matches nucleus donor, with the egg-donor trap; same area only."
+   }
+  },
+  {
+   "id": "bio12a3-clone-18",
+   "a": {
+    "id": "bio12a3-clone-18",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Disadvantage of tissue culture (mutation with subculturing); only plausible option; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-clone-18",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q30"
+    ],
+    "basis": "Mutation-driven variation from repeated subculture is a disadvantage item; analogous to diversity-vulnerability reasoning."
+   }
+  },
+  {
+   "id": "bio12a3-clone-20",
+   "a": {
+    "id": "bio12a3-clone-20",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Chromosome number of an SCNT embryo; 30 is a common halving error; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-clone-20",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q9"
+    ],
+    "basis": "Embryo from SCNT keeps 60 chromosomes; the 30 distractor is common; same area only."
+   }
+  },
+  {
+   "id": "bio12a3-clone-21",
+   "a": {
+    "id": "bio12a3-clone-21",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Why early embryo cells can be separated; totipotency reasoning; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-clone-21",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q10c"
+    ],
+    "basis": "Explaining totipotency of early embryo cells is conceptual; same area, no close match."
+   }
+  },
+  {
+   "id": "bio12a3-clone-22",
+   "a": {
+    "id": "bio12a3-clone-22",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Sterile conditions in tissue culture; standard content; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-clone-22",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q10c"
+    ],
+    "basis": "Sterile conditions prevent contamination; plausible recall; same area only."
+   }
+  },
+  {
+   "id": "bio12a3-clone-28",
+   "a": {
+    "id": "bio12a3-clone-28",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q11b"
+    ],
+    "basis": "Explain a donor mutation copied to all clones; analogous mutation-effect item 70%, lower for the extra step."
+   },
+   "b": {
+    "id": "bio12a3-clone-28",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q7bii"
+    ],
+    "basis": "Clone spread of a donor mutation needs explanation; analogous to mutation reasoning at about 45%."
+   }
+  },
+  {
+   "id": "vce-bio12-rc-c1",
+   "a": {
+    "id": "vce-bio12-rc-c1",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Dolly's nuclear DNA source; same concept as clone-2 with letter mapping; no pack analogue."
+   },
+   "b": {
+    "id": "vce-bio12-rc-c1",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q9"
+    ],
+    "basis": "Dolly's nuclear DNA matches the udder donor, with the egg-donor trap; same area only."
+   }
+  },
+  {
+   "id": "bio12a3-adapt-5",
+   "a": {
+    "id": "bio12a3-adapt-5",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Classify features as physiological; needs mapping of three features; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-adapt-5",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q40"
+    ],
+    "basis": "Requires classifying CAM as physiological vs structural; analogous classification reasoning."
+   }
+  },
+  {
+   "id": "bio12a3-adapt-10",
+   "a": {
+    "id": "bio12a3-adapt-10",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Feathers trapping air classed as structural; no pack analogue."
+   },
+   "b": {
+    "id": "bio12a3-adapt-10",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q40"
+    ],
+    "basis": "Feather insulation classified as structural; physiological and behavioural distractors."
+   }
+  }
+ ]
+}

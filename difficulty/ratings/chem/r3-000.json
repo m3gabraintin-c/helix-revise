@@ -1,0 +1,1231 @@
+{
+ "batch": "difficulty/batches/chem/r3-000.json",
+ "items": [
+  {
+   "id": "chem-1-1-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q2",
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Fossil-versus-renewable recognition; the verified biofuel entry is related but not the same skill, and the distractors are clearly fossil.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-2",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q15"
+   ],
+   "basis": "Recall of a fermentation equation; a combustion distractor and a plausible but unbalanced option make it harder than simple recall.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q10",
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recall of the process name for biodiesel from four distinct options; the evidence covers triglyceride reactions only.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "One-mark written explanation of why biofuel carbon accounting is imperfect; the verified biofuel trade-off item is the closest match.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-5",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q10",
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recall of glycerol as the biodiesel by-product; ethanol is the only plausible distractor.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-6",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Recall of methane as the main combustible component of biogas; the verified gas-composition item was harder (54%) because it asks for a share.",
+   "judges": {
+    "a": [
+     85,
+     "high"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5d",
+    "chem-2023-mc-Q27"
+   ],
+   "basis": "Explaining biodiesel viscosity from intermolecular forces; the hydrogen-bond distractor is tempting and the verified viscosity item sits at 45%.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7",
+    "chem-2023-wr-Q1c"
+   ],
+   "basis": "Naming two transesterification products and identifying the fuel; the verified triglyceride-product item is at 60%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-9",
+   "p": 39,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q25"
+   ],
+   "basis": "Same skill and format as the verified biodiesel water-absorption item (33%); the correct option needs ester oxygen hydrogen bonding and the distractors are plausible.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     38,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-10",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recognising the carbon-neutral argument for bioethanol; the correct option needs crop uptake balancing combustion emissions, and the distractors are clearly wrong.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-11",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a",
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Recall that coal forms from ancient plant material; the distractors are clearly wrong.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-12",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q25"
+   ],
+   "basis": "Same concept as the verified biodiesel water-absorption item but written and needing an explanation; the 33% evidence is the nearest match.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-13",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Recognising LPG as the fossil fuel among biofuels; the distractors are clearly renewable.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-14",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Choosing a non-food feedstock; wheat straw needs knowledge of the food-competition trade-off, and sugar cane is a plausible distractor.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-15",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci",
+    "chem-2023-mc-Q27"
+   ],
+   "basis": "Comparing energy per gram of biodiesel and petrodiesel; the verified energy-per-gram item (50%) shows the chain-length misconception.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-16",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Short written advantage and disadvantage of E10; the advantage is easy to name, and the disadvantage needs a specific reason.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-17",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a",
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Explaining non-renewability by formation timescale; the verified item covers timescales for two energy sources.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-18",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recall of fermentation conditions; the 100 degree and oxygen distractors are fairly weak, but the verified item covers the same biofuel production area only.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-19",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of fractional distillation as the ethanol separation step; no verified statistic covers this separation.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-20",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a",
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Distinguishing renewable from non-renewable with one Australian example each; two parts raise the demand slightly.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-21",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q2",
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Statement evaluation on biogas; option D is correct but long, and the CO2 energy-content reasoning is the discriminator.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7ci",
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Stoichiometry of transesterification (one triglyceride to three methanol); four distinct numbers give a 25% guess floor.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-23",
+   "p": 89,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q2",
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Recall that petrodiesel is mainly hydrocarbons; the verified petroleum-component item (92%) covers the same area.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-24",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a",
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "One-mark written explanation that manure gas is renewable, linking it to a continuously replenished source.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5d",
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Written explanation of miscibility via hydrogen bonding versus dispersion forces; the verified forces item sits at 56%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ffb-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Renewable versus non-renewable explanation; the regrowth reason is clearly stronger than the distractors.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ffb-2",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q10",
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Naming transesterification among fermentation, anaerobic digestion and cracking; a named-process recall.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ffb-3",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Anaerobic digestion of manure gives methane; the same recall as the verified gas-composition item with clearer distractors.",
+   "judges": {
+    "a": [
+     85,
+     "high"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ffb-4",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5d",
+    "chem-2023-mc-Q27"
+   ],
+   "basis": "Explaining viscosity and gelling via ester dipole attractions; the hydrogen-bond distractor is tempting and the verified viscosity item sits at 45%.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ffb-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q25",
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Same skill as the verified biodiesel water-absorption item (33%), applied to bioethanol; the correct option is the only one about water absorption.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ffb-6",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Two-mark balanced fermentation equation with states and the organism; the verified balanced thermochemical equation item (65%) is the nearest written match.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ffb-7",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Three-mark carbon-neutral argument with one limitation; a multi-part reasoning answer, and the verified biofuel trade-off item is the nearest match.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-ffb-8",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a",
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Two-mark description of fossil fuel formation and non-renewability; the verified timescale item covers the same idea.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-1-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Best reason biodiesel is not strictly carbon neutral is fossil inputs to growing, harvesting and processing; the other options are wrong or partly true.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-1",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q28",
+    "chem-2022-mc-Q3"
+   ],
+   "basis": "Recognising the complete combustion equation for methane; the distractors are incomplete combustion and H2 products.",
+   "judges": {
+    "a": [
+     80,
+     "high"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-2",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Same skill as the verified combustion-equation balancing item (22%), but the products are given, so only the oxygen count is needed.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-3",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q3"
+   ],
+   "basis": "Same skill and format as the verified incomplete-combustion products item (78%); carbon monoxide and soot is the only fit.",
+   "judges": {
+    "a": [
+     80,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-4",
+   "p": 59,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q7a",
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Same skill as the verified balanced thermochemical equation item (55%); the ethanol stoichiometry, states and negative sign are the traps.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-5",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that carbon monoxide binds haemoglobin; distractors are clearly wrong, and the verified item covers only incomplete-combustion products.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-6",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q14"
+   ],
+   "basis": "Scaling a thermochemical equation doubles ΔH; the unchanged and halved distractors are tempting, and the verified rescaling item sits at 45%.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-7",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q14"
+   ],
+   "basis": "Reversing an equation changes the sign of ΔH; the unchanged-sign distractor is tempting, and the verified rescaling item is at 45%.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-8",
+   "p": 57,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1bi",
+    "chem-2022-wr-Q7a"
+   ],
+   "basis": "Same skill as the verified balanced thermochemical equation item (55%); scaling to 2 mol of hydrogen and the sign are the traps.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-9",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q2"
+   ],
+   "basis": "Same skill as the verified sign-of-enthalpy item for combustion (65%); this stem is clearer, so the correct option is easier to spot.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-10",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q15",
+    "chem-2023-mc-Q1"
+   ],
+   "basis": "Identifying photosynthesis as the endothermic process; the other three options are exothermic and students must know which.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-11",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1bi",
+    "chem-2022-wr-Q7a"
+   ],
+   "basis": "Same skill as the verified balanced thermochemical equation item (55%); the correct option needs 2 mol scaling and a sign check, and the other options are unbalanced or wrongly signed.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3aiii",
+    "chem-2023-wr-Q3aiv"
+   ],
+   "basis": "One-mark explanation of the negative sign for an exothermic ΔH; the verified energy-profile item (80%) covers energy release but not the sign convention.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q18"
+   ],
+   "basis": "Reverse activation energy for an exothermic reaction; the verified energy-profile item is related and the distractors are close.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-14",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q18"
+   ],
+   "basis": "Reverse activation energy as forward Ea minus ΔH; the energy-profile evidence is related, but the calculation itself is not verified.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-15",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q18"
+   ],
+   "basis": "Reverse activation energy for an endothermic reaction; same reasoning as the previous item, with the sum distractor tempting.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-16",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q14"
+   ],
+   "basis": "Written reversal and doubling of a thermochemical equation; the verified rescaling item sits at 45%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1bi",
+    "chem-2023-wr-Q3aiv"
+   ],
+   "basis": "Explaining why liquid-water products give a more negative ΔH; the verified item on state-based energy differences sits at 25%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-18",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Describing combustion energy changes as bond breaking versus bond forming; the verified bond-enthalpy item sits at 54%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-19",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Oxygen moles from the balanced equation (5 per propane, so 10 for 2 mol); the verified mole-ratio item (55%) shows students often miss the ratio.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-20",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q3"
+   ],
+   "basis": "Written identification of incomplete combustion and its products in a blocked-vent heater; the verified item is at 78%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mass of CO2 from 1 mol propane needs the 3:1 ratio and molar mass; the verified mass-to-mole item is at 70%.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-22",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Two-step stoichiometry then molar volume for butane; several distractors correspond to skipped steps.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-23",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q28",
+    "chem-2022-mc-Q3"
+   ],
+   "basis": "Same skill as the verified combustion-equation balancing item (22%); the correct option needs oxygen balancing and the other options are unbalanced.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     42,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-24",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1bi",
+    "chem-2023-wr-Q3aiv"
+   ],
+   "basis": "Adding a phase-change enthalpy to a combustion ΔH for two waters; the verified state-based energy item sits at 25%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-1-2-25",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q28",
+    "chem-2022-wr-Q7a"
+   ],
+   "basis": "Balancing pentane combustion and stating the CO2 to pentane mole ratio; the verified hydrocarbon equation item is the nearest written match.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a1-cte-1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q15",
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Tie-break: same MCQ format as the verified glucose thermochemical-equation item (55%), but this item is recognition with one-feature distractors (gas water with a positive sign, CO product, unscaled ΔH on a doubled equation), so each wrong option fails on a single check. Judge a's 70 overreaches the written item (65% of marks), which required construction rather than selection; judge b's 52 weights the extra traps too heavily. The 60 sits between them.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "gee-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "mcq",
+   "prompt": "What is a vector in genetic engineering?",
+   "options": [
+    "A disease",
+    "Something that carries the gene into the host cell, e.g. a plasmid",
+    "A type of restriction enzyme",
+    "A cloned animal"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gee-5",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "written",
+   "prompt": "Describe how bacteria can be engineered to produce human insulin.",
+   "model_answer": "Cut the insulin gene out of human DNA with a restriction enzyme; cut a plasmid with the same enzyme to leave matching sticky ends; join them with ligase; insert the recombinant plasmid into bacteria; grow the bacteria in fermenters and extract the insulin.",
+   "marks": 1
+  },
+  {
+   "id": "g08-ge-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "mcq",
+   "prompt": "Golden rice has been genetically engineered to help prevent which problem?",
+   "options": [
+    "Scurvy",
+    "Vitamin A deficiency",
+    "Iron-deficiency anaemia",
+    "Protein deficiency"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g08-ge-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "mcq",
+   "prompt": "An organism that contains a gene transferred from a different species is described as:",
+   "options": [
+    "Selectively bred",
+    "Cloned",
+    "Transgenic",
+    "Mutated naturally"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g08-ge-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "mcq",
+   "prompt": "What are 'sticky ends' in genetic engineering?",
+   "options": [
+    "Regions where ligase has joined two fragments",
+    "The ends of a plasmid that attach to the cell membrane",
+    "Proteins that hold DNA together",
+    "Short single-stranded overhangs left when a restriction enzyme cuts DNA"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g08-ge-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "mcq",
+   "prompt": "Why is the same restriction enzyme used to cut both the human gene and the plasmid?",
+   "options": [
+    "It stops the bacteria rejecting the gene",
+    "It activates the gene",
+    "It makes the plasmid replicate faster",
+    "It produces complementary sticky ends that can join together"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g08-ge-5",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "mcq",
+   "prompt": "Which is a benefit of using bacteria to make human insulin rather than extracting it from pigs?",
+   "options": [
+    "It cures diabetes permanently",
+    "The insulin is a different shape so works better",
+    "Large quantities can be made cheaply and it is identical to human insulin",
+    "Bacteria do not need nutrients"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g08-ge-6",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "written",
+   "prompt": "Describe what is meant by genetic engineering. (2 marks)",
+   "model_answer": "Changing the genome of an organism; by transferring a gene (from another species) into its DNA to give it a desired characteristic.",
+   "marks": 2
+  },
+  {
+   "id": "g08-ge-7",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "written",
+   "prompt": "Give two reasons some people are concerned about genetically engineering crops or animals. (2 marks)",
+   "model_answer": "Transferred genes might spread to wild plants/species; may harm other organisms or biodiversity; unknown long-term effects on human health; ethical concerns about interfering with nature; seeds/patents controlled by companies (any two).",
+   "marks": 2
+  },
+  {
+   "id": "g08-ge-8",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "written",
+   "prompt": "A gene for herbicide resistance is inserted into a crop plant. Explain how this could benefit a farmer. (3 marks)",
+   "model_answer": "Farmer can spray herbicide to kill weeds; the crop plants survive because they are resistant; less competition from weeds for light, water and minerals so higher yield.",
+   "marks": 3
+  },
+  {
+   "id": "ptc-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "mcq",
+   "prompt": "Tissue culture produces plants that are:",
+   "options": [
+    "Genetically different",
+    "Clones of the parent",
+    "Always sterile",
+    "Hybrids"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "ptc-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "mcq",
+   "prompt": "Why must tissue culture be done in aseptic conditions?",
+   "options": [
+    "To speed up photosynthesis",
+    "To prevent contamination by microorganisms",
+    "To increase variation",
+    "To make the plants smaller"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "ptc-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "written",
+   "prompt": "Give two advantages of plant tissue culture.",
+   "model_answer": "Large numbers of identical plants quickly; desirable traits preserved; can grow plants all year; preserves rare/endangered species; disease-free plants.",
+   "marks": 1
+  },
+  {
+   "id": "g08-ptc-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "mcq",
+   "prompt": "In tissue culture, the small piece of plant tissue used to start the culture is called the:",
+   "options": [
+    "Vector",
+    "Scion",
+    "Explant",
+    "Plasmid"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g08-ptc-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "mcq",
+   "prompt": "Which hormones are added to the growth medium to encourage cells to divide and form roots and shoots?",
+   "options": [
+    "Gibberellin only",
+    "Insulin",
+    "Auxins and cytokinins",
+    "Adrenaline"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g08-ptc-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "mcq",
+   "prompt": "Why do growers often use tissue culture to propagate a rare orchid?",
+   "options": [
+    "It creates new varieties",
+    "It makes plants resistant to disease by mutation",
+    "It produces many identical plants quickly from very little tissue",
+    "It increases genetic variation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g08-ptc-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "mcq",
+   "prompt": "A disadvantage of producing crops by tissue culture is that:",
+   "options": [
+    "A single new disease could wipe out all the genetically identical plants",
+    "The plants grow too slowly",
+    "The plants are always infertile",
+    "The plants cannot photosynthesise"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g08-ptc-5",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "mcq",
+   "prompt": "Which step is needed to make sure the explant and medium stay sterile?",
+   "options": [
+    "Exposing it to UV light for days",
+    "Keeping the culture in the dark",
+    "Adding extra fertiliser",
+    "Sterilising equipment and working with aseptic technique"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g08-ptc-6",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "written",
+   "prompt": "Describe the main steps in producing new plants by tissue culture. (4 marks)",
+   "model_answer": "Take a small piece of tissue (explant) from the parent plant; sterilise it; place it on sterile nutrient medium (agar) containing growth hormones; incubate in suitable conditions; cells divide to form a mass then shoots and roots; transfer the plantlets to compost.",
+   "marks": 4
+  },
+  {
+   "id": "g08-ptc-7",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "written",
+   "prompt": "Explain why tissue culture plants are genetically identical to the parent plant. (2 marks)",
+   "model_answer": "Cells divide by mitosis; so each new cell has the same genes as the parent cell, no gametes or fertilisation involved.",
+   "marks": 2
+  },
+  {
+   "id": "g08-ptc-8",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Plant tissue culture",
+   "type": "written",
+   "prompt": "Suggest two advantages of tissue culture over growing plants from seed for a commercial grower. (2 marks)",
+   "model_answer": "Many identical plants of a desired trait quickly; can be done all year round; takes up little space; plants are disease-free if the tissue is clean; seedless varieties can be propagated (any two).",
+   "marks": 2
+  },
+  {
+   "id": "bio-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "mcq",
+   "prompt": "Biological control means:",
+   "options": [
+    "Using chemical pesticides",
+    "Using a natural predator or parasite to control a pest",
+    "Genetically modifying crops",
+    "Burning crops"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "mcq",
+   "prompt": "Bt crops have been modified to:",
+   "options": [
+    "Grow faster",
+    "Produce a toxin that kills insect pests",
+    "Resist drought",
+    "Make vitamin A"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "mcq",
+   "prompt": "A risk of biological control is:",
+   "options": [
+    "The control organism may become a pest itself",
+    "It pollutes water",
+    "It builds up in food chains",
+    "It is a chemical"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "written",
+   "prompt": "Give one advantage and one concern about GM crops.",
+   "model_answer": "Advantages: higher yields, pest/herbicide resistance, extra nutrients, less pesticide use. Concerns: genes could spread to wild plants; reduced biodiversity; unknown long-term health effects; seed cost for farmers.",
+   "marks": 1
+  },
+  {
+   "id": "g08-bgm-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "mcq",
+   "prompt": "Which is an example of biological control?",
+   "options": [
+    "Adding nitrate fertiliser",
+    "Spraying crops with insecticide",
+    "Releasing parasitic wasps to kill whitefly in a greenhouse",
+    "Ploughing weeds into the soil"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g08-bgm-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "mcq",
+   "prompt": "A benefit of biological control compared with chemical pesticides is that it:",
+   "options": [
+    "Works instantly",
+    "Does not leave toxic chemical residues in the environment",
+    "Completely removes the pest",
+    "Is always cheaper"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g08-bgm-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "mcq",
+   "prompt": "Herbicide-resistant GM crops allow farmers to:",
+   "options": [
+    "Avoid planting seeds",
+    "Stop crops needing water",
+    "Prevent insect attack",
+    "Spray weeds without killing the crop"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g08-bgm-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "mcq",
+   "prompt": "Why might biological control be less effective than pesticides at first?",
+   "options": [
+    "Pests become immune to predators in one day",
+    "Predators cannot eat insects",
+    "Predators need time to build up their numbers",
+    "Predators are poisonous to crops"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g08-bgm-5",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "mcq",
+   "prompt": "A concern with GM crops is that:",
+   "options": [
+    "They need more fertiliser than ever",
+    "Their DNA cannot be digested",
+    "Inserted genes could spread to wild relatives by cross-pollination",
+    "They never produce seeds"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g08-bgm-6",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "written",
+   "prompt": "Explain how Bt maize can increase crop yield. (3 marks)",
+   "model_answer": "Contains a gene from Bacillus thuringiensis; produces a toxin that kills insect pests that eat the plant; less damage to the crop so higher yield (and less insecticide needed).",
+   "marks": 3
+  },
+  {
+   "id": "g08-bgm-7",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "written",
+   "prompt": "Give two disadvantages of using biological control. (2 marks)",
+   "model_answer": "Slow to work; pest is not completely eliminated; introduced organism may become a pest itself or harm native species; may not suit all conditions; hard to predict effects on the ecosystem (any two).",
+   "marks": 2
+  },
+  {
+   "id": "g08-bgm-8",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Biological control and GM crops",
+   "type": "written",
+   "prompt": "Evaluate the use of GM crops to feed a growing population. (4 marks)",
+   "model_answer": "Advantages: higher yields, resistance to pests/disease/drought, added nutrients, less pesticide used; Concerns: gene flow to wild plants, effects on biodiversity, unknown long-term health effects, cost/patents for farmers; conclusion weighing the evidence.",
+   "marks": 4
+  },
+  {
+   "id": "hea-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "mcq",
+   "prompt": "The WHO defines health as:",
+   "options": [
+    "Absence of disease",
+    "A state of complete physical, mental and social well-being",
+    "Being physically fit",
+    "Having a strong immune system"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "hea-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "mcq",
+   "prompt": "A communicable disease is one that:",
+   "options": [
+    "Is caused by lifestyle",
+    "Can be spread between individuals",
+    "Is inherited",
+    "Affects only the heart"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "hea-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "mcq",
+   "prompt": "Which is a non-communicable disease?",
+   "options": [
+    "Tuberculosis",
+    "Cholera",
+    "Coronary heart disease",
+    "Malaria"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "hea-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "written",
+   "prompt": "Explain why HIV can make a person more likely to catch other diseases.",
+   "model_answer": "HIV attacks white blood cells (T cells), weakening the immune system, so other pathogens are not destroyed as effectively.",
+   "marks": 1
+  },
+  {
+   "id": "g08-hd-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "mcq",
+   "prompt": "Which of the following is a non-communicable disease?",
+   "options": [
+    "Type 2 diabetes",
+    "Salmonella food poisoning",
+    "Gonorrhoea",
+    "Measles"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g08-hd-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "mcq",
+   "prompt": "How can poor mental health affect physical health?",
+   "options": [
+    "It permanently changes DNA",
+    "It only affects the nervous system",
+    "It cannot, they are unrelated",
+    "Stress can weaken the immune system and make infections more likely"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g08-hd-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "mcq",
+   "prompt": "Which factor does NOT directly increase the risk of a non-communicable disease?",
+   "options": [
+    "Excess alcohol",
+    "Smoking",
+    "Poor diet",
+    "Being vaccinated against measles"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g08-hd-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "mcq",
+   "prompt": "A person with a poor diet becomes malnourished and then catches infections more often. This is an example of:",
+   "options": [
+    "A communicable disease causing a non-communicable one",
+    "A non-communicable condition making a person more vulnerable to a communicable disease",
+    "An inherited disease",
+    "An allergic reaction"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g08-hd-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "mcq",
+   "prompt": "Which statement about the causes of disease is correct?",
+   "options": [
+    "Many diseases have multiple causes, including genes, lifestyle and environment",
+    "Cancer is always caused by a virus",
+    "Inherited diseases are communicable",
+    "All diseases are caused by pathogens"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g08-hd-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "written",
+   "prompt": "Explain why people living in poorer countries may be more at risk of both communicable and non-communicable diseases. (3 marks)",
+   "model_answer": "Poor sanitation/clean water and crowding spread pathogens; less access to vaccines and healthcare; malnutrition weakens immunity and causes deficiency diseases; poor diet or limited health education can raise risk of non-communicable disease.",
+   "marks": 3
+  },
+  {
+   "id": "g08-hd-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "written",
+   "prompt": "Describe what is meant by a communicable disease and give one example. (2 marks)",
+   "model_answer": "A disease caused by a pathogen that can be passed from one organism to another; e.g. measles, cholera, TB, malaria (any valid example).",
+   "marks": 2
+  },
+  {
+   "id": "g08-hd-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Health and types of disease",
+   "type": "written",
+   "prompt": "Explain how smoking can lead to a person developing a communicable disease more easily. (2 marks)",
+   "model_answer": "Damages cilia and lung lining so mucus and pathogens are not removed; increases risk of lung infection such as pneumonia or TB.",
+   "marks": 2
+  },
+  {
+   "id": "pat-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "mcq",
+   "prompt": "Which disease is caused by a protist?",
+   "options": [
+    "Cholera",
+    "Malaria",
+    "Chalara ash dieback",
+    "Ebola"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "pat-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "mcq",
+   "prompt": "Tuberculosis is caused by a:",
+   "options": [
+    "Virus",
+    "Bacterium",
+    "Fungus",
+    "Protist"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "pat-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "mcq",
+   "prompt": "Chalara ash dieback is caused by a:",
+   "options": [
+    "Fungus",
+    "Virus",
+    "Bacterium",
+    "Protist"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "pat-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "mcq",
+   "prompt": "Ebola causes:",
+   "options": [
+    "Watery diarrhoea",
+    "Haemorrhagic fever",
+    "Lung damage",
+    "Stomach ulcers"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "pat-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "written",
+   "prompt": "Name the pathogen that causes stomach ulcers and how it spreads.",
+   "model_answer": "Helicobacter pylori, a bacterium spread by oral transmission, e.g. contaminated food or water.",
+   "marks": 1
+  },
+  {
+   "id": "g08-pcd-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "mcq",
+   "prompt": "Which disease is caused by a virus and produces a red skin rash and fever?",
+   "options": [
+    "Measles",
+    "Salmonella food poisoning",
+    "Rose black spot",
+    "Gonorrhoea"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g08-pcd-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "mcq",
+   "prompt": "Tobacco mosaic virus (TMV) affects plants by:",
+   "options": [
+    "Forming a mosaic pattern of discolouration that reduces photosynthesis",
+    "Killing the roots only",
+    "Making fruits larger",
+    "Causing black spots on leaves"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g08-pcd-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "mcq",
+   "prompt": "Which of these is a bacterial disease passed on by sexual contact?",
+   "options": [
+    "Gonorrhoea",
+    "Measles",
+    "HIV",
+    "Malaria"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g08-pcd-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "mcq",
+   "prompt": "Rose black spot is caused by a:",
+   "options": [
+    "Protist",
+    "Virus",
+    "Fungus",
+    "Bacterium"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g08-pcd-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "mcq",
+   "prompt": "Which is the correct pairing of a disease and its type of pathogen?",
+   "options": [
+    "Salmonella: virus",
+    "HIV: bacterium",
+    "Malaria: protist",
+    "Cholera: fungus"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g08-pcd-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "written",
+   "prompt": "Describe how the malaria protist is spread and how the spread can be reduced. (4 marks)",
+   "model_answer": "Mosquito is a vector; it picks up Plasmodium when feeding on infected blood and passes it on when biting another person; reduce by mosquito nets; insect repellent/insecticide; draining standing water where mosquitoes breed; antimalarial drugs.",
+   "marks": 4
+  },
+  {
+   "id": "g08-pcd-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "written",
+   "prompt": "Explain how HIV leads to AIDS. (3 marks)",
+   "model_answer": "HIV infects and destroys white blood cells (T helper cells); immune system becomes severely weakened over time; the body cannot fight other infections or cancers, which is AIDS.",
+   "marks": 3
+  },
+  {
+   "id": "g08-pcd-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Pathogens and communicable diseases",
+   "type": "written",
+   "prompt": "Salmonella food poisoning is a bacterial disease. State two symptoms and two ways of reducing its spread. (4 marks)",
+   "model_answer": "Symptoms: fever, abdominal cramps, vomiting, diarrhoea (any two); prevention: cook meat and eggs thoroughly; wash hands and utensils; store food correctly/refrigerate; vaccinate poultry (any two).",
+   "marks": 4
+  },
+  {
+   "id": "spr-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "mcq",
+   "prompt": "How is cholera spread?",
+   "options": [
+    "Airborne droplets",
+    "Contaminated water",
+    "Mosquito bites",
+    "Sexual contact"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "spr-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "How pathogens spread",
+   "type": "mcq",
+   "prompt": "Which is the best way to reduce the spread of TB?",
+   "options": [
+    "Drink clean water",
+    "Avoid crowded spaces and isolate infected people",
+    "Use mosquito nets",
+    "Wash fruit"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

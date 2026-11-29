@@ -1,0 +1,67 @@
+{
+ "items": [
+  {
+   "id": "methods-8-3-6",
+   "p": 42,
+   "confidence": "high",
+   "evidence": ["methods-2017-mc-q16"],
+   "basis": "Tie-break: judge B's anchor holds. Same skill (exact sample-proportion probability via P̂→X mapping, MCQ) scored 41%. Judge A's 88% item (methods-2021-mc-q6) is an exact-count question with no P̂ mapping step, so it overstates. Calculator binomial with plausible distractors (0.2668, 0.3000, 0.0900) keeps it in the 4-star band."
+  },
+  {
+   "id": "methods-8-3-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": ["methods-2017-mc-q14"],
+   "basis": "Tie-break: judge A's evidence holds better. Var(P̂)=p(1-p)/n is a direct substitution (0.21/50), and the sd distractor (0.0648) is the main trap. Closest verified item is the discrete-variance MCQ at 62%. Judge B's cited note (methods-2022-e2-3aiv) records variance given instead of sd, the reverse of the direction B relies on, so B's 45 is not supported."
+  },
+  {
+   "id": "methods-8-3-21",
+   "p": 72,
+   "confidence": "high",
+   "evidence": ["methods-2022-e2-3ai"],
+   "basis": "Tie-break: judge A holds. Same skill and format (written exact binomial probability for a small n) scored 0.9 of 1 mark (90%). The extra P̂→X=2 mapping and hand-computed product justify a drop to about 72. Judge B's 45 underweights the 90% matched item."
+  },
+  {
+   "id": "methods-8-3-25",
+   "p": 62,
+   "confidence": "high",
+   "evidence": ["methods-2022-e2-3aii"],
+   "basis": "Tie-break: judge A's evidence choice holds. methods-2022-e2-3aii (written exact binomial probability of a stated event, 0.9 of 1) is the closest match, not the 3ai item judge B used. The item adds a cumulative sum of three terms, the P̂→X mapping and 4 dp rounding, so it sits well below 90%. Judge B's 40 is too low."
+  },
+  {
+   "id": "methods-8-3-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": ["methods-2022-e2-3aiv", "methods-2020-mc-q8"],
+   "basis": "Tie-break: neither judge fully holds. The sd part resembles the binomial mean/sd written item (70%), and the n=50 tail resembles the binomial tail MCQ (50%), but the written tail needs a boundary choice and technology with 4 dp. Averaging part-level estimates gives about 50. Judge A's 45 and judge B's 30 each ignore one part."
+  },
+  {
+   "id": "methods-8-4-2",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": ["methods-2017-mc-q5"],
+   "basis": "Tie-break: midpoint with a lean toward judge B. Width = 2M is a single recall fact with M as the tempting distractor. The cited item (47%) tests recovering p̂ from an interval, a harder skill, so it understates the recall demand. Judge A's 65 is too low and judge B's 80 is slightly high."
+  },
+  {
+   "id": "methods-8-4-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": ["methods-2021-mc-q3"],
+   "basis": "Tie-break: judge A holds. This is z-value recall (1.645) with a close distractor (1.282). Judge A's CI-computation item (72%) is the closer verified area. Judge B's 60 relies on methods-2023-e2-4g, which asks for the confidence level from an interval (25% as written), a reverse-calculation skill that is much harder than z recall."
+  },
+  {
+   "id": "methods-8-4-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": ["methods-2021-mc-q3"],
+   "basis": "Tie-break: midpoint of the two judges. Conceptual NOT question with four plausible options. Population size is the correct NOT answer, but the sample proportion option is a real misconception trap. The cited CI item (72%) is only a loose match, so neither judge's extreme value is strongly supported."
+  },
+  {
+   "id": "methods-8-4-13",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": ["methods-2017-mc-q5"],
+   "basis": "Tie-break: midpoint. The expected count is 0.95 x 20 = 19, a short conceptual step with the tempting 20 distractor. Neither judge's evidence matches the skill: methods-2017-mc-q5 (CI recovery, 47%) is loosely related, and methods-2023-e2-4g is about z-values. Medium confidence is the honest level."
+  }
+ ]
+}

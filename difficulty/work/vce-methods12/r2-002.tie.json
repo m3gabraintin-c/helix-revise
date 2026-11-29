@@ -1,0 +1,51 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-cq-10",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Recall that a cubic has at most 3 x-intercepts. Judge A (75) undervalues a one-fact recall; judge B (88) is near right but gave low confidence and ignored the verified same-area entry (axial intercepts of a cubic, 90%), so confidence is medium. Main loss is choosing 4 by analogy with degree plus one."
+  },
+  {
+   "id": "methods12a1-cq-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Odd-degree cubic must cross the x-axis at least once, so the minimum is 1. Judge A (65) is closer than judge B (82): students often pick 0 by analogy with quadratics, and 3 is a tempting distractor. Confidence medium from the same-area intercept entry, as judge A said; judge B had none."
+  },
+  {
+   "id": "methods12a1-cq-16",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Single translation of y = x^3 to (x - 2)^3 - 1. Judge B (75) cites the closer pair of transformation items (48% and 65%); judge A (60) is too low for a one-step translation. The sign reversal on the shifts is the main error, so 70 sits between them. Medium, same-area evidence only."
+  },
+  {
+   "id": "methods12a1-cq-33",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "One substitution of (0, 18) into a(x + 1)^2(x - 3)^2 gives 9a = 18, so a = 2. Judge B (65) is better supported: its parameter-by-substitution analogues (remainder-parameter MCQ 56%, cubic coefficients 59%) are closer than judge A cited 2023-e2-1d (repeated-root parameter, 25%), which is a harder four-mark item. Squared factors and sign care keep it below 70."
+  },
+  {
+   "id": "methods12a1-frt-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Factor theorem recall: P(2) = 0 gives (x - 2) as a factor. Judge A (70) is closer than judge B (85), but B wrongly marked low confidence; a verified same-area factor/remainder entry exists (remainder-parameter MCQ, 56%), so medium. The sign-flipped (x + 2) and the remainder-at-(x + 2) distractors keep it below 85."
+  }
+ ]
+}

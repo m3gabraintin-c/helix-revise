@@ -1,0 +1,68 @@
+{
+ "batch": "difficulty/batches/methods/r2-009.json",
+ "disputes": [
+  {
+   "id": "methods-6-4-9",
+   "a": {
+    "id": "methods-6-4-9",
+    "p": 88,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q15"
+    ],
+    "basis": "Recall of the average-value definition; little computation."
+   },
+   "b": {
+    "id": "methods-6-4-9",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-5d"
+    ],
+    "basis": "Recall of the average value definition, a formula-level statement with plausible distractors."
+   }
+  },
+  {
+   "id": "methods-7-1-13",
+   "a": {
+    "id": "methods-7-1-13",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q12"
+    ],
+    "basis": "Pr(X=2) as a difference of two cumulative probabilities; a one-step subtraction."
+   },
+   "b": {
+    "id": "methods-7-1-13",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q3"
+    ],
+    "basis": "A single probability from cumulative values needs subtraction, and the cumulative distractor 0.7 is attractive."
+   }
+  },
+  {
+   "id": "methods-7-2-12",
+   "a": {
+    "id": "methods-7-2-12",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q7"
+    ],
+    "basis": "Expected value with probabilities x/10 needs a sum of x squared over 10; a few more terms than a basic table."
+   },
+   "b": {
+    "id": "methods-7-2-12",
+    "p": 78,
+    "confidence": "high",
+    "evidence": [
+     "methods-2019-mc-q7"
+    ],
+    "basis": "Mean of x over ten is a routine table calculation with a close verified analogue."
+   }
+  }
+ ]
+}

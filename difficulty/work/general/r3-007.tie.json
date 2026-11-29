@@ -1,0 +1,100 @@
+{
+ "items": [
+  {
+   "id": "general-5-1-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-21"
+   ],
+   "basis": "Tie-break: one-step first-month interest (balance x rate / 12) with a common annual-interest slip (792) and a 72.60 distractor. Judge A (60) undervalues a single-step calculation; judge B (80) overvalues it given the common slip. Medium, since the cited 2024 item tests total interest, a different skill."
+  },
+  {
+   "id": "general-5-1-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-22",
+    "general-2024-e1-23"
+   ],
+   "basis": "Tie-break: solver sign conventions for a single deposit; the options differ only in signs and the correct set (PV negative, PMT 0) is not the intuitive one. Judge A (40) holds closer; judge B (55) ignores the trap. Cited solver items sit at 39% and 54%."
+  },
+  {
+   "id": "general-5-1-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-6b"
+   ],
+   "basis": "Tie-break: conceptual MCQ where two distractors are clearly false and the nominal-rate misconception is the main trap. Judge B wrongly rated low confidence with no evidence; the verified 2024 item on effective vs nominal rate is a same-concept entry, so medium. Judge A (70) holds; the written item (0.3/1) is application-heavy, so the MCQ is easier than that."
+  },
+  {
+   "id": "general-5-1-21",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-6a",
+    "general-2024-e2-5d"
+   ],
+   "basis": "Tie-break: one-mark written recurrence for a monthly investment; same skill and format as the 2023 item (mean 0.7). The 6.6% to 0.55% monthly conversion is easier than the weekly conversion in the 2024 item (0.4), so judge A (50) is too low and judge B (65) ignores the conversion trap."
+  },
+  {
+   "id": "general-5-1-c1",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-23"
+   ],
+   "basis": "Tie-break: effective annual rate for 6% monthly is a one-formula MCQ with a 6.00% nominal trap and an absurd 72% option. Judge A high confidence holds: same skill and format as the 2023 item (37%), which was a harder multi-step balance problem. Judge B (75) overshoots for a two-step calculation with technology."
+  },
+  {
+   "id": "general-5-2-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-7a",
+    "general-2024-e1-21"
+   ],
+   "basis": "Tie-break: first-month loan interest is one multiplication plus /12, with an annual-interest slip (15,120) and a /10 slip as distractors. Judge A (65) slightly low; judge B (80) overrates given the common slip. Both cited entries are medium-match."
+  },
+  {
+   "id": "general-5-2-7",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-21"
+   ],
+   "basis": "Tie-break: total interest as repayments x n minus principal is the same skill and MCQ format as the 2024 item (56%), where the total-repaid distractor was common. Judge A (50) underweights the closeness; judge B (65) cites simpler arithmetic, which is not supported by the evidence. Midpoint."
+  },
+  {
+   "id": "general-5-2-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-23",
+    "general-2023-e1-22"
+   ],
+   "basis": "Tie-break: solver sign convention for a fully repaid loan (PV positive, PMT negative), options differing only in signs. Judge B (55) cites the closer solver-loan item (54%); judge A (40) cites the multi-step 39% item, which is harder. Midpoint held."
+  },
+  {
+   "id": "general-5-2-19",
+   "p": 22,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-8",
+    "general-2023-e2-7c"
+   ],
+   "basis": "Tie-break: two-part written answer (count of full repayments via solver, then balance and final smaller payment with rounding). The closest entry, counting payments, scored 0.6/2 (30%); this item adds a further step, so it sits below that. Judge A (30) is the better anchor; judge B (15) is too low. Note: batch lists marks=1 for a two-part question; p is the expected mean as a percent of available marks, so flag the marks field for review."
+  },
+  {
+   "id": "general-5-3-3",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6a",
+    "general-2023-e2-6c"
+   ],
+   "basis": "Tie-break: annuity recurrence with monthly rate (0.45%) and a withdrawal sign; the 1.054 annual-rate trap and sign-flip option are common. The MCQ format helps recognition, so judge A (40, written 0.4 item only) is low; judge B (55) is slightly high for the combined sign and rate demand. Midpoint."
+  }
+ ]
+}

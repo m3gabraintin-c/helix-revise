@@ -1,0 +1,51 @@
+{
+ "batch": "difficulty/batches/specialist/r3-003.json",
+ "disputes": [
+  {
+   "id": "specialist-2-4-9",
+   "a": {
+    "id": "specialist-2-4-9",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2018-e2-2d",
+     "specialist-2019-e2-2biii"
+    ],
+    "basis": "Half-plane Im(z)>2; open/closed boundary distractor; 2018 line sketch 65%."
+   },
+   "b": {
+    "id": "specialist-2-4-9",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2018-e2-2d",
+     "specialist-2020-e2-2b"
+    ],
+    "basis": "Half-plane recognition; same area as line-plotting entries (65% and 85%) with open/closed trap."
+   }
+  },
+  {
+   "id": "specialist-3-1-2",
+   "a": {
+    "id": "specialist-3-1-2",
+    "p": 66,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-1a",
+     "specialist-2017-e2-1ai"
+    ],
+    "basis": "Division to oblique form (2023 mean 90%) then both asymptotes; omissions noted in evidence."
+   },
+   "b": {
+    "id": "specialist-3-1-2",
+    "p": 42,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2017-e2-1ai",
+     "specialist-2020-e2-3b"
+    ],
+    "basis": "Vertical and oblique asymptotes after division; matches asymptote entries (40%, 70%)."
+   }
+  }
+ ]
+}

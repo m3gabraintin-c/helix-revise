@@ -1,0 +1,817 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-5-1-5",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "Ben invests $8000 at 5.4% per annum, compounding quarterly. Which recurrence relation models the value V_{n} of the investment after n quarters?",
+   "options": [
+    "V₀ = 8000, V_{n+1} = 1.0135 V_{n}",
+    "V₀ = 8000, V_{n+1} = 1.054 V_{n}",
+    "V₀ = 8000, V_{n+1} = 1.0045 V_{n}",
+    "V₀ = 8000, V_{n+1} = 1.135 V_{n}"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-6",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "$10 000 is invested at 4% per annum, compounding annually. How much interest is earned during the third year?",
+   "options": [
+    "$400.00",
+    "$432.64",
+    "$416.00",
+    "$1,248.64"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-7",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "Money is invested at 6% per annum, compounding monthly. What is the minimum whole number of months needed for the investment to double in value?",
+   "options": [
+    "120",
+    "200",
+    "139",
+    "167"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-8",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "An investment of $15 000 grows to $18 000 over 4 years with interest compounding monthly. Correct to two decimal places, what is the nominal annual interest rate?",
+   "options": [
+    "5.00%",
+    "4.66%",
+    "0.38%",
+    "4.57%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-9",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "Account A pays 4.5% per annum compounding monthly. Account B pays 4.55% per annum compounding annually. Which statement is true?",
+   "options": [
+    "Account A is better because its effective rate is about 4.59%.",
+    "Account B is better because its nominal rate is higher.",
+    "Both accounts are equivalent because their rates are within 0.05%.",
+    "Account B is better because its effective rate is about 4.59%."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-10",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "Correct to two decimal places, what is the effective annual rate for 7.2% per annum compounding quarterly?",
+   "options": [
+    "7.20%",
+    "7.40%",
+    "7.44%",
+    "1.80%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-11",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "How much must be invested now at 3.6% per annum, compounding monthly, to have $20 000 in 5 years? (Nearest cent.)",
+   "options": [
+    "$16,758.35",
+    "$16,949.15",
+    "$16,709.91",
+    "$16,400.00"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-12",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "Mia deposits $6000 into an account paying 4.2% per annum compounding monthly. Which rule gives the value V_{n} after n months?",
+   "options": [
+    "V_{n} = 6000 × 1.042^n",
+    "V_{n} = 6000 + 21n",
+    "V_{n} = 6000 × 1.035^n",
+    "V_{n} = 6000 × 1.0035^n"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-13",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "$10 000 is invested for 2 years at 5% per annum. How much more interest is earned with annual compounding than with simple interest?",
+   "options": [
+    "$25.00",
+    "$0.00",
+    "$50.00",
+    "$102.50"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-14",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "An account compounding monthly has an effective annual rate of approximately 5.116%. What is the nominal annual interest rate?",
+   "options": [
+    "4.9%",
+    "5.0%",
+    "5.116%",
+    "5.2%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-15",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "$24 000 is deposited at 3.3% per annum compounding monthly. How much interest is earned in the first month?",
+   "options": [
+    "$792.00",
+    "$6.60",
+    "$66.00",
+    "$72.60"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-16",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "Using a finance solver for a compound interest investment where $10 000 is deposited and no further payments are made, which entries are correct?",
+   "options": [
+    "PV = 10 000, PMT = 0, FV positive",
+    "PV = −10 000, PMT = −10 000, FV = 0",
+    "PV = 0, PMT = −10 000, FV positive",
+    "PV = −10 000, PMT = 0, FV positive"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-17",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "$4000 is invested at 5.5% per annum, compounding annually. After how many complete years will the value first exceed $6000?",
+   "options": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-18",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "Which statement about effective annual interest rates is correct?",
+   "options": [
+    "They are always lower than the nominal rate when interest compounds monthly.",
+    "They allow fair comparison of rates with different compounding periods.",
+    "They equal the nominal rate whenever interest compounds more than once a year.",
+    "They do not depend on how often interest compounds."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-19",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "written",
+   "prompt": "Find the effective annual interest rate, correct to two decimal places, for 5.4% per annum compounding monthly.",
+   "model_answer": "r_{eff} = (1 + 0.054/12)^12 − 1 = 1.0045^12 − 1 ≈ 5.54%",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-20",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "written",
+   "prompt": "$7500 is invested at 4.4% per annum compounding quarterly. Find its value after 6 years, correct to the nearest cent.",
+   "model_answer": "V = 7500 × 1.011^24 = $9,751.89",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-21",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "written",
+   "prompt": "Write a recurrence relation for the value V_{n} of $3000 invested at 6.6% per annum compounding monthly, where n is the number of months.",
+   "model_answer": "V₀ = 3000, V_{n+1} = 1.0055 V_{n}",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-22",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "written",
+   "prompt": "Find the total interest earned when $12 000 is invested for 5 years at 3.9% per annum compounding monthly (nearest cent).",
+   "model_answer": "12 000 × 1.00325^60 − 12 000 = $2,579.12",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-23",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "written",
+   "prompt": "Explain why the effective annual rate for 5% p.a. compounding daily is greater than for 5% p.a. compounding monthly.",
+   "model_answer": "With daily compounding, interest is added to the balance more often, so interest is earned on previous interest sooner. This gives slightly more growth over a year and a higher effective rate.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-24",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "written",
+   "prompt": "Find the nominal annual rate, compounding monthly, that gives an effective annual rate of 6%. Give your answer correct to three decimal places.",
+   "model_answer": "(1 + r/12)^12 = 1.06, so r = 12(1.06^(1/12) − 1) ≈ 5.841% p.a.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-25",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "written",
+   "prompt": "Kim invests $9000 at 4.8% per annum compounding monthly. How many whole months until the investment first exceeds $10 000?",
+   "model_answer": "9000 × 1.004^n > 10 000 gives n > 26.39, so 27 months.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-1-c1",
+   "topic": "Financial modelling",
+   "subtopic": "Compound interest and effective rates",
+   "type": "mcq",
+   "prompt": "The effective annual interest rate for 6% p.a. compounding monthly is closest to:",
+   "options": [
+    "6.00%",
+    "6.17%",
+    "6.50%",
+    "72%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-1",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "Sam borrows $350 000 to buy a house at 6.0% per annum compounding monthly, with monthly repayments over 25 years. Correct to the nearest cent, what is the monthly repayment?",
+   "options": [
+    "$1,166.67",
+    "$1,750.00",
+    "$2,255.05",
+    "$2,507.51"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-2",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A car loan of $20 000 is charged 7.2% per annum compounding monthly, with repayments of $400 per month. Which recurrence relation models the balance B_{n} after n months?",
+   "options": [
+    "B₀ = 20 000, B_{n+1} = 1.072 B_{n} − 400",
+    "B₀ = 20 000, B_{n+1} = 1.006 B_{n} + 400",
+    "B₀ = 20 000, B_{n+1} = 0.994 B_{n} − 400",
+    "B₀ = 20 000, B_{n+1} = 1.006 B_{n} − 400"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-3",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A home loan of $280 000 is charged 5.4% per annum compounding monthly. How much interest is charged in the first month?",
+   "options": [
+    "$1,260.00",
+    "$15,120.00",
+    "$126.00",
+    "$1,512.00"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-4",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A personal loan of $15 000 is charged 8.4% per annum compounding monthly. After the first repayment of $500, what is the balance?",
+   "options": [
+    "$14,500.00",
+    "$14,605.00",
+    "$15,105.00",
+    "$14,395.00"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-5",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A loan of $400 000 at 6.0% per annum compounding monthly is repaid with monthly repayments of $2,577.21 over 25 years. Correct to the nearest dollar, what is the balance after 5 years?",
+   "options": [
+    "$245,367",
+    "$320,000",
+    "$359,728",
+    "$368,774"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-6",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A loan of $250 000 at 5.4% per annum compounding monthly has monthly repayments of $1,705.63. By how much is the principal reduced by the first repayment?",
+   "options": [
+    "$1,705.63",
+    "$1,125.00",
+    "$2,830.63",
+    "$580.63"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-7",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A loan of $180 000 at 4.8% per annum compounding monthly is fully repaid with 180 monthly repayments of $1,404.75. What is the total interest paid, to the nearest dollar?",
+   "options": [
+    "$72,855",
+    "$129,600",
+    "$252,855",
+    "$189,267"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-8",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A loan of $30 000 at 6.6% per annum compounding monthly is repaid at $600 per month. How many repayments are needed to repay the loan in full (including any smaller final repayment)?",
+   "options": [
+    "50",
+    "59",
+    "55",
+    "65"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-9",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "Compared with the original plan, what is the effect of increasing the regular repayment on a reducible loan (rate unchanged)?",
+   "options": [
+    "The loan is repaid sooner but more total interest is paid.",
+    "The term is unchanged but less interest is paid each month.",
+    "The loan is repaid sooner and less total interest is paid.",
+    "The interest rate charged on the loan decreases."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-10",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "An interest-only loan of $500 000 is charged 6.12% per annum compounding monthly. What is the balance owing after 3 years?",
+   "options": [
+    "$408,200.00",
+    "$600,487.31",
+    "$591,800.00",
+    "$500,000.00"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-11",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A loan of $250 000 is taken at 5.2% per annum compounding fortnightly, with fortnightly repayments over 20 years. Correct to the nearest cent, what is the fortnightly repayment?",
+   "options": [
+    "$773.78",
+    "$1,677.64",
+    "$480.77",
+    "$1,234.05"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-12",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "For a reducible loan with constant repayments, how does the part of each repayment that reduces the principal change over the term of the loan?",
+   "options": [
+    "It decreases with each repayment.",
+    "It increases with each repayment.",
+    "It stays the same for every repayment.",
+    "It is zero until the final repayment."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-13",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A loan of $320 000 at 6.0% per annum compounding monthly has repayments of $2,061.76 per month. How much interest is charged in the 13th month (nearest cent)?",
+   "options": [
+    "$1,600.00",
+    "$1,569.07",
+    "$1,571.52",
+    "$18,858.24"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-14",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "Lena buys a $42 000 car, pays a 10% deposit and borrows the rest at 9.6% per annum compounding monthly over 5 years. What is her monthly repayment, to the nearest cent?",
+   "options": [
+    "$884.13",
+    "$630.00",
+    "$822.49",
+    "$795.72"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-15",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A loan of $60 000 at 7.2% per annum compounding monthly is repaid at $1200 per month. What is the balance after 3 years, to the nearest cent?",
+   "options": [
+    "$26,357.78",
+    "$16,800.00",
+    "$27,530.47",
+    "$38,385.78"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-16",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "When a finance solver is used to find the repayment on a reducible loan that is fully repaid, which set of signs is correct?",
+   "options": [
+    "PV negative, PMT negative, FV = 0",
+    "PV positive, PMT negative, FV = 0",
+    "PV positive, PMT positive, FV = 0",
+    "PV negative, PMT positive, FV positive"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-17",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A $450 000 loan at 6.6% per annum compounding monthly has monthly repayments of $2,873.96 over 30 years. How much of the principal has been repaid after 10 years (nearest dollar)?",
+   "options": [
+    "$344,875",
+    "$382,445",
+    "$67,555",
+    "$150,000"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-18",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "mcq",
+   "prompt": "A loan balance is modelled by B₀ = 45 000, B_{n+1} = 1.0075 B_{n} − 900, where n is in months. Which statement is correct?",
+   "options": [
+    "The interest rate is 0.75% per annum and the monthly repayment is $900.",
+    "The interest rate is 7.5% per annum and the monthly repayment is $900.",
+    "The interest rate is 9% per annum and $900 is added each month.",
+    "The interest rate is 9% per annum and the monthly repayment is $900."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-19",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "written",
+   "prompt": "A loan of $20 000 at 7.2% per annum compounding monthly is repaid at $500 per month. Find the number of full repayments and the value of the final, smaller repayment (nearest cent).",
+   "model_answer": "There are 45 full repayments, leaving a balance of $435.82. The final repayment = $435.82 × 1.006 = $438.44.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-20",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "written",
+   "prompt": "A $300 000 loan at 5.4% p.a. compounding monthly has repayments of $1,824.39 over 25 years. After 2 years the rate rises to 6.0% p.a. Find the new monthly repayment needed to finish the loan on time.",
+   "model_answer": "Balance after 24 months ≈ $288,005.54. Over the remaining 276 months at 0.5% per month, the new repayment ≈ $1,926.32.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-21",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "written",
+   "prompt": "A $200 000 loan at 6% p.a. compounding monthly has repayments of $1,432.86. Find the interest paid in the first year (nearest cent).",
+   "model_answer": "Balance after 12 months ≈ $194,660.43. Principal repaid = $5,339.57. Interest = 12 × $1,432.86 − $5,339.57 = $11,854.75.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-22",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "written",
+   "prompt": "Explain why, for a reducible loan with constant repayments, the interest part of each repayment decreases over time.",
+   "model_answer": "Interest is charged on the outstanding balance. Each repayment is more than the interest charged, so the balance falls, and the next interest charge is calculated on a smaller balance.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-23",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "written",
+   "prompt": "A $300 000 loan at 6% p.a. compounding monthly can be repaid at $2000 per month or at $2500 per month. How many fewer repayments are needed at $2500 per month?",
+   "model_answer": "At $2000: N ≈ 277.95, so 278 repayments. At $2500: N ≈ 183.72, so 184 repayments. 278 − 184 = 94 fewer repayments.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-24",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "written",
+   "prompt": "A loan is modelled by B₀ = 10 000, B_{n+1} = 1.008 B_{n} − 350. Find B₂ and state the annual interest rate.",
+   "model_answer": "B₁ = 10 080 − 350 = 9730; B₂ = 9730 × 1.008 − 350 = $9457.84. Rate = 0.8% × 12 = 9.6% p.a. compounding monthly.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-25",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "written",
+   "prompt": "An interest-only loan of $500 000 is charged 6.12% p.a. compounding monthly for 5 years. Find the monthly repayment and the total interest paid over the 5 years.",
+   "model_answer": "Monthly repayment = 500 000 × 0.0612 ÷ 12 = $2550. Total interest = 60 × 2550 = $153 000.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-2-c1",
+   "topic": "Financial modelling",
+   "subtopic": "Reducible loans and amortisation",
+   "type": "written",
+   "prompt": "A $300 000 home loan at 6% p.a. compounding monthly is repaid with equal monthly repayments over 25 years. Find the monthly repayment and the total interest paid.",
+   "model_answer": "Repayment $1932.90; total interest about $279 871",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-1",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "$500 000 is invested in a perpetuity paying 4.2% per annum compounding monthly. What monthly payment can be received forever?",
+   "options": [
+    "$1,750.00",
+    "$21,000.00",
+    "$41,666.67",
+    "$2,100.00"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-2",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "How much must be invested at 4.8% per annum compounding monthly to provide a perpetuity of $2500 per month?",
+   "options": [
+    "$52,083.33",
+    "$625,000.00",
+    "$120,000.00",
+    "$600,000.00"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-3",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "Raj invests $250 000 in an annuity paying 5.4% per annum compounding monthly and withdraws $2000 each month. Which recurrence relation models the balance?",
+   "options": [
+    "V₀ = 250 000, V_{n+1} = 1.054 V_{n} − 2000",
+    "V₀ = 250 000, V_{n+1} = 1.0045 V_{n} + 2000",
+    "V₀ = 250 000, V_{n+1} = 1.0045 V_{n} − 2000",
+    "V₀ = 250 000, V_{n+1} = 1.0045(V_{n} − 2000) + 2000"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-4",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "A school sets up a scholarship of $8000 per year, paid forever. Interest is 3.2% per annum compounding annually. What is the minimum amount that must be invested?",
+   "options": [
+    "$256,000.00",
+    "$25,600.00",
+    "$25,000.00",
+    "$250,000.00"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-5",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "A retiree invests $400 000 in an annuity paying 4.5% per annum compounding monthly. What monthly payment will make the annuity last exactly 20 years?",
+   "options": [
+    "$2,530.60",
+    "$1,666.67",
+    "$1,500.00",
+    "$2,562.54"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-6",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "An annuity of $300 000 earns 5.1% per annum compounding monthly, and $2500 is withdrawn monthly. What is the balance after 5 years (nearest cent)?",
+   "options": [
+    "$150,000.00",
+    "$216,479.64",
+    "$218,610.80",
+    "$234,925.65"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-7",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "Which recurrence relation models a perpetuity?",
+   "options": [
+    "V₀ = 200 000, V_{n+1} = 1.003 V_{n} − 800",
+    "V₀ = 200 000, V_{n+1} = 1.003 V_{n} + 600",
+    "V₀ = 200 000, V_{n+1} = 1.003 V_{n} − 600",
+    "V₀ = 200 000, V_{n+1} = 1.03 V_{n} − 600"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-8",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "$360 000 is invested in a perpetuity at 4.4% per annum compounding quarterly. What is the quarterly payment?",
+   "options": [
+    "$15,840.00",
+    "$1,320.00",
+    "$3,600.00",
+    "$3,960.00"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-9",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "An annuity of $180 000 earns 4.2% per annum compounding monthly, and $1500 is withdrawn each month. Approximately how long will the annuity last?",
+   "options": [
+    "13 years",
+    "10 years",
+    "15 years",
+    "20 years"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-10",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "An account earns monthly interest that is greater than the monthly withdrawal. What happens to the balance over time?",
+   "options": [
+    "It decreases to zero.",
+    "It increases.",
+    "It stays exactly the same.",
+    "It decreases, but never reaches zero."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-11",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "Joan invests $500 000 at 4.8% per annum compounding monthly. She wants $100 000 remaining after 15 years. What monthly payment can she receive?",
+   "options": [
+    "$3,902.07",
+    "$2,222.22",
+    "$3,521.66",
+    "$2,000.00"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-12",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "How much must be invested now at 4.2% per annum compounding monthly to fund payments of $3000 per month for 25 years?",
+   "options": [
+    "$900,000.00",
+    "$857,142.86",
+    "$321,772.95",
+    "$556,645.84"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

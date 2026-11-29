@@ -1,0 +1,98 @@
+{
+  "items": [
+    {
+      "id": "psych34a1-cop-2",
+      "p": 85,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q11",
+        "psychology-2024-mc-q14"
+      ],
+      "basis": "Identifying an avoidance example where the distractors are clearly approach-based and the cue 'avoid' is in the stem. The 2022 item (45%) tests whether avoidance is ever adaptive, a different skill, so it is not a high-confidence match."
+    },
+    {
+      "id": "psych34a1-cop-3",
+      "p": 76,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q12",
+        "psychology-2024-mc-q14"
+      ],
+      "basis": "Definition recall with three obviously wrong distractors. The term is less familiar than the basic strategy types. The 2024 written item on coping flexibility is a different format and demand, so it is not used as a high match."
+    },
+    {
+      "id": "psych34a1-cop-5",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q13",
+        "psychology-2022-mc-q10"
+      ],
+      "basis": "Scenario requires recognising a shift from avoidance to planning as flexibility. Two distractors are implausible, but 'coping inflexibility' is a plausible trap. Context-specific effectiveness items score about 45-55%."
+    },
+    {
+      "id": "vce-psych34-cf-c1",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q13"
+      ],
+      "basis": "Scenario where the correct option is the only one that changes strategy in response to failure. The other three options are plainly inflexible, so it is easier than cop-5. The written 2024 item is a different skill and is not used."
+    },
+    {
+      "id": "psych34a1-oc-4",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-e2-5c"
+      ],
+      "basis": "Single-step 2x2 classification of removal of a stimulus to decrease behaviour. Common confusion with negative reinforcement. The related written item on applying reinforcement and punishment types averaged 1.6/3 (about 53%)."
+    },
+    {
+      "id": "psych34a1-oc-5",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q13"
+      ],
+      "basis": "Identifying the antecedent in an antecedent-behaviour-consequence model, with three consequence or outcome distractors. The matched 2022 MCQ on antecedent discrimination scored 47%. That is related but not the same skill, so confidence is medium, not high."
+    },
+    {
+      "id": "psych34a1-obs-5",
+      "p": 38,
+      "confidence": "high",
+      "evidence": [
+        "psychology-2022-mc-q14"
+      ],
+      "basis": "Same skill and format as the verified 2022 retention-stage MCQ, which scored 31%. Adjusted up slightly for the explicit cue 'remembers ... later', but the attention and reproduction distractors remain plausible."
+    },
+    {
+      "id": "vce-psych34-ol-c1",
+      "p": 45,
+      "confidence": "high",
+      "evidence": [
+        "psychology-2022-mc-q14"
+      ],
+      "basis": "Same skill as the verified 2022 retention-stage MCQ (31%). The 'not met' negation and the need to map all four stages add steps. The stem's cue ('cannot reach the bench') makes reproduction easy to exclude, so it is adjusted up from 31."
+    },
+    {
+      "id": "psych34a2-asm-6",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-1b",
+        "psychology-2024-mc-q19"
+      ],
+      "basis": "Written recall of two sensory stores with durations for 3 marks. The matched written memory-store item (2 marks) scored 40%, and the written baseline is about 50%. Recall of durations is easier than applying the model, but the marks demand is higher. No close skill match, so medium."
+    },
+    {
+      "id": "psych34a2-eim-1",
+      "p": 82,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q14"
+      ],
+      "basis": "Canonical implicit (procedural) memory example. The stem's cue 'without consciously thinking' and three explicit-memory distractors make it easy. The matched 2023 item on implicit-memory brain structures scored 64%, a related but different skill."
+    }
+  ]
+}

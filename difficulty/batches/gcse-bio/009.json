@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "abx-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "mcq",
+   "prompt": "Which reduces the development of antibiotic-resistant bacteria?",
+   "options": [
+    "Stopping the course early",
+    "Only prescribing antibiotics when needed and finishing the course",
+    "Using antibiotics for colds",
+    "Adding antibiotics to all animal feed"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "abx-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "written",
+   "prompt": "Explain why it is important to finish a course of antibiotics.",
+   "model_answer": "To kill all the bacteria; stopping early may leave the most resistant bacteria alive to reproduce, increasing resistance.",
+   "marks": 1
+  },
+  {
+   "id": "g10-abx-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "mcq",
+   "prompt": "Who first noticed that a mould (Penicillium) killed bacteria growing on an agar plate?",
+   "options": [
+    "Alexander Fleming",
+    "Edward Jenner",
+    "Joseph Lister",
+    "Louis Pasteur"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g10-abx-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "mcq",
+   "prompt": "How do antibiotic-resistant strains of bacteria arise?",
+   "options": [
+    "Antibiotics cause the bacteria to digest themselves",
+    "Resistant bacteria are made by the patient's white blood cells",
+    "The bacteria choose to become resistant",
+    "A random mutation gives resistance and the resistant bacteria survive and reproduce when antibiotics are used"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g10-abx-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "mcq",
+   "prompt": "Why is MRSA difficult to treat?",
+   "options": [
+    "It reproduces by meiosis",
+    "It is a virus",
+    "It is resistant to many antibiotics",
+    "It only infects plants"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g10-abx-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "mcq",
+   "prompt": "Which of these is the best treatment for a person with a headache caused by a cold virus?",
+   "options": [
+    "An antibiotic",
+    "A painkiller to relieve the symptoms",
+    "A double dose of penicillin",
+    "A vaccine against bacteria"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g10-abx-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "mcq",
+   "prompt": "A culture of bacteria doubles in number every 20 minutes. Starting with 200 bacteria, how many are there after 2 hours (assuming no resistance and no deaths)?",
+   "options": [
+    "12 800",
+    "2400",
+    "25 600",
+    "1200"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g10-abx-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "written",
+   "prompt": "Explain how the overuse of antibiotics has led to an increase in antibiotic-resistant bacteria. (4 marks)",
+   "model_answer": "Random mutations in bacteria produce some resistant individuals; antibiotics kill non-resistant bacteria; resistant bacteria survive and reproduce; they pass on the resistance allele so the proportion of resistant bacteria in the population increases (natural selection).",
+   "marks": 4
+  },
+  {
+   "id": "g10-abx-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "written",
+   "prompt": "Describe an experiment using agar plates to test which of two antibiotics is more effective against a bacterium. (4 marks)",
+   "model_answer": "Spread a culture of the bacterium evenly over sterile agar; place paper discs soaked in each antibiotic (and a control disc with no antibiotic) on the plate; seal loosely, incubate at about 25 °C (not body temperature, to avoid harmful pathogens); the larger clear zone (zone of inhibition) shows the more effective antibiotic.",
+   "marks": 4
+  },
+  {
+   "id": "g10-abx-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Antibiotics",
+   "type": "written",
+   "prompt": "Suggest two ways that doctors and the public can help slow the spread of antibiotic resistance. (2 marks)",
+   "model_answer": "Doctors should not prescribe antibiotics for viral infections or minor infections; patients should complete the full course; use of antibiotics in farming should be restricted; develop new antibiotics; good hygiene to reduce spread of resistant strains. (any two)",
+   "marks": 2
+  },
+  {
+   "id": "dnm-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "mcq",
+   "prompt": "What is the first stage of testing a new drug?",
+   "options": [
+    "Testing on patients",
+    "Preclinical testing on cells, tissues and animals",
+    "Selling it",
+    "Testing on volunteers with high doses"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "dnm-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "mcq",
+   "prompt": "In a double-blind trial:",
+   "options": [
+    "Only patients don't know who gets the drug",
+    "Neither patients nor doctors know who gets the drug or placebo",
+    "Everyone knows",
+    "Only animals are used"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "dnm-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "mcq",
+   "prompt": "A placebo is:",
+   "options": [
+    "A stronger dose",
+    "A substance that looks like the drug but has no active effect",
+    "A vaccine",
+    "An antibiotic"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "dnm-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "written",
+   "prompt": "Why is a new drug tested on healthy volunteers first, at low doses?",
+   "model_answer": "To check it is safe and find any side effects before testing efficacy on patients.",
+   "marks": 1
+  },
+  {
+   "id": "g10-dnm-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "mcq",
+   "prompt": "Which medicine was originally discovered in the bark of the willow tree?",
+   "options": [
+    "Digitalis",
+    "Aspirin",
+    "Insulin",
+    "Penicillin"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g10-dnm-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "mcq",
+   "prompt": "Which drug, used to treat heart conditions, comes from the foxglove plant?",
+   "options": [
+    "Penicillin",
+    "Statin",
+    "Digitalis",
+    "Aspirin"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g10-dnm-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "mcq",
+   "prompt": "Why do scientists publish their drug trial results in peer-reviewed journals?",
+   "options": [
+    "So that patients choose which drug to take",
+    "To make the drug cheaper",
+    "So other experts can check the methods and conclusions before they are accepted",
+    "So the drug can be sold immediately"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g10-dnm-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "mcq",
+   "prompt": "Why must a clinical trial use a large number of patients?",
+   "options": [
+    "So the drug is cheaper to make",
+    "To reduce the effect of chance and individual differences so results are reliable",
+    "To make sure everyone gets the drug",
+    "To avoid using a placebo"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g10-dnm-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "mcq",
+   "prompt": "In the 1950s thalidomide was given to pregnant women to treat morning sickness and caused birth defects. What was the main lesson for drug testing?",
+   "options": [
+    "Drugs must be thoroughly tested, including effects on pregnancy, before being licensed",
+    "Placebos are unnecessary",
+    "Only healthy volunteers should be used",
+    "Drugs should never be tested on animals"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g10-dnm-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "written",
+   "prompt": "In a drug trial, 240 patients received the drug and 60 patients received a placebo. 192 of the drug group and 18 of the placebo group improved. Calculate the percentage of each group that improved and state what this suggests. (3 marks)",
+   "model_answer": "Drug group: 192 ÷ 240 × 100 = 80%; placebo group: 18 ÷ 60 × 100 = 30%; the drug appears effective because a much higher percentage improved than with the placebo.",
+   "marks": 3
+  },
+  {
+   "id": "g10-dnm-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "written",
+   "prompt": "Describe the stages in testing a new drug before it can be prescribed. (4 marks)",
+   "model_answer": "Preclinical tests on cells, tissues and live animals to check toxicity, efficacy and dose; clinical trials on healthy volunteers at low doses to check safety; trials on patients to find the optimum dose and efficacy; use of double-blind trials with a placebo; results peer reviewed before the drug is licensed.",
+   "marks": 4
+  },
+  {
+   "id": "g10-dnm-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Developing new medicines",
+   "type": "written",
+   "prompt": "Give one ethical argument for and one against testing new drugs on animals. (2 marks)",
+   "model_answer": "For: avoids harming humans and gives information on whole-body effects that cell cultures cannot show; against: causes suffering to animals, and animals may react differently from humans.",
+   "marks": 2
+  },
+  {
+   "id": "mab-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "mcq",
+   "prompt": "Monoclonal antibodies are made by:",
+   "options": [
+    "Plasma cells only",
+    "Hybridoma cells formed by fusing a lymphocyte and a tumour cell",
+    "Bacteria",
+    "Red blood cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mab-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "mcq",
+   "prompt": "Why are monoclonal antibodies useful?",
+   "options": [
+    "They bind to only one specific antigen",
+    "They kill all cells",
+    "They are antibiotics",
+    "They cure viruses directly"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "mab-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "mcq",
+   "prompt": "Which is a use of monoclonal antibodies?",
+   "options": [
+    "Pregnancy tests",
+    "Making insulin",
+    "Selective breeding",
+    "Photosynthesis"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "mab-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "written",
+   "prompt": "Explain how monoclonal antibodies can be used to treat cancer.",
+   "model_answer": "Antibodies specific to antigens on cancer cells are attached to a drug or radioactive substance. They bind only to cancer cells, delivering the treatment directly with less harm to healthy cells.",
+   "marks": 1
+  },
+  {
+   "id": "g10-mab-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "mcq",
+   "prompt": "In the production of monoclonal antibodies, which cells are fused with the lymphocytes?",
+   "options": [
+    "Red blood cells",
+    "Tumour cells",
+    "Bacteria",
+    "Platelets"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g10-mab-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "mcq",
+   "prompt": "What is the first step in producing monoclonal antibodies for a particular antigen?",
+   "options": [
+    "Injecting a mouse with the antigen so it makes specific lymphocytes",
+    "Adding antibiotics to the tumour cells",
+    "Growing hybridoma cells in a field",
+    "Fusing tumour cells with bacteria"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g10-mab-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "mcq",
+   "prompt": "How does a pregnancy test detect pregnancy?",
+   "options": [
+    "It measures glucose in the blood",
+    "It kills bacteria in urine",
+    "Antibodies on the test stick bind to hCG in the urine, causing a colour change",
+    "It detects insulin in the urine"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g10-mab-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "mcq",
+   "prompt": "Why are monoclonal antibodies more effective than traditional cancer drugs at targeting tumours?",
+   "options": [
+    "They are made from bacteria",
+    "They bind only to antigens on cancer cells, so healthy cells are less damaged",
+    "They kill every cell in the body",
+    "They are cheaper to make"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g10-mab-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "mcq",
+   "prompt": "Which is a limitation of monoclonal antibody treatments, which has meant they have not been as widely used as first hoped?",
+   "options": [
+    "They cause side effects and are more complicated and costly to make than expected",
+    "They only work on viruses",
+    "They cannot be made specific",
+    "They destroy red blood cells only"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g10-mab-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "written",
+   "prompt": "Describe how monoclonal antibodies are made. (4 marks)",
+   "model_answer": "Inject a mouse with the antigen; lymphocytes that produce the specific antibody are collected; fused with tumour cells to form hybridoma cells; hybridoma cells are cultured, divide rapidly and secrete large amounts of the identical antibody, which is collected and purified.",
+   "marks": 4
+  },
+  {
+   "id": "g10-mab-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "written",
+   "prompt": "Explain why a monoclonal antibody can be used to deliver a drug to cancer cells but not to healthy cells. (3 marks)",
+   "model_answer": "Cancer cells have specific antigens (tumour markers) on their surface; the antibody is made specific to that antigen so it binds only to cancer cells; the drug attached to the antibody is delivered only to those cells, so healthy cells are not harmed.",
+   "marks": 3
+  },
+  {
+   "id": "g10-mab-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Monoclonal antibodies",
+   "type": "written",
+   "prompt": "Give two uses of monoclonal antibodies other than treating cancer. (2 marks)",
+   "model_answer": "Pregnancy tests (detecting hCG); diagnosing disease by detecting specific antigens/chemicals in blood (e.g. hormones or pathogens); locating clots or cells in the body using fluorescent or radioactive labels; research to locate specific molecules in cells. (any two)",
+   "marks": 2
+  },
+  {
+   "id": "ncd-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "mcq",
+   "prompt": "Which is a risk factor for cardiovascular disease?",
+   "options": [
+    "Regular exercise",
+    "Smoking",
+    "Eating fruit",
+    "Drinking water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "ncd-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "mcq",
+   "prompt": "Long-term heavy alcohol use can cause:",
+   "options": [
+    "Liver cirrhosis",
+    "Cholera",
+    "Malaria",
+    "Measles"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "ncd-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "mcq",
+   "prompt": "BMI is calculated as:",
+   "options": [
+    "mass (kg) ÷ height² (m²)",
+    "height ÷ mass",
+    "mass × height",
+    "waist ÷ hip"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "ncd-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "written",
+   "prompt": "Calculate the BMI of a person with mass 72 kg and height 1.80 m.",
+   "model_answer": "72 ÷ 1.80² = 72 ÷ 3.24 = 22.2",
+   "marks": 1
+  },
+  {
+   "id": "g10-ncd-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "mcq",
+   "prompt": "What is a benign tumour?",
+   "options": [
+    "A cancer that has spread to other organs",
+    "A disease caused by bacteria",
+    "A tumour that always causes death",
+    "A growth of abnormal cells that stays in one place and does not invade other tissues"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g10-ncd-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "mcq",
+   "prompt": "Which of these is a known carcinogen?",
+   "options": [
+    "Vitamin C",
+    "Water",
+    "Oxygen",
+    "Ionising radiation such as X-rays"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g10-ncd-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "mcq",
+   "prompt": "Which statement about type 2 diabetes is correct?",
+   "options": [
+    "It only affects children",
+    "It is caused by a virus",
+    "It is linked to obesity and body cells no longer responding properly to insulin",
+    "It can be cured by antibiotics"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g10-ncd-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "mcq",
+   "prompt": "A study finds that people who drink more coffee have a higher rate of heart disease, but many of these people also smoke. What does this show?",
+   "options": [
+    "Coffee definitely causes heart disease",
+    "A correlation does not prove a cause; smoking may be a confounding factor",
+    "Smoking has no effect",
+    "Coffee prevents heart disease"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g10-ncd-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "mcq",
+   "prompt": "A person has waist 102 cm and hip 96 cm measurements. What is their waist-to-hip ratio?",
+   "options": [
+    "1.06",
+    "1.20",
+    "0.50",
+    "0.94"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g10-ncd-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "written",
+   "prompt": "Explain how smoking increases the risk of lung cancer and cardiovascular disease. (4 marks)",
+   "model_answer": "Tar and other chemicals in smoke are carcinogens that cause mutations in lung cells, leading to uncontrolled cell division; nicotine increases heart rate and blood pressure; carbon monoxide reduces oxygen carried in the blood; smoking damages artery walls so fatty deposits build up.",
+   "marks": 4
+  },
+  {
+   "id": "g10-ncd-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "written",
+   "prompt": "Describe the effects of non-communicable diseases on a country's economy and on families. (3 marks)",
+   "model_answer": "Costs to health services of treating long-term illnesses; people unable to work causing lost income and reduced productivity; families lose earnings and may need to provide care, causing stress.",
+   "marks": 3
+  },
+  {
+   "id": "g10-ncd-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Non-communicable diseases",
+   "type": "written",
+   "prompt": "Give two risk factors for cancer that are caused by lifestyle and one that is genetic. (3 marks)",
+   "model_answer": "Lifestyle: smoking, obesity, alcohol, UV exposure from sunbeds or sunbathing, poor diet; genetic: inherited faulty alleles such as BRCA1 and BRCA2 for breast cancer.",
+   "marks": 3
+  },
+  {
+   "id": "tcv-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "mcq",
+   "prompt": "Statins are used to:",
+   "options": [
+    "Lower blood cholesterol",
+    "Increase blood pressure",
+    "Kill bacteria",
+    "Dissolve stents"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "tcv-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "mcq",
+   "prompt": "A stent is:",
+   "options": [
+    "A drug",
+    "A mesh tube that holds a blocked artery open",
+    "A heart valve",
+    "A type of blood cell"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "tcv-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "mcq",
+   "prompt": "A disadvantage of heart bypass surgery is:",
+   "options": [
+    "It's non-invasive",
+    "Risks of infection and complications from major surgery",
+    "It's very cheap",
+    "It requires no anaesthetic"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "tcv-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "written",
+   "prompt": "Compare lifestyle changes with surgery as treatments for CVD.",
+   "model_answer": "Lifestyle changes (diet, exercise, stop smoking) are cheap and low risk but take time and rely on willpower. Surgery is fast and effective for severe blockages but expensive and risky.",
+   "marks": 1
+  },
+  {
+   "id": "g11-tcv-1",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "mcq",
+   "prompt": "Which drug is given to reduce the risk of blood clots forming in people with cardiovascular disease?",
+   "options": [
+    "Antibiotics",
+    "Insulin",
+    "Statins",
+    "Anticoagulants such as warfarin"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g11-tcv-2",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "mcq",
+   "prompt": "Which is a disadvantage of taking statins long term?",
+   "options": [
+    "They cannot be taken with a healthy diet",
+    "They raise LDL cholesterol",
+    "They can cause side effects such as muscle pain or liver problems",
+    "They cure heart disease permanently"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g11-tcv-3",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "mcq",
+   "prompt": "A biological heart valve replacement is taken from:",
+   "options": [
+    "A plastic mould",
+    "An animal such as a pig or cow",
+    "The patient's leg muscle",
+    "A synthetic fibre"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g11-tcv-4",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "mcq",
+   "prompt": "Why must a patient with a mechanical heart valve take anticoagulants?",
+   "options": [
+    "Blood can clot on the artificial surface",
+    "The valve makes blood too thin",
+    "To stop the immune system attacking the valve",
+    "The valve releases cholesterol"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g11-tcv-5",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "mcq",
+   "prompt": "Which treatment is used for a patient whose heart is failing and who has no other option?",
+   "options": [
+    "Taking statins",
+    "Eating less salt",
+    "A stent",
+    "A heart transplant"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g11-tcv-6",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "written",
+   "prompt": "Explain how a stent helps a patient with coronary heart disease. (3 marks)",
+   "model_answer": "Fatty deposits narrow the coronary artery, so less blood and oxygen reach the heart muscle; a stent is a mesh tube inserted into the artery and expanded; it holds the artery open so blood flows freely again.",
+   "marks": 3
+  },
+  {
+   "id": "g11-tcv-7",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "written",
+   "prompt": "Give two advantages and two disadvantages of using a mechanical valve rather than a biological valve. (4 marks)",
+   "model_answer": "Advantages: lasts a long time; less likely to be rejected / not from an animal. Disadvantages: patient must take anticoagulants for life; risk of clots; can make a clicking noise.",
+   "marks": 4
+  },
+  {
+   "id": "g11-tcv-8",
+   "topic": "Health, Disease and the Development of Medicines",
+   "subtopic": "Treating cardiovascular disease",
+   "type": "written",
+   "prompt": "Suggest why a heart transplant is not the first treatment offered to most people with heart disease. (2 marks)",
+   "model_answer": "Few donor hearts available / long waiting lists; major surgery with risk of infection; need immunosuppressant drugs to prevent rejection; cheaper options may work.",
+   "marks": 2
+  },
+  {
+   "id": "pho-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "What is the word equation for photosynthesis?",
+   "options": [
+    "glucose + oxygen → carbon dioxide + water",
+    "carbon dioxide + water → glucose + oxygen",
+    "glucose → lactic acid",
+    "oxygen + water → glucose + carbon dioxide"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "pho-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "Photosynthesis is an endothermic reaction because:",
+   "options": [
+    "It releases heat",
+    "It takes in energy from light",
+    "It uses oxygen",
+    "It happens at night"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

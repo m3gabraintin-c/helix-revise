@@ -1,0 +1,193 @@
+{
+  "items": [
+    {
+      "id": "chem12a1-vs-16",
+      "p": 68,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Stem gives three regions per carbon, so the answer reduces to trigonal planar plus recall of about 120 degrees. The 107 and 109.5 degree distractors are close on angle, so the angle recall carries the load. Judge A (72) slightly high; Judge B (55) understates the stem cue."
+    },
+    {
+      "id": "chem12a1-vs-17",
+      "p": 76,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Linear is standard recall, but the triple bond must count as one region. Students who count three bonds per carbon will pick trigonal planar. Judge A (84) ignores that trap; Judge B (70) is a little low for a one-step recall with a visible structure."
+    },
+    {
+      "id": "chem12a1-ep-2",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "CO2 is the canonical polar-bonds, non-polar-molecule example and the other three options are all polar molecules. Accept Judge A. Judge B (55) underweights a direct recognition item. Evidence is same topic (molecular polarity), not an exact match."
+    },
+    {
+      "id": "chem12a1-ep-3",
+      "p": 88,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "Water is the only polar liquid among the four and the charged-rod deflection demonstration is standard in Year 11. Accept Judge A, rounded down slightly. Judge B (70) underrates a familiar demonstration."
+    },
+    {
+      "id": "chem12a1-ep-4",
+      "p": 78,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "Cs and F are the extreme electronegativity pair, so the answer follows from knowing which elements sit at the ends of the range. Judge A (80) slightly high because the comparison needs electronegativity values; Judge B (65) understates the cue. Evidence is same topic only."
+    },
+    {
+      "id": "chem12a1-ep-5",
+      "p": 85,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "Definition recall with clearly different distractors (ionisation energy, ion charge, valence electron count). Accept Judge A. Judge B (65) underrates a standard definition. Evidence is same topic family (electronegativity and polarity), not a definition item."
+    },
+    {
+      "id": "chem12a1-ep-6",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": ["chem-2023-wr-Q1e"],
+      "basis": "Two marks need both the polar bonds and the symmetry argument that makes the dipoles cancel. Students often give only one half. Judge A (55) assumes full recall of the symmetry step; Judge B (35) is low for a two-mark conceptual answer. Midpoint with the 2-mark intermolecular-force explanation analogue (mean 0.7 of 2)."
+    },
+    {
+      "id": "chem12a1-ep-10",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "Needs the period 3 and group 17 electronegativity trend to order four elements. The reversed option is a clear trap, but the trend is standard. Judge A (68) slightly high given four elements to place; Judge B (45) low for a standard trend with a 25 percent guess floor."
+    },
+    {
+      "id": "chem12a1-ep-13",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "CH3Cl is the only asymmetric molecule among tetrahedral CH4, tetrahedral CCl4 and linear CO2, so polarity is recognised by shape. Accept Judge A. Judge B (55) underrates a direct polarity-by-symmetry item; Q2 is a close polarity recognition analogue at 92 percent."
+    },
+    {
+      "id": "chem12a1-ep-15",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "C-H has the smallest electronegativity difference among the four bonds, so it is the least polar. It needs values or a ranking of H against C, N, O and F. Judge A (78) slightly high; Judge B (60) low because the hydrogen-to-halogen comparisons are clear."
+    },
+    {
+      "id": "chem12a1-ep-16",
+      "p": 82,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "Standard rule that molecular polarity needs both bond polarity and shape. The option saying only bond polarity matters is a real misconception and is attractive, so the item is not trivial. Judge A (88) slightly high; Judge B (75) low for a standard rule."
+    },
+    {
+      "id": "chem12a1-ep-17",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "Standard trend explanation: nuclear charge rises while valence electrons stay in the same shell. The more-shells distractor is a common error. Judge A (85) slightly high for a reasoning option; Judge B (60) low because the correct option matches the standard explanation."
+    },
+    {
+      "id": "chem12a1-ep-18",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "Dipole arrow convention points to the more electronegative atom. The reversed option is a plausible error under exam pressure, so the item is more than trivial. Judge A (82) slightly high; Judge B (50) low for a convention that is taught directly."
+    },
+    {
+      "id": "chem12a1-ep-19",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "Two tempting distractors (linear molecules are always polar, and equal dipoles cancel) mean students must reason that the C-H and C-N dipoles do not cancel. Judge A (60) underrates the traps; Judge B (35) slightly low for a four-option item with a correct-answer rationale that matches standard teaching."
+    },
+    {
+      "id": "chem12a1-ep-20",
+      "p": 68,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "The stem sets up the CO2 contrast and the correct answer is bent so dipoles do not cancel. Only the linear distractor is close. Judge A (72) slightly high for the shape step; Judge B (50) slightly low given the contrast cue."
+    },
+    {
+      "id": "chem12a1-ep-21",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "Requires ordering the bond continuum by electronegativity difference. The first option reverses the sequence and is a plausible error. Judge A (78) slightly high; Judge B (60) low for direct recall."
+    },
+    {
+      "id": "chem12a1-ep-22",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "Partial positive sits on the less electronegative atom, sulfur. The Cl-larger distractor is a real misconception and the because-clauses add confusion. Judge A (75) slightly high; Judge B (50) slightly low for a one-step comparison."
+    },
+    {
+      "id": "chem12a1-ep-28",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "The correct reason is shielding and greater distance down the group. Students often explain with nuclear charge, which is a tempting wrong option, and the correct option is wordy. Judge A (78) high for an explanation item; Judge B (45) low for a common-level reason."
+    },
+    {
+      "id": "chem12a1-ep-29",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "SiF4 is symmetric tetrahedral and non-polar despite polar Si-F bonds. The same symmetry idea as CCl4 applies, but SiF4 is less familiar to students. Judge A (70) slightly high; Judge B (55) slightly low for a by-symmetry recognition step."
+    },
+    {
+      "id": "chem12a1-ep-31",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": ["chem-2023-wr-Q1e"],
+      "basis": "Ordering by electronegativity difference is simple, but the partial-charge sign on C-O is a common error, and two marks need both parts. Judge A (70) slightly high; Judge B (50) low for the straightforward subtraction step. Written 2-mark analogue scores about 35 percent, so 62 is a fair midpoint."
+    },
+    {
+      "id": "chem12a1-ep-32",
+      "p": 42,
+      "confidence": "medium",
+      "evidence": ["chem-2023-wr-Q1e", "chem-2018-wr-Q5b"],
+      "basis": "A three-mark comparison of SO2 and SO3 that needs bond polarity, planar symmetry and a lone-pair shape argument. Multi-mark written intermolecular-force explanations in the pack score about 30 to 35 percent. Judge A (55) too high; Judge B (40) close, slightly raised."
+    },
+    {
+      "id": "vce-chem12-ep-c1",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": ["chem-2021-mc-Q2"],
+      "basis": "CHCl3 is asymmetric and polar, but tetrahedral shape invites the common error of calling it non-polar like CCl4, which is also an option. Judge A (80) slightly high; Judge B (60) slightly low."
+    },
+    {
+      "id": "chem12a1-im-2",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": ["chem-2020-mc-Q16", "chem-2021-mc-Q15"],
+      "basis": "Noble gas boiling points rise with dispersion forces and the stem gives the trend. Plausible distractors (hydrogen bonding and polarity) are common misconceptions. The Units 3&4 boiling-point ranking item scored only 20 percent, so this is not trivial. Judge A (75) high; Judge B (45) low."
+    },
+    {
+      "id": "chem12a1-im-3",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": ["chem-2022-mc-Q7"],
+      "basis": "Requires checking each molecule for H bonded to F, O or N. The negated 'cannot' phrasing and a polar C-Cl bond are minor traps. Judge A (75) slightly high; Judge B (60) low for a short check. Close to the 78 percent negated-structure item."
+    },
+    {
+      "id": "chem12a1-im-4",
+      "p": 42,
+      "confidence": "medium",
+      "evidence": ["chem-2020-mc-Q16", "chem-2021-mc-Q15"],
+      "basis": "Branching reduces contact and dispersion, so the boiling point is lower. The counter-intuitive link, the long correct option and the plausible fewer-electrons distractor make it harder. Judge A (50) slightly high; Judge B (35) slightly low."
+    },
+    {
+      "id": "chem12a1-im-5",
+      "p": 74,
+      "confidence": "medium",
+      "evidence": ["chem-2020-mc-Q16"],
+      "basis": "Hydrogen bonding in water versus H2S is the textbook explanation, so it is well known. The O-H bond strength distractor is a real trap. Judge A (80) slightly high given the 20 percent analogue; Judge B (50) low for a standard contrast."
+    },
+    {
+      "id": "chem12a1-im-7",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": ["chem-2023-wr-Q1e", "chem-2018-wr-Q5b"],
+      "basis": "Three marks in two parts: hydrogen bonding in HF, then a dispersion-trend explanation across HCl to HI. Written intermolecular-force explanations in the pack score about 30 to 35 percent. Accept Judge A (40). Judge B (25) cites multiple-choice items, which do not match this written format."
+    }
+  ]
+}

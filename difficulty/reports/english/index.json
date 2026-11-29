@@ -1,0 +1,66 @@
+{
+ "http://www.vcaa.vic.edu.au:80/Documents/exams/english/2012/English(ESL)_assessrep_12.pdf": {
+  "file": null,
+  "fetched_from": null
+ },
+ "http://www.vcaa.vic.edu.au:80/Documents/exams/english/2013/EAL_examrep13.pdf": {
+  "file": null,
+  "fetched_from": null
+ },
+ "http://www.vcaa.vic.edu.au:80/Documents/exams/english/2014/eal_examreport14.pdf": {
+  "file": null,
+  "fetched_from": null
+ },
+ "http://www.vcaa.vic.edu.au:80/Documents/exams/english/2015/eal_examrep15.pdf": {
+  "file": null,
+  "fetched_from": null
+ },
+ "http://www.vcaa.vic.edu.au:80/Documents/exams/english/2016/eal_examrep16.pdf": {
+  "file": null,
+  "fetched_from": null
+ },
+ "http://www.vcaa.vic.edu.au:80/Documents/exams/english/2017/eal_examrep17.pdf": {
+  "file": null,
+  "fetched_from": null
+ },
+ "https://vcaa.vic.edu.au/Documents/exams/english/2018/eal_examrep18.pdf": {
+  "file": "difficulty/reports/english/eal_examrep18.pdf",
+  "fetched_from": "https://web.archive.org/web/20190916062141id_/https://vcaa.vic.edu.au/Documents/exams/english/2018/eal_examrep18.pdf"
+ },
+ "https://vcaa.vic.edu.au/Documents/exams/english/2020/2020EAL-exam-report.docx": {
+  "file": "difficulty/reports/english/2020EAL-exam-report.txt",
+  "fetched_from": "https://web.archive.org/web/20220305221341id_/https://vcaa.vic.edu.au/Documents/exams/english/2020/2020EAL-exam-report.docx"
+ },
+ "https://vcaa.vic.edu.au/Documents/exams/english/2021/2021EAL-exam-report.docx": {
+  "file": "difficulty/reports/english/2021EAL-exam-report.txt",
+  "fetched_from": "https://web.archive.org/web/20220305221146id_/https://vcaa.vic.edu.au/Documents/exams/english/2021/2021EAL-exam-report.docx"
+ },
+ "https://vcaa.vic.edu.au/Documents/exams/english/2021/2021english-exam-report.docx": {
+  "file": "difficulty/reports/english/2021english-exam-report.txt",
+  "fetched_from": "https://web.archive.org/web/20220305215929id_/https://vcaa.vic.edu.au/Documents/exams/english/2021/2021english-exam-report.docx"
+ },
+ "https://www.vcaa.vic.edu.au/Documents/exams/english/2019/eal_examrep19.pdf": {
+  "file": "difficulty/reports/english/eal_examrep19.pdf",
+  "fetched_from": "https://web.archive.org/web/20200326140613id_/https://www.vcaa.vic.edu.au/Documents/exams/english/2019/eal_examrep19.pdf"
+ },
+ "https://www.vcaa.vic.edu.au/Documents/exams/english/2022/2022eal-report.docx": {
+  "file": "difficulty/reports/english/2022eal-report.txt",
+  "fetched_from": "https://web.archive.org/web/20240603132742id_/https://www.vcaa.vic.edu.au/Documents/exams/english/2022/2022eal-report.docx"
+ },
+ "https://www.vcaa.vic.edu.au/Documents/exams/english/2022/2022english-report.docx": {
+  "file": "difficulty/reports/english/2022english-report.txt",
+  "fetched_from": "https://web.archive.org/web/20230517032643id_/https://www.vcaa.vic.edu.au/Documents/exams/english/2022/2022english-report.docx"
+ },
+ "https://www.vcaa.vic.edu.au/Documents/exams/english/2023/2023eal-report.docx": {
+  "file": "difficulty/reports/english/2023eal-report.txt",
+  "fetched_from": "https://web.archive.org/web/20240603185344id_/https://www.vcaa.vic.edu.au/Documents/exams/english/2023/2023eal-report.docx"
+ },
+ "https://www.vcaa.vic.edu.au/Documents/exams/english/2023/2023english-report.docx": {
+  "file": "difficulty/reports/english/2023english-report.txt",
+  "fetched_from": "https://web.archive.org/web/20240304231332id_/https://www.vcaa.vic.edu.au/Documents/exams/english/2023/2023english-report.docx"
+ },
+ "https://www.vcaa.vic.edu.au/Documents/exams/english/2024/2024english-report.docx": {
+  "file": "difficulty/reports/english/2024english-report.txt",
+  "fetched_from": "https://web.archive.org/web/20250318182851id_/https://www.vcaa.vic.edu.au/Documents/exams/english/2024/2024english-report.docx"
+ }
+}

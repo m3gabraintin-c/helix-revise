@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "chem12a2-ap-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1"
+   ],
+   "basis": "Needs the C=C opened and the full four-carbon chain with its ethyl branch kept; a common slip is picking the propene-type unit."
+  },
+  {
+   "id": "chem12a2-ap-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Conceptual recall of saturated C-C and C-H backbone stability; distractors are clearly wrong."
+  },
+  {
+   "id": "chem12a2-ap-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1"
+   ],
+   "basis": "Recall-style definitions and the C=C requirement across three marks."
+  },
+  {
+   "id": "chem12a2-ap-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7a"
+   ],
+   "basis": "Writing a balanced polymer equation with n and the repeating unit is error-prone for two marks."
+  },
+  {
+   "id": "chem12a2-ap-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Three-step molar mass calculation from a repeating unit and a chain length."
+  },
+  {
+   "id": "chem12a2-ap-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Four marks with mass conservation, a mole conversion and a chain-count division; unit slips are common."
+  },
+  {
+   "id": "chem12a2-ap-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3c"
+   ],
+   "basis": "Reverse-deducing the monomer from a repeating unit; CHCl=CHCl is a tempting distractor."
+  },
+  {
+   "id": "chem12a2-ap-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Single multiplication of repeat units by unit molar mass, with a close distractor for the wrong power of ten."
+  },
+  {
+   "id": "chem12a2-ap-28",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Conceptual link between atom economy and all atoms ending in the product; distractors are clearly weaker."
+  },
+  {
+   "id": "chem12a2-ap-29",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Percentage by mass of an element in a repeating unit needs the molar mass and a ratio; the 35.5% distractor catches many."
+  },
+  {
+   "id": "chem12a2-ap-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3c"
+   ],
+   "basis": "Drawing three units and explaining the loss of C=C needs both structure and bonding reasoning."
+  },
+  {
+   "id": "chem12a2-ap-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two-step division by repeat-unit mass then doubling for backbone carbons."
+  },
+  {
+   "id": "vce-chem12-ap-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1"
+   ],
+   "basis": "Naming the monomer from a repeating unit with four options and one clear match."
+  },
+  {
+   "id": "chem12a2-tt-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Thermoplastic structure and softening behaviour, with the correct option clearly contrasted."
+  },
+  {
+   "id": "chem12a2-tt-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Recalling that thermosets are defined by extensive covalent cross-links."
+  },
+  {
+   "id": "chem12a2-tt-3",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recognising circular economy practice; the correct option is easy to identify."
+  },
+  {
+   "id": "chem12a2-tt-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recall of PLA as a renewable-feedstock polymer, supported by elimination of fossil-derived options."
+  },
+  {
+   "id": "chem12a2-tt-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Cross-links preventing chain flow and decomposition on strong heating; distractors are mostly absurd."
+  },
+  {
+   "id": "chem12a2-tt-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Three-mark comparison of linear and circular models needs structured contrast of several points."
+  },
+  {
+   "id": "chem12a2-tt-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q4d"
+   ],
+   "basis": "Three marks requiring explanation from cross-linked structure to non-softening; students often just state the property."
+  },
+  {
+   "id": "chem12a2-tt-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Explaining bio-based versus biodegradable and giving an advantage requires contrasting two ideas."
+  },
+  {
+   "id": "chem12a2-tt-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Identifying the thermoplastic from four named polymers depends on remembering which are cross-linked."
+  },
+  {
+   "id": "chem12a2-tt-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Vulcanisation as sulfur cross-linking is a specific fact; the distractors are weak."
+  },
+  {
+   "id": "chem12a2-tt-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Links the absence of cross-links to mechanical recycling; the correct option is the most complete."
+  },
+  {
+   "id": "chem12a2-tt-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "More cross-linking gives a harder, less softenable material; only one option fits."
+  },
+  {
+   "id": "chem12a2-tt-13",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Waste hierarchy top priority is common knowledge; burning and landfill are obviously lower."
+  },
+  {
+   "id": "chem12a2-tt-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1"
+   ],
+   "basis": "Chemical recycling of a condensation polymer into monomers is less familiar than mechanical recycling."
+  },
+  {
+   "id": "chem12a2-tt-15",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Definition of biodegradable with an accurate option and clear wrong ones."
+  },
+  {
+   "id": "chem12a2-tt-16",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Infers thermoplastic from repeated softening and hardening; the reasoning is short."
+  },
+  {
+   "id": "chem12a2-tt-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Applying cross-linking to a hot handle; the thermoplastic distractors are tempting."
+  },
+  {
+   "id": "chem12a2-tt-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Deposit schemes as a clean collection stream for recycling is a direct application."
+  },
+  {
+   "id": "chem12a2-tt-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Single percentage recovery calculation with inverted and subtracted distractors."
+  },
+  {
+   "id": "chem12a2-tt-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Different polymers mix poorly during recycling; the correct reason is conceptually accessible."
+  },
+  {
+   "id": "chem12a2-tt-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Dispersion forces in polyethene are easily confused with hydrogen bonds, and intermolecular force ranking is error-prone."
+  },
+  {
+   "id": "chem12a2-tt-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recognising why energy recovery loses material value; the correct option is clearly the most complete."
+  },
+  {
+   "id": "chem12a2-tt-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q4d"
+   ],
+   "basis": "Three marks comparing dispersion-force thermoplastics with covalently cross-linked rubber."
+  },
+  {
+   "id": "chem12a2-tt-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1g"
+   ],
+   "basis": "Distinguishing mechanical from chemical recycling requires two contrasting definitions in three marks."
+  },
+  {
+   "id": "chem12a2-tt-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Ordering the waste hierarchy and justifying it; the ordering is familiar but needs reasons."
+  },
+  {
+   "id": "chem12a2-tt-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Two sequential percentage calculations over a mixed waste mass; a multi-step slip costs marks."
+  },
+  {
+   "id": "chem12a2-tt-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Suggesting a thermoplastic substitute and justifying it via absence of cross-links."
+  },
+  {
+   "id": "chem12a2-tt-28",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6d"
+   ],
+   "basis": "Explaining landfill persistence versus composting conditions needs two linked reasons in two marks."
+  },
+  {
+   "id": "chem12a2-tt-29",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5b"
+   ],
+   "basis": "Defining downcycling and explaining chain shortening and contamination; explanations of this type are often weak."
+  },
+  {
+   "id": "chem12a2-tt-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bii"
+   ],
+   "basis": "Evaluation with two benefits and one limitation across four marks needs balanced reasoning."
+  },
+  {
+   "id": "chem12a2-tt-31",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Identifying mechanical recycling as sorting, shredding and melting; the correct option is clear."
+  },
+  {
+   "id": "vce-chem12-tt-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Explains melt-remould behaviour via cross-links versus weak forces; two options are close."
+  },
+  {
+   "id": "chem12a2-wat-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Specific heat linked to hydrogen bonding absorbing energy; the correct option is conceptual but the distractors are weak."
+  },
+  {
+   "id": "chem12a2-wat-2",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Single specific heat calculation (q = mcΔT) with a 60 °C rise, same skill and format as the cited item."
+  },
+  {
+   "id": "chem12a2-wat-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Ice being less dense via an open hydrogen-bonded lattice; the trapped-air distractor is plausible."
+  },
+  {
+   "id": "chem12a2-wat-4",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Ranking hydride boiling points by intermolecular forces; the molar-mass distractor catches students."
+  },
+  {
+   "id": "chem12a2-wat-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two-step amount then energy calculation with water molar mass not given."
+  },
+  {
+   "id": "chem12a2-wat-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q4d"
+   ],
+   "basis": "Three marks linking high specific heat to hydrogen bonding and climate; explanation chains are error-prone."
+  },
+  {
+   "id": "chem12a2-wat-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5b"
+   ],
+   "basis": "Describing a hydrogen bond and justifying four bonds per molecule needs precise bonding language."
+  },
+  {
+   "id": "chem12a2-wat-8",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q6b"
+   ],
+   "basis": "Calorimetry temperature change from energy and mass, with final temperature needing the initial value added."
+  },
+  {
+   "id": "chem12a2-wat-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Identifying which molecular pair forms hydrogen bonds; a close HCl distractor adds difficulty."
+  },
+  {
+   "id": "chem12a2-wat-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Bent shape from two lone pairs on oxygen; recognising VSEPR reasoning is needed."
+  },
+  {
+   "id": "chem12a2-wat-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Surface tension from hydrogen bonds pulling surface molecules inward; the correct option is recognisable."
+  },
+  {
+   "id": "chem12a2-wat-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Boiling breaks hydrogen bonds, not covalent bonds; the covalent distractors are common misconceptions."
+  },
+  {
+   "id": "chem12a2-wat-13",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Direct q = mcΔT calculation for 150 g and 25.0 °C, same skill and format as the cited item."
+  },
+  {
+   "id": "chem12a2-wat-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Rearranging q = mcΔT to find mass; a reversal from the usual calculation."
+  },
+  {
+   "id": "chem12a2-wat-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Evaporative cooling via energy to overcome hydrogen bonds; the distractors are clearly wrong."
+  }
+ ]
+}

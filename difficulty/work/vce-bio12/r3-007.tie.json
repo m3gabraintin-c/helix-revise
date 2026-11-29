@@ -1,0 +1,117 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-thermo-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-part stimulus-response chain with two effectors and feedback; both judges agree it is demanding, and no close verified statistic exists. Midpoint of the two judges, pulled toward the harder reading."
+  },
+  {
+   "id": "bio12a2-thermo-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Sequencing MCQ with two near-identical options (A and B differ only in order) and two clearly wrong options. Same skill type as the verified hormone-pathway stage MCQ at 57%, which is a weaker match, so it sits above that figure."
+  },
+  {
+   "id": "bio12a2-thermo-12",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct classification of huddling as a behavioural heat-loss response; the physiological distractor A is the main trap."
+  },
+  {
+   "id": "bio12a2-thermo-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area to volume reasoning applied to a mouse-versus-elephant comparison; the metabolic-rate distractor is a common trap. No close verified statistic."
+  },
+  {
+   "id": "bio12a2-thermo-17",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step link from water loss to less sweat and less evaporation; the hypothalamus distractor could catch weaker students. No close verified statistic."
+  },
+  {
+   "id": "bio12a2-thermo-21",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5bii"
+   ],
+   "basis": "Written explanation linking temperature to enzyme-controlled reactions. The verified written item on the same explanation type scored 50% of its single mark. The 2-mark demand and the link to movement make this slightly easier."
+  },
+  {
+   "id": "bio12a2-thermo-25",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two linked points needed: evaporation from moist surfaces, then heat removal. Students often stop at panting cools the dog. No close verified statistic."
+  },
+  {
+   "id": "vce-bio12-th-c1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negative wording (which would NOT occur) with vasodilation as the correct answer. Distractors B and C are real cold responses, and recall of piloerection and metabolic rate is needed to eliminate them."
+  },
+  {
+   "id": "bio12a2-bgr-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4b"
+   ],
+   "basis": "Three-mark ordered negative feedback sequence for glucose. The verified item asking students to order steps in a signalling pathway scored about 57% of its marks. This item adds the hormone-pathway content, so it is set slightly lower."
+  },
+  {
+   "id": "bio12a2-bgr-12",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Recall of the insulin resistance definition with a clear correct option. Hormone-pathway MCQ at 57% is a weaker match on skill, so it is anchored toward the MCQ base rate rather than the lower figure."
+  },
+  {
+   "id": "bio12a2-bgr-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Requires applying two hormone changes together (glucagon up and insulin down). Hormone-pathway MCQ at 57% is the closest verified item on skill type."
+  },
+  {
+   "id": "bio12a2-bgr-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b",
+    "biology-2023-e1-q6b"
+   ],
+   "basis": "Four-mark insulin and glucagon comparison with triggers. The closest verified multi-mark glucose item (4 marks) scored about 45%, and the insulin written item scored about 77% on a different skill. Set between them, nearer the 4-mark item."
+  },
+  {
+   "id": "bio12a2-wb-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of osmoreceptor location in the hypothalamus. The baroreceptor distractor is the main trap; the other options are clearly unrelated."
+  },
+  {
+   "id": "bio12a2-wb-5",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Two-step direct reasoning from alcohol inhibiting ADH to more urine and dehydration. The reversed-direction distractor A and the GFR distractor D are traps. Hormone-pathway MCQ at 57% is the closest verified skill-type match."
+  }
+ ]
+}

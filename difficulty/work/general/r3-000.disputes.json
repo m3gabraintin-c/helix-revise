@@ -1,0 +1,110 @@
+{
+ "batch": "difficulty/batches/general/r3-000.json",
+ "disputes": [
+  {
+   "id": "general-1-1-9",
+   "a": {
+    "id": "general-1-1-9",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-4"
+    ],
+    "basis": "Needs inverse-log evaluation of 10 to the 2.5 on a log display; the closest evidence is 68%."
+   },
+   "b": {
+    "id": "general-1-1-9",
+    "p": 48,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-4"
+    ],
+    "basis": "Estimating 10 to the power 2.5 needs calculator work and several options are close."
+   }
+  },
+  {
+   "id": "general-1-1-25",
+   "a": {
+    "id": "general-1-1-25",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-4"
+    ],
+    "basis": "Shape inferred from comparing mean and median; written reasoning with no close statistic."
+   },
+   "b": {
+    "id": "general-1-1-25",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-2a"
+    ],
+    "basis": "Mean above median indicates right skew; short written reasoning needed."
+   }
+  },
+  {
+   "id": "general-1-2-6",
+   "a": {
+    "id": "general-1-2-6",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-6"
+    ],
+    "basis": "Same skill (IQR fence, 53%); the negative fence and the Q1 minus IQR distractor lower it."
+   },
+   "b": {
+    "id": "general-1-2-6",
+    "p": 68,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-2ci"
+    ],
+    "basis": "Lower fence with a negative answer; written IQR and lower fence scored 0.9."
+   }
+  },
+  {
+   "id": "general-1-3-6",
+   "a": {
+    "id": "general-1-3-6",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-14"
+    ],
+    "basis": "Same sum-based mean method (missing value from a mean, 68%); the new mean is 13."
+   },
+   "b": {
+    "id": "general-1-3-6",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-1b"
+    ],
+    "basis": "Updated mean after one added value; statistic calculation."
+   }
+  },
+  {
+   "id": "general-1-3-7",
+   "a": {
+    "id": "general-1-3-7",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-14"
+    ],
+    "basis": "Same sum-based mean method (68%); the 78.5 average-of-two-numbers trap lowers it."
+   },
+   "b": {
+    "id": "general-1-3-7",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-1b"
+    ],
+    "basis": "New mean after a ninth value; two-step arithmetic."
+   }
+  }
+ ]
+}

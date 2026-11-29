@@ -1,0 +1,81 @@
+{
+ "batch": "difficulty/batches/specialist/r3-009.json",
+ "disputes": [
+  {
+   "id": "specialist-6-2-10",
+   "a": {
+    "id": "specialist-6-2-10",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-9a"
+    ],
+    "basis": "Vector resultant magnitude, then divide by mass; exam resultant-magnitude item scored 55%, and this one is simpler."
+   },
+   "b": {
+    "id": "specialist-6-2-10",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Magnitude of the resultant over mass; a short calculation with a magnitude step."
+   }
+  },
+  {
+   "id": "specialist-6-2-23",
+   "a": {
+    "id": "specialist-6-2-23",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-9a"
+    ],
+    "basis": "Vector sum, scale by mass, then take the magnitude; exam resultant item scored 55%."
+   },
+   "b": {
+    "id": "specialist-6-2-23",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Resultant of two vectors then a = F/m with a vector magnitude; no direct evidence."
+   }
+  },
+  {
+   "id": "specialist-6-3-2",
+   "a": {
+    "id": "specialist-6-3-2",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2020-e1-1a"
+    ],
+    "basis": "Normal reaction mg cos θ on an incline with a two-decimal answer; exam normal-reaction item scored 55%."
+   },
+   "b": {
+    "id": "specialist-6-3-2",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2020-e1-1a"
+    ],
+    "basis": "Normal reaction on a smooth incline; the 2020 normal-reaction item was 55%, but this is simpler."
+   }
+  },
+  {
+   "id": "specialist-6-3-15",
+   "a": {
+    "id": "specialist-6-3-15",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Compare tan 35° with μ for limiting friction; conceptual with a trig trap and no matching statistic."
+   },
+   "b": {
+    "id": "specialist-6-3-15",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Compare tan 35 with mu = 0.8 to see the block stays at rest; conceptual."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1097 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-001.json",
+ "items": [
+  {
+   "id": "chem12a1-ec-27",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part configuration with a 3d-before-4s trap and an ion needing the 3d electron removed; no close pack entry.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-28",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual subshell reasoning; students often confuse block with the valence electron position.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-29",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-part item: ion configuration, unpaired-electron count and which electrons leave first.",
+   "judges": {
+    "a": [
+     42,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-30",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Answer 5 is correct (Mn2+ is 3d5, half-filled). Judge B's 40 is closer: the ion configuration must be built first and the 3 and 7 distractors are plausible slips. Judge A's 55 overweights the half-filled rule, which many students do not apply. No pack entry tests electron configurations, so confidence is low.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-ec-31",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires counting to Z=32 from the configuration; 31 (gallium) is a close distractor.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-32",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Full bromine configuration plus bromide ion and the matching noble gas; multi-step recall.",
+   "judges": {
+    "a": [
+     52,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-chem12-ec-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Answer A (3d5) is correct. Both judges identified the right traps: the neutral-atom configuration (C) catches students who do not remove electrons, and D tests the 4s-before-3d order. Neither judge's number is clearly better, so the midpoint is used. No close pack evidence.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-pt-1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard core-charge explanation of radius decrease across a period; the shell-count distractor is easy to reject.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Argon is the highest in period 3; chlorine is a common wrong pick for students who forget noble gases.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-3",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core charge of sulfur is +6; +10 (inner electrons) is a tempting error.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge B holds up better. Only option A gives the right mechanism, and the other three are off-concept, apart from the core-charge distractor. Judge A's 55 treats the distractors as stronger than they are. Recall-level item. No pack evidence.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-pt-5",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs identifying X as chlorine from core charge and shell count, then comparing with fluorine.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-6",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Isoelectronic ion radius: needs nuclear charge comparison, not just electron count.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-7",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark trend description with shielding and distance; students often omit one factor.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-8",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describes increasing electronegativity across period 3 with a structural link; moderate demand.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-9",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge A holds up better. Core charge is protons minus inner electrons (12 minus 10 = +2), a one-step recall. Judge B's 58 is pulled down by the +12 confusion, which is a real but minor trap given the four distinct options. No pack evidence.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-pt-10",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Largest radius down a group: sodium over lithium and magnesium is a standard recall.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electronegativity decreases down group 17; the wrong options hinge on core charge reasoning.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-12",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fluorine is the most electronegative element; well-known recall.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     87,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Halogen reactivity decreases down the group; the reversed order is the main distractor.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Aluminium dips below magnesium; the first-ionisation dip is a known trap.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-15",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Group members share valence electron number; direct recall.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-16",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Most metallic in period 3 is magnesium; aluminium is a plausible distractor.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-17",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mg2+ radius is smaller from loss of the third shell; option 1 is a clear wrong concept.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-18",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge A's 65 is closer. The B and D distractors ('more protons', 'higher core charge') are clearly wrong for an anion, so elimination helps. The extra-shell distractor (A) is the real trap. Judge B's 50 overstates the demand of the correct electron-repulsion reasoning. No pack evidence.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-pt-19",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Between the two judges. It is a two-step item: identify phosphorus, then use valence electrons (5) as core charge. Judge B's +15 trap is clear, but students who recall the group-to-core-charge link pick it up. Judge A's 70 slightly overrates the two-step demand. No pack evidence.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-pt-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Carbon has the larger radius because of its lower core charge; the other options are plainly wrong.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-21",
+   "p": 63,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge A holds up better. N is the highest first ionisation energy among the four, and students who apply the across-period trend land on it. Judge B's claim that beryllium is a common pick is weak, since Be sits below N, so the B-to-Be exception only trips students who ignore N. Judge B's 45 is too low. No pack evidence.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-pt-22",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rubidium has lower IE and larger radius than sodium; standard down-group recall.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Neon versus argon IE needs the shielding and distance explanation.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-24",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition plus a single calculation (Al core charge +3) is short but needs the definition wording.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-25",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Calcium versus magnesium reactivity over three marks needs radius, shielding and IE linked together.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-26",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5b"
+   ],
+   "basis": "Between the two judges. Three marks for a trend plus explanation, so the expected mean lands near the written base rate. Judge A's medium confidence rests on chem-2018-wr-Q5b, a 3-mark explanation in terms of particle attraction. That is only a loose skill-type match, and its 30% mean is a low anchor, so the number stays at the midpoint. Judge B's 65 is slightly high given the common 'more shells' error.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-pt-27",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge B holds up better. Lowest group 2 first ionisation energy is a direct down-group recall, and all distractors are in the same group, so the answer is clear once the trend is known. Judge A's 65 underrates a one-step recall. No pack evidence.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-pt-28",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Isoelectronic ions: O2- is largest because it has the lowest nuclear charge; students often pick by charge alone.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-29",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Read the big jump between the second and third IE to find group 2; needs careful reading of the table.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-pt-30",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Between the two judges, nearer Judge A. Three marks need the jump located, the valence count, the group, and the element name, so a student who misses the justification loses marks. Judge B's 50 assumes the justification is routine. No pack evidence.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-pt-31",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Compares sodium and chlorine IE with an explanation of core charge and radius.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-chem12-pt-c1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same concept as pt-1 across Na to Cl; the shell-addition distractor is easy to reject.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the metallic bonding model: lattice of cations in a sea of delocalised electrons.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Malleability via layer sliding with non-directional bonding; standard model recall.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-3",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Asks which property the simple model does not explain; magnetism needs recall of the model's limits.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Annealing gives softer, more ductile steel; the hardening distractor is common.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-5",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electrical conduction by delocalised electrons; the cation-movement distractor is easy to reject.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-6",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark melting point comparison needs both higher charge and smaller cation size.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-7",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interstitial carbon disrupting layer slip; needs the mechanism, not just the fact.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-8",
+   "p": 33,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge A's 25 is slightly low and Judge B's 40 slightly high. Quenching is likely stated correctly, but tempering's partial crystal rearrangement is rarely given in full, so the expected mean is about a third of the marks. No pack evidence.",
+   "judges": {
+    "a": [
+     25,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-mb-9",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge B holds up better. The keyword 'delocalised electrons' and the light-absorbing mechanism match the answer, and the cation-emission and trapped-photon distractors are weak. Judge A's 60 treats the distractors as stronger than they are. No pack evidence.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-mb-10",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Thermal conduction by delocalised electrons; the covalent-carry distractor is clearly wrong.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-11",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Non-directional bonding explains drawing into wire; covalent-bond distractor is plausible.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Between the two judges. Na < Mg < Al is correct (98, 650, 660 C). Students who reason from charge and delocalised electron density reach it, but the Mg/Al near-tie makes a recall error likely, which supports Judge B's concern. Judge A's 65 is slightly high. No pack evidence.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-mb-13",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Group 1 melting points fall as cations grow; the wording of the correct option needs care.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-14",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Brass as a substitutional alloy; the interstitial option is a common confusion.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-15",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Size mismatch disrupting layers explains harder brass; other options are clearly wrong.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-16",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Work hardening makes copper harder and more brittle; the annealing option is the main distractor.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-17",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alloys have lower conductivity from lattice disruption; the others are plainly wrong.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q9",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Mole-to-particle count with two valence electrons per Mg; the 3.01e23 distractor catches the one-electron error.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q9",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Two-step: 1 mol electrons is 1/3 mol Al, then molar mass; the 27.0 g and 81.0 g distractors catch slips.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-mb-20",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Between the two judges. D is correct (ions fixed, no mobile charge carriers). Option B, delocalised electrons too strongly held, is a plausible mix-up, which supports Judge B's concern, but students who know ionic lattices eliminate A and C easily. Judge A's 75 is slightly high. No pack evidence.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-mb-21",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ions of like charge repel on shifting; the key reason needs the ionic lattice contrast.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

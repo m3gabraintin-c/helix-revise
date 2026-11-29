@@ -1,0 +1,548 @@
+{
+ "items": [
+  {
+   "id": "bio34a2-ps-4",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q15"
+   ],
+   "basis": "Same skill (inputs to the light-independent stage) as a verified 74% MCQ; the light-dependent supply link is a direct recall step."
+  },
+  {
+   "id": "bio34a2-ps-5",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q11"
+   ],
+   "basis": "Same skill (factor raising maximum photosynthesis rate) verified at 74%; the light and water distractors pull some students away."
+  },
+  {
+   "id": "bio34a2-ps-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q2b"
+   ],
+   "basis": "Written 3-mark photosynthesis explanation; verified 4-mark light-and-photosynthesis item scored 45% of marks, and the rubisco temperature link adds demand."
+  },
+  {
+   "id": "bio34a2-ps-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q13",
+    "biology-2023-mc-q16"
+   ],
+   "basis": "Locating stages within the chloroplast is verified at 69-82% as MCQ; the balanced equation plus two location parts make this a 3-mark written item."
+  },
+  {
+   "id": "bio34a2-ps-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q15"
+   ],
+   "basis": "Two-mark written interdependence link; verified stage-input recall at 74%, with the written reasoning step lowering the average."
+  },
+  {
+   "id": "vce-bio34-ph-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q5"
+   ],
+   "basis": "Isotope tracing through water splitting; verified stage comparison item at 69%, but CO2 and glucose distractors lure students away."
+  },
+  {
+   "id": "bio34a2-c4-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7"
+   ],
+   "basis": "Photorespiration as oxygen competing at rubisco; verified rubisco-oxygen prediction item at 47%, but a plain definition is easier."
+  },
+  {
+   "id": "bio34a2-c4-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q2a"
+   ],
+   "basis": "C4 spatial separation of fixation and Calvin cycle; verified C3/C4/CAM identification at 67% of marks, with the vacuolar malic acid distractor close to CAM."
+  },
+  {
+   "id": "bio34a2-c4-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q2a"
+   ],
+   "basis": "Pineapple CAM timing is given in the stem; verified C3/C4/CAM identification at 67% of marks, and the answer needs CAM knowledge without calculation."
+  },
+  {
+   "id": "bio34a2-c4-4",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q2a"
+   ],
+   "basis": "CAM advantage in arid conditions is near-obvious once CAM is known; the other options are clearly wrong."
+  },
+  {
+   "id": "bio34a2-c4-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q2a"
+   ],
+   "basis": "Temperature trade-off between C3 and C4 needs reasoning about photorespiration and ATP cost; verified plant-type reasoning at 67% of marks."
+  },
+  {
+   "id": "bio34a2-c4-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7",
+    "biology-2023-e1-q2a"
+   ],
+   "basis": "Three-step causal chain (stomata closed, O2:CO2 ratio, rubisco affinity) in a 3-mark written item; closest verified items sit between 47% and 67%."
+  },
+  {
+   "id": "bio34a2-c4-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q2a"
+   ],
+   "basis": "Two-part comparison in a 2-mark written item; the spatial versus temporal difference is a discrimination step students often miss."
+  },
+  {
+   "id": "bio34a2-c4-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q2a"
+   ],
+   "basis": "Recommending C4 for a hot dry region is accessible; the 3-mark justification brings the average down."
+  },
+  {
+   "id": "vce-bio34-c4-c1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q2a"
+   ],
+   "basis": "Options B and A reverse the space and time distinction, so partial knowledge gives about even odds; verified plant-type identification at 67%."
+  },
+  {
+   "id": "bio34a2-cr-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q13"
+   ],
+   "basis": "Location of glycolysis is basic recall; the respiration-region diagram item is verified at 79%."
+  },
+  {
+   "id": "bio34a2-cr-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q15"
+   ],
+   "basis": "Net glycolysis yield needs net versus gross ATP and NADH versus FADH2; verified carrier-molecule item at 70%."
+  },
+  {
+   "id": "bio34a2-cr-3",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q16"
+   ],
+   "basis": "Same skill (oxygen as final electron acceptor) verified at 46% on a region-diagram version; this recall version is simpler."
+  },
+  {
+   "id": "bio34a2-cr-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q16",
+    "biology-2022-mc-q15"
+   ],
+   "basis": "Blocked electron transport chain consequence (NADH rises, ATP falls) is a multi-step prediction; verified acceptor and carrier items at 46-70%."
+  },
+  {
+   "id": "bio34a2-cr-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q13"
+   ],
+   "basis": "Most ATP from the electron transport chain on cristae is recall; the outer-membrane Krebs distractor catches some students; verified respiration-region item at 79%."
+  },
+  {
+   "id": "bio34a2-cr-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4a"
+   ],
+   "basis": "Three-mark outline of Krebs cycle location, inputs and outputs; verified coenzyme-respiration written item scored 43% of marks."
+  },
+  {
+   "id": "bio34a2-cr-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q19"
+   ],
+   "basis": "Two-mark link from mitochondrial number to aerobic ATP supply; verified ATP-yield reasoning item at 61%."
+  },
+  {
+   "id": "bio34a2-cr-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4a"
+   ],
+   "basis": "Cristae surface area for electron transport chain and ATP synthase is a standard 2-mark explanation; verified respiration written item at 43%."
+  },
+  {
+   "id": "vce-bio34-cr2-c1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q16"
+   ],
+   "basis": "Krebs cycle stopping because NAD+ and FAD are not regenerated needs the blocked chain traced; 'no other stage' is a tempting distractor; verified acceptor item at 46%."
+  },
+  {
+   "id": "bio34a2-an-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q18"
+   ],
+   "basis": "Lactate as the sprinting product is basic recall; verified lactate-formation item at 77%, and the distractors are clearly wrong."
+  },
+  {
+   "id": "bio34a2-an-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q19"
+   ],
+   "basis": "Regeneration of NAD+ as the purpose of fermentation is standard; verified fermentation item at 61%."
+  },
+  {
+   "id": "bio34a2-an-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q13"
+   ],
+   "basis": "Cytosolic location of anaerobic respiration in yeast is recall; verified respiration-location item at 79%."
+  },
+  {
+   "id": "bio34a2-an-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q19"
+   ],
+   "basis": "Sensor data show yeast making CO2 with no O2 and ethanol as the product; verified fermentation data item at 61% with similar structure."
+  },
+  {
+   "id": "bio34a2-an-5",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q19"
+   ],
+   "basis": "Same ATP-yield-of-fermentation skill verified at 61%; the answer is recognisable by elimination."
+  },
+  {
+   "id": "bio34a2-an-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5bii"
+   ],
+   "basis": "Three-mark written description of yeast ethanol fermentation plus an advantage; verified yeast-fermentation item at 50% of marks."
+  },
+  {
+   "id": "bio34a2-an-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b"
+   ],
+   "basis": "Two-mark reason anaerobic respiration cannot be sustained (low ATP, lactate and pH); verified fermentation-limitation item at 33% of 3 marks."
+  },
+  {
+   "id": "bio34a2-an-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5bii"
+   ],
+   "basis": "Temperature effect on yeast respiration through enzyme kinetics; verified optimum-temperature item at 50%, but the dough context is accessible."
+  },
+  {
+   "id": "vce-bio34-an-c1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q19"
+   ],
+   "basis": "One-mark reason for lactate production; NAD+ regeneration is taught directly and the verified fermentation item is at 61%."
+  },
+  {
+   "id": "bio34a2-bt-1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7"
+   ],
+   "basis": "Rubisco binding less O2 as a yield improvement is an application of the rubisco-oxygen skill verified at 47%; the answer is the intuitive one."
+  },
+  {
+   "id": "bio34a2-bt-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "Guide RNA role is recall of base pairing; verified CRISPR explanation written item scored 43% of marks, but this MCQ format is easier."
+  },
+  {
+   "id": "bio34a2-bt-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q7"
+   ],
+   "basis": "Engineering C4 traits into a C3 crop is a biotechnology-to-yield choice; verified GM trait item at 86%, and the distractors are plainly wrong."
+  },
+  {
+   "id": "bio34a2-bt-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q7"
+   ],
+   "basis": "Second-generation biofuel advantage (no food competition) is recall in the biotech area; verified GM item at 86%."
+  },
+  {
+   "id": "bio34a2-bt-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q7"
+   ],
+   "basis": "Cellulose must be broken into sugars before yeast can ferment it; recall in the biotech area with weak distractors."
+  },
+  {
+   "id": "bio34a2-bt-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "Same CRISPR-in-plant skill as a verified 4-mark item at 43%; this is 3 marks with a yield suggestion."
+  },
+  {
+   "id": "bio34a2-bt-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3b"
+   ],
+   "basis": "Identifying a C3 limitation and a biotechnology fix in 3 marks; verified photosynthesis-yield written item at 60%, open-ended."
+  },
+  {
+   "id": "bio34a2-bt-8",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Two-mark evaluation of bioethanol (one advantage, one disadvantage); verified social and economic biotech item at 50% of 4 marks, but these are common points."
+  },
+  {
+   "id": "vce-bio34-by-c1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q7"
+   ],
+   "basis": "Expected benefit of C4 traits in hot dry conditions is reduced photorespiration; the distractors are obviously wrong."
+  },
+  {
+   "id": "bio34a2-pb-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-mc-q34"
+   ],
+   "basis": "Identifying prions as the non-cellular pathogen; verified prion item at 49% tested control, but naming the category is more basic."
+  },
+  {
+   "id": "bio34a2-pb-2",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Same skill (identify an innate immune molecule from its described action) verified at 79%; the classification step adds some difficulty."
+  },
+  {
+   "id": "bio34a2-pb-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q20"
+   ],
+   "basis": "Antibiotics removing normal flora and allowing fungal overgrowth needs inference; verified microbial-protection inference at 60%."
+  },
+  {
+   "id": "bio34a2-pb-4",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q8"
+   ],
+   "basis": "Same plant-barrier skill verified at 72%; the answer is a physical barrier (waxy cuticle) against chemical distractors."
+  },
+  {
+   "id": "bio34a2-pb-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q8"
+   ],
+   "basis": "Cilia damage reducing mucus clearance is a direct inference; verified barrier item at 72%, and the distractors are easy to eliminate."
+  },
+  {
+   "id": "bio34a2-pb-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "Two-mark distinction of pathogen and antigen with examples; verified written definition item at 40% of marks."
+  },
+  {
+   "id": "bio34a2-pb-7",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q8"
+   ],
+   "basis": "Same plant-barrier skill verified at 72%; two written barriers against a fungus."
+  },
+  {
+   "id": "bio34a2-pb-8",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20"
+   ],
+   "basis": "Stomach acid denaturing pathogen proteins in a 2-mark answer; verified denaturation item at 91%, but the written link to infection lowers marks."
+  },
+  {
+   "id": "vce-bio34-pb-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-mc-q34"
+   ],
+   "basis": "Prions lack nucleic acid is a discriminating fact; verified prion item at 49%, and the RNA and cell-wall distractors pull students."
+  },
+  {
+   "id": "bio34a2-inn-1",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Innate response as non-specific with no memory is basic; verified innate-immunity MCQ at 79%."
+  },
+  {
+   "id": "bio34a2-inn-2",
+   "p": 84,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q21"
+   ],
+   "basis": "Same histamine skill verified at 91%; the stem asks for the effect, not the cell type."
+  },
+  {
+   "id": "bio34a2-inn-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q22"
+   ],
+   "basis": "NK cell recognition of reduced MHC class I needs MHC knowledge; verified MHC antigen-presentation item at 53%."
+  },
+  {
+   "id": "bio34a2-inn-4",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Identifying interferon from its described action is the same innate-molecule skill verified at 79%."
+  },
+  {
+   "id": "bio34a2-inn-5",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20"
+   ],
+   "basis": "Fever benefit with the enzyme-denaturation misconception as a distractor; verified denaturation item at 91%, but the immune link is less familiar."
+  },
+  {
+   "id": "bio34a2-inn-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15",
+    "biology-2020-e1-q5a"
+   ],
+   "basis": "Three-mark written phagocytosis sequence; verified neutrophil function item at 69% and immune-cell written item at 75%, but full step sequences are harder to list."
+  },
+  {
+   "id": "bio34a2-inn-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5a"
+   ],
+   "basis": "Explaining inflammation signs and their role in 3 marks; verified immune-cell written item at 75% of 2 marks, but a 3-mark causal chain lowers the average."
+  },
+  {
+   "id": "bio34a2-inn-8",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Two complement defences in written form; complement is less familiar than other innate molecules, and verified innate MCQ is at 79%."
+  },
+  {
+   "id": "vce-bio34-ii-c1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q21"
+   ],
+   "basis": "Same inflammatory-response skill verified at 61%; the sequence version is harder than matching one cell's role."
+  }
+ ]
+}

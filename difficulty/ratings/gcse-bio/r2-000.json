@@ -1,0 +1,1085 @@
+{
+ "batch": "difficulty/batches/gcse-bio/r2-000.json",
+ "items": [
+  {
+   "id": "gcse-bio-animal-and-plant-cells-c1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of cell-structure features to identify a root hair cell; the 4-option format and clear clues keep it fairly easy.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-bacterial-cells-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires knowing plasmids and cell walls are bacterial only, with distractors that look plausible.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-microscopes-and-magnification-c1",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Calculation needing mm to µm unit conversion before dividing; a common slip point.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-enzymes-and-the-active-site-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs the complementary-shape idea applied to a reasoning distractor set; several options look credible.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-factors-affecting-enzyme-activity-c1",
+   "p": 32,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two rate calculations (1/time) plus an explanation of pH denaturation, with time-based misreads likely.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     30,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-enzymes-in-synthesis-and-breakdown-c1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard enzyme-substrate-product pairings; the wrong options are easy to rule out once known.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-testing-for-biological-molecules-c1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard reagent colour tests, with only two tests to combine in the reasoning.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-calorimetry-c1",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Energy calculation via q = mcΔT with a unit per gram, plus a reason for heat loss; two parts for one mark.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-diffusion-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Factors affecting diffusion rate are known, but the thickness-inverse relation can be confused with area.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-osmosis-c1",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage change calculation with a negative sign, plus an osmosis explanation in one mark.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-active-transport-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Links waterlogging to reduced respiration and active transport; the water-dilution distractor is tempting.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-mitosis-and-the-cell-cycle-c1",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Proportion calculation (5% of 20 h = 1 h) with a plausible-looking distractor set.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-growth-and-percentile-charts-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interpreting percentile meaning is a recall-and-reasoning item with a clear correct wording.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-stem-cells-c1",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adult versus embryonic stem cell trade-offs, where the correct option admits a limitation and is less intuitive.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-neurones-and-the-nervous-system-c1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Myelin function in speeding impulses is well covered; the correct option is the clear one.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-synapses-and-reflex-arcs-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: correct option needs the specific fact that transmitter is released presynaptically and receptors sit postsynaptically; option C is clearly wrong but the gap-width and transmitter-destruction distractors are plausible, so the rate sits between the two judges.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "gcse-bio-structure-of-the-brain-c1",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Medulla controls heart rate and breathing; a standard fact with distinct distractors.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-the-eye-and-its-defects-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: the focal point and lens type must both be right, and distractor D (in front of retina, convex) targets the known concave/convex confusion, so the rate is moderate.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "gcse-bio-sexual-and-asexual-reproduction-c1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires combining speed of asexual reproduction with variation from sexual reproduction; reasoning-heavy.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-meiosis-c1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard meiosis outcome: four genetically different haploid cells, with the chromosome number halved.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-structure-of-dna-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chargaff base pairing needs a two-step calculation (60% / 2), with 60% a common distractor.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-protein-synthesis-c1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Template-to-mRNA complementarity and anticodon pairing; the reversed-strand distractors catch many students.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-mutations-and-protein-function-c1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Non-coding mutations affecting promoter binding is a higher-tier idea that distractors partly mask.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-mendel-s-work-c1",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Historical context item needing the idea that genes and chromosomes were not yet known.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-genetic-terms-c1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Genotype and phenotype terms with a single dominant allele; standard recall.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-monohybrid-crosses-c1",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two independent 1/4 events multiplied to 1/16; the 1/4 distractor catches single-event reasoning.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-sex-determination-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Independent 50:50 sex chance despite prior children; the gambler's-fallacy distractor is common.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-codominance-and-blood-groups-c1",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires checking each parent pair for both O and AB offspring; several options fail one half.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-sex-linked-inheritance-c1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "X-linked cross with heterozygous mother and unaffected father; a sons-only half-chance reasoning step.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-variation-c1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Continuous variation from many genes plus environment is a standard idea with clear distractors.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-the-human-genome-project-c1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ethical drawback (discrimination) is widely taught and the wrong options are clearly wrong.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-darwin-and-natural-selection-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Natural selection sequence with the Lamarckian-style distractors clearly marked.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-evidence-for-human-evolution-c1",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dating of named hominid fossils requires specific recall with little reasoning support.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-classification-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-domain reason rests on molecular (rRNA) evidence; the other options are plausibly wrong.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-selective-breeding-c1",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inbreeding and expression of harmful recessive alleles is a standard risk point.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-genetic-engineering-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Restriction enzymes cut and ligase joins; the reversed-enzyme distractors are tempting.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-plant-tissue-culture-c1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Aseptic technique prevents microbial competition; a clear, direct idea.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-biological-control-and-gm-crops-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pest resistance evolving to Bt toxin is a standard GM risk point.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-health-and-types-of-disease-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "HIV weakens immunity, leading to opportunistic infections such as TB; a standard link.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-pathogens-and-communicable-diseases-c1",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Matching pathogen type and transmission across four diseases; one wrong pairing is often obvious.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-how-pathogens-spread-c1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vector control (nets, draining water) is the clear best measure against a mosquito-borne disease.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-plant-diseases-and-defences-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chemical versus physical defences needs the distinction; the cuticle and bark options look physical.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-physical-and-chemical-barriers-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lysozyme as an enzyme breaking bacterial walls; a specific fact with a plausible antibody distractor.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-the-immune-response-c1",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Antigen variation in flu explains repeat infection; the memory-cell idea needs to be applied.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-vaccination-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Herd immunity logic (few hosts to spread through) is a standard, widely taught idea.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-antibiotics-c1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Colds are viral and antibiotics only act on bacteria; a very commonly taught fact.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-developing-new-medicines-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Double-blind trials remove placebo and observer bias; a standard clinical trial idea.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-monoclonal-antibodies-c1",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hybridoma reasoning is a specific process that many students recall only partially.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-non-communicable-diseases-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: BMI is not given as a formula, so the student must square 1.75 m and divide 80 kg, then state the category; a common slip (not squaring, or using cm) lowers the rate to about half.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "gcse-bio-treating-cardiovascular-disease-c1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Statins as long-term drugs with side effects versus surgical stents; the disadvantage is clearly the first option.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-photosynthesis-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Endothermic means energy taken in; the wording distinguishes a common confusion with exothermic heat release.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-limiting-factors-c1",
+   "p": 32,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inverse-square light intensity law; the half-intensity distractor is a common error.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     30,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-xylem-phloem-and-root-hair-cells-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparing xylem and phloem structure; the correct option needs both halves accurately recalled.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-transpiration-c1",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Potometer rate via cylinder volume (pi r^2 d) per minute, a multi-step calculation with pi.",
+   "judges": {
+    "a": [
+     30,
+     "low"
+    ],
+    "b": [
+     30,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-translocation-c1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Phloem transport both ways and requires energy; the other options each flip one fact.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-plant-hormones-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Auxin redistribution to the shaded side causing bending towards light; the elongation distractors are close.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-plant-adaptations-c1",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trapping humid air reduces the diffusion gradient; the other options are reasoned but less intuitive.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-hormones-and-endocrine-glands-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: master-gland role of the pituitary is a standard recall point and the other glands (pancreas, adrenal, nervous control) are clearly distinct, though naming TSH and FSH adds some demand.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "gcse-bio-adrenaline-and-thyroxine-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negative feedback on TSH when thyroxine is high; the reversed-feedback distractors are tempting.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-the-menstrual-cycle-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "LH surge triggers ovulation; a standard hormone-timing fact.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

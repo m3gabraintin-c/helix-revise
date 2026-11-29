@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "id": "general-8-1-20",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": ["general-2024-e1-34"],
+   "basis": "Judge A's anchor is the right skill (odd-degree vertices decide Euler trails) but the 85% item is an MCQ and this one is a written explanation, so high confidence is not earned. Judge B's 50 undervalues the anchor, since the item needs only a short count of four odd vertices. Settled between them at 62."
+  },
+  {
+   "id": "general-8-1-22",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": ["general-2024-e1-34"],
+   "basis": "Same evidence as 8-1-20, but this asks for the circuit condition (all degrees even), a simpler check than counting odd vertices. Judge A's 80 is slightly high for a written justification; Judge B's 62 is low for a one-step degree check. Settled at 74, medium because the format differs from the MCQ anchor."
+  },
+  {
+   "id": "general-8-2-6",
+   "p": 56,
+   "confidence": "high",
+   "evidence": ["general-2024-e1-36"],
+   "basis": "Same skill (minimum spanning tree by shortest links) and same MCQ format as the 83% anchor. The graph has seven edges and several cycle checks, and the answer needs a summed total, so it sits well below 83. Judge A's 58 is closer than Judge B's 45, which overstates the difficulty of the distractors (14, 17, 21)."
+  },
+  {
+   "id": "general-8-2-16",
+   "p": 50,
+   "confidence": "high",
+   "evidence": ["general-2024-e1-36"],
+   "basis": "Same graph and same MST method as 8-2-6, same MCQ format and anchor. The student must build the tree and then spot the rejected edge (AB), which is about as demanding as the total. Set between the two judges (58 and 40), a little below 8-2-6 because it needs no arithmetic."
+  },
+  {
+   "id": "general-8-2-17",
+   "p": 42,
+   "confidence": "high",
+   "evidence": ["general-2024-e1-37"],
+   "basis": "Same skill (shortest connecting route) and same MCQ format as the 40% anchor. The shortest route (M-W-G, 75 km) is two edges, not the direct link, and 105 km is a plausible trap. Judge B holds up. Judge A's 55 is inconsistent with its own citation of the 40% anchor."
+  },
+  {
+   "id": "general-8-2-21",
+   "p": 66,
+   "confidence": "high",
+   "evidence": ["general-2024-e2-15a"],
+   "basis": "Written shortest path with length, same format and skill as the 0.7-mark anchor. The network has seven edges but the shortest path (A-B-C-D-E, length 7) is clear once the alternatives (9, 9) are compared. Judge A holds up; Judge B's 50 undervalues the anchor."
+  },
+  {
+   "id": "general-8-2-25",
+   "p": 52,
+   "confidence": "high",
+   "evidence": ["general-2024-e2-15a"],
+   "basis": "Same written format and skill as the anchor, but with more edges and several near-tie routes (12 against the correct 11), so harder than 8-2-21. Judge A's 58 ignores the extra near-misses; Judge B's 38 is below the anchor's 70 by more than the extra steps justify. Settled at 52."
+  }
+ ]
+}

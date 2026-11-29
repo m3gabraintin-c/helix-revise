@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "vce-physics12-sp-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b"
+   ],
+   "basis": "Two-stage series-parallel current split with a 1-mark allocation; multi-step numeric work is roughly half-marks in the pack."
+  },
+  {
+   "id": "physics12a3-epe-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Single substitution P = VI with simple distractors from unit or power-of-ten slips."
+  },
+  {
+   "id": "physics12a3-epe-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "E = Pt is direct but minutes-to-seconds conversion is a common trap."
+  },
+  {
+   "id": "physics12a3-epe-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Requires recognising the squared dependence of P = I^2 R on current; conceptual but common."
+  },
+  {
+   "id": "physics12a3-epe-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Two-resistor parallel reciprocal calculation; the reciprocal-versus-sum error is common."
+  },
+  {
+   "id": "physics12a3-epe-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Energy from power and time, then cost per kWh: two steps with unit conversions."
+  },
+  {
+   "id": "physics12a3-epe-6",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q5c"
+   ],
+   "basis": "Routine series circuit with three linked parts that each follow from V, I, R."
+  },
+  {
+   "id": "physics12a3-epe-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q5c"
+   ],
+   "basis": "Parallel branch currents, total current and power across three parts; multi-step with equivalent resistance route."
+  },
+  {
+   "id": "physics12a3-epe-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7c"
+   ],
+   "basis": "Efficiency is simple but the waste-energy part needs a power subtraction and a time conversion."
+  },
+  {
+   "id": "vce-physics12-pe-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Multi-step energy-cost MCQ with a long time span and unit conversion to kWh."
+  },
+  {
+   "id": "physics12a3-es-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "Purpose-of-component MCQ on earth wire function; common misconception about how it protects."
+  },
+  {
+   "id": "physics12a3-es-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q6"
+   ],
+   "basis": "Computes I = P/V then selects the next fuse rating above the value, a two-step selection."
+  },
+  {
+   "id": "physics12a3-es-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "RCD trip condition needs the idea of live-neutral current imbalance; distractors are plausible."
+  },
+  {
+   "id": "physics12a3-es-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "Conceptual reason for double insulation; known but easily confused with earthing."
+  },
+  {
+   "id": "physics12a3-es-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Current versus voltage as cause of shock is a common misconception among Year 11 students."
+  },
+  {
+   "id": "physics12a3-es-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7a"
+   ],
+   "basis": "Three-mark explanation of fuse action and live-wire placement; explanation answers are typically weak."
+  },
+  {
+   "id": "physics12a3-es-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7a"
+   ],
+   "basis": "Two-scenario written explanation requiring reasoning about current and potential; demanding."
+  },
+  {
+   "id": "physics12a3-es-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q5c"
+   ],
+   "basis": "Simple Ohm's law calculation plus an explanation of RCD versus breaker thresholds."
+  },
+  {
+   "id": "vce-physics12-es-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "RCD function MCQ on current imbalance; plausible distractors about voltage or overload."
+  },
+  {
+   "id": "physics12a3-mg-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Gradient of a position-time graph as velocity is a core definition, with rate-of-change language."
+  },
+  {
+   "id": "physics12a3-mg-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q4"
+   ],
+   "basis": "Area under a velocity-time graph as displacement is a standard definition."
+  },
+  {
+   "id": "physics12a3-mg-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q4"
+   ],
+   "basis": "Total displacement from a triangle plus rectangle area; two area steps invite slips."
+  },
+  {
+   "id": "physics12a3-mg-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Interpreting an increasing gradient on a position-time curve as acceleration is conceptually hard."
+  },
+  {
+   "id": "physics12a3-mg-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q4"
+   ],
+   "basis": "Distance rather than displacement with a sign change; the zero-displacement distractor is strong."
+  },
+  {
+   "id": "physics12a3-mg-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q9b"
+   ],
+   "basis": "Three accelerations plus area-based displacement and average velocity; multi-part with routine steps."
+  },
+  {
+   "id": "physics12a3-mg-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q9b"
+   ],
+   "basis": "Velocities from gradients and distance versus displacement; the 80 m versus 0 m distinction is the trap."
+  },
+  {
+   "id": "physics12a3-mg-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three-mark qualitative description of a v-t graph linking gradient, intercept and areas; demanding explanation."
+  },
+  {
+   "id": "vce-physics12-mg-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q4"
+   ],
+   "basis": "Two-segment area sum for displacement in an MCQ; requires combining kinematics and area."
+  },
+  {
+   "id": "physics12a3-eca-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Single use of v = u + at with u = 0; direct substitution."
+  },
+  {
+   "id": "physics12a3-eca-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q11"
+   ],
+   "basis": "Selecting v^2 = u^2 + 2as then solving; equation choice is the main hurdle."
+  },
+  {
+   "id": "physics12a3-eca-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q8"
+   ],
+   "basis": "Free-fall distance from rest; the half factor and squared time are common slips."
+  },
+  {
+   "id": "physics12a3-eca-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Recognising the time-free equation among four SUVAT forms; a recall-and-select task."
+  },
+  {
+   "id": "physics12a3-eca-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q9"
+   ],
+   "basis": "Vertical projectile return time needs 2u/g; the half-time distractor is very attractive."
+  },
+  {
+   "id": "physics12a3-eca-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q9b"
+   ],
+   "basis": "Solving for acceleration from s = ut + 1/2 at^2 then finding final speed; algebra plus two steps."
+  },
+  {
+   "id": "physics12a3-eca-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b"
+   ],
+   "basis": "Reaction distance plus braking distance from v^2 = u^2 + 2as; two stages with a 4-mark allocation."
+  },
+  {
+   "id": "physics12a3-eca-8",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Free-fall height and speed from t; routine two-part substitution."
+  },
+  {
+   "id": "vce-physics12-ca-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b"
+   ],
+   "basis": "Stopping distance with reaction and braking stages in one mark; students often omit the reaction distance."
+  },
+  {
+   "id": "physics12a3-nlm-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q9"
+   ],
+   "basis": "Direct F = ma substitution with no conceptual trap."
+  },
+  {
+   "id": "physics12a3-nlm-2",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q7"
+   ],
+   "basis": "Identifying the third-law partner of weight; matches the pack's third-law MCQ closely, where students often pick the normal force."
+  },
+  {
+   "id": "physics12a3-nlm-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q9"
+   ],
+   "basis": "Apparent weight in an accelerating lift needs N = m(g + a); sign errors are common."
+  },
+  {
+   "id": "physics12a3-nlm-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q7"
+   ],
+   "basis": "Constant velocity implies equal friction and applied force; the zero-friction distractor is the trap."
+  },
+  {
+   "id": "physics12a3-nlm-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Incline acceleration a = g sin(theta) needs trig and a frictionless setup; the g cos distractor is common."
+  },
+  {
+   "id": "physics12a3-nlm-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8a"
+   ],
+   "basis": "System then subsystem reasoning for a contact force; the contact-force step is where students slip."
+  },
+  {
+   "id": "physics12a3-nlm-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7aii"
+   ],
+   "basis": "Net force, then kinematics for speed and distance; a standard multi-step Newton's second law problem."
+  },
+  {
+   "id": "physics12a3-nlm-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8c"
+   ],
+   "basis": "Qualitative three-mark explanation using inertia and seatbelt force; explanation answers are usually weak."
+  },
+  {
+   "id": "vce-physics12-nl-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q9"
+   ],
+   "basis": "Apparent weight with upward acceleration needs N = m(g + a); common error is using g alone or g - a."
+  },
+  {
+   "id": "physics12a3-mi-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Single formula p = mv with one unit check; very routine."
+  },
+  {
+   "id": "physics12a3-mi-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7bi"
+   ],
+   "basis": "Perfectly inelastic common velocity from momentum conservation; the sum-of-speeds distractor is common."
+  },
+  {
+   "id": "physics12a3-mi-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7bi"
+   ],
+   "basis": "Impulse from a rebound requires a sign convention and vector subtraction; the magnitude-sum trap is frequent."
+  },
+  {
+   "id": "physics12a3-mi-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q4"
+   ],
+   "basis": "Conceptual impulse-based reason for crumple zones; known but needs the force-time trade-off explained."
+  },
+  {
+   "id": "physics12a3-mi-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10b"
+   ],
+   "basis": "Classifying a collision needs both momentum and kinetic energy checks before deciding inelastic."
+  },
+  {
+   "id": "physics12a3-mi-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10ci"
+   ],
+   "basis": "Impulse with direction reversal then average force; sign convention and ms conversion add difficulty."
+  },
+  {
+   "id": "physics12a3-mi-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10b"
+   ],
+   "basis": "Momentum for the combined speed, KE loss and classification across three parts; multi-step."
+  },
+  {
+   "id": "physics12a3-mi-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7bi"
+   ],
+   "basis": "Zero-momentum recoil is easy, but justifying the KE source needs energy reasoning."
+  },
+  {
+   "id": "vce-physics12-mi-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10ci"
+   ],
+   "basis": "Impulse with reversed direction and a force from the impulse; sign handling is the main trap."
+  },
+  {
+   "id": "physics12a3-wep-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Work with an angle needs the cos component; sin and no-angle distractors are common."
+  },
+  {
+   "id": "physics12a3-wep-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "KE from mass and speed with squaring; direct, but a speed-squared slip is possible."
+  },
+  {
+   "id": "physics12a3-wep-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q11"
+   ],
+   "basis": "Doubling speed quadruples KE; the proportional-to-speed distractor is a known misconception."
+  },
+  {
+   "id": "physics12a3-wep-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q8"
+   ],
+   "basis": "Speed from energy conservation with mass irrelevant; a routine free-fall energy problem."
+  },
+  {
+   "id": "physics12a3-wep-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Power as force times speed for constant velocity lift; two-step with weight from mass."
+  }
+ ]
+}

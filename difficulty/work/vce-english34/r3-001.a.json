@@ -1,0 +1,533 @@
+{
+ "items": [
+  {
+   "id": "vce-english34-my-brilliant-career-qc1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Linking two quotes and explaining a shifting meaning in one mark is a demanding interpretive short answer."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a plot cause, with a clearly wrong distractor set."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a setting from the plot; distractors are plausible places."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plot recall with plausible distractors about the family and work."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the novel ending; the wrong endings are plausible but distinct."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Explaining a character decision is a fairly direct one-mark response."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Explaining a presentation of setting needs textual support, moderately demanding."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Linking appearance to self-view needs inference from the text."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-ic1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Evaluative judgement of victory or loss in one mark is abstract and multi-step."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Narrator identity is a basic recall item with an obvious correct option."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Title irony is a conceptual reading with a plausible literal distractor."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Effect of an authorial comment on expectations, with fairly clear distractors."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Explaining how sarcasm and humour shape a view needs close reading."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Effect of punctuation requires technique-level analysis in one mark."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-cc1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Main effect of narrative address needs abstraction, and the distractors are plausible."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-e1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2019-eal-B"
+   ],
+   "basis": "Thirteen-mark plan and essay on independence, with essay performance near the analytical base rate."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-e2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2019-eal-B"
+   ],
+   "basis": "Three-mark essay plan on limits for women, a planning task near the analytical base rate."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-ec1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Harder-topic contention and topic sentences in one mark is demanding."
+  },
+  {
+   "id": "vce-english34-memory-police-q1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Locating a quote and explaining its effect in one mark is a standard short response."
+  },
+  {
+   "id": "vce-english34-memory-police-q2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Inferring childhood from a quoted story needs moderate inference."
+  },
+  {
+   "id": "vce-english34-memory-police-q3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Stating an idea about memory from a quote is accessible but needs precision."
+  },
+  {
+   "id": "vce-english34-memory-police-q4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Connecting objects and identity across the quote requires an abstract link."
+  },
+  {
+   "id": "vce-english34-memory-police-q5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Describing the narrator at this stage is a direct inference from the quote."
+  },
+  {
+   "id": "vce-english34-memory-police-q6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Relating the embedded story to the main story is a structural link."
+  },
+  {
+   "id": "vce-english34-memory-police-qc1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Comparing two quotes on memory and the heart is a multi-step synthesis in one mark."
+  },
+  {
+   "id": "vce-english34-memory-police-i1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the disappearance premise, with a tempting invisibility distractor."
+  },
+  {
+   "id": "vce-english34-memory-police-i2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Motive for hiding R requires plot understanding and careful reading of options."
+  },
+  {
+   "id": "vce-english34-memory-police-i3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the narrator profession from the text, with distinct distractors."
+  },
+  {
+   "id": "vce-english34-memory-police-i4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Genre recognition with one clearly fitting option."
+  },
+  {
+   "id": "vce-english34-memory-police-i5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Explaining how power is presented needs analysis beyond recall."
+  },
+  {
+   "id": "vce-english34-memory-police-i6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Importance of a relationship requires interpretation of its role."
+  },
+  {
+   "id": "vce-english34-memory-police-i7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Ending interpretation about memory and identity is abstract."
+  },
+  {
+   "id": "vce-english34-memory-police-ic1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Explaining non-resistance and its suggested meaning is an evaluative inference."
+  },
+  {
+   "id": "vce-english34-memory-police-c1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Narrator perspective is basic recall with an obvious correct option."
+  },
+  {
+   "id": "vce-english34-memory-police-c2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Naming a story within a story needs knowledge of narrative terms."
+  },
+  {
+   "id": "vce-english34-memory-police-c3",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Effect of understatement needs technique-level reasoning, distractors are moderately plausible."
+  },
+  {
+   "id": "vce-english34-memory-police-c4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Effect of an unnamed setting is a technique question in one mark."
+  },
+  {
+   "id": "vce-english34-memory-police-c5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Reasons for withholding explanation require inference about authorial choice."
+  },
+  {
+   "id": "vce-english34-memory-police-cc1",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Allegorical effect of namelessness is abstract with plausible distractors."
+  },
+  {
+   "id": "vce-english34-memory-police-e1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2019-eal-B"
+   ],
+   "basis": "Thirteen-mark plan and essay on losing memory, near the analytical base rate."
+  },
+  {
+   "id": "vce-english34-memory-police-e2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2019-eal-B"
+   ],
+   "basis": "Three-mark essay plan on the embedded story, a planning task near the analytical base rate."
+  },
+  {
+   "id": "vce-english34-memory-police-ec1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Harder-topic contention on resistance in one mark is demanding."
+  },
+  {
+   "id": "vce-english34-educated-q1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Describing a chapter event and the effect of a short sentence needs close reading."
+  },
+  {
+   "id": "vce-english34-educated-q2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Identifying speaker and context needs recall plus interpretation of what it reveals."
+  },
+  {
+   "id": "vce-english34-educated-q3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Showing self-education from a quote needs moderate inference."
+  },
+  {
+   "id": "vce-english34-educated-q4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Interpreting the claim about curiosity and class is an abstract reading."
+  },
+  {
+   "id": "vce-english34-educated-q5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Explaining a change in Tara from a quote needs inference."
+  },
+  {
+   "id": "vce-english34-educated-q6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Stating a realisation about voice requires abstract interpretation."
+  },
+  {
+   "id": "vce-english34-educated-q7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Identity implications of a paradoxical line are abstract and multi-layered."
+  },
+  {
+   "id": "vce-english34-educated-q8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Locating the quote and explaining its summary role needs memoir knowledge."
+  },
+  {
+   "id": "vce-english34-educated-qc1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Tracing change in the relationship to her own story across two quotes is a multi-step synthesis."
+  },
+  {
+   "id": "vce-english34-educated-i1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of school absence with a plausible distractor about distance."
+  },
+  {
+   "id": "vce-english34-educated-i2",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of which brother encouraged college, with two similar sibling distractors."
+  },
+  {
+   "id": "vce-english34-educated-i3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of first university, with fairly distinct distractors."
+  },
+  {
+   "id": "vce-english34-educated-i4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Main conflict requires understanding of the memoir arc, distractors are plausible."
+  },
+  {
+   "id": "vce-english34-educated-i5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Presenting education against family loyalty is a thematic analytical question."
+  },
+  {
+   "id": "vce-english34-educated-i6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Importance of memory is thematic and abstract."
+  },
+  {
+   "id": "vce-english34-educated-i7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Presentation of father is a characterisation question with moderate support."
+  },
+  {
+   "id": "vce-english34-educated-ic1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Explaining why the memoir resists villainy requires evaluative inference across the text."
+  },
+  {
+   "id": "vce-english34-educated-c1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Genre of the text is basic recall with one obvious correct option."
+  }
+ ]
+}

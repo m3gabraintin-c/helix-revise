@@ -1,0 +1,128 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-000.json",
+ "disputes": [
+  {
+   "id": "chem12a1-ast-16",
+   "a": {
+    "id": "chem12a1-ast-16",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identify isotopes by matching proton number; distractors are isobars and an identical pair."
+   },
+   "b": {
+    "id": "chem12a1-ast-16",
+    "p": 62,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Isotope identification needs the atomic number checked, not just the mass number; distractors test that."
+   }
+  },
+  {
+   "id": "chem12a1-ast-20",
+   "a": {
+    "id": "chem12a1-ast-20",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q5cii"
+    ],
+    "basis": "Three-isotope weighted average in MCQ form with tight options (24.2 vs 24.3); isotope abundance evidence is weak."
+   },
+   "b": {
+    "id": "chem12a1-ast-20",
+    "p": 42,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q5cii"
+    ],
+    "basis": "Three-isotope weighted average with several terms and a near-miss 24.2 option."
+   }
+  },
+  {
+   "id": "chem12a1-ec-3",
+   "a": {
+    "id": "chem12a1-ec-3",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Copper exception recalled as a special case with plausible distractors."
+   },
+   "b": {
+    "id": "chem12a1-ec-3",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Copper exception to the filling order; the standard configuration is a tempting distractor."
+   }
+  },
+  {
+   "id": "chem12a1-ec-15",
+   "a": {
+    "id": "chem12a1-ec-15",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Filling order recall with 3d as the next subshell after 4s."
+   },
+   "b": {
+    "id": "chem12a1-ec-15",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Next subshell in filling order after 4s; 4p is a common wrong answer."
+   }
+  },
+  {
+   "id": "chem12a1-ec-19",
+   "a": {
+    "id": "chem12a1-ec-19",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identify the element from its configuration by counting electrons."
+   },
+   "b": {
+    "id": "chem12a1-ec-19",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identify element from full configuration; 13 electrons gives aluminium."
+   }
+  },
+  {
+   "id": "chem12a1-ec-22",
+   "a": {
+    "id": "chem12a1-ec-22",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Count of 2p electrons in oxygen; the distractor 6 traps students who count a full subshell."
+   },
+   "b": {
+    "id": "chem12a1-ec-22",
+    "p": 68,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Electrons in the 2p subshell of oxygen; the distractor 6 is the subshell capacity."
+   }
+  },
+  {
+   "id": "chem12a1-ec-23",
+   "a": {
+    "id": "chem12a1-ec-23",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the Pauli exclusion principle."
+   },
+   "b": {
+    "id": "chem12a1-ec-23",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Pauli exclusion principle recall."
+   }
+  }
+ ]
+}

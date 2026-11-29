@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "g12-tra-8",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "written",
+   "prompt": "A scientist ring-barks a tree by removing a ring of bark including the phloem. Explain why sugars build up above the ring, but the tree does not immediately lose water uptake. (3 marks)",
+   "model_answer": "Phloem is removed so sugars cannot be translocated past the ring and accumulate above it; xylem lies deeper inside the stem and is intact; so water and minerals still move up.",
+   "marks": 3
+  },
+  {
+   "id": "phr-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "mcq",
+   "prompt": "Auxins cause shoots to bend towards light because:",
+   "options": [
+    "Auxin collects on the shaded side and causes cells there to elongate",
+    "Light kills cells",
+    "Auxin speeds photosynthesis",
+    "Gravity pulls them"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "phr-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "mcq",
+   "prompt": "In roots, auxin:",
+   "options": [
+    "Increases elongation",
+    "Inhibits cell elongation",
+    "Has no effect",
+    "Kills cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "phr-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "mcq",
+   "prompt": "Which hormone causes fruit to ripen?",
+   "options": [
+    "Auxin",
+    "Gibberellin",
+    "Ethene",
+    "Insulin"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "phr-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "written",
+   "prompt": "Explain positive gravitropism in roots.",
+   "model_answer": "Auxin collects on the lower side of the root. In roots auxin inhibits elongation, so the upper side grows faster and the root bends downwards.",
+   "marks": 1
+  },
+  {
+   "id": "g12-phr-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "mcq",
+   "prompt": "Which hormone stimulates seed germination?",
+   "options": [
+    "Gibberellin",
+    "Insulin",
+    "Ethene",
+    "Auxin"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g12-phr-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "mcq",
+   "prompt": "A shoot tip is covered with an opaque cap. The shoot is lit from one side. What happens?",
+   "options": [
+    "It stops living immediately",
+    "It bends towards the light",
+    "It grows straight with no bending",
+    "It bends away from the light"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g12-phr-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "mcq",
+   "prompt": "Why is a rooting powder containing auxin used on plant cuttings?",
+   "options": [
+    "It kills bacteria",
+    "It stimulates root growth so new plants can be produced quickly",
+    "It makes the stem thinner",
+    "It causes leaves to fall off"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g12-phr-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "mcq",
+   "prompt": "Selective weedkillers contain synthetic auxins. How do they kill broad-leaved weeds in lawns?",
+   "options": [
+    "They cause abnormally fast, uncontrolled growth in broad-leaved weeds so they die",
+    "They block water uptake in grass",
+    "They make weeds ripen early",
+    "They stop photosynthesis in grass"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g12-phr-5",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "mcq",
+   "prompt": "Fruit growers store bananas in a sealed room with a controlled gas. Which hormone could be removed to delay ripening, or added to speed it up?",
+   "options": [
+    "Ethene",
+    "Adrenaline",
+    "Gibberellin",
+    "Auxin"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g12-phr-6",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "written",
+   "prompt": "Explain how unequal distribution of auxin causes a shoot to grow towards light. (3 marks)",
+   "model_answer": "Auxin moves to the shaded side; it stimulates cell elongation there; shaded side grows faster so the shoot bends towards the light (positive phototropism).",
+   "marks": 3
+  },
+  {
+   "id": "g12-phr-7",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "written",
+   "prompt": "Give three uses of plant hormones in agriculture or horticulture.",
+   "model_answer": "Auxins as rooting powder for cuttings; auxins as selective weedkillers; ethene to ripen fruit; gibberellins to end seed dormancy; gibberellins to make seedless fruit grow larger; gibberellins to promote flowering.",
+   "marks": 1
+  },
+  {
+   "id": "g12-phr-8",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant hormones",
+   "type": "written",
+   "prompt": "A seedling is placed on its side in the dark. Describe and explain the response of the shoot. (3 marks)",
+   "model_answer": "The shoot grows upwards (negative gravitropism); auxin collects on the lower side; in shoots auxin stimulates elongation so the lower side grows faster and the shoot bends up.",
+   "marks": 3
+  },
+  {
+   "id": "pad-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "mcq",
+   "prompt": "Which adaptation helps cacti reduce water loss?",
+   "options": [
+    "Large thin leaves",
+    "Spines instead of leaves",
+    "Many stomata",
+    "Shallow narrow roots only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "pad-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "mcq",
+   "prompt": "Why do leaves have a large surface area?",
+   "options": [
+    "To absorb more light",
+    "To store water",
+    "To reduce gas exchange",
+    "To trap insects"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "pad-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "mcq",
+   "prompt": "Plants in dry climates often have:",
+   "options": [
+    "Thin cuticles",
+    "Thick waxy cuticles",
+    "No roots",
+    "Huge stomata"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "pad-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "written",
+   "prompt": "Give two adaptations of plants living in extreme cold.",
+   "model_answer": "Small leaves or needles; waxy coating; grow low to the ground; dark colours to absorb heat; antifreeze proteins.",
+   "marks": 1
+  },
+  {
+   "id": "g12-pad-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "mcq",
+   "prompt": "Which feature helps a plant in a very dry desert to survive?",
+   "options": [
+    "Large broad leaves",
+    "Very shallow roots only",
+    "Fleshy stems that store water",
+    "Thin cuticle and many open stomata"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g12-pad-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "mcq",
+   "prompt": "Marram grass, which grows on windy sand dunes, rolls its leaves with stomata inside. This reduces water loss because:",
+   "options": [
+    "It increases light absorption",
+    "It traps a humid layer of air around the stomata, reducing the diffusion gradient",
+    "It increases the wind speed",
+    "It closes the xylem"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g12-pad-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "mcq",
+   "prompt": "Why do cacti have extensive shallow root systems?",
+   "options": [
+    "To anchor in deep soil",
+    "To reach water deep underground",
+    "To store sugars",
+    "To absorb water quickly from brief rainfall near the surface"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g12-pad-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "mcq",
+   "prompt": "A water lily has stomata mainly on the upper surface of floating leaves. Why?",
+   "options": [
+    "To increase transpiration through xylem",
+    "To trap insects",
+    "The lower surface is in water so gas exchange with air is only possible on the upper surface",
+    "To reduce light absorption"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g12-pad-5",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "mcq",
+   "prompt": "Which adaptation would NOT help a plant to reduce water loss?",
+   "options": [
+    "A large number of stomata on both surfaces",
+    "Reduced leaf surface area",
+    "Thick waxy cuticle",
+    "Hairs on the leaf surface"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g12-pad-6",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "written",
+   "prompt": "Explain how a thick waxy cuticle and a reduced leaf surface area help a plant live in a hot, dry habitat. (3 marks)",
+   "model_answer": "Wax is waterproof so less water evaporates from the leaf surface; smaller surface area means less area for evaporation/transpiration; therefore less water lost and the plant is more likely to survive.",
+   "marks": 3
+  },
+  {
+   "id": "g12-pad-7",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "written",
+   "prompt": "Describe two adaptations of a plant living in a water-logged habitat such as a pond.",
+   "model_answer": "Air spaces in stems and leaves to help buoyancy and carry oxygen to roots; stomata on the upper surface of floating leaves; thin or little cuticle; flexible stems; reduced or no root system needed for water uptake.",
+   "marks": 1
+  },
+  {
+   "id": "g12-pad-8",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Plant adaptations",
+   "type": "written",
+   "prompt": "Some plants have thorns or poisons. Explain how these adaptations help the plant survive.",
+   "model_answer": "Thorns/spines deter herbivores from eating the plant; poisons or bad taste make grazers avoid it; so less tissue is eaten and the plant can carry on photosynthesising and reproduce.",
+   "marks": 1
+  },
+  {
+   "id": "hor-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "mcq",
+   "prompt": "Hormones are carried around the body in:",
+   "options": [
+    "Nerves",
+    "Blood plasma",
+    "Lymph only",
+    "Air"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "hor-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "mcq",
+   "prompt": "Which gland is called the 'master gland'?",
+   "options": [
+    "Thyroid",
+    "Pituitary",
+    "Adrenal",
+    "Pancreas"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "hor-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "mcq",
+   "prompt": "Compared to nerves, hormones:",
+   "options": [
+    "Act faster and briefly",
+    "Act more slowly and for longer",
+    "Use electrical impulses",
+    "Only affect muscles"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "hor-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "written",
+   "prompt": "Name the gland that produces insulin and the target organ.",
+   "model_answer": "Pancreas; target organ is the liver (also muscles).",
+   "marks": 1
+  },
+  {
+   "id": "g13-hor-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "mcq",
+   "prompt": "Which pair correctly matches an endocrine gland with a hormone it secretes?",
+   "options": [
+    "Thyroid: insulin",
+    "Ovary: oestrogen",
+    "Pancreas: thyroxine",
+    "Testes: adrenaline"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g13-hor-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "mcq",
+   "prompt": "Hormones only affect certain cells in the body. This is because:",
+   "options": [
+    "Only those cells have receptors for that hormone",
+    "Hormones are destroyed before reaching other cells",
+    "Only those cells are near the gland",
+    "Only those cells are supplied by blood"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g13-hor-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "mcq",
+   "prompt": "Which gland is the main source of testosterone?",
+   "options": [
+    "Testes",
+    "Thyroid gland",
+    "Adrenal gland",
+    "Pituitary gland"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g13-hor-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "mcq",
+   "prompt": "Which of these is a feature of hormonal control but NOT of nervous control?",
+   "options": [
+    "Acts on a precise area only",
+    "Effects are very short-lived",
+    "Chemical messenger travels in the blood",
+    "Response is very fast"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g13-hor-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "mcq",
+   "prompt": "Which gland releases hormones that act on other endocrine glands?",
+   "options": [
+    "Pituitary gland",
+    "Pancreas",
+    "Ovary",
+    "Adrenal gland"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g13-hor-6",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "written",
+   "prompt": "Explain why the response to a hormone is usually slower than the response to a nerve impulse. (2 marks)",
+   "model_answer": "Hormones are secreted into the blood and must be carried in the circulation to the target organ; this takes longer than an electrical impulse travelling along a neurone.",
+   "marks": 2
+  },
+  {
+   "id": "g13-hor-7",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "written",
+   "prompt": "State two differences between the endocrine system and the nervous system. (2 marks)",
+   "model_answer": "Endocrine uses hormones (chemicals) in blood, nervous uses electrical impulses; endocrine response slower; endocrine effects last longer; endocrine effects more widespread / nervous more precise.",
+   "marks": 2
+  },
+  {
+   "id": "g13-hor-8",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Hormones and endocrine glands",
+   "type": "written",
+   "prompt": "Name the gland that secretes each of: (a) ADH, FSH, LH (b) testosterone (c) adrenaline. (3 marks)",
+   "model_answer": "(a) Pituitary gland; (b) testes; (c) adrenal glands.",
+   "marks": 3
+  },
+  {
+   "id": "adr-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "mcq",
+   "prompt": "Adrenaline is released by:",
+   "options": [
+    "The thyroid",
+    "The adrenal glands",
+    "The pituitary",
+    "The testes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "adr-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "mcq",
+   "prompt": "Which is an effect of adrenaline?",
+   "options": [
+    "Lower heart rate",
+    "Increased heart rate and blood glucose",
+    "Decreased breathing",
+    "Increased digestion"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "adr-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "mcq",
+   "prompt": "Thyroxine controls:",
+   "options": [
+    "Metabolic rate",
+    "Blood glucose",
+    "Water balance",
+    "Menstruation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "adr-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "written",
+   "prompt": "Describe the negative feedback control of thyroxine.",
+   "model_answer": "When thyroxine levels fall, the hypothalamus releases TRH which causes the pituitary to release TSH, which stimulates the thyroid to release more thyroxine. High thyroxine inhibits TRH and TSH release.",
+   "marks": 1
+  },
+  {
+   "id": "g13-adr-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "mcq",
+   "prompt": "During a fright, adrenaline causes blood vessels to the muscles to:",
+   "options": [
+    "Constrict, reducing blood flow",
+    "Dilate, increasing blood flow",
+    "Stay unchanged",
+    "Close completely"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g13-adr-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "mcq",
+   "prompt": "Why does adrenaline increase blood glucose concentration?",
+   "options": [
+    "To supply more glucose for respiration in muscles",
+    "To reduce heart rate",
+    "To stop digestion",
+    "To make the pancreas release more insulin"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g13-adr-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "mcq",
+   "prompt": "An underactive thyroid gland would most likely cause:",
+   "options": [
+    "A faster heart rate",
+    "Higher blood glucose",
+    "Weight loss and overheating",
+    "Weight gain and tiredness"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g13-adr-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "mcq",
+   "prompt": "Thyroxine contains which element, essential in the diet for its production?",
+   "options": [
+    "Sodium",
+    "Iron",
+    "Calcium",
+    "Iodine"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g13-adr-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "mcq",
+   "prompt": "When blood thyroxine level rises above normal, what happens?",
+   "options": [
+    "More TSH is released",
+    "TRH and TSH release is inhibited",
+    "Adrenaline is released",
+    "The thyroid grows larger"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g13-adr-6",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "written",
+   "prompt": "Describe the effects of adrenaline on the body during a stressful situation. (3 marks)",
+   "model_answer": "Increases heart rate; increases blood flow to muscles; increases breathing rate; raises blood glucose; so more oxygen and glucose reach muscles for respiration.",
+   "marks": 3
+  },
+  {
+   "id": "g13-adr-7",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "written",
+   "prompt": "Explain why a person with too little thyroxine may gain weight. (2 marks)",
+   "model_answer": "Thyroxine controls metabolic rate; low thyroxine means lower metabolic rate so less energy used and more food stored as fat.",
+   "marks": 2
+  },
+  {
+   "id": "g13-adr-8",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Adrenaline and thyroxine",
+   "type": "written",
+   "prompt": "Explain how negative feedback keeps thyroxine level constant. (3 marks)",
+   "model_answer": "If thyroxine falls, hypothalamus releases TRH which causes pituitary to release TSH; TSH stimulates thyroid to release thyroxine; when level rises, TRH and TSH release is inhibited so thyroxine falls back.",
+   "marks": 3
+  },
+  {
+   "id": "mns-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "mcq",
+   "prompt": "Which hormone causes ovulation?",
+   "options": [
+    "FSH",
+    "LH",
+    "Progesterone",
+    "Testosterone"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mns-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "mcq",
+   "prompt": "Which hormone causes an egg to mature in the ovary?",
+   "options": [
+    "FSH",
+    "LH",
+    "Oestrogen",
+    "Insulin"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "mns-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "mcq",
+   "prompt": "Progesterone's main role is to:",
+   "options": [
+    "Trigger ovulation",
+    "Maintain the uterus lining",
+    "Stimulate FSH",
+    "Produce sperm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mns-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "written",
+   "prompt": "Explain how oestrogen and progesterone affect FSH and LH.",
+   "model_answer": "Oestrogen inhibits FSH and (at high levels) stimulates an LH surge; progesterone inhibits both FSH and LH.",
+   "marks": 1
+  },
+  {
+   "id": "g13-mns-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "mcq",
+   "prompt": "On which day of a typical 28-day cycle does ovulation usually occur?",
+   "options": [
+    "Day 24",
+    "Day 1",
+    "Day 7",
+    "Day 14"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g13-mns-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "mcq",
+   "prompt": "Which structure releases progesterone after ovulation?",
+   "options": [
+    "The pituitary gland",
+    "The corpus luteum (empty follicle)",
+    "The testes",
+    "The thyroid gland"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g13-mns-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "mcq",
+   "prompt": "Menstruation (a period) happens when:",
+   "options": [
+    "The uterus lining breaks down",
+    "An egg is released",
+    "FSH level peaks",
+    "Progesterone level is high"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g13-mns-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "mcq",
+   "prompt": "Which hormone is secreted by the ovaries and repairs and thickens the uterus lining?",
+   "options": [
+    "Oestrogen",
+    "Thyroxine",
+    "FSH",
+    "LH"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g13-mns-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "mcq",
+   "prompt": "A surge in which hormone causes ovulation?",
+   "options": [
+    "FSH",
+    "Progesterone",
+    "LH",
+    "Oestrogen"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g13-mns-6",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "written",
+   "prompt": "Describe the roles of FSH in the menstrual cycle. (2 marks)",
+   "model_answer": "Secreted by the pituitary gland; causes an egg to mature in a follicle in the ovary; stimulates the ovary to release oestrogen.",
+   "marks": 2
+  },
+  {
+   "id": "g13-mns-7",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "written",
+   "prompt": "Explain why progesterone level falls if the woman does not become pregnant. (2 marks)",
+   "model_answer": "The corpus luteum breaks down if no embryo implants, so progesterone is no longer secreted; the uterus lining then breaks down.",
+   "marks": 2
+  }
+ ]
+}
